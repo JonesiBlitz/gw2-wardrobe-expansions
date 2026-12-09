@@ -126,7 +126,7 @@ async function main() {
       to: null,
       event: true,
       group: "festival",
-      note: `${f.label} skins, minis and novelties. These span every year - skins here also appear in their release-window tab.`,
+      note: `${f.note ?? `${f.label} skins, minis and novelties. These span every year`} - items here also appear in their release-window tab.`,
       count: items.length,
       skins: items,
     });

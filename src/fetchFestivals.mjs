@@ -71,6 +71,10 @@ const FESTIVALS = [
     // Trick-or-Treat bags, ...) not visible from vendor tables.
     weaponCategory: "Category:Halloween weapons",
     extraVendors: ["Court Merchant", "Lunatic Chef"],
+    // The wiki renamed "Greatsaw Skin" to "Greatsaw Greatsword Skin", which no
+    // longer name-matches the API skin "Greatsaw" (a Shadow of the Mad King
+    // weapon skin).
+    include: [{ match: /^Greatsaw$/, set: "Shadow of the Mad King weapon skins", source: "Shadow of the Mad King weapon skins" }],
     // Black Lion / Gem Store unlocks the wiki files under Halloween but that
     // aren't tied to the event itself (the Deathly shoulder boxes, cat ears,
     // Maguuma armor pieces).
@@ -81,7 +85,78 @@ const FESTIVALS = [
       "Furrocious Cat Ears", "Maguuma's Grasp", "Maguuma's Mantle",
     ],
   },
-  { key: "wintersday", label: "Wintersday", emoji: "❄️", page: "Wintersday", extraVendors: ["Charity Corps Seraph (historical)"] },
+  {
+    key: "wintersday",
+    label: "Wintersday",
+    emoji: "❄️",
+    page: "Wintersday",
+    extraVendors: ["Charity Corps Seraph (historical)"],
+    // Hand-curated from the wiki's "Game updates/2026-12-08" page, since the
+    // Wintersday 2026 page and set pages weren't written yet. `match` is tested
+    // against skin / mini / novelty names; remove an entry once the normal
+    // crawl picks the item up with proper vendor/achievement data.
+    include: [
+      {
+        match: /^Starry Solstice /,
+        set: "Starry Solstice weapons",
+        released: "December 8, 2026",
+        acq: ["achievement-reward"],
+        ach: ["(Annual) Wintersday Traditions", "(Weekly) Wintersday Festivities"],
+        source: "Game updates/2026-12-08",
+      },
+      { match: /^Snow Plains Coat$/, acq: ["achievement-reward"], ach: ["(Annual) Wintersday Traditions"], source: "Game updates/2026-12-08" },
+      { match: /^Plush Toxx Backpack$/, acq: ["vendor"], vendor: { name: "Wintersday vendors", cost: null }, source: "Game updates/2026-12-08" },
+      { match: /^Sugardrift /, acq: ["vendor"], vendor: { name: "Weekly Wintersday vendors", cost: null }, source: "Game updates/2026-12-08" },
+      { match: /^Winter Snow Goggles$/, acq: ["vendor"], vendor: { name: "Festival rewards vendors", cost: null }, source: "Game updates/2026-12-08" },
+    ],
+  },
+  // Not a festival: a permanent reward system (added 2026-12-08; further
+  // categories - Central Tyria, each expansion - arrive roughly every other
+  // month). It has no category tree or /items page, so its tab is built from
+  // its vendors (every wardrobe item they sell), its own achievement group
+  // (picked up automatically as new categories appear) and the weapon sets
+  // below, which the update notes describe but the wiki has no pages for yet.
+  {
+    key: "hall-of-monuments",
+    label: "Hall of Monuments",
+    emoji: "🏛️",
+    page: "Hall of Monuments",
+    permanent: true,
+    vendorItems: true,
+    note: "Hall of Monuments rewards: the original Guild Wars Hall of Monuments rewards (free from Kimmes the Historian) and the Monument weapon sets earned in Guild Wars 2. A permanent system, extended with new categories roughly every other month.",
+    // Kimmes the Historian: Guild Wars 1 HoM rewards. Br'eeti (Token Trader):
+    // sells the three weapon-set chests for Monumental Tokens.
+    extraVendors: ["Kimmes the Historian", "Br'eeti"],
+    include: [
+      {
+        match: /^Monument (Axe|Dagger|Focus|Greatsword|Hammer|Longbow|Mace|Pistol|Rifle|Scepter|Shield|Short Bow|Spear|Staff|Sword|Torch|Warhorn|Harpoon Gun|Trident)$/,
+        set: "Monument weapons",
+        released: "December 8, 2026",
+        acq: ["vendor", "achievement-reward"],
+        ach: ["Hall of Monuments achievements"],
+        vendor: { name: "Br'eeti (Token Trader, Eye of the North)", cost: "150 Monumental Token", item: "Monument Weapon Selection Box" },
+        source: "Game updates/2026-12-08",
+      },
+      {
+        match: /^Officer's Keepsake /,
+        set: "Officer's Keepsake weapons",
+        released: "December 8, 2026",
+        acq: ["vendor", "achievement-reward"],
+        ach: ["Hall of Monuments: Player vs. Player achievements"],
+        vendor: { name: "Br'eeti (Token Trader, Eye of the North)", cost: "150 Monumental Token", item: "Officer's Keepsake Chest" },
+        source: "Game updates/2026-12-08",
+      },
+      {
+        match: /^War Memorial /,
+        set: "War Memorial weapons",
+        released: "December 8, 2026",
+        acq: ["vendor", "achievement-reward"],
+        ach: ["Hall of Monuments: World vs. World achievements"],
+        vendor: { name: "Br'eeti (Token Trader, Eye of the North)", cost: "150 Monumental Token", item: "War Memorial Chest" },
+        source: "Game updates/2026-12-08",
+      },
+    ],
+  },
 ];
 
 const MAX_DEPTH = 3;
@@ -254,7 +329,7 @@ function parseSalesTables(html, vendor, sales) {
       const historical = /\(historical\)/i.test(vendor);
       const existing = sales.get(item);
       // A current vendor always wins over a historical one.
-      if (!existing || (existing.historical && !historical)) sales.set(item, { vendor, cost, limit, historical });
+      if (!existing || (existing.historical && !historical)) sales.set(item, { vendor, cost: cost === "0 Copper coin" ? "free" : cost, limit, historical });
     }
   }
 }
@@ -476,6 +551,11 @@ async function crawlAchievementRewards(cats, resolve) {
   for (const c of cats) {
     for (const [key, re] of Object.entries(ACH_CATEGORIES)) if (re.test(c.name)) c.achievements.forEach((a) => festOf.set(a, key));
   }
+  // The Hall of Monuments has its own achievement group (its PvP / WvW
+  // categories share names with the regular ones, so match by group).
+  const groups = await fetchJson(`${API}/achievements/groups?ids=all`);
+  const homCats = new Set(groups.find((g) => g.name === "Hall of Monuments")?.categories ?? []);
+  for (const c of cats) if (homCats.has(c.id)) c.achievements.forEach((a) => festOf.set(a, "hall-of-monuments"));
   const achs = await fetchAll("achievements", [...festOf.keys()]);
   const rewardItemIds = new Set(achs.flatMap((a) => (a.rewards ?? []).filter((r) => r.type === "Item").map((r) => r.id)));
   const rewardItems = new Map((await fetchAll("items", [...rewardItemIds])).map((i) => [i.id, i]));
@@ -617,6 +697,12 @@ async function main() {
     console.log(`  ${visited.size} categories, +${items.added} titles from ${f.page}/items, +${years.added} from ${years.pages} year pages, ${setTitles.length} weapon sets`);
 
     const { sales, vendorCount } = await crawlVendorSales(f.page, f.extraVendors);
+    // `vendorItems`: no category/index page to lean on (Hall of Monuments), so
+    // every wardrobe item these vendors sell belongs to the tab.
+    if (f.vendorItems) {
+      const wardrobe = new Set([...skinNames, ...minis.map((m) => m.name), ...novelties.map((n) => n.name)]);
+      for (const [name, sale] of sales) if (wardrobe.has(name)) addTitle(titles, name, sale.vendor);
+    }
     console.log(`  ${sales.size} vendor sale rows from ${vendorCount} vendor pages`);
 
     const setAcq = await crawlWeaponSets(setTitles, sales, f, skinNames);
@@ -699,7 +785,17 @@ async function main() {
     const vendorCount2 = [...fSkins, ...fMinis, ...fNovelties].filter((i) => i.acq?.includes("vendor")).length;
     console.log(`  => ${fSkins.length} skins, ${fMinis.length} minis, ${fNovelties.length} novelties (${vendorCount2} sold by a festival vendor)`);
 
-    outFestivals.push({ key: f.key, label: f.label, emoji: f.emoji, page: f.page, skins: fSkins, minis: fMinis, novelties: fNovelties });
+    outFestivals.push({
+      key: f.key,
+      label: f.label,
+      emoji: f.emoji,
+      page: f.page,
+      ...(f.note ? { note: f.note } : {}),
+      ...(f.permanent ? { permanent: true } : {}),
+      skins: fSkins,
+      minis: fMinis,
+      novelties: fNovelties,
+    });
   }
 
   // Collections: a collection belongs to the festival named for it (Festival
@@ -735,6 +831,40 @@ async function main() {
     }
     const r = mergePieces(o, merged, "Collection achievement");
     console.log(`  ${o.label}: ${cols.length} collections (${cols.map((c) => c.name).join("; ")}) -> ${r.tagged} items tagged, ${r.added} new`);
+  }
+
+  // Hand-curated additions (see `include` in FESTIVALS): new-release items the
+  // wiki hasn't documented yet. Merged into any entry the crawl already made.
+  const createEntry = {
+    skins: (s, src) => ({ id: s.id, name: s.name, type: s.type, rarity: s.rarity, weight_class: s.details?.weight_class ?? null, icon: s.icon ?? null, cats: [src] }),
+    minis: (m, src) => ({ id: m.id, name: m.name, icon: m.icon ?? null, item_id: m.item_id ?? null, cats: [src] }),
+    novelties: (n, src) => ({ id: n.id, name: n.name, slot: n.slot ?? null, icon: n.icon ?? null, cats: [src] }),
+  };
+  const sources = { skins, minis, novelties };
+  for (const f of FESTIVALS) {
+    const out = outFestivals.find((o) => o.key === f.key);
+    for (const rule of f.include ?? []) {
+      let matched = 0;
+      for (const kind of ["skins", "minis", "novelties"]) {
+        for (const item of sources[kind].filter((x) => rule.match.test(x.name))) {
+          let e = out[kind].find((x) => x.id === item.id);
+          if (!e) {
+            e = createEntry[kind](item, rule.source);
+            out[kind].push(e);
+          }
+          e.acq = [...new Set([...(e.acq ?? []), ...(rule.acq ?? [])])];
+          if (rule.ach) e.ach = [...new Set([...(e.ach ?? []), ...rule.ach])].slice(0, 4);
+          if (rule.vendor && !e.vendor) e.vendor = { item: null, limit: null, ...rule.vendor, festival: f.label };
+          if (rule.set) e.set ??= rule.set;
+          if (rule.released) e.released ??= rule.released;
+          matched++;
+        }
+      }
+      console.log(`${f.label}: include ${rule.match} -> ${matched} entries`);
+    }
+    for (const kind of ["skins", "minis", "novelties"]) out[kind].sort(byName);
+    // Permanent systems: vendor tooltips shouldn't say "only while ... runs".
+    if (f.permanent) for (const kind of ["skins", "minis", "novelties"]) for (const e of out[kind]) if (e.vendor) e.vendor.permanent = true;
   }
 
   // Hand-curated removals (see `exclude` in FESTIVALS). Applied last so nothing

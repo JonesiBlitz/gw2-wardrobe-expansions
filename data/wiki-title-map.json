@@ -395,6 +395,10 @@
     "bucket": "living-world-s1",
     "via": "content"
   },
+  "Book": {
+    "bucket": "living-world-s1",
+    "via": "content"
+  },
   "Caching Out": {
     "bucket": "living-world-s1",
     "via": "content"
@@ -3791,11 +3795,6 @@
     "set": "Auric weapons"
   },
   "Caladbolg weapons": {
-    "bucket": "heart-of-thorns",
-    "via": "set",
-    "set": "Caladbolg weapons"
-  },
-  "Broken Caladbolg": {
     "bucket": "heart-of-thorns",
     "via": "set",
     "set": "Caladbolg weapons"
@@ -8807,6 +8806,10 @@
     "via": "content"
   },
   "Broken Bluffs": {
+    "bucket": "heart-of-thorns",
+    "via": "content"
+  },
+  "Broken Caladbolg": {
     "bucket": "heart-of-thorns",
     "via": "content"
   },
@@ -16090,6 +16093,10 @@
     "bucket": "heart-of-thorns",
     "via": "content"
   },
+  "Ex Machina/history": {
+    "bucket": "heart-of-thorns",
+    "via": "content"
+  },
   "Face Smash": {
     "bucket": "heart-of-thorns",
     "via": "content"
@@ -16814,10 +16821,6 @@
     "bucket": "heart-of-thorns",
     "via": "content"
   },
-  "Forced Engagement (effect)": {
-    "bucket": "heart-of-thorns",
-    "via": "content"
-  },
   "Forceful Bash": {
     "bucket": "heart-of-thorns",
     "via": "content"
@@ -17219,6 +17222,14 @@
     "via": "content"
   },
   "Fungus": {
+    "bucket": "heart-of-thorns",
+    "via": "content"
+  },
+  "Forced Engagement (effect)": {
+    "bucket": "heart-of-thorns",
+    "via": "content"
+  },
+  "Forced Engagement (historical effect)": {
     "bucket": "heart-of-thorns",
     "via": "content"
   },
@@ -34782,6 +34793,10 @@
     "bucket": "heart-of-thorns",
     "via": "content"
   },
+  "Stolen Chak Eggs": {
+    "bucket": "heart-of-thorns",
+    "via": "content"
+  },
   "Tactician Bearpaw": {
     "bucket": "heart-of-thorns",
     "via": "content"
@@ -50556,16 +50571,6 @@
     "via": "set",
     "set": "Azure Dragon Slayer weapons"
   },
-  "Marauder Azure Dragon Slayer Axe": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Dagger": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
   "Marauder Azure Dragon Slayer Focus": {
     "bucket": "path-of-fire",
     "via": "set",
@@ -50576,57 +50581,7 @@
     "via": "set",
     "set": "Azure Dragon Slayer weapons"
   },
-  "Marauder Azure Dragon Slayer Hammer": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Longbow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Mace": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
   "Marauder Azure Dragon Slayer Pistol": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Rifle": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Scepter": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Shield": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Short Bow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Staff": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Sword": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Azure Dragon Slayer weapons"
-  },
-  "Marauder Azure Dragon Slayer Torch": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Azure Dragon Slayer weapons"
@@ -50731,21 +50686,6 @@
     "via": "set",
     "set": "Crimson Dragon Slayer weapons"
   },
-  "Viper's Crimson Dragon Slayer Axe": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Dagger": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Focus": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
   "Viper's Crimson Dragon Slayer Greatsword": {
     "bucket": "path-of-fire",
     "via": "set",
@@ -50756,57 +50696,7 @@
     "via": "set",
     "set": "Crimson Dragon Slayer weapons"
   },
-  "Viper's Crimson Dragon Slayer Longbow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Mace": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Pistol": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Rifle": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Scepter": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
   "Viper's Crimson Dragon Slayer Shield": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Short Bow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Staff": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Sword": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Torch": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Crimson Dragon Slayer weapons"
-  },
-  "Viper's Crimson Dragon Slayer Warhorn": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Crimson Dragon Slayer weapons"
@@ -50816,82 +50706,7 @@
     "via": "set",
     "set": "Dragon Slayer weapons"
   },
-  "Commander's Dragon Slayer Axe": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Dagger": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Focus": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Greatsword": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Hammer": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Longbow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Mace": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Pistol": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Rifle": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
   "Commander's Dragon Slayer Scepter": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Shield": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Short Bow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Staff": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Sword": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Torch": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dragon Slayer weapons"
-  },
-  "Commander's Dragon Slayer Warhorn": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Dragon Slayer weapons"
@@ -50996,21 +50811,6 @@
     "via": "set",
     "set": "Dwarven weapons"
   },
-  "Gate of Good-Byes of Severance": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dwarven weapons"
-  },
-  "Might of the Vindictive of Severance": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dwarven weapons"
-  },
-  "Staff of the Lost of Severance": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Dwarven weapons"
-  },
   "Stonespite Cleaver of Severance": {
     "bucket": "path-of-fire",
     "via": "set",
@@ -51111,12 +50911,17 @@
     "via": "set",
     "set": "Fiery Dragon Slayer weapons"
   },
-  "Viper's Fiery Dragon Slayer Axe": {
+  "Viper's Fiery Dragon Slayer Dagger": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Fiery Dragon Slayer weapons"
   },
-  "Viper's Fiery Dragon Slayer Dagger": {
+  "Viper's Fiery Dragon Slayer Pistol": {
+    "bucket": "path-of-fire",
+    "via": "set",
+    "set": "Fiery Dragon Slayer weapons"
+  },
+  "Viper's Fiery Dragon Slayer Torch": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Fiery Dragon Slayer weapons"
@@ -51131,62 +50936,7 @@
     "via": "set",
     "set": "Fiery Dragon Slayer weapons"
   },
-  "Viper's Fiery Dragon Slayer Hammer": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
   "Viper's Fiery Dragon Slayer Longbow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Mace": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Pistol": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Rifle": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Scepter": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Shield": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Short Bow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Staff": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Sword": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Torch": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Fiery Dragon Slayer weapons"
-  },
-  "Viper's Fiery Dragon Slayer Warhorn": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Fiery Dragon Slayer weapons"
@@ -51411,32 +51161,12 @@
     "via": "set",
     "set": "Icy Dragon Slayer weapons"
   },
-  "Marauder Icy Dragon Slayer Dagger": {
+  "Marauder Icy Dragon Slayer Staff": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Icy Dragon Slayer weapons"
   },
   "Marauder Icy Dragon Slayer Focus": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Greatsword": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Hammer": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Longbow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Mace": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Icy Dragon Slayer weapons"
@@ -51450,46 +51180,6 @@
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Scepter": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Shield": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Short Bow": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Staff": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Sword": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Torch": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Marauder Icy Dragon Slayer Warhorn": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Icy Dragon Slayer weapons"
-  },
-  "Illuminated Boreal weapons": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Illuminated Boreal weapons"
   },
   "Illuminated Boreal Axe": {
     "bucket": "path-of-fire",
@@ -51567,6 +51257,11 @@
     "set": "Illuminated Boreal weapons"
   },
   "Illuminated Boreal Warhorn": {
+    "bucket": "path-of-fire",
+    "via": "set",
+    "set": "Illuminated Boreal weapons"
+  },
+  "Illuminated Boreal weapons": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Illuminated Boreal weapons"
@@ -51656,11 +51351,6 @@
     "via": "set",
     "set": "Mordant weapons"
   },
-  "Restored Boreal weapons": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Restored Boreal weapons"
-  },
   "Restored Boreal Axe": {
     "bucket": "path-of-fire",
     "via": "set",
@@ -51737,6 +51427,11 @@
     "set": "Restored Boreal weapons"
   },
   "Restored Boreal Warhorn": {
+    "bucket": "path-of-fire",
+    "via": "set",
+    "set": "Restored Boreal weapons"
+  },
+  "Restored Boreal weapons": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Restored Boreal weapons"
@@ -52086,11 +51781,6 @@
     "via": "set",
     "set": "Tengu Echo weapons"
   },
-  "Tengu weapons": {
-    "bucket": "path-of-fire",
-    "via": "set",
-    "set": "Tengu weapons"
-  },
   "Assassin's Tengu Axe": {
     "bucket": "path-of-fire",
     "via": "set",
@@ -52171,10 +51861,10 @@
     "via": "set",
     "set": "Tengu weapons"
   },
-  "Volcanic Stormcaller weapons": {
+  "Tengu weapons": {
     "bucket": "path-of-fire",
     "via": "set",
-    "set": "Volcanic Stormcaller weapons"
+    "set": "Tengu weapons"
   },
   "Assassin's Volcanic Stormcaller Dagger": {
     "bucket": "path-of-fire",
@@ -52257,6 +51947,11 @@
     "set": "Volcanic Stormcaller weapons"
   },
   "Knight's Volcanic Stormcaller Shield": {
+    "bucket": "path-of-fire",
+    "via": "set",
+    "set": "Volcanic Stormcaller weapons"
+  },
+  "Volcanic Stormcaller weapons": {
     "bucket": "path-of-fire",
     "via": "set",
     "set": "Volcanic Stormcaller weapons"
@@ -53166,10 +52861,6 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
-  "Archivist of Whispers": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
   "Archon Iberu": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -53727,6 +53418,18 @@
     "via": "content"
   },
   "Azzam": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Apex Predator": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Apex Predator (Beast)": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Apex Predator (trait skill)": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -55043,6 +54746,10 @@
     "via": "content"
   },
   "Buuran": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Bastion": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -59254,6 +58961,10 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
+  "Deliverance": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
   "Earth Djinn": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -61650,6 +61361,10 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
+  "Fervid Conviction": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
   "Gaeting Crystal (historical)": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -61743,6 +61458,10 @@
     "via": "content"
   },
   "Gate of Good-Byes": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Gate of Good-Byes of Severance": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -62295,10 +62014,6 @@
     "via": "content"
   },
   "Green Choya Picked": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
-  "Green Light (bounty)": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -64338,10 +64053,6 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
-  "Kiel's Assistant": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
   "Kilikki": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -64858,10 +64569,6 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
-  "Ley-Energy Buildup (condition)": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
   "Ley-Infused Matrix": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -65083,10 +64790,6 @@
     "via": "content"
   },
   "Lord Valodor": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
-  "Loremaster": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -65879,6 +65582,10 @@
     "via": "content"
   },
   "Might of the Vindictive": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Might of the Vindictive of Severance": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -67258,10 +66965,6 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
-  "Oppressive Superiority": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
   "Order Attack: Frenzy": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -67659,10 +67362,6 @@
     "via": "content"
   },
   "Phase Pounce (soulbeast)": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
-  "Phase-Shifted (bounty)": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -68522,6 +68221,10 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
+  "Phase-Shifted": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
   "Qaaim": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -68663,10 +68366,6 @@
     "via": "content"
   },
   "Quickening Screech (soulbeast)": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
-  "Quickfire": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -70046,10 +69745,6 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
-  "Red Light": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
   "Red-Lentil Saobosa": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -70795,6 +70490,14 @@
     "via": "content"
   },
   "Rusul": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Revelation": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Righteous Flames": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -72746,6 +72449,10 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
+  "Staff of the Lost of Severance": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
   "Stained Tent Canvas": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -73614,6 +73321,10 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
+  "User:Sime/Sandbox": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
   "Tactical Triage": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -74470,10 +74181,6 @@
     "bucket": "path-of-fire",
     "via": "content"
   },
-  "Three Round Burst": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
   "Throne of Pellentia": {
     "bucket": "path-of-fire",
     "via": "content"
@@ -75099,6 +74806,10 @@
     "via": "content"
   },
   "Two-Step": {
+    "bucket": "path-of-fire",
+    "via": "content"
+  },
+  "Three-Round Burst": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -76867,10 +76578,6 @@
     "via": "content"
   },
   "Wedge Symbol Hollow": {
-    "bucket": "path-of-fire",
-    "via": "content"
-  },
-  "Weighty Terms": {
     "bucket": "path-of-fire",
     "via": "content"
   },
@@ -92958,6 +92665,10 @@
     "bucket": "icebrood-saga",
     "via": "content"
   },
+  "Arborstone Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
   "Back In Focus": {
     "bucket": "icebrood-saga",
     "via": "content"
@@ -93527,6 +93238,14 @@
     "via": "content"
   },
   "Burst of Speed (Grothmar Valley Dune Roller skill)": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Bitterfrost Frontier Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Bloodstone Fen Gate Link": {
     "bucket": "icebrood-saga",
     "via": "content"
   },
@@ -94139,6 +93858,66 @@
     "via": "content"
   },
   "Commander of Your Heart": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Axe": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Dagger": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Focus": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Greatsword": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Hammer": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Longbow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Mace": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Pistol": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Rifle": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Shield": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Short Bow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Staff": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Sword": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Torch": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Commander's Dragon Slayer Warhorn": {
     "bucket": "icebrood-saga",
     "via": "content"
   },
@@ -95446,6 +95225,22 @@
     "bucket": "icebrood-saga",
     "via": "content"
   },
+  "Domain of Istan Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Domain of Koruna Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Draconis Mons Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Dragonfall Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
   "Eagle Shaman": {
     "bucket": "icebrood-saga",
     "via": "content"
@@ -96319,6 +96114,10 @@
     "via": "content"
   },
   "Eyes for Ears": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Ember Bay Gate Link": {
     "bucket": "icebrood-saga",
     "via": "content"
   },
@@ -97326,6 +97125,10 @@
     "bucket": "icebrood-saga",
     "via": "content"
   },
+  "Hreid": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
   "Ice Barrier": {
     "bucket": "icebrood-saga",
     "via": "content"
@@ -97706,6 +97509,10 @@
     "bucket": "icebrood-saga",
     "via": "content"
   },
+  "Jahai Bluffs Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
   "Kaia": {
     "bucket": "icebrood-saga",
     "via": "content"
@@ -98078,6 +97885,10 @@
     "bucket": "icebrood-saga",
     "via": "content"
   },
+  "Lake Doric Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
   "Maddening Tonic": {
     "bucket": "icebrood-saga",
     "via": "content"
@@ -98123,6 +97934,98 @@
     "via": "content"
   },
   "Map Fragment (fine)": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Axe": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Dagger": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Hammer": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Longbow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Mace": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Rifle": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Scepter": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Shield": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Short Bow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Staff": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Sword": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Azure Dragon Slayer Torch": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Dagger": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Greatsword": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Hammer": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Longbow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Mace": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Scepter": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Shield": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Short Bow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Sword": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Torch": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Marauder Icy Dragon Slayer Warhorn": {
     "bucket": "icebrood-saga",
     "via": "content"
   },
@@ -98215,10 +98118,6 @@
     "via": "content"
   },
   "Memory of Otter": {
-    "bucket": "icebrood-saga",
-    "via": "content"
-  },
-  "Meradh": {
     "bucket": "icebrood-saga",
     "via": "content"
   },
@@ -101322,6 +101221,18 @@
     "bucket": "icebrood-saga",
     "via": "content"
   },
+  "Saedivh": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Sandswept Isles Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Siren's Landing Gate Link": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
   "Tactician Erlandson": {
     "bucket": "icebrood-saga",
     "via": "content"
@@ -101707,6 +101618,10 @@
     "via": "content"
   },
   "Tyrn Ironmaw": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Thunderhead Peaks Gate Link": {
     "bucket": "icebrood-saga",
     "via": "content"
   },
@@ -102119,10 +102034,6 @@
     "via": "content"
   },
   "Vault of the Khan-Ur": {
-    "bucket": "icebrood-saga",
-    "via": "content"
-  },
-  "Veadh": {
     "bucket": "icebrood-saga",
     "via": "content"
   },
@@ -102563,6 +102474,98 @@
     "via": "content"
   },
   "Villager (ghost)": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Axe": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Dagger": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Focus": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Longbow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Mace": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Pistol": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Rifle": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Scepter": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Short Bow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Staff": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Sword": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Torch": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Crimson Dragon Slayer Warhorn": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Axe": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Hammer": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Mace": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Rifle": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Scepter": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Shield": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Short Bow": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Staff": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Sword": {
+    "bucket": "icebrood-saga",
+    "via": "content"
+  },
+  "Viper's Fiery Dragon Slayer Warhorn": {
     "bucket": "icebrood-saga",
     "via": "content"
   },
@@ -105392,6 +105395,10 @@
     "via": "content"
   },
   "Azar Shattersoul": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Archemorus's Strike": {
     "bucket": "end-of-dragons",
     "via": "content"
   },
@@ -109855,10 +109862,6 @@
     "bucket": "end-of-dragons",
     "via": "content"
   },
-  "Empire Divided": {
-    "bucket": "end-of-dragons",
-    "via": "content"
-  },
   "Empowered Empowerment": {
     "bucket": "end-of-dragons",
     "via": "content"
@@ -111119,6 +111122,18 @@
     "bucket": "end-of-dragons",
     "via": "content"
   },
+  "Friend of the Kurzicks": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Friend of the Luxons": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Friend of the Luxons (effect)": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
   "Gael Vasburg": {
     "bucket": "end-of-dragons",
     "via": "content"
@@ -112368,6 +112383,18 @@
     "via": "content"
   },
   "Hyo": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Heated Rivalry": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Heated Rivalry (Kurzick effect)": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Heated Rivalry (Luxon effect)": {
     "bucket": "end-of-dragons",
     "via": "content"
   },
@@ -115504,14 +115531,6 @@
     "via": "content"
   },
   "Modify Tackle": {
-    "bucket": "end-of-dragons",
-    "via": "content"
-  },
-  "Module: Sensory Array": {
-    "bucket": "end-of-dragons",
-    "via": "content"
-  },
-  "Module: Service Chip": {
     "bucket": "end-of-dragons",
     "via": "content"
   },
@@ -119231,6 +119250,10 @@
     "bucket": "end-of-dragons",
     "via": "content"
   },
+  "Rise to the Occasion": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
   "Sack of Supplies (object)": {
     "bucket": "end-of-dragons",
     "via": "content"
@@ -121736,6 +121759,18 @@
     "via": "content"
   },
   "Synergy (Dragon's End)": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Sensory Array": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Service Chip": {
+    "bucket": "end-of-dragons",
+    "via": "content"
+  },
+  "Shield of Saint Viktor": {
     "bucket": "end-of-dragons",
     "via": "content"
   },
@@ -127660,6 +127695,10 @@
     "bucket": "secrets-of-the-obscure",
     "via": "content"
   },
+  "Astral Ward Lieutenant Murkprowl": {
+    "bucket": "secrets-of-the-obscure",
+    "via": "content"
+  },
   "Bag of Loot (Secrets of the Obscure)": {
     "bucket": "secrets-of-the-obscure",
     "via": "content"
@@ -132096,10 +132135,6 @@
     "bucket": "secrets-of-the-obscure",
     "via": "content"
   },
-  "Lady Mosyn": {
-    "bucket": "secrets-of-the-obscure",
-    "via": "content"
-  },
   "Lali": {
     "bucket": "secrets-of-the-obscure",
     "via": "content"
@@ -133017,6 +133052,10 @@
     "via": "content"
   },
   "Mystic Passage": {
+    "bucket": "secrets-of-the-obscure",
+    "via": "content"
+  },
+  "Mosyn": {
     "bucket": "secrets-of-the-obscure",
     "via": "content"
   },
@@ -134624,6 +134663,10 @@
     "bucket": "secrets-of-the-obscure",
     "via": "content"
   },
+  "Rift Hunter Dahlvig": {
+    "bucket": "secrets-of-the-obscure",
+    "via": "content"
+  },
   "Saddlebag of Holding": {
     "bucket": "secrets-of-the-obscure",
     "via": "content"
@@ -135861,6 +135904,10 @@
     "via": "content"
   },
   "Syphus": {
+    "bucket": "secrets-of-the-obscure",
+    "via": "content"
+  },
+  "Sejm": {
     "bucket": "secrets-of-the-obscure",
     "via": "content"
   },
@@ -137995,11 +138042,6 @@
     "via": "set",
     "set": "Full Moon weapons"
   },
-  "Lightborne weapons": {
-    "bucket": "janthir-wilds",
-    "via": "set",
-    "set": "Lightborne weapons"
-  },
   "Lightborne Axe": {
     "bucket": "janthir-wilds",
     "via": "set",
@@ -138081,6 +138123,11 @@
     "set": "Lightborne weapons"
   },
   "Lightborne Warhorn": {
+    "bucket": "janthir-wilds",
+    "via": "set",
+    "set": "Lightborne weapons"
+  },
+  "Lightborne weapons": {
     "bucket": "janthir-wilds",
     "via": "set",
     "set": "Lightborne weapons"
@@ -140262,6 +140309,42 @@
     "via": "content"
   },
   "Buzzlinda's Beehive": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Gardener's Greenhouse Recipe": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Snowy Garden Bush Recipe": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Snowy Garden Curved Path Recipe": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Snowy Garden Fence Recipe": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Snowy Garden Gate Recipe": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Snowy Garden Gazebo Recipe": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Snowy Garden Snow Pile Recipe": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Snowy Garden Straight Path Recipe": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Black Lion Snowy Garden Tree Recipe": {
     "bucket": "janthir-wilds",
     "via": "content"
   },
@@ -143589,6 +143672,10 @@
     "bucket": "janthir-wilds",
     "via": "content"
   },
+  "Gardener's Greenhouse": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
   "Haar Clearing": {
     "bucket": "janthir-wilds",
     "via": "content"
@@ -146822,6 +146909,42 @@
     "via": "content"
   },
   "Mythwright Gambit Pillar (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Brazier (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Brazier Column (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Brazier Column—Unlit (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Brazier—Unlit (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Eagle (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Eagle Column (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Wall A (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Wall B (Handiwork)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Monument Wall C (Handiwork)": {
     "bucket": "janthir-wilds",
     "via": "content"
   },
@@ -151021,6 +151144,42 @@
     "bucket": "janthir-wilds",
     "via": "content"
   },
+  "Snowy Garden Bush": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Snowy Garden Curved Path": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Snowy Garden Fence": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Snowy Garden Gate": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Snowy Garden Gazebo": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Snowy Garden Homestead Pack (container)": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Snowy Garden Snow Pile": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Snowy Garden Straight Path": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Snowy Garden Tree": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
   "Tales of the Lowland Wisps": {
     "bucket": "janthir-wilds",
     "via": "content"
@@ -152517,6 +152676,10 @@
     "bucket": "janthir-wilds",
     "via": "content"
   },
+  "Vale Brazier": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
   "Wafting Embers": {
     "bucket": "janthir-wilds",
     "via": "content"
@@ -153289,10 +153452,6 @@
     "bucket": "janthir-wilds",
     "via": "content"
   },
-  "Worn Scroll": {
-    "bucket": "janthir-wilds",
-    "via": "content"
-  },
   "Wraith's Pass Participation": {
     "bucket": "janthir-wilds",
     "via": "content"
@@ -153330,6 +153489,10 @@
     "via": "content"
   },
   "Wyvern's Lash": {
+    "bucket": "janthir-wilds",
+    "via": "content"
+  },
+  "Worn Scroll (The Laboratory)": {
     "bucket": "janthir-wilds",
     "via": "content"
   },
@@ -153917,11 +154080,6 @@
     "via": "set",
     "set": "Tenebral Ward armor"
   },
-  "Summer Runner armor": {
-    "bucket": "visions-of-eternity",
-    "via": "set",
-    "set": "Ward Hunter's armor"
-  },
   "Ward Hunter's armor": {
     "bucket": "visions-of-eternity",
     "via": "set",
@@ -154112,11 +154270,6 @@
     "via": "set",
     "set": "Fast Constructor's weapons"
   },
-  "Glimmering Resin weapons": {
-    "bucket": "visions-of-eternity",
-    "via": "set",
-    "set": "Glimmering Resin weapons"
-  },
   "Berserker's Glimmering Resin Axe": {
     "bucket": "visions-of-eternity",
     "via": "set",
@@ -154198,6 +154351,11 @@
     "set": "Glimmering Resin weapons"
   },
   "Berserker's Glimmering Resin Warhorn": {
+    "bucket": "visions-of-eternity",
+    "via": "set",
+    "set": "Glimmering Resin weapons"
+  },
+  "Glimmering Resin weapons": {
     "bucket": "visions-of-eternity",
     "via": "set",
     "set": "Glimmering Resin weapons"
@@ -154342,11 +154500,6 @@
     "via": "set",
     "set": "Seer-Enchanted weapons"
   },
-  "Shining Ward weapons": {
-    "bucket": "visions-of-eternity",
-    "via": "set",
-    "set": "Shining Ward weapons"
-  },
   "Shining Ward Axe": {
     "bucket": "visions-of-eternity",
     "via": "set",
@@ -154428,6 +154581,11 @@
     "set": "Shining Ward weapons"
   },
   "Shining Ward Warhorn": {
+    "bucket": "visions-of-eternity",
+    "via": "set",
+    "set": "Shining Ward weapons"
+  },
+  "Shining Ward weapons": {
     "bucket": "visions-of-eternity",
     "via": "set",
     "set": "Shining Ward weapons"
@@ -155887,6 +156045,14 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Aberrant Feast (So Be It)": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Absorbed Mutation": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Baby Bird": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -157339,6 +157505,10 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Champion Ley Colossal": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Champion Mark IX Centurion Golem": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -158139,6 +158309,26 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Champion Transcended Razortooth": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Champion Transcended Stinger": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Champion Transcended Swiftwing": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Cleansed Artifacts": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Cube Controller": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Dance with the choya": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -158700,6 +158890,10 @@
     "via": "content"
   },
   "Dwarven Retribution": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Defiance skill (Inquest Excavator)": {
     "bucket": "visions-of-eternity",
     "via": "content"
   },
@@ -159495,6 +159689,18 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Eastern Inquest Excavator": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Elite Cosmic Sunderer": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Energy Shield (Kuda)": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Faded Grimoire": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -159611,10 +159817,6 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
-  "Ferocious Assault": {
-    "bucket": "visions-of-eternity",
-    "via": "content"
-  },
   "Feverish Pulse": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -159652,10 +159854,6 @@
     "via": "content"
   },
   "Finishing Station": {
-    "bucket": "visions-of-eternity",
-    "via": "content"
-  },
-  "Fire (Castora)": {
     "bucket": "visions-of-eternity",
     "via": "content"
   },
@@ -160028,6 +160226,14 @@
     "via": "content"
   },
   "Fumbling in the Dark": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Ferocious Assault": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Fire (Barrel of Rifles)": {
     "bucket": "visions-of-eternity",
     "via": "content"
   },
@@ -160416,6 +160622,10 @@
     "via": "content"
   },
   "Gwyllian, Seneschal of the Forest": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Gladiator's Defense (effect)": {
     "bucket": "visions-of-eternity",
     "via": "content"
   },
@@ -160876,6 +161086,10 @@
     "via": "content"
   },
   "Hydrothermal Vents": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Heavy Block": {
     "bucket": "visions-of-eternity",
     "via": "content"
   },
@@ -162063,6 +162277,10 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Lodrizio": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Machete (skill)": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -162828,6 +163046,10 @@
     "via": "content"
   },
   "Nurturing Bloom": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Nara Andan": {
     "bucket": "visions-of-eternity",
     "via": "content"
   },
@@ -164611,6 +164833,10 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Radiant Consecration (So Be It)": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Sabinus Cointooth": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -166271,6 +166497,18 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Seer Platform Controls": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Southern Inquest Excavator": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Summon Spirits (underwater)": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Tablet of Surrender": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -167355,6 +167593,10 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Trapped (Depths of Cruelty failure)": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Ubaldesca, Avatar of the All Seer": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -167831,6 +168073,14 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Veteran Enchanted Spell Guardian": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Visions of Eternity armor set tokens": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Wages of Stars": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -168167,6 +168417,10 @@
     "bucket": "visions-of-eternity",
     "via": "content"
   },
+  "Wild Wrath (So Be It)": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
   "Xinrae's Weapon": {
     "bucket": "visions-of-eternity",
     "via": "content"
@@ -168240,6 +168494,10 @@
     "via": "content"
   },
   "Zipp": {
+    "bucket": "visions-of-eternity",
+    "via": "content"
+  },
+  "Zephyrite Sun Crystal (underwater)": {
     "bucket": "visions-of-eternity",
     "via": "content"
   }

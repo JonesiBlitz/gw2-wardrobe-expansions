@@ -990,6 +990,12 @@
     "missing": false,
     "timestamp": "2022-03-11T13:59:47Z"
   },
+  "Ancient Champion's Shield": {
+    "missing": true
+  },
+  "Ancient Champion's Sword": {
+    "missing": true
+  },
   "Ancient Kraken Cuirass": {
     "missing": false,
     "timestamp": "2022-03-11T20:41:19Z"
@@ -8430,6 +8436,9 @@
     "missing": false,
     "timestamp": "2014-12-02T19:22:38Z"
   },
+  "Eternal Shield": {
+    "missing": true
+  },
   "Eternity": {
     "missing": false,
     "timestamp": "2012-09-15T23:50:40Z"
@@ -8608,6 +8617,9 @@
     "missing": false,
     "timestamp": "2013-08-08T18:17:22Z"
   },
+  "Extra Life T-Shirt": {
+    "missing": true
+  },
   "Extravagant Shoulder Cape": {
     "missing": false,
     "timestamp": "2026-07-28T17:32:24Z"
@@ -8670,6 +8682,9 @@
   "Fanatic's Mantle": {
     "missing": false,
     "timestamp": "2012-05-17T01:51:17Z"
+  },
+  "Fancy Flowing Skirt": {
+    "missing": true
   },
   "Fanged Dread Mask": {
     "missing": false,
@@ -9158,6 +9173,57 @@
   "Flame Warhorn": {
     "missing": false,
     "timestamp": "2012-12-23T18:26:03Z"
+  },
+  "Flame Wizard's Axe": {
+    "missing": true
+  },
+  "Flame Wizard's Dagger": {
+    "missing": true
+  },
+  "Flame Wizard's Focus": {
+    "missing": true
+  },
+  "Flame Wizard's Greatsword": {
+    "missing": true
+  },
+  "Flame Wizard's Hammer": {
+    "missing": true
+  },
+  "Flame Wizard's Longbow": {
+    "missing": true
+  },
+  "Flame Wizard's Mace": {
+    "missing": true
+  },
+  "Flame Wizard's Pistol": {
+    "missing": true
+  },
+  "Flame Wizard's Rifle": {
+    "missing": true
+  },
+  "Flame Wizard's Scepter": {
+    "missing": true
+  },
+  "Flame Wizard's Shield": {
+    "missing": true
+  },
+  "Flame Wizard's Short Bow": {
+    "missing": true
+  },
+  "Flame Wizard's Spear": {
+    "missing": true
+  },
+  "Flame Wizard's Staff": {
+    "missing": true
+  },
+  "Flame Wizard's Sword": {
+    "missing": true
+  },
+  "Flame Wizard's Torch": {
+    "missing": true
+  },
+  "Flame Wizard's Warhorn": {
+    "missing": true
   },
   "Flamebelcher": {
     "missing": false,
@@ -10601,6 +10667,9 @@
     "missing": false,
     "timestamp": "2012-11-17T06:54:46Z"
   },
+  "Gladiator's Shield": {
+    "missing": true
+  },
   "Gladium Trident": {
     "missing": false,
     "timestamp": "2015-01-11T21:45:32Z"
@@ -11994,6 +12063,9 @@
     "timestamp": "2026-06-02T17:32:08Z"
   },
   "Guild Warrior Shoulders": {
+    "missing": true
+  },
+  "Guild Wars 3 T-Shirt": {
     "missing": true
   },
   "Guild Watchman Boots": {
@@ -15026,6 +15098,15 @@
     "missing": false,
     "timestamp": "2015-06-26T00:52:30Z"
   },
+  "Last Sentry's Boots": {
+    "missing": true
+  },
+  "Last Sentry's Gloves": {
+    "missing": true
+  },
+  "Last Sentry's Shoulders": {
+    "missing": true
+  },
   "Last Words": {
     "missing": false,
     "timestamp": "2023-06-28T00:12:25Z"
@@ -17628,6 +17709,57 @@
     "missing": false,
     "timestamp": "2013-08-08T18:01:15Z"
   },
+  "Monument Axe": {
+    "missing": true
+  },
+  "Monument Dagger": {
+    "missing": true
+  },
+  "Monument Focus": {
+    "missing": true
+  },
+  "Monument Greatsword": {
+    "missing": true
+  },
+  "Monument Hammer": {
+    "missing": true
+  },
+  "Monument Longbow": {
+    "missing": true
+  },
+  "Monument Mace": {
+    "missing": true
+  },
+  "Monument Pistol": {
+    "missing": true
+  },
+  "Monument Rifle": {
+    "missing": true
+  },
+  "Monument Scepter": {
+    "missing": true
+  },
+  "Monument Shield": {
+    "missing": true
+  },
+  "Monument Short Bow": {
+    "missing": true
+  },
+  "Monument Spear": {
+    "missing": true
+  },
+  "Monument Staff": {
+    "missing": true
+  },
+  "Monument Sword": {
+    "missing": true
+  },
+  "Monument Torch": {
+    "missing": true
+  },
+  "Monument Warhorn": {
+    "missing": true
+  },
   "Moon Rabbit's Guidance": {
     "missing": false,
     "timestamp": "2023-01-10T19:10:41Z"
@@ -18584,6 +18716,51 @@
     "missing": false,
     "timestamp": "2014-07-16T09:46:38Z"
   },
+  "Officer's Keepsake Axe": {
+    "missing": true
+  },
+  "Officer's Keepsake Dagger": {
+    "missing": true
+  },
+  "Officer's Keepsake Focus": {
+    "missing": true
+  },
+  "Officer's Keepsake Greatsword": {
+    "missing": true
+  },
+  "Officer's Keepsake Hammer": {
+    "missing": true
+  },
+  "Officer's Keepsake Longbow": {
+    "missing": true
+  },
+  "Officer's Keepsake Mace": {
+    "missing": true
+  },
+  "Officer's Keepsake Rifle": {
+    "missing": true
+  },
+  "Officer's Keepsake Scepter": {
+    "missing": true
+  },
+  "Officer's Keepsake Shield": {
+    "missing": true
+  },
+  "Officer's Keepsake Spear": {
+    "missing": true
+  },
+  "Officer's Keepsake Staff": {
+    "missing": true
+  },
+  "Officer's Keepsake Sword": {
+    "missing": true
+  },
+  "Officer's Keepsake Torch": {
+    "missing": true
+  },
+  "Officer's Keepsake Warhorn": {
+    "missing": true
+  },
   "Officer's Remnant Axe": {
     "missing": false,
     "timestamp": "2023-06-09T21:20:47Z"
@@ -19491,6 +19668,9 @@
   "Paper Bag Helm (Sad)": {
     "missing": true
   },
+  "Party Crown": {
+    "missing": true
+  },
   "Party Hat": {
     "missing": true
   },
@@ -20280,6 +20460,10 @@
   "Plush Torch": {
     "missing": false,
     "timestamp": "2024-12-12T10:06:13Z"
+  },
+  "Plush Toxx Backpack": {
+    "missing": false,
+    "timestamp": "2026-12-09T04:00:29Z"
   },
   "Plush Tybalt Backpack": {
     "missing": false,
@@ -22230,6 +22414,10 @@
   "Sacred Solstice Short Bow": {
     "missing": false,
     "timestamp": "2023-12-12T20:39:36Z"
+  },
+  "Sacred Solstice Spear": {
+    "missing": false,
+    "timestamp": "2026-12-09T05:38:02Z"
   },
   "Sacred Solstice Staff": {
     "missing": false,
@@ -24522,6 +24710,10 @@
     "missing": false,
     "timestamp": "2022-12-07T00:42:52Z"
   },
+  "Snow Plains Coat": {
+    "missing": false,
+    "timestamp": "2026-12-09T02:09:33Z"
+  },
   "Snowdrift Axe": {
     "missing": false,
     "timestamp": "2022-12-13T18:26:07Z"
@@ -25377,6 +25569,57 @@
     "missing": false,
     "timestamp": "2019-12-17T22:42:46Z"
   },
+  "Starry Solstice Axe": {
+    "missing": true
+  },
+  "Starry Solstice Dagger": {
+    "missing": true
+  },
+  "Starry Solstice Focus": {
+    "missing": true
+  },
+  "Starry Solstice Greatsword": {
+    "missing": true
+  },
+  "Starry Solstice Hammer": {
+    "missing": true
+  },
+  "Starry Solstice Longbow": {
+    "missing": true
+  },
+  "Starry Solstice Mace": {
+    "missing": true
+  },
+  "Starry Solstice Pistol": {
+    "missing": true
+  },
+  "Starry Solstice Rifle": {
+    "missing": true
+  },
+  "Starry Solstice Scepter": {
+    "missing": true
+  },
+  "Starry Solstice Shield": {
+    "missing": true
+  },
+  "Starry Solstice Short Bow": {
+    "missing": true
+  },
+  "Starry Solstice Spear": {
+    "missing": true
+  },
+  "Starry Solstice Staff": {
+    "missing": true
+  },
+  "Starry Solstice Sword": {
+    "missing": true
+  },
+  "Starry Solstice Torch": {
+    "missing": true
+  },
+  "Starry Solstice Warhorn": {
+    "missing": true
+  },
   "Stately Circlet": {
     "missing": false,
     "timestamp": "2015-03-07T11:54:10Z"
@@ -26197,9 +26440,6 @@
   "Summer Runner Visor": {
     "missing": true
   },
-  "Summer T-Shirt": {
-    "missing": true
-  },
   "Summit Targe": {
     "missing": false,
     "timestamp": "2015-02-02T18:25:37Z"
@@ -26211,6 +26451,57 @@
   "Sun Catcher": {
     "missing": false,
     "timestamp": "2015-09-03T08:17:08Z"
+  },
+  "Sun Core Axe": {
+    "missing": true
+  },
+  "Sun Core Dagger": {
+    "missing": true
+  },
+  "Sun Core Focus": {
+    "missing": true
+  },
+  "Sun Core Greatsword": {
+    "missing": true
+  },
+  "Sun Core Hammer": {
+    "missing": true
+  },
+  "Sun Core Longbow": {
+    "missing": true
+  },
+  "Sun Core Mace": {
+    "missing": true
+  },
+  "Sun Core Pistol": {
+    "missing": true
+  },
+  "Sun Core Rifle": {
+    "missing": true
+  },
+  "Sun Core Scepter": {
+    "missing": true
+  },
+  "Sun Core Shield": {
+    "missing": true
+  },
+  "Sun Core Short Bow": {
+    "missing": true
+  },
+  "Sun Core Spear": {
+    "missing": true
+  },
+  "Sun Core Staff": {
+    "missing": true
+  },
+  "Sun Core Sword": {
+    "missing": true
+  },
+  "Sun Core Torch": {
+    "missing": true
+  },
+  "Sun Core Warhorn": {
+    "missing": true
   },
   "Sun-Blessed Vision": {
     "missing": false,
@@ -29079,6 +29370,9 @@
     "missing": false,
     "timestamp": "2022-10-20T10:09:45Z"
   },
+  "War Machine Spear": {
+    "missing": true
+  },
   "War Machine Staff": {
     "missing": false,
     "timestamp": "2022-10-20T09:55:33Z"
@@ -29094,6 +29388,57 @@
   "War Machine Warhorn": {
     "missing": false,
     "timestamp": "2022-10-20T10:05:53Z"
+  },
+  "War Memorial Axe": {
+    "missing": true
+  },
+  "War Memorial Dagger": {
+    "missing": true
+  },
+  "War Memorial Focus": {
+    "missing": true
+  },
+  "War Memorial Greatsword": {
+    "missing": true
+  },
+  "War Memorial Hammer": {
+    "missing": true
+  },
+  "War Memorial Longbow": {
+    "missing": true
+  },
+  "War Memorial Mace": {
+    "missing": true
+  },
+  "War Memorial Pistol": {
+    "missing": true
+  },
+  "War Memorial Rifle": {
+    "missing": true
+  },
+  "War Memorial Scepter": {
+    "missing": true
+  },
+  "War Memorial Shield": {
+    "missing": true
+  },
+  "War Memorial Short Bow": {
+    "missing": true
+  },
+  "War Memorial Spear": {
+    "missing": true
+  },
+  "War Memorial Staff": {
+    "missing": true
+  },
+  "War Memorial Sword": {
+    "missing": true
+  },
+  "War Memorial Torch": {
+    "missing": true
+  },
+  "War Memorial Warhorn": {
+    "missing": true
   },
   "Warband Boots": {
     "missing": false,
@@ -29131,7 +29476,8 @@
     "missing": true
   },
   "Ward Hunter's Cape": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:49:41Z"
   },
   "Ward Hunter's Coat": {
     "missing": true

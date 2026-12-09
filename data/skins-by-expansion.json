@@ -4,9 +4,9 @@
     "label": "Core Tyria & non-expansion releases",
     "prefix": null,
     "released": "2012-08-28",
-    "count": 8879,
+    "count": 9007,
     "viaCounts": {
-      "unmatched-default-core": 8879
+      "unmatched-default-core": 9007
     },
     "skins": [
       {
@@ -4056,6 +4056,26 @@
         "rarity": "Basic",
         "weight_class": "Light",
         "icon": "https://render.guildwars2.com/file/B20D9D6A34113A2EFA553D091DB04B040D065B37/2602253.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14424,
+        "name": "Ancient Champion's Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/AA9B1D28479F37EE2762C041311A95B2E6AAB655/3847172.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14402,
+        "name": "Ancient Champion's Sword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/90E2986A17FFF8C9CA9AF1F060FE979907032800/3847185.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -24480,6 +24500,16 @@
         "set": null
       },
       {
+        "id": 14420,
+        "name": "Eternal Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/E6E0E9191F2B2AA2CBA7FBAC3AA94807023DC690/3847171.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 4678,
         "name": "Eternity",
         "type": "Weapon",
@@ -25140,6 +25170,36 @@
         "set": null
       },
       {
+        "id": 14303,
+        "name": "Extra Life T-Shirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Heavy",
+        "icon": "https://render.guildwars2.com/file/F7691CEBBCB25BDF5418C12D0AF0F96EB96F2DEC/3833065.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14311,
+        "name": "Extra Life T-Shirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Light",
+        "icon": "https://render.guildwars2.com/file/F7691CEBBCB25BDF5418C12D0AF0F96EB96F2DEC/3833065.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14312,
+        "name": "Extra Life T-Shirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Medium",
+        "icon": "https://render.guildwars2.com/file/F7691CEBBCB25BDF5418C12D0AF0F96EB96F2DEC/3833065.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 14068,
         "name": "Extravagant Shoulder Cape",
         "type": "Back",
@@ -25426,6 +25486,36 @@
         "rarity": "Basic",
         "weight_class": "Heavy",
         "icon": "https://render.guildwars2.com/file/3F17FEF7556417C06AB8541C07CCE505C1E9B891/219039.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14301,
+        "name": "Fancy Flowing Skirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Medium",
+        "icon": "https://render.guildwars2.com/file/5A294FBC7751CEAF302CC15812DD527B01D25650/3832938.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14306,
+        "name": "Fancy Flowing Skirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Heavy",
+        "icon": "https://render.guildwars2.com/file/5A294FBC7751CEAF302CC15812DD527B01D25650/3832938.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14309,
+        "name": "Fancy Flowing Skirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Light",
+        "icon": "https://render.guildwars2.com/file/5A294FBC7751CEAF302CC15812DD527B01D25650/3832938.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -26906,6 +26996,176 @@
         "rarity": "Basic",
         "weight_class": null,
         "icon": "https://render.guildwars2.com/file/53B31920DA5A952E4001EF4701350DC4744DCD79/67844.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14413,
+        "name": "Flame Wizard's Axe",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/B69E4B0461CB800F96057439C7A3CDB4EA0B0309/3846286.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14323,
+        "name": "Flame Wizard's Dagger",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/05135E480F94B59495390CAF79A8DE42ABDDCB09/3846307.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14416,
+        "name": "Flame Wizard's Focus",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/0800C11CD1C5BB6E13EBBCEFFD19EB3ACA350808/3846317.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14426,
+        "name": "Flame Wizard's Greatsword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/361E3E12260D07C30001E1D9A4524DBF7DE5AE76/3846331.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14389,
+        "name": "Flame Wizard's Hammer",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/A7DE22099147611C7701356CA49E11EBEF77ED61/3846342.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14421,
+        "name": "Flame Wizard's Longbow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/E2EB5EA4295B4239F749615C4E260A090F524B42/3846298.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14319,
+        "name": "Flame Wizard's Mace",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/BC4A5E9DC7125B193308336E0C7940DED305B2D8/3846351.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14342,
+        "name": "Flame Wizard's Pistol",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/D12B623CF4B9EFF06CBEF573479433F04180663E/3846358.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14425,
+        "name": "Flame Wizard's Rifle",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/5298D2096D7E7BFDA62C740FF7610C980603D6D5/3846367.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14331,
+        "name": "Flame Wizard's Scepter",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/2CD8A968E7D664F79CBA45E2B09ECA12332EDD75/3846375.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14361,
+        "name": "Flame Wizard's Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/6B53FA75527174999F5CF4AFD3550995A474073E/3846382.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14334,
+        "name": "Flame Wizard's Short Bow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/CD910217BB0274E5A478316F40760E0C2DDF47B3/3846391.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14412,
+        "name": "Flame Wizard's Spear",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/EAAC74D3EB9290CFC4737A7A5CABACD0CAB32B5B/3846400.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14436,
+        "name": "Flame Wizard's Staff",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/7708595C331CAC525915D72AB91021E81E361F04/3846408.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14355,
+        "name": "Flame Wizard's Sword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/4C4FC1CADBC405DAA50B06F5C0C1BDE8D27BC2A1/3846417.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14343,
+        "name": "Flame Wizard's Torch",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/B6580F1DCAA3F043C80A166478022844B02CAD1F/3846426.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14326,
+        "name": "Flame Wizard's Warhorn",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/C7EA5322D029DCA658941D08B12F4E25BC1C4C6B/3846440.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -31040,6 +31300,16 @@
         "set": null
       },
       {
+        "id": 14431,
+        "name": "Gladiator's Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/F273586D104B4D0C1776994B3C0A69A296F2CF05/3847173.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 5167,
         "name": "Gladium Trident",
         "type": "Weapon",
@@ -34756,6 +35026,36 @@
         "rarity": "Basic",
         "weight_class": "Light",
         "icon": "https://render.guildwars2.com/file/16A3AFEC0EF948740B0D082CF9EE005E4AB102DC/3780173.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14009,
+        "name": "Guild Wars 3 T-Shirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Light",
+        "icon": "https://render.guildwars2.com/file/36654F2DD7072A492E015F2E701A581E2805BD6E/3783942.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14012,
+        "name": "Guild Wars 3 T-Shirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Medium",
+        "icon": "https://render.guildwars2.com/file/36654F2DD7072A492E015F2E701A581E2805BD6E/3783942.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14018,
+        "name": "Guild Wars 3 T-Shirt",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Heavy",
+        "icon": "https://render.guildwars2.com/file/36654F2DD7072A492E015F2E701A581E2805BD6E/3783942.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -43410,6 +43710,96 @@
         "set": null
       },
       {
+        "id": 14313,
+        "name": "Last Sentry's Boots",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Heavy",
+        "icon": "https://render.guildwars2.com/file/D6A067914EB3EF6F469CB9C4F824924C060808F2/3845852.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14348,
+        "name": "Last Sentry's Boots",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Medium",
+        "icon": "https://render.guildwars2.com/file/D6A067914EB3EF6F469CB9C4F824924C060808F2/3845852.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14388,
+        "name": "Last Sentry's Boots",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Light",
+        "icon": "https://render.guildwars2.com/file/D6A067914EB3EF6F469CB9C4F824924C060808F2/3845852.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14378,
+        "name": "Last Sentry's Gloves",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Light",
+        "icon": "https://render.guildwars2.com/file/11F02AC72B382E6E241B04C27A194A9AE3D2BE62/3845854.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14409,
+        "name": "Last Sentry's Gloves",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Medium",
+        "icon": "https://render.guildwars2.com/file/11F02AC72B382E6E241B04C27A194A9AE3D2BE62/3845854.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14442,
+        "name": "Last Sentry's Gloves",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Heavy",
+        "icon": "https://render.guildwars2.com/file/11F02AC72B382E6E241B04C27A194A9AE3D2BE62/3845854.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14354,
+        "name": "Last Sentry's Shoulders",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Heavy",
+        "icon": "https://render.guildwars2.com/file/AB9674BF5CFEDDD40842666D50170604ADCD0EC8/3845855.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14369,
+        "name": "Last Sentry's Shoulders",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Light",
+        "icon": "https://render.guildwars2.com/file/AB9674BF5CFEDDD40842666D50170604ADCD0EC8/3845855.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14387,
+        "name": "Last Sentry's Shoulders",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Medium",
+        "icon": "https://render.guildwars2.com/file/AB9674BF5CFEDDD40842666D50170604ADCD0EC8/3845855.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 11537,
         "name": "Last Words",
         "type": "Weapon",
@@ -50650,6 +51040,176 @@
         "set": null
       },
       {
+        "id": 14418,
+        "name": "Monument Axe",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/7E37F704F4182C5DB095E191321045916D7DD8BB/3846448.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14339,
+        "name": "Monument Dagger",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/A2315BD8E4DFF5C6C7CE326EA7299B024664DDE5/3846464.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14350,
+        "name": "Monument Focus",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/DD590FA970960F4C6A0671224106CF6980084A4B/3846473.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14321,
+        "name": "Monument Greatsword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/750DF4ABC42D114BCC11621BAC24A57B130FA73B/3846483.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14381,
+        "name": "Monument Hammer",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/F279A6E525D8EE6763549E72E59D31024AE04E08/3846491.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14394,
+        "name": "Monument Longbow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/0672420F05AB33F21454748009F3CD03CAD96526/3846456.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14410,
+        "name": "Monument Mace",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/0124AF06ED0606B1A5D50849DC390B3D7C9B174F/3846499.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14429,
+        "name": "Monument Pistol",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/1E9BC54F09B83DE40EC0CEBBD238C0A5651B41B8/3846507.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14316,
+        "name": "Monument Rifle",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/A67B332D3A643D4A062432A24FBB313464784290/3846515.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14398,
+        "name": "Monument Scepter",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/4BA8A9BC46D24CE042E3A433577A7EC0F6AC973A/3846523.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14344,
+        "name": "Monument Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/084E197F166DEEF3C8013E0A57D34B342C5EEA67/3846531.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14333,
+        "name": "Monument Short Bow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/E7E3417ACF5B62C8050802D768CD51609E017415/3846539.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14382,
+        "name": "Monument Spear",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/1E4C12D56AE3936D1D25ADB1210CB1AEEAC6B8AA/3846548.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14365,
+        "name": "Monument Staff",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/6391AD9114C37BE4611850B5C3A9544CAC0076D5/3846558.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14356,
+        "name": "Monument Sword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/5C9248EEB123A50FEF56062D726934E31BB3274C/3846570.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14347,
+        "name": "Monument Torch",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/06AF0DF70904B10877D7AFB31D906D0C34AD0320/3846582.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14397,
+        "name": "Monument Warhorn",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/5A6E734CFC0C772518A0E9631E48E2C9EF0F905F/3846592.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 11227,
         "name": "Moon Rabbit's Guidance",
         "type": "Weapon",
@@ -53130,6 +53690,156 @@
         "set": null
       },
       {
+        "id": 14445,
+        "name": "Officer's Keepsake Axe",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/A44474276909025678D508A01B16FC72BCD0B046/3846716.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14324,
+        "name": "Officer's Keepsake Dagger",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/0DA86616FAF3B6CBF0DCFB053B5A1E700D49DB1B/3846718.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14396,
+        "name": "Officer's Keepsake Focus",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/64CA5D6F6EC60B1C6F0019DB3FF835FA2160E49B/3846719.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14368,
+        "name": "Officer's Keepsake Greatsword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/01201C72957139ABD808CA49A293E90551686700/3846720.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14422,
+        "name": "Officer's Keepsake Hammer",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/4CF11CE31C3A1E450CA97E31B46542A77CEC92C8/3846721.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14383,
+        "name": "Officer's Keepsake Longbow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/1FEF1124BE09A5B70A946D5A92B6E3E135F5DED5/3846717.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14367,
+        "name": "Officer's Keepsake Mace",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/4AF2F4DA18ACBD3310F43D54D4AC52C54B4D544C/3846722.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14407,
+        "name": "Officer's Keepsake Rifle",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/24670B74ADBCD73426EB4B6A365A4BFF4F69059F/3846724.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14366,
+        "name": "Officer's Keepsake Scepter",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/23DFC1C0BE6B3E03DB7F4A0EE8D767EB0E7CC4B6/3846725.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14345,
+        "name": "Officer's Keepsake Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/4A33CC7AC2F0E93641DB2B0BDC6F2A997CA760E9/3846726.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14415,
+        "name": "Officer's Keepsake Spear",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/2BCBE7D60953540DBB90D0511855F43CFB540AAC/3846728.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14395,
+        "name": "Officer's Keepsake Staff",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/4EEDC6FF07DC16F8D734ED13491870D256A9ED77/3846729.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14417,
+        "name": "Officer's Keepsake Sword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/AAB3674B0327590ED6F317E2BE12F6E8250092C7/3846730.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14440,
+        "name": "Officer's Keepsake Torch",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/3770F701150D71E35EE833AE0D3592A31CD5A097/3846731.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14362,
+        "name": "Officer's Keepsake Warhorn",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/EBCB99F0D723F45750EEFA2D08F0A34AE5ED4269/3846732.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 11478,
         "name": "Officer's Remnant Axe",
         "type": "Weapon",
@@ -55510,6 +56220,36 @@
         "set": null
       },
       {
+        "id": 14305,
+        "name": "Party Crown",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Heavy",
+        "icon": "https://render.guildwars2.com/file/98C4F3B6D12E259AB920F53540F71125ACF9AECB/3832937.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14307,
+        "name": "Party Crown",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Medium",
+        "icon": "https://render.guildwars2.com/file/98C4F3B6D12E259AB920F53540F71125ACF9AECB/3832937.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14308,
+        "name": "Party Crown",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Light",
+        "icon": "https://render.guildwars2.com/file/98C4F3B6D12E259AB920F53540F71125ACF9AECB/3832937.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 13637,
         "name": "Party Hat",
         "type": "Armor",
@@ -57726,6 +58466,16 @@
         "rarity": "Basic",
         "weight_class": null,
         "icon": "https://render.guildwars2.com/file/5D7FEC2592DBA4E5DCAD0E02E09F246C9138ACC5/3568210.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14384,
+        "name": "Plush Toxx Backpack",
+        "type": "Back",
+        "rarity": "Exotic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/BB22D273EC78AE2DB3A5BAAE3C7C45055D20544F/3845856.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -63846,6 +64596,16 @@
         "rarity": "Basic",
         "weight_class": null,
         "icon": "https://render.guildwars2.com/file/FA990A0DFC260EEE6004F9EB4407574C42DA027B/3215149.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14391,
+        "name": "Sacred Solstice Spear",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/0E32E6F1574EAC6C5CB0E5BEC8F62C16D8375B0B/3846914.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -70830,6 +71590,36 @@
         "set": null
       },
       {
+        "id": 14325,
+        "name": "Snow Plains Coat",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Light",
+        "icon": "https://render.guildwars2.com/file/EED1BC6CDC0F0B4A96351205276CA00FB0F80258/3845853.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14374,
+        "name": "Snow Plains Coat",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Heavy",
+        "icon": "https://render.guildwars2.com/file/EED1BC6CDC0F0B4A96351205276CA00FB0F80258/3845853.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14443,
+        "name": "Snow Plains Coat",
+        "type": "Armor",
+        "rarity": "Basic",
+        "weight_class": "Medium",
+        "icon": "https://render.guildwars2.com/file/EED1BC6CDC0F0B4A96351205276CA00FB0F80258/3845853.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 11195,
         "name": "Snowdrift Axe",
         "type": "Weapon",
@@ -73146,6 +73936,176 @@
         "rarity": "Basic",
         "weight_class": null,
         "icon": "https://render.guildwars2.com/file/05A0A8E673A1B97BC5BBDCF4AB4BCA4F18FA120E/2236595.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14403,
+        "name": "Starry Solstice Axe",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/1A4B981E6268CC102535EC0B51346450211B56A7/3846930.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14376,
+        "name": "Starry Solstice Dagger",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/E5C1D9570D3F1722C7180BC32767296DC62F2B61/3846958.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14340,
+        "name": "Starry Solstice Focus",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/430D311029B9C8B634125E5613FD054AC4224B3E/3846975.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14358,
+        "name": "Starry Solstice Greatsword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/A113A40801C9041EFA1DB6B345FA3C1F32AC087A/3846986.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14359,
+        "name": "Starry Solstice Hammer",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/03AE6D805BAFD799D32B2018017DBF96460F05C6/3847000.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14322,
+        "name": "Starry Solstice Longbow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/CF7925A20FFA582ECBD5A1AB27AA2660FD3307DD/3846944.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14373,
+        "name": "Starry Solstice Mace",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/CDBFF4610B1A1C4323515A5741DB667F92A2050C/3847014.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14427,
+        "name": "Starry Solstice Pistol",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/FDE36299060FF9C00F25296AD709053B40D8211C/3847028.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14406,
+        "name": "Starry Solstice Rifle",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/551EF6CB5F6833373CABD20DF410177D020CFCB0/3847042.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14357,
+        "name": "Starry Solstice Scepter",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/1FF214264B635FC26A033FC5D4BAEB3520D00D2B/3847056.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14386,
+        "name": "Starry Solstice Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/E234D4B774F80D0F2A3C2472CDD8FECE78915362/3847068.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14392,
+        "name": "Starry Solstice Short Bow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/63907907EC69D2A40C029C924905B4C0A829760B/3847082.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14364,
+        "name": "Starry Solstice Spear",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/FB0CC576926A1473ACC7605D106C5957FDC10AAE/3847085.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14444,
+        "name": "Starry Solstice Staff",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/1A06EB5A03F1F1B8FC02C0760EB9AC3D2061AF09/3847099.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14380,
+        "name": "Starry Solstice Sword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/567E22D44B61C9421A5377CEE4B99126689A1E21/3847113.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14336,
+        "name": "Starry Solstice Torch",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/AAE8621241443702D79B5924D1B90EB934FC753E/3847129.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14346,
+        "name": "Starry Solstice Warhorn",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/7303C95B002B999902BBE8A2970029796220B9D5/3847143.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -75510,36 +76470,6 @@
         "set": null
       },
       {
-        "id": 14009,
-        "name": "Summer T-Shirt",
-        "type": "Armor",
-        "rarity": "Basic",
-        "weight_class": "Light",
-        "icon": "https://render.guildwars2.com/file/36654F2DD7072A492E015F2E701A581E2805BD6E/3783942.png",
-        "via": "unmatched-default-core",
-        "set": null
-      },
-      {
-        "id": 14012,
-        "name": "Summer T-Shirt",
-        "type": "Armor",
-        "rarity": "Basic",
-        "weight_class": "Medium",
-        "icon": "https://render.guildwars2.com/file/36654F2DD7072A492E015F2E701A581E2805BD6E/3783942.png",
-        "via": "unmatched-default-core",
-        "set": null
-      },
-      {
-        "id": 14018,
-        "name": "Summer T-Shirt",
-        "type": "Armor",
-        "rarity": "Basic",
-        "weight_class": "Heavy",
-        "icon": "https://render.guildwars2.com/file/36654F2DD7072A492E015F2E701A581E2805BD6E/3783942.png",
-        "via": "unmatched-default-core",
-        "set": null
-      },
-      {
         "id": 4696,
         "name": "Summit Targe",
         "type": "Weapon",
@@ -75586,6 +76516,176 @@
         "rarity": "Basic",
         "weight_class": null,
         "icon": "https://render.guildwars2.com/file/443E5DC15711DEC41E24123200CC69004702C8CD/603278.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14434,
+        "name": "Sun Core Axe",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/203E13DF732A6BEFAB0161AD96C615C44EA56926/3845967.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14430,
+        "name": "Sun Core Dagger",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/7AC42D58142E3EDA0B67E8F136670A1E7EB8AEED/3846004.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14400,
+        "name": "Sun Core Focus",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/A1E3D03C20E05422C524F4799FB8E4776241DF9C/3846023.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14435,
+        "name": "Sun Core Greatsword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/075513690A09ABB567BC360635620601C83262DD/3846040.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14363,
+        "name": "Sun Core Hammer",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/CE2A7BE62AF715D72B1BE3436AE574963260A692/3846057.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14379,
+        "name": "Sun Core Longbow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/290D98F70291AE9314EF68E4B7DCDE506F3D71FD/3845987.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14332,
+        "name": "Sun Core Mace",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/91D9FAAA62C99A7EFE6D5F50AF737BCA1E7F3DBB/3846074.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14408,
+        "name": "Sun Core Pistol",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/B3A0000F320E1A08DCFCA47A99CCAFD4DF41DFF3/3846091.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14401,
+        "name": "Sun Core Rifle",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/10BE53C249A40D5CED5F163C9CE96BCFFD7FC8E0/3846108.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14414,
+        "name": "Sun Core Scepter",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/37E60AC96CA113D7B3C60A9820EF9CB067EF0EC2/3846124.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14385,
+        "name": "Sun Core Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/7FBC2F402AA6C272C34D08200679B0FE7110CA2B/3846142.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14423,
+        "name": "Sun Core Short Bow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/D8E26D0621D9F1470822C40669490ADF3842C4BC/3846159.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14327,
+        "name": "Sun Core Spear",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/02D6C7237AF105B77DA89AC70B0D042B1FA46F51/3846177.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14405,
+        "name": "Sun Core Staff",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/5FFE017A71D96412B6B1A25DECA509F15ABE3FF1/3846196.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14441,
+        "name": "Sun Core Sword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/AD6D80B7CD28D17F3D972A516DCA6D5BF90C7CB0/3846213.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14419,
+        "name": "Sun Core Torch",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/A6FC5DE1DA0DECA5987BE10445500F964A090B92/3846231.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14320,
+        "name": "Sun Core Warhorn",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/26FF0CEC7EB20E4EFF4C27216141EE74929E3C08/3846247.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -83590,6 +84690,16 @@
         "set": null
       },
       {
+        "id": 14341,
+        "name": "War Machine Spear",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/265C530420606CCB1D04E21745100AEB7D190795/2724152.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
         "id": 11020,
         "name": "War Machine Staff",
         "type": "Weapon",
@@ -83626,6 +84736,176 @@
         "rarity": "Basic",
         "weight_class": null,
         "icon": "https://render.guildwars2.com/file/797849047A0E25730255790C9B1809AC00116C7E/2724188.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14338,
+        "name": "War Memorial Axe",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/763577BA7964CFBD605BE0047AE0EED73207EFEF/3846742.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14393,
+        "name": "War Memorial Dagger",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/C35D3BD4E504C855619C16581C3B4B006F7F2901/3846765.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14360,
+        "name": "War Memorial Focus",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/0D5376E9B22F3200E45A9378611D6C3015B6E473/3846776.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14371,
+        "name": "War Memorial Greatsword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/60B1DBED1DF3BD650A3978452A54357CF729237B/3846786.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14399,
+        "name": "War Memorial Hammer",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/0CF8079F9300D5BA917BA2E546C4A116FC3DFA25/3846798.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14432,
+        "name": "War Memorial Longbow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/9CF0EA5D9CCEC51CDA066305BBCF27EE98C0A4AC/3846755.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14351,
+        "name": "War Memorial Mace",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/14962DE39A282576BDB3A4B25F07BD92F5E4615C/3846808.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14377,
+        "name": "War Memorial Pistol",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/B7722B5D3014E892E2E8B7FCB8D3CB4E760DCB27/3846821.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14446,
+        "name": "War Memorial Rifle",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/9D90E3212DF2EBD22C58F3D0B91FAB63F6D6BFE1/3846832.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14438,
+        "name": "War Memorial Scepter",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/7C9BA3AB0337D80519DCF60852BA2AF0E3F67F04/3846842.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14314,
+        "name": "War Memorial Shield",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/9F2EBF6962A4AB01C5D6019D466D2FD2777EE896/3846852.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14370,
+        "name": "War Memorial Short Bow",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/03903D7FBB017435D70E10A544DA75CB6AB1202F/3846862.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14317,
+        "name": "War Memorial Spear",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/010E306A1D4177D3BF7508F3161D767226E316A9/3846877.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14411,
+        "name": "War Memorial Staff",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/F84E7B6EC1CD0903BDCCA902620DBEB79760BEFC/3846885.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14372,
+        "name": "War Memorial Sword",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/0F2CDFBFCFB84F14499C026B79A3A1C86204D606/3846888.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14330,
+        "name": "War Memorial Torch",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/78C8AA540BEDA909C66352EEDD4D1DE20BDB0B95/3846898.png",
+        "via": "unmatched-default-core",
+        "set": null
+      },
+      {
+        "id": 14335,
+        "name": "War Memorial Warhorn",
+        "type": "Weapon",
+        "rarity": "Basic",
+        "weight_class": null,
+        "icon": "https://render.guildwars2.com/file/43F5973CF62457CC0339B30DFF53DE16F7095371/3846909.png",
         "via": "unmatched-default-core",
         "set": null
       },
@@ -89180,8 +90460,8 @@
     "released": "2015-10-23",
     "count": 392,
     "viaCounts": {
-      "content": 220,
-      "set": 172
+      "content": 221,
+      "set": 171
     },
     "skins": [
       {
@@ -89661,8 +90941,8 @@
         "rarity": "Rare",
         "weight_class": null,
         "icon": "https://render.guildwars2.com/file/6B07BFFA5691AAA01130024705FDB3F8D1D21C46/1206653.png",
-        "via": "set",
-        "set": "Caladbolg weapons"
+        "via": "content",
+        "set": null
       },
       {
         "id": 7114,

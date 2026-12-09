@@ -101,6 +101,24 @@ span every year, so a festival skin also appears in its release-window tab.
    Inquest Mark II (Super Adventure Box). They are tagged "Black Lion set"
    plus their collection; they are not festival-vendor items.
 
+### Hand-curated additions, and the Hall of Monuments tab
+
+The wiki lags a new release by a few days, so `FESTIVALS` in
+`src/fetchFestivals.mjs` also supports an `include` list per tab (name patterns
+plus acquisition info, sourced from the wiki's `Game updates/<date>` page) and an
+`exclude` list. Wintersday 2026 uses it for the Starry Solstice weapons, Snow Plains
+Coat, Plush Toxx Backpack and the Sugardrift weekly-vendor route; delete an entry once
+the normal crawl picks the item up properly.
+
+**Hall of Monuments** (added 2026-12-08, a permanent reward system rather than a
+festival) has its own tab in the "Festivals & events" row. With no category tree or
+`/items` page it is built from: every wardrobe item sold by Kimmes the Historian (the
+original Guild Wars HoM rewards, free) and Br'eeti the Token Trader; the Monument,
+Officer's Keepsake (PvP) and War Memorial (WvW) weapon sets, each a 150 Monumental
+Token chest; and rewards from the API's "Hall of Monuments" achievement group, which
+will pick up future categories automatically (the current ones only award Monument
+Sparks). New HoM sets will need an `include` entry until the wiki documents them.
+
 Everything else is matched by name to the API's skins, minis and novelties
 (novelties also by their unlock item's name), so it is best-effort: anything
 the wiki doesn't link from those sources won't show up. Super Adventure Box

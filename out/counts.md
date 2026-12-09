@@ -1,12 +1,12 @@
 # GW2 wardrobe skins by release
 
-Total skins: 10680. Matched to a specific release via wiki data: 1801 (16.9%).
+Total skins: 10808. Matched to a specific release via wiki data: 1801 (16.7%).
 
 | Release | Skins | via armor/weapon set | via content category |
 |---|---:|---:|---:|
-| Core Tyria & non-expansion releases | 8879 | 0 | 0 |
+| Core Tyria & non-expansion releases | 9007 | 0 | 0 |
 | Living World Season 1 | 36 | 0 | 36 |
-| Heart of Thorns | 392 | 172 | 220 |
+| Heart of Thorns | 392 | 171 | 221 |
 | Living World Season 2 | 1 | 0 | 1 |
 | Living World Season 3 | 30 | 0 | 30 |
 | Path of Fire | 372 | 333 | 39 |

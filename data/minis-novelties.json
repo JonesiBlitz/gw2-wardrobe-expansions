@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-21T13:42:05.295Z",
+  "generatedAt": "2026-12-09T08:53:19.118Z",
   "items": [
     {
       "kind": "mini",
@@ -9579,6 +9579,105 @@
       "datedVia": "Mini Longhaired Black Cat"
     },
     {
+      "kind": "mini",
+      "id": 1039,
+      "name": "Mini Celestial Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/760B0B28909F07C7DE0D34ACCFA3D86D0AB7F0B5/3832977.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-16T08:35:19Z",
+      "datedVia": "Mini Celestial Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1040,
+      "name": "Mini Cream Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/402D9C99309AE80C19A4BA061908351FDD35F830/3832978.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-16T08:20:32Z",
+      "datedVia": "Mini Cream Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1041,
+      "name": "Mini Black Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/B350DDCB457077CD04C34BA5B35D0BB8C3B60E5D/3832973.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-12T17:48:59Z",
+      "datedVia": "Mini Black Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1042,
+      "name": "Mini White and Black Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/CFDFD86E0719D40BC4DB22CDA16DCE5448EE3690/3832975.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-16T08:26:54Z",
+      "datedVia": "Mini White and Black Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1043,
+      "name": "Mini Brown Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/52306768150949A9D1DD9BB2E041746E9F0BCD40/3832976.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-10T21:42:09Z",
+      "datedVia": "Mini Brown Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1044,
+      "name": "Mini Gold Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/F0328098CD9F649AEA5AF51D3E13BFA17F76916D/3832980.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-16T08:31:33Z",
+      "datedVia": "Mini Gold Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1045,
+      "name": "Mini Silver Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/680D65DFF63026732F03B3B5500DCB9E12055CEF/3832981.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-16T08:29:05Z",
+      "datedVia": "Mini Silver Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1046,
+      "name": "Mini Blazing Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/9199C3B66173F611EBB09F19DEDFE15923F6CC02/3832979.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-16T08:33:22Z",
+      "datedVia": "Mini Blazing Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1047,
+      "name": "Mini Black and Brown Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/E9DF4B5229124C55052A4A0AB83A0F047CA4965E/3832974.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-16T08:22:17Z",
+      "datedVia": "Mini Black and Brown Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1048,
+      "name": "Mini White Terrier Pup",
+      "icon": "https://render.guildwars2.com/file/6DD37AE270BD80C7EB36580BFD589FA499F4E191/3832982.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-11-16T08:17:42Z",
+      "datedVia": "Mini White Terrier Pup"
+    },
+    {
+      "kind": "mini",
+      "id": 1049,
+      "name": "Mini Longhaired White Cat",
+      "icon": "https://render.guildwars2.com/file/985076D90E9C51C402BD9C9F270E75FBD4CA6179/3847597.png",
+      "slot": null,
+      "wikiFirstSeen": "2026-12-09T05:23:23Z",
+      "datedVia": "Mini Longhaired White Cat"
+    },
+    {
       "kind": "novelty",
       "id": 1,
       "name": "Embellished Kite",
@@ -10096,12 +10195,75 @@
     },
     {
       "kind": "novelty",
+      "id": 56,
+      "name": "Champion's Storm",
+      "icon": "https://render.guildwars2.com/file/0D600BEFDB0ACA1A66FF7608E00AA7AE9803B27E/1947269.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2018-03-16T14:57:03Z",
+      "datedVia": "Champion's Storm"
+    },
+    {
+      "kind": "novelty",
+      "id": 57,
+      "name": "Champion's Chalice",
+      "icon": "https://render.guildwars2.com/file/DA0CC63061051E3B13D1B8543C27CA30BBA5EDB7/1983553.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2018-05-11T09:56:32Z",
+      "datedVia": "Champion's Chalice"
+    },
+    {
+      "kind": "novelty",
       "id": 58,
       "name": "Thoughtless Potion",
       "icon": "https://render.guildwars2.com/file/644E75B238936C4C05C14E3117425A240C352C9A/740235.png",
       "slot": "Miscellaneous",
       "wikiFirstSeen": "2014-02-19T03:38:54Z",
       "datedVia": "Thoughtless Potion"
+    },
+    {
+      "kind": "novelty",
+      "id": 59,
+      "name": "Champion's Crown",
+      "icon": "https://render.guildwars2.com/file/F4B974506DD15FCEADBAF0775F2D48715B21A5FF/1716539.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2017-07-14T11:21:12Z",
+      "datedVia": "Champion's Crown"
+    },
+    {
+      "kind": "novelty",
+      "id": 60,
+      "name": "Champion's Winter Crown",
+      "icon": "https://render.guildwars2.com/file/970E71FD6333DDBA519921E715B6603ACA97003D/1915096.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2017-12-15T01:41:58Z",
+      "datedVia": "Champion's Winter Crown"
+    },
+    {
+      "kind": "novelty",
+      "id": 61,
+      "name": "Champion's Comet",
+      "icon": "https://render.guildwars2.com/file/A4557CD1504D98BF590A7B619596924206FA3D7D/1972580.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2018-04-27T17:07:19Z",
+      "datedVia": "Champion's Comet"
+    },
+    {
+      "kind": "novelty",
+      "id": 62,
+      "name": "Champion's Laurels",
+      "icon": "https://render.guildwars2.com/file/9B7391A51DA31BA297A7AA050BF858B3C430BB73/1862292.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2017-11-13T17:35:52Z",
+      "datedVia": "Champion's Laurels"
+    },
+    {
+      "kind": "novelty",
+      "id": 63,
+      "name": "Champion's Burning Swords",
+      "icon": "https://render.guildwars2.com/file/71F7410DF60608ACFEE055DE18FECF1D936C2A01/1925528.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2018-01-12T10:24:33Z",
+      "datedVia": "Champion's Burning Swords"
     },
     {
       "kind": "novelty",
@@ -10114,6 +10276,42 @@
     },
     {
       "kind": "novelty",
+      "id": 65,
+      "name": "Champion's Skull",
+      "icon": "https://render.guildwars2.com/file/0DDF5DE42404116A2B5517CB3367C921B92B5232/1991519.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2018-06-08T17:11:33Z",
+      "datedVia": "Champion's Skull"
+    },
+    {
+      "kind": "novelty",
+      "id": 66,
+      "name": "Champion's Dragon",
+      "icon": "https://render.guildwars2.com/file/4E4ED7B2F0202E1D6C3C0258020E0D04D00599D7/1938713.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2018-02-10T14:23:07Z",
+      "datedVia": "Champion's Dragon"
+    },
+    {
+      "kind": "novelty",
+      "id": 67,
+      "name": "Champion's Sun",
+      "icon": "https://render.guildwars2.com/file/7C374EC3A6A0BFEB4A59C17E3FF055A22A17376A/1767207.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2017-08-11T02:34:21Z",
+      "datedVia": "Champion's Sun"
+    },
+    {
+      "kind": "novelty",
+      "id": 68,
+      "name": "Champion's Moon",
+      "icon": "https://render.guildwars2.com/file/622D95CA0B21DC62C16B672DD04C6FF85923BDC4/1767206.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2017-09-03T19:21:51Z",
+      "datedVia": "Champion's Moon"
+    },
+    {
+      "kind": "novelty",
       "id": 69,
       "name": "Luxurious Pile of Gold",
       "icon": "https://render.guildwars2.com/file/697670E596FA19DC3BA564A9A86B01386DDC0359/2038591.png",
@@ -10123,6 +10321,24 @@
         "via": "content",
         "title": "Luxurious Pile of Gold"
       }
+    },
+    {
+      "kind": "novelty",
+      "id": 70,
+      "name": "Champion's Mad King",
+      "icon": "https://render.guildwars2.com/file/7D42F0B8D770AC1FB697F45EE3AE52BE0DE93DBA/1862293.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2017-10-26T22:59:42Z",
+      "datedVia": "Champion's Mad King"
+    },
+    {
+      "kind": "novelty",
+      "id": 71,
+      "name": "Endless Friendship Tonic",
+      "icon": "https://render.guildwars2.com/file/174704B30FDA745201AB51EB710CBC385939F571/222692.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2018-02-06T18:06:47Z",
+      "datedVia": "Endless Friendship Tonic"
     },
     {
       "kind": "novelty",
@@ -11035,6 +11251,15 @@
     },
     {
       "kind": "novelty",
+      "id": 270,
+      "name": "Pet Dog Whistle - Basenji",
+      "icon": "https://render.guildwars2.com/file/090FD7EE63240ABFD1B637ED33C57F01470BFEE1/2063475.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2018-11-20T16:03:10Z",
+      "datedVia": "Pet Dog Whistle: Basenji"
+    },
+    {
+      "kind": "novelty",
       "id": 271,
       "name": "Endless Mystery Dog Tonic",
       "icon": "https://render.guildwars2.com/file/459E1DCAEC4297112E77A2C2A7F95EB59BCDED4C/2069359.png",
@@ -11215,6 +11440,24 @@
     },
     {
       "kind": "novelty",
+      "id": 290,
+      "name": "Endless Champion Angry Chest Tonic",
+      "icon": "https://render.guildwars2.com/file/5F1DDB98E5ED98ADAF41024AEE1D61BFF6AFE60D/2185829.png",
+      "slot": "Tonic",
+      "wikiFirstSeen": "2019-08-13T20:39:50Z",
+      "datedVia": "Endless Champion Angry Chest Tonic"
+    },
+    {
+      "kind": "novelty",
+      "id": 291,
+      "name": "Pirate Captain's Chair",
+      "icon": "https://render.guildwars2.com/file/2357C3E94147EC527ED30778947E077A27F194BE/2191165.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2019-08-27T18:18:35Z",
+      "datedVia": "Pirate Captain's Chair"
+    },
+    {
+      "kind": "novelty",
       "id": 292,
       "name": "Endless Smoke Shaman Tonic",
       "icon": "https://render.guildwars2.com/file/FA42DEF20BADE16D35BA111CE4F6E4280A0F712A/2199281.png",
@@ -11245,6 +11488,24 @@
     },
     {
       "kind": "novelty",
+      "id": 295,
+      "name": "Feisty Feline Tonic",
+      "icon": "https://render.guildwars2.com/file/D5D8DA0DEDBAE2C1684A0FA432432E7BC06B3E21/2069361.png",
+      "slot": "Tonic",
+      "wikiFirstSeen": "2019-11-02T02:55:32Z",
+      "datedVia": "Feisty Feline Tonic"
+    },
+    {
+      "kind": "novelty",
+      "id": 296,
+      "name": "Great Lodge Chair",
+      "icon": "https://render.guildwars2.com/file/404DD149544B1EC5FFCDBAE73E45D05604B82316/2215747.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2019-10-29T17:02:25Z",
+      "datedVia": "Great Lodge Chair"
+    },
+    {
+      "kind": "novelty",
       "id": 297,
       "name": "Endless Boneskinner Tonic",
       "icon": "https://render.guildwars2.com/file/3BB14598AB45D3E6992F1B66B1CA2FDD7EE3993D/2220560.png",
@@ -11254,6 +11515,15 @@
         "via": "content",
         "title": "Endless Boneskinner Tonic"
       }
+    },
+    {
+      "kind": "novelty",
+      "id": 298,
+      "name": "Pet Skyscale Whistle",
+      "icon": "https://render.guildwars2.com/file/082C73B64E1F9636E576FF1FD354B664C4133750/2236525.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2020-01-07T16:29:39Z",
+      "datedVia": "Pet Skyscale Whistle"
     },
     {
       "kind": "novelty",
@@ -11320,6 +11590,15 @@
       "slot": "Chair",
       "wikiFirstSeen": "2020-08-13T01:32:31Z",
       "datedVia": "Mystic Lotus Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 306,
+      "name": "Seize the Awkward Potion",
+      "icon": "https://render.guildwars2.com/file/180EC0CD5E21096CE8B4F4BA54E459BC597B7D58/222698.png",
+      "slot": "Miscellaneous",
+      "wikiFirstSeen": "2020-09-01T16:17:05Z",
+      "datedVia": "Seize the Awkward Potion"
     },
     {
       "kind": "novelty",
@@ -11464,6 +11743,15 @@
     },
     {
       "kind": "novelty",
+      "id": 321,
+      "name": "Qi Focusing Chair",
+      "icon": "https://render.guildwars2.com/file/381B3777025D5BB404A195F962DFC8E09E5009BF/2666756.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2022-04-12T17:11:11Z",
+      "datedVia": "Qi Focusing Chair"
+    },
+    {
+      "kind": "novelty",
       "id": 322,
       "name": "Jade Tech Chair",
       "icon": "https://render.guildwars2.com/file/9F5E61981EF5B3997C32E59700E10223CDC6419D/2685369.png",
@@ -11479,6 +11767,15 @@
       "slot": "Chair",
       "wikiFirstSeen": "2022-08-30T16:40:42Z",
       "datedVia": "Meandering Tortoise Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 324,
+      "name": "Illusion of Sitting",
+      "icon": "https://render.guildwars2.com/file/F3BD4D1B0F70330304DC19B04BD604320C3D4E53/2752277.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2022-11-04T23:10:50Z",
+      "datedVia": "Illusion of Sitting"
     },
     {
       "kind": "novelty",
@@ -11509,6 +11806,15 @@
       "slot": "Chair",
       "wikiFirstSeen": "2023-01-03T18:50:40Z",
       "datedVia": "Tranquil Moon Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 328,
+      "name": "Brewery Chair",
+      "icon": "https://render.guildwars2.com/file/3707B324BEC1132D46B10472D30E72A2309C4131/2983252.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2023-06-18T13:23:24Z",
+      "datedVia": "Brewery Chair"
     },
     {
       "kind": "novelty",
@@ -11752,6 +12058,15 @@
     },
     {
       "kind": "novelty",
+      "id": 356,
+      "name": "Vacation Lounge Chair",
+      "icon": "https://render.guildwars2.com/file/214E0CEEC7659D7C12F54D2F03F7D2EEA245A008/3331829.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2024-06-26T02:24:12Z",
+      "datedVia": "Vacation Lounge Chair"
+    },
+    {
+      "kind": "novelty",
       "id": 357,
       "name": "Endless Janthiri Floppy Fish Tonic",
       "icon": "https://render.guildwars2.com/file/A0980E075676D51465ADFBC0926728692B3045C1/3374824.png",
@@ -11760,6 +12075,27 @@
         "bucket": "janthir-wilds",
         "via": "content",
         "title": "Endless Janthiri Floppy Fish Tonic"
+      }
+    },
+    {
+      "kind": "novelty",
+      "id": 358,
+      "name": "Frozen Chair",
+      "icon": "https://render.guildwars2.com/file/A091F4A00A587404D04E9C1DEA4E78199D9ADB79/3375181.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2024-08-26T18:16:36Z",
+      "datedVia": "Frozen Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 359,
+      "name": "Bog Queen Combat Tonic",
+      "icon": "https://render.guildwars2.com/file/7E300072B7350D1094480D3A9E38163B1A769560/3629203.png",
+      "slot": "Tonic",
+      "category": {
+        "bucket": "janthir-wilds",
+        "via": "content",
+        "title": "Bog Queen Combat Tonic"
       }
     },
     {
@@ -11776,6 +12112,15 @@
     },
     {
       "kind": "novelty",
+      "id": 361,
+      "name": "Igneous Chair",
+      "icon": "https://render.guildwars2.com/file/31582863A118DEA096A4562AB8A6643B0328B6C3/3375180.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2024-08-25T17:44:31Z",
+      "datedVia": "Igneous Chair"
+    },
+    {
+      "kind": "novelty",
       "id": 362,
       "name": "Endless Warclaw Kitten Tonic",
       "icon": "https://render.guildwars2.com/file/3492077EB33208459C1C4717E4E851A428F2E2B0/3374825.png",
@@ -11784,6 +12129,99 @@
         "bucket": "janthir-wilds",
         "via": "content",
         "title": "Endless Warclaw Kitten Tonic"
+      }
+    },
+    {
+      "kind": "novelty",
+      "id": 363,
+      "name": "Skysteel Chair",
+      "icon": "https://render.guildwars2.com/file/50E50ECB0BCB60115FAD02A2A643C8610F703269/3375182.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2024-08-24T20:29:52Z",
+      "datedVia": "Skysteel Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 364,
+      "name": "Guardian Angel Pedestal Chair",
+      "icon": "https://render.guildwars2.com/file/BD06B500044F906C2C4FD07DABCBE768759DAF19/3429170.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2024-10-29T17:06:51Z",
+      "datedVia": "Guardian Angel Pedestal Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 365,
+      "name": "Portable Hot Springs Chair",
+      "icon": "https://render.guildwars2.com/file/962EED799CCA05C764FA063858BF6F4B7947C2AC/3429167.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2024-10-08T22:43:10Z",
+      "datedVia": "Portable Hot Springs Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 366,
+      "name": "Endless Mystery Bearkin Combat Tonic",
+      "icon": "https://render.guildwars2.com/file/E7A727CE59D471FCAD2D449CB0152E015C420E23/3441724.png",
+      "slot": "Tonic",
+      "category": {
+        "bucket": "janthir-wilds",
+        "via": "content",
+        "title": "Endless Mystery Bearkin Combat Tonic"
+      }
+    },
+    {
+      "kind": "novelty",
+      "id": 367,
+      "name": "Dog Bench Chair",
+      "icon": "https://render.guildwars2.com/file/26384D387941ED9ABC910CEB63E244D8D4A17FFC/3441696.png",
+      "slot": "Chair",
+      "category": {
+        "bucket": "janthir-wilds",
+        "via": "content",
+        "title": "Dog Bench Chair"
+      }
+    },
+    {
+      "kind": "novelty",
+      "id": 368,
+      "name": "Luxurious Shell Chair",
+      "icon": "https://render.guildwars2.com/file/2664379A0C211666B4561D1704185834E4412A35/3567690.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2024-12-17T22:37:49Z",
+      "datedVia": "Luxurious Shell Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 369,
+      "name": "Campfire Chair",
+      "icon": "https://render.guildwars2.com/file/99681E9CFDF1B1D124C02B7FC136B875BFC9945B/3576380.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2025-01-28T18:51:21Z",
+      "datedVia": "Campfire Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 370,
+      "name": "Endless Yagon Tonic",
+      "icon": "https://render.guildwars2.com/file/29D9120AF52E9F4890BFC9D149B237653CCA77D0/3592696.png",
+      "slot": "Tonic",
+      "category": {
+        "bucket": "janthir-wilds",
+        "via": "content",
+        "title": "Endless Yagon Tonic"
+      }
+    },
+    {
+      "kind": "novelty",
+      "id": 371,
+      "name": "Skysage's Throne",
+      "icon": "https://render.guildwars2.com/file/4EE8139563D2FB342903099896FA10534EDE1929/3592683.png",
+      "slot": "Chair",
+      "category": {
+        "bucket": "janthir-wilds",
+        "via": "content",
+        "title": "Skysage's Throne"
       }
     },
     {
@@ -11797,12 +12235,69 @@
     },
     {
       "kind": "novelty",
+      "id": 373,
+      "name": "Regenerative Chamber Chair",
+      "icon": "https://render.guildwars2.com/file/B4083B06D9C79344377D6DACA89BC77C0E7C710A/3653520.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2025-07-16T10:24:37Z",
+      "datedVia": "Regenerative Chamber Chair"
+    },
+    {
+      "kind": "novelty",
       "id": 374,
       "name": "Witch Cauldron Chair",
       "icon": "https://render.guildwars2.com/file/E4010202945558DEA70A5FF6F3713D6B58D897ED/3695566.png",
       "slot": "Chair",
       "wikiFirstSeen": "2025-10-08T07:45:21Z",
       "datedVia": "Witch Cauldron Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 375,
+      "name": "Endless Tropical Crab Tonic",
+      "icon": "https://render.guildwars2.com/file/E4FC322507ED090BB604D6E8F5542EE85B2979C0/3708791.png",
+      "slot": "Tonic",
+      "category": {
+        "bucket": "visions-of-eternity",
+        "via": "content",
+        "title": "Endless Tropical Crab Tonic"
+      }
+    },
+    {
+      "kind": "novelty",
+      "id": 376,
+      "name": "Endless Castoran Choya Tonic",
+      "icon": "https://render.guildwars2.com/file/6F2BBFE4C30D7F9F4A6E3F5CA5B2C912EB48D6D1/3708790.png",
+      "slot": "Tonic",
+      "category": {
+        "bucket": "visions-of-eternity",
+        "via": "content",
+        "title": "Endless Castoran Choya Tonic"
+      }
+    },
+    {
+      "kind": "novelty",
+      "id": 377,
+      "name": "Nikare Combat Tonic",
+      "icon": "https://render.guildwars2.com/file/BF1E0E162BCA2743622D56DCAD0FFDD5F42A932E/3744647.png",
+      "slot": "Tonic",
+      "category": {
+        "bucket": "path-of-fire",
+        "via": "content",
+        "title": "Nikare Combat Tonic"
+      }
+    },
+    {
+      "kind": "novelty",
+      "id": 378,
+      "name": "Kenut Combat Tonic",
+      "icon": "https://render.guildwars2.com/file/75C172FCAD1265C75503B1B7C97A770BCA4E0A77/3744646.png",
+      "slot": "Tonic",
+      "category": {
+        "bucket": "path-of-fire",
+        "via": "content",
+        "title": "Kenut Combat Tonic"
+      }
     },
     {
       "kind": "novelty",
@@ -11845,6 +12340,27 @@
     },
     {
       "kind": "novelty",
+      "id": 383,
+      "name": "Picnic Blanket Chair",
+      "icon": "https://render.guildwars2.com/file/97B4F4F36420A0F4940AD23815C69EBF651ED32E/3770198.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2026-05-14T12:01:40Z",
+      "datedVia": "Picnic Blanket Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 384,
+      "name": "Bird Pond Chair",
+      "icon": "https://render.guildwars2.com/file/764BDAD6E72F483DE81E303DC7FA34E93A2595FC/3805840.png",
+      "slot": "Chair",
+      "category": {
+        "bucket": "visions-of-eternity",
+        "via": "content",
+        "title": "Bird Pond Chair"
+      }
+    },
+    {
+      "kind": "novelty",
       "id": 385,
       "name": "Inquest Director Combat Tonic",
       "icon": "https://render.guildwars2.com/file/FD087A569DF26B461197D87BAFB895C0090A35E7/3805851.png",
@@ -11866,6 +12382,24 @@
         "via": "content",
         "title": "Endless Ascended Visionary Combat Tonic"
       }
+    },
+    {
+      "kind": "novelty",
+      "id": 387,
+      "name": "Gardener's Greenhouse Chair",
+      "icon": "https://render.guildwars2.com/file/CCAD4E46076A16FA0B3505AC7DDEF139D6E5B42F/3833052.png",
+      "slot": "Chair",
+      "wikiFirstSeen": "2026-12-02T02:48:05Z",
+      "datedVia": "Gardener's Greenhouse Chair"
+    },
+    {
+      "kind": "novelty",
+      "id": 388,
+      "name": "Extra Life Balloon",
+      "icon": "https://render.guildwars2.com/file/0A6FE14D107E0CBC02B862EBCE920CCA1DCBE0D4/3832941.png",
+      "slot": "HeldItem",
+      "wikiFirstSeen": "2026-11-11T23:06:22Z",
+      "datedVia": "Extra Life Balloon"
     }
   ]
 }

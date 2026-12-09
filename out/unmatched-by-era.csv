@@ -8467,9 +8467,9 @@ id,name,type,rarity,weight_class,wiki_first_seen,inferred_era
 14024,Icebone Focus,Weapon,Basic,,2026-06-03T10:31:51Z,Visions of Eternity
 14003,Icebone Dagger,Weapon,Basic,,2026-06-03T10:32:09Z,Visions of Eternity
 14021,Icebone Axe,Weapon,Basic,,2026-06-03T10:32:26Z,Visions of Eternity
-14009,Summer T-Shirt,Armor,Basic,Light,2026-06-06T10:23:27Z,Visions of Eternity
-14012,Summer T-Shirt,Armor,Basic,Medium,2026-06-06T10:23:53Z,Visions of Eternity
-14018,Summer T-Shirt,Armor,Basic,Heavy,2026-06-06T10:24:30Z,Visions of Eternity
+14009,Guild Wars 3 T-Shirt,Armor,Basic,Light,2026-06-06T10:23:27Z,Visions of Eternity
+14012,Guild Wars 3 T-Shirt,Armor,Basic,Medium,2026-06-06T10:23:53Z,Visions of Eternity
+14018,Guild Wars 3 T-Shirt,Armor,Basic,Heavy,2026-06-06T10:24:30Z,Visions of Eternity
 14004,Gradient Glasses (Down),Armor,Basic,Medium,2026-06-17T05:37:16Z,Visions of Eternity
 13998,Gradient Glasses (Down),Armor,Basic,Heavy,2026-06-17T05:37:19Z,Visions of Eternity
 14010,Gradient Glasses (Down),Armor,Basic,Light,2026-06-17T05:37:22Z,Visions of Eternity
@@ -8647,6 +8647,30 @@ id,name,type,rarity,weight_class,wiki_first_seen,inferred_era
 14296,Hair Bow (Right),Armor,Basic,Light,2026-10-20T18:02:25Z,Visions of Eternity
 14275,Hair Bow (Right),Armor,Basic,Medium,2026-10-20T18:02:27Z,Visions of Eternity
 14265,Hair Bow (Right),Armor,Basic,Heavy,2026-10-20T18:02:32Z,Visions of Eternity
+14311,Extra Life T-Shirt,Armor,Basic,Light,2026-11-12T17:27:59Z,Visions of Eternity
+14312,Extra Life T-Shirt,Armor,Basic,Medium,2026-11-12T17:28:16Z,Visions of Eternity
+14303,Extra Life T-Shirt,Armor,Basic,Heavy,2026-11-12T17:28:25Z,Visions of Eternity
+14309,Fancy Flowing Skirt,Armor,Basic,Light,2026-11-17T23:18:13Z,Visions of Eternity
+14301,Fancy Flowing Skirt,Armor,Basic,Medium,2026-11-17T23:18:29Z,Visions of Eternity
+14306,Fancy Flowing Skirt,Armor,Basic,Heavy,2026-11-17T23:18:33Z,Visions of Eternity
+14308,Party Crown,Armor,Basic,Light,2026-11-23T20:51:00Z,Visions of Eternity
+14307,Party Crown,Armor,Basic,Medium,2026-11-23T20:51:17Z,Visions of Eternity
+14305,Party Crown,Armor,Basic,Heavy,2026-11-23T20:51:40Z,Visions of Eternity
+13897,Ward Hunter's Mask,Armor,Basic,Light,2026-12-03T12:44:02Z,Visions of Eternity
+13918,Ward Hunter's Mask,Armor,Basic,Medium,2026-12-03T12:44:44Z,Visions of Eternity
+13988,Ward Hunter's Mask,Armor,Basic,Heavy,2026-12-03T12:45:05Z,Visions of Eternity
+13951,Ward Hunter's Coat,Armor,Basic,Light,2026-12-03T12:46:12Z,Visions of Eternity
+13891,Ward Hunter's Coat,Armor,Basic,Medium,2026-12-03T12:46:40Z,Visions of Eternity
+13995,Ward Hunter's Coat,Armor,Basic,Heavy,2026-12-03T12:46:44Z,Visions of Eternity
+13882,Ward Hunter's Leggings,Armor,Basic,Light,2026-12-03T12:47:20Z,Visions of Eternity
+13923,Ward Hunter's Leggings,Armor,Basic,Medium,2026-12-03T12:47:49Z,Visions of Eternity
+13948,Ward Hunter's Leggings,Armor,Basic,Heavy,2026-12-03T12:47:53Z,Visions of Eternity
+13952,Ward Hunter's Cape,Back,Basic,,2026-12-03T12:49:41Z,Visions of Eternity
+14325,Snow Plains Coat,Armor,Basic,Light,2026-12-09T02:09:33Z,Visions of Eternity
+14374,Snow Plains Coat,Armor,Basic,Heavy,2026-12-09T02:09:33Z,Visions of Eternity
+14443,Snow Plains Coat,Armor,Basic,Medium,2026-12-09T02:09:33Z,Visions of Eternity
+14384,Plush Toxx Backpack,Back,Exotic,,2026-12-09T04:00:29Z,Visions of Eternity
+14391,Sacred Solstice Spear,Weapon,Basic,,2026-12-09T05:38:02Z,Visions of Eternity
 681,,Armor,Basic,Medium,,unknown (no wiki page found)
 1042,,Armor,Basic,Clothing,,unknown (no wiki page found)
 1043,,Armor,Basic,Clothing,,unknown (no wiki page found)
@@ -8788,6 +8812,8 @@ id,name,type,rarity,weight_class,wiki_first_seen,inferred_era
 7700,,Armor,Basic,Clothing,,unknown (no wiki page found)
 8355,,Weapon,Basic,,,unknown (no wiki page found)
 8433,,Armor,Rare,Light,,unknown (no wiki page found)
+14424,Ancient Champion's Shield,Weapon,Basic,,,unknown (no wiki page found)
+14402,Ancient Champion's Sword,Weapon,Basic,,,unknown (no wiki page found)
 13489,Aureate Partisan,Weapon,Basic,,,unknown (no wiki page found)
 13311,Beaded Spear,Weapon,Basic,,,unknown (no wiki page found)
 7004,Crystalline Wings Backpack,Back,Basic,,,unknown (no wiki page found)
@@ -8799,14 +8825,74 @@ id,name,type,rarity,weight_class,wiki_first_seen,inferred_era
 13007,Enduring Fiery Dragon Sword,Weapon,Basic,,,unknown (no wiki page found)
 13003,Enduring Icy Dragon Sword,Weapon,Basic,,,unknown (no wiki page found)
 13004,Enduring Infinite Light,Weapon,Basic,,,unknown (no wiki page found)
+14420,Eternal Shield,Weapon,Basic,,,unknown (no wiki page found)
 10440,Fishing Bait,Gathering,Basic,,,unknown (no wiki page found)
+14413,Flame Wizard's Axe,Weapon,Basic,,,unknown (no wiki page found)
+14323,Flame Wizard's Dagger,Weapon,Basic,,,unknown (no wiki page found)
+14416,Flame Wizard's Focus,Weapon,Basic,,,unknown (no wiki page found)
+14426,Flame Wizard's Greatsword,Weapon,Basic,,,unknown (no wiki page found)
+14389,Flame Wizard's Hammer,Weapon,Basic,,,unknown (no wiki page found)
+14421,Flame Wizard's Longbow,Weapon,Basic,,,unknown (no wiki page found)
+14319,Flame Wizard's Mace,Weapon,Basic,,,unknown (no wiki page found)
+14342,Flame Wizard's Pistol,Weapon,Basic,,,unknown (no wiki page found)
+14425,Flame Wizard's Rifle,Weapon,Basic,,,unknown (no wiki page found)
+14331,Flame Wizard's Scepter,Weapon,Basic,,,unknown (no wiki page found)
+14361,Flame Wizard's Shield,Weapon,Basic,,,unknown (no wiki page found)
+14334,Flame Wizard's Short Bow,Weapon,Basic,,,unknown (no wiki page found)
+14412,Flame Wizard's Spear,Weapon,Basic,,,unknown (no wiki page found)
+14436,Flame Wizard's Staff,Weapon,Basic,,,unknown (no wiki page found)
+14355,Flame Wizard's Sword,Weapon,Basic,,,unknown (no wiki page found)
+14343,Flame Wizard's Torch,Weapon,Basic,,,unknown (no wiki page found)
+14326,Flame Wizard's Warhorn,Weapon,Basic,,,unknown (no wiki page found)
+14431,Gladiator's Shield,Weapon,Basic,,,unknown (no wiki page found)
 13596,Glyphic Javelin,Weapon,Basic,,,unknown (no wiki page found)
 13473,Godskull Poleaxe,Weapon,Basic,,,unknown (no wiki page found)
 2361,King Toad Backpack Cover,Back,Basic,,,unknown (no wiki page found)
+14313,Last Sentry's Boots,Armor,Basic,Heavy,,unknown (no wiki page found)
+14348,Last Sentry's Boots,Armor,Basic,Medium,,unknown (no wiki page found)
+14388,Last Sentry's Boots,Armor,Basic,Light,,unknown (no wiki page found)
+14378,Last Sentry's Gloves,Armor,Basic,Light,,unknown (no wiki page found)
+14409,Last Sentry's Gloves,Armor,Basic,Medium,,unknown (no wiki page found)
+14442,Last Sentry's Gloves,Armor,Basic,Heavy,,unknown (no wiki page found)
+14354,Last Sentry's Shoulders,Armor,Basic,Heavy,,unknown (no wiki page found)
+14369,Last Sentry's Shoulders,Armor,Basic,Light,,unknown (no wiki page found)
+14387,Last Sentry's Shoulders,Armor,Basic,Medium,,unknown (no wiki page found)
 13212,Mists-Grasper Gloves,Armor,Basic,Heavy,,unknown (no wiki page found)
 13227,Mists-Grasper Gloves,Armor,Basic,Light,,unknown (no wiki page found)
 13228,Mists-Grasper Gloves,Armor,Basic,Medium,,unknown (no wiki page found)
+14418,Monument Axe,Weapon,Basic,,,unknown (no wiki page found)
+14339,Monument Dagger,Weapon,Basic,,,unknown (no wiki page found)
+14350,Monument Focus,Weapon,Basic,,,unknown (no wiki page found)
+14321,Monument Greatsword,Weapon,Basic,,,unknown (no wiki page found)
+14381,Monument Hammer,Weapon,Basic,,,unknown (no wiki page found)
+14394,Monument Longbow,Weapon,Basic,,,unknown (no wiki page found)
+14410,Monument Mace,Weapon,Basic,,,unknown (no wiki page found)
+14429,Monument Pistol,Weapon,Basic,,,unknown (no wiki page found)
+14316,Monument Rifle,Weapon,Basic,,,unknown (no wiki page found)
+14398,Monument Scepter,Weapon,Basic,,,unknown (no wiki page found)
+14344,Monument Shield,Weapon,Basic,,,unknown (no wiki page found)
+14333,Monument Short Bow,Weapon,Basic,,,unknown (no wiki page found)
+14382,Monument Spear,Weapon,Basic,,,unknown (no wiki page found)
+14365,Monument Staff,Weapon,Basic,,,unknown (no wiki page found)
+14356,Monument Sword,Weapon,Basic,,,unknown (no wiki page found)
+14347,Monument Torch,Weapon,Basic,,,unknown (no wiki page found)
+14397,Monument Warhorn,Weapon,Basic,,,unknown (no wiki page found)
 13515,Norn Impaler,Weapon,Basic,,,unknown (no wiki page found)
+14445,Officer's Keepsake Axe,Weapon,Basic,,,unknown (no wiki page found)
+14324,Officer's Keepsake Dagger,Weapon,Basic,,,unknown (no wiki page found)
+14396,Officer's Keepsake Focus,Weapon,Basic,,,unknown (no wiki page found)
+14368,Officer's Keepsake Greatsword,Weapon,Basic,,,unknown (no wiki page found)
+14422,Officer's Keepsake Hammer,Weapon,Basic,,,unknown (no wiki page found)
+14383,Officer's Keepsake Longbow,Weapon,Basic,,,unknown (no wiki page found)
+14367,Officer's Keepsake Mace,Weapon,Basic,,,unknown (no wiki page found)
+14407,Officer's Keepsake Rifle,Weapon,Basic,,,unknown (no wiki page found)
+14366,Officer's Keepsake Scepter,Weapon,Basic,,,unknown (no wiki page found)
+14345,Officer's Keepsake Shield,Weapon,Basic,,,unknown (no wiki page found)
+14415,Officer's Keepsake Spear,Weapon,Basic,,,unknown (no wiki page found)
+14395,Officer's Keepsake Staff,Weapon,Basic,,,unknown (no wiki page found)
+14417,Officer's Keepsake Sword,Weapon,Basic,,,unknown (no wiki page found)
+14440,Officer's Keepsake Torch,Weapon,Basic,,,unknown (no wiki page found)
+14362,Officer's Keepsake Warhorn,Weapon,Basic,,,unknown (no wiki page found)
 13538,Pact Spade,Weapon,Basic,,,unknown (no wiki page found)
 12988,Powered Boots,Armor,Basic,Heavy,,unknown (no wiki page found)
 12993,Powered Boots,Armor,Basic,Light,,unknown (no wiki page found)
@@ -8853,6 +8939,40 @@ id,name,type,rarity,weight_class,wiki_first_seen,inferred_era
 7992,Slumbering Obsidian Sword,Weapon,Basic,,,unknown (no wiki page found)
 7971,Slumbering Obsidian Torch,Weapon,Basic,,,unknown (no wiki page found)
 8304,Slumbering Obsidian Warhorn,Weapon,Basic,,,unknown (no wiki page found)
+14403,Starry Solstice Axe,Weapon,Basic,,,unknown (no wiki page found)
+14376,Starry Solstice Dagger,Weapon,Basic,,,unknown (no wiki page found)
+14340,Starry Solstice Focus,Weapon,Basic,,,unknown (no wiki page found)
+14358,Starry Solstice Greatsword,Weapon,Basic,,,unknown (no wiki page found)
+14359,Starry Solstice Hammer,Weapon,Basic,,,unknown (no wiki page found)
+14322,Starry Solstice Longbow,Weapon,Basic,,,unknown (no wiki page found)
+14373,Starry Solstice Mace,Weapon,Basic,,,unknown (no wiki page found)
+14427,Starry Solstice Pistol,Weapon,Basic,,,unknown (no wiki page found)
+14406,Starry Solstice Rifle,Weapon,Basic,,,unknown (no wiki page found)
+14357,Starry Solstice Scepter,Weapon,Basic,,,unknown (no wiki page found)
+14386,Starry Solstice Shield,Weapon,Basic,,,unknown (no wiki page found)
+14392,Starry Solstice Short Bow,Weapon,Basic,,,unknown (no wiki page found)
+14364,Starry Solstice Spear,Weapon,Basic,,,unknown (no wiki page found)
+14444,Starry Solstice Staff,Weapon,Basic,,,unknown (no wiki page found)
+14380,Starry Solstice Sword,Weapon,Basic,,,unknown (no wiki page found)
+14336,Starry Solstice Torch,Weapon,Basic,,,unknown (no wiki page found)
+14346,Starry Solstice Warhorn,Weapon,Basic,,,unknown (no wiki page found)
+14434,Sun Core Axe,Weapon,Basic,,,unknown (no wiki page found)
+14430,Sun Core Dagger,Weapon,Basic,,,unknown (no wiki page found)
+14400,Sun Core Focus,Weapon,Basic,,,unknown (no wiki page found)
+14435,Sun Core Greatsword,Weapon,Basic,,,unknown (no wiki page found)
+14363,Sun Core Hammer,Weapon,Basic,,,unknown (no wiki page found)
+14379,Sun Core Longbow,Weapon,Basic,,,unknown (no wiki page found)
+14332,Sun Core Mace,Weapon,Basic,,,unknown (no wiki page found)
+14408,Sun Core Pistol,Weapon,Basic,,,unknown (no wiki page found)
+14401,Sun Core Rifle,Weapon,Basic,,,unknown (no wiki page found)
+14414,Sun Core Scepter,Weapon,Basic,,,unknown (no wiki page found)
+14385,Sun Core Shield,Weapon,Basic,,,unknown (no wiki page found)
+14423,Sun Core Short Bow,Weapon,Basic,,,unknown (no wiki page found)
+14327,Sun Core Spear,Weapon,Basic,,,unknown (no wiki page found)
+14405,Sun Core Staff,Weapon,Basic,,,unknown (no wiki page found)
+14441,Sun Core Sword,Weapon,Basic,,,unknown (no wiki page found)
+14419,Sun Core Torch,Weapon,Basic,,,unknown (no wiki page found)
+14320,Sun Core Warhorn,Weapon,Basic,,,unknown (no wiki page found)
 11340,Tahkayun's Reverse-Grip Edge,Weapon,Basic,,,unknown (no wiki page found)
 14089,Unclouded Cuirass,Armor,Basic,Heavy,,unknown (no wiki page found)
 14096,Unclouded Cuirass,Armor,Basic,Light,,unknown (no wiki page found)
@@ -8864,16 +8984,24 @@ id,name,type,rarity,weight_class,wiki_first_seen,inferred_era
 12752,Vengeful Wolf Rider Helm,Armor,Basic,Light,,unknown (no wiki page found)
 12784,Vengeful Wolf Rider Helm,Armor,Basic,Heavy,,unknown (no wiki page found)
 13019,Vibrant Wings Backpack,Back,Basic,,,unknown (no wiki page found)
-13952,Ward Hunter's Cape,Back,Basic,,,unknown (no wiki page found)
-13891,Ward Hunter's Coat,Armor,Basic,Medium,,unknown (no wiki page found)
-13951,Ward Hunter's Coat,Armor,Basic,Light,,unknown (no wiki page found)
-13995,Ward Hunter's Coat,Armor,Basic,Heavy,,unknown (no wiki page found)
-13882,Ward Hunter's Leggings,Armor,Basic,Light,,unknown (no wiki page found)
-13923,Ward Hunter's Leggings,Armor,Basic,Medium,,unknown (no wiki page found)
-13948,Ward Hunter's Leggings,Armor,Basic,Heavy,,unknown (no wiki page found)
-13897,Ward Hunter's Mask,Armor,Basic,Light,,unknown (no wiki page found)
-13918,Ward Hunter's Mask,Armor,Basic,Medium,,unknown (no wiki page found)
-13988,Ward Hunter's Mask,Armor,Basic,Heavy,,unknown (no wiki page found)
+14341,War Machine Spear,Weapon,Basic,,,unknown (no wiki page found)
+14338,War Memorial Axe,Weapon,Basic,,,unknown (no wiki page found)
+14393,War Memorial Dagger,Weapon,Basic,,,unknown (no wiki page found)
+14360,War Memorial Focus,Weapon,Basic,,,unknown (no wiki page found)
+14371,War Memorial Greatsword,Weapon,Basic,,,unknown (no wiki page found)
+14399,War Memorial Hammer,Weapon,Basic,,,unknown (no wiki page found)
+14432,War Memorial Longbow,Weapon,Basic,,,unknown (no wiki page found)
+14351,War Memorial Mace,Weapon,Basic,,,unknown (no wiki page found)
+14377,War Memorial Pistol,Weapon,Basic,,,unknown (no wiki page found)
+14446,War Memorial Rifle,Weapon,Basic,,,unknown (no wiki page found)
+14438,War Memorial Scepter,Weapon,Basic,,,unknown (no wiki page found)
+14314,War Memorial Shield,Weapon,Basic,,,unknown (no wiki page found)
+14370,War Memorial Short Bow,Weapon,Basic,,,unknown (no wiki page found)
+14317,War Memorial Spear,Weapon,Basic,,,unknown (no wiki page found)
+14411,War Memorial Staff,Weapon,Basic,,,unknown (no wiki page found)
+14372,War Memorial Sword,Weapon,Basic,,,unknown (no wiki page found)
+14330,War Memorial Torch,Weapon,Basic,,,unknown (no wiki page found)
+14335,War Memorial Warhorn,Weapon,Basic,,,unknown (no wiki page found)
 6805,White Mantle Sledge,Weapon,Basic,,,unknown (no wiki page found)
 12748,Winter Mittens,Armor,Basic,Heavy,,unknown (no wiki page found)
 12765,Winter Mittens,Armor,Basic,Light,,unknown (no wiki page found)

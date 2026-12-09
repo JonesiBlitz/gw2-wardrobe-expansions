@@ -656,6 +656,18 @@
     "missing": false,
     "timestamp": "2025-08-05T22:44:13Z"
   },
+  "Extra Life T-Shirt (heavy skin)": {
+    "missing": false,
+    "timestamp": "2026-11-12T17:28:25Z"
+  },
+  "Extra Life T-Shirt (light skin)": {
+    "missing": false,
+    "timestamp": "2026-11-12T17:27:59Z"
+  },
+  "Extra Life T-Shirt (medium skin)": {
+    "missing": false,
+    "timestamp": "2026-11-12T17:28:16Z"
+  },
   "Exuberant Chest (heavy skin)": {
     "missing": false,
     "timestamp": "2026-09-22T19:16:15Z"
@@ -715,6 +727,18 @@
   "Exuberant Sandals (light skin)": {
     "missing": false,
     "timestamp": "2026-09-22T19:09:24Z"
+  },
+  "Fancy Flowing Skirt (medium skin)": {
+    "missing": false,
+    "timestamp": "2026-11-17T23:18:29Z"
+  },
+  "Fancy Flowing Skirt (heavy skin)": {
+    "missing": false,
+    "timestamp": "2026-11-17T23:18:33Z"
+  },
+  "Fancy Flowing Skirt (light skin)": {
+    "missing": false,
+    "timestamp": "2026-11-17T23:18:13Z"
   },
   "Fashionable Kilt (light skin)": {
     "missing": false,
@@ -955,6 +979,18 @@
   "Guild Warrior Shoulders (light skin)": {
     "missing": false,
     "timestamp": "2026-06-02T17:27:14Z"
+  },
+  "Guild Wars 3 T-Shirt (light skin)": {
+    "missing": false,
+    "timestamp": "2026-06-06T10:23:27Z"
+  },
+  "Guild Wars 3 T-Shirt (medium skin)": {
+    "missing": false,
+    "timestamp": "2026-06-06T10:23:53Z"
+  },
+  "Guild Wars 3 T-Shirt (heavy skin)": {
+    "missing": false,
+    "timestamp": "2026-06-06T10:24:30Z"
   },
   "Hair Bow (Back) (light skin)": {
     "missing": false,
@@ -1303,6 +1339,33 @@
   "Lambent Battlelord's Hood Helm (heavy skin)": {
     "missing": false,
     "timestamp": "2022-12-13T20:41:33Z"
+  },
+  "Last Sentry's Boots (heavy skin)": {
+    "missing": true
+  },
+  "Last Sentry's Boots (medium skin)": {
+    "missing": true
+  },
+  "Last Sentry's Boots (light skin)": {
+    "missing": true
+  },
+  "Last Sentry's Gloves (light skin)": {
+    "missing": true
+  },
+  "Last Sentry's Gloves (medium skin)": {
+    "missing": true
+  },
+  "Last Sentry's Gloves (heavy skin)": {
+    "missing": true
+  },
+  "Last Sentry's Shoulders (heavy skin)": {
+    "missing": true
+  },
+  "Last Sentry's Shoulders (light skin)": {
+    "missing": true
+  },
+  "Last Sentry's Shoulders (medium skin)": {
+    "missing": true
   },
   "Lawless Boots (medium skin)": {
     "missing": false,
@@ -1696,6 +1759,18 @@
   "Paper Bag Helm (Sad) (medium skin)": {
     "missing": false,
     "timestamp": "2023-10-22T21:49:51Z"
+  },
+  "Party Crown (heavy skin)": {
+    "missing": false,
+    "timestamp": "2026-11-23T20:51:40Z"
+  },
+  "Party Crown (medium skin)": {
+    "missing": false,
+    "timestamp": "2026-11-23T20:51:17Z"
+  },
+  "Party Crown (light skin)": {
+    "missing": false,
+    "timestamp": "2026-11-23T20:51:00Z"
   },
   "Party Hat (medium skin)": {
     "missing": false,
@@ -2801,18 +2876,6 @@
     "missing": false,
     "timestamp": "2026-06-23T19:11:50Z"
   },
-  "Summer T-Shirt (light skin)": {
-    "missing": false,
-    "timestamp": "2026-06-06T10:23:27Z"
-  },
-  "Summer T-Shirt (medium skin)": {
-    "missing": false,
-    "timestamp": "2026-06-06T10:23:53Z"
-  },
-  "Summer T-Shirt (heavy skin)": {
-    "missing": false,
-    "timestamp": "2026-06-06T10:24:30Z"
-  },
   "Sunshine Bracelet (medium skin)": {
     "missing": false,
     "timestamp": "2025-06-24T20:31:45Z"
@@ -3089,13 +3152,16 @@
     "timestamp": "2026-05-13T10:39:54Z"
   },
   "Ward Hunter's Coat (medium skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:46:40Z"
   },
   "Ward Hunter's Coat (light skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:46:12Z"
   },
   "Ward Hunter's Coat (heavy skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:46:44Z"
   },
   "Ward Hunter's Gloves (medium skin)": {
     "missing": false,
@@ -3110,22 +3176,28 @@
     "timestamp": "2026-05-13T10:42:15Z"
   },
   "Ward Hunter's Leggings (light skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:47:20Z"
   },
   "Ward Hunter's Leggings (medium skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:47:49Z"
   },
   "Ward Hunter's Leggings (heavy skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:47:53Z"
   },
   "Ward Hunter's Mask (light skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:44:02Z"
   },
   "Ward Hunter's Mask (medium skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:44:44Z"
   },
   "Ward Hunter's Mask (heavy skin)": {
-    "missing": true
+    "missing": false,
+    "timestamp": "2026-12-03T12:45:05Z"
   },
   "Ward Hunter's Shoulders (light skin)": {
     "missing": false,

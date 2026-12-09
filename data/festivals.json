@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-21T14:42:09.746Z",
+  "generatedAt": "2026-12-09T09:09:33.916Z",
   "festivals": [
     {
       "key": "lunar-new-year",
@@ -867,7 +867,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -886,7 +887,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -905,7 +907,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -924,7 +927,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -943,7 +947,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -962,7 +967,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -981,7 +987,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1000,7 +1007,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1019,7 +1027,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1038,7 +1047,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1057,7 +1067,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1076,7 +1087,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1095,7 +1107,8 @@
             "Lunar New Year 2026"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1114,7 +1127,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1133,7 +1147,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1152,7 +1167,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -1171,7 +1187,8 @@
             "Lunar New Year 2023"
           ],
           "acq": [
-            "achievement-past"
+            "achievement-past",
+            "achievement"
           ],
           "vendor": null
         },
@@ -4032,6 +4049,15 @@
         }
       ],
       "novelties": [
+        {
+          "id": 71,
+          "name": "Endless Friendship Tonic",
+          "slot": "Miscellaneous",
+          "icon": "https://render.guildwars2.com/file/174704B30FDA745201AB51EB710CBC385939F571/222692.png",
+          "cats": [
+            "Lunar New Year 2018"
+          ]
+        },
         {
           "id": 53,
           "name": "Ram Balloon",
@@ -9947,7 +9973,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -9968,7 +9993,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -9989,7 +10013,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10010,7 +10033,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10031,7 +10053,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10052,7 +10073,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10073,7 +10093,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10094,7 +10113,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10115,7 +10133,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10136,7 +10153,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10157,7 +10173,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10178,7 +10193,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10199,7 +10213,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10220,7 +10233,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10241,7 +10253,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10262,7 +10273,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -10283,7 +10293,6 @@
           ],
           "acq": [
             "prize-bag",
-            "achievement",
             "achievement-past"
           ],
           "vendor": null
@@ -21983,12 +21992,8 @@
           "cats": [
             "Shadow of the Mad King weapon skins"
           ],
-          "set": "Shadow of the Mad King weapon skins",
-          "released": "October 22, 2012",
-          "blackLion": "Shadow of the Mad King",
-          "acq": [
-            "black-lion"
-          ]
+          "acq": [],
+          "set": "Shadow of the Mad King weapon skins"
         },
         {
           "id": 1222,
@@ -28699,7 +28704,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "14,000 Karma Karma + 5 Snow Diamond.png Snow Diamond",
+            "cost": "14,000 Karma Karma + 5 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -28988,6 +28993,27 @@
             "cost": "5 Gold coin + 10 Snow Diamond",
             "item": "Trader's Plush Chest",
             "limit": "1 per week",
+            "festival": "Wintersday"
+          }
+        },
+        {
+          "id": 14384,
+          "name": "Plush Toxx Backpack",
+          "type": "Back",
+          "rarity": "Exotic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/BB22D273EC78AE2DB3A5BAAE3C7C45055D20544F/3845856.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Wintersday vendors",
+            "cost": null,
             "festival": "Wintersday"
           }
         },
@@ -29755,6 +29781,31 @@
         {
           "set": "Sacred Solstice weapons",
           "released": "December 12, 2023",
+          "id": 14391,
+          "name": "Sacred Solstice Spear",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0E32E6F1574EAC6C5CB0E5BEC8F62C16D8375B0B/3846914.png",
+          "cats": [
+            "Wintersday/items",
+            "Sacred Solstice weapons"
+          ],
+          "acq": [
+            "achievement-past",
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Wintersday Trader (Weekly)",
+            "cost": "5 Gold coin + 10 Snow Diamond",
+            "item": "Trader's Sacred Solstice Chest",
+            "limit": "1 per week",
+            "festival": "Wintersday"
+          }
+        },
+        {
+          "set": "Sacred Solstice weapons",
+          "released": "December 12, 2023",
           "id": 11975,
           "name": "Sacred Solstice Staff",
           "type": "Weapon",
@@ -29943,6 +29994,57 @@
           },
           "ach": [
             "Wintersday Toy Weapons Collection"
+          ]
+        },
+        {
+          "id": 14325,
+          "name": "Snow Plains Coat",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/EED1BC6CDC0F0B4A96351205276CA00FB0F80258/3845853.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions"
+          ]
+        },
+        {
+          "id": 14374,
+          "name": "Snow Plains Coat",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/EED1BC6CDC0F0B4A96351205276CA00FB0F80258/3845853.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions"
+          ]
+        },
+        {
+          "id": 14443,
+          "name": "Snow Plains Coat",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/EED1BC6CDC0F0B4A96351205276CA00FB0F80258/3845853.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions"
           ]
         },
         {
@@ -30510,6 +30612,346 @@
           ]
         },
         {
+          "id": 14403,
+          "name": "Starry Solstice Axe",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/1A4B981E6268CC102535EC0B51346450211B56A7/3846930.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14376,
+          "name": "Starry Solstice Dagger",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/E5C1D9570D3F1722C7180BC32767296DC62F2B61/3846958.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14340,
+          "name": "Starry Solstice Focus",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/430D311029B9C8B634125E5613FD054AC4224B3E/3846975.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14358,
+          "name": "Starry Solstice Greatsword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/A113A40801C9041EFA1DB6B345FA3C1F32AC087A/3846986.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14359,
+          "name": "Starry Solstice Hammer",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/03AE6D805BAFD799D32B2018017DBF96460F05C6/3847000.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14322,
+          "name": "Starry Solstice Longbow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/CF7925A20FFA582ECBD5A1AB27AA2660FD3307DD/3846944.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14373,
+          "name": "Starry Solstice Mace",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/CDBFF4610B1A1C4323515A5741DB667F92A2050C/3847014.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14427,
+          "name": "Starry Solstice Pistol",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/FDE36299060FF9C00F25296AD709053B40D8211C/3847028.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14406,
+          "name": "Starry Solstice Rifle",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/551EF6CB5F6833373CABD20DF410177D020CFCB0/3847042.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14357,
+          "name": "Starry Solstice Scepter",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/1FF214264B635FC26A033FC5D4BAEB3520D00D2B/3847056.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14386,
+          "name": "Starry Solstice Shield",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/E234D4B774F80D0F2A3C2472CDD8FECE78915362/3847068.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14392,
+          "name": "Starry Solstice Short Bow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/63907907EC69D2A40C029C924905B4C0A829760B/3847082.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14364,
+          "name": "Starry Solstice Spear",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/FB0CC576926A1473ACC7605D106C5957FDC10AAE/3847085.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14444,
+          "name": "Starry Solstice Staff",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/1A06EB5A03F1F1B8FC02C0760EB9AC3D2061AF09/3847099.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14380,
+          "name": "Starry Solstice Sword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/567E22D44B61C9421A5377CEE4B99126689A1E21/3847113.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14336,
+          "name": "Starry Solstice Torch",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/AAE8621241443702D79B5924D1B90EB934FC753E/3847129.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14346,
+          "name": "Starry Solstice Warhorn",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/7303C95B002B999902BBE8A2970029796220B9D5/3847143.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "achievement-reward"
+          ],
+          "ach": [
+            "(Annual) Wintersday Traditions",
+            "(Weekly) Wintersday Festivities"
+          ],
+          "set": "Starry Solstice weapons",
+          "released": "December 8, 2026"
+        },
+        {
           "set": "Sugardrift weapons",
           "released": "December 9, 2025",
           "id": 13678,
@@ -30524,9 +30966,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30543,9 +30992,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30562,9 +31018,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30581,9 +31044,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30600,9 +31070,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30619,9 +31096,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30638,9 +31122,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30657,9 +31148,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30676,9 +31174,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30695,9 +31200,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30714,9 +31226,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30733,9 +31252,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30752,9 +31278,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30771,9 +31304,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30790,9 +31330,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30809,9 +31356,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "set": "Sugardrift weapons",
@@ -30828,9 +31382,16 @@
             "Sugardrift weapons"
           ],
           "acq": [
-            "achievement"
+            "achievement",
+            "vendor"
           ],
-          "vendor": null
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Weekly Wintersday vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "id": 5327,
@@ -30961,7 +31522,17 @@
           "cats": [
             "Wintersday/items",
             "A Very Merry Wintersday 2025"
-          ]
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Festival rewards vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "id": 13670,
@@ -30973,7 +31544,17 @@
           "cats": [
             "Wintersday/items",
             "A Very Merry Wintersday 2025"
-          ]
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Festival rewards vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "id": 13673,
@@ -30985,7 +31566,17 @@
           "cats": [
             "Wintersday/items",
             "A Very Merry Wintersday 2025"
-          ]
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "item": null,
+            "limit": null,
+            "name": "Festival rewards vendors",
+            "cost": null,
+            "festival": "Wintersday"
+          }
         },
         {
           "id": 6577,
@@ -31996,7 +32587,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 20 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 20 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32037,7 +32628,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 10 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 10 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32068,7 +32659,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 10 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 10 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32159,7 +32750,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "14,000 Karma Karma + 15 Snow Diamond.png Snow Diamond",
+            "cost": "14,000 Karma Karma + 15 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32244,6 +32835,25 @@
           ]
         },
         {
+          "id": 1049,
+          "name": "Mini Longhaired White Cat",
+          "icon": "https://render.guildwars2.com/file/985076D90E9C51C402BD9C9F270E75FBD4CA6179/3847597.png",
+          "item_id": 110806,
+          "cats": [
+            "Wintersday miniatures"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Charity Corps Seraph (Wintersday Rewards)",
+            "cost": "21,000 Karma Karma + 10 Snow Diamond",
+            "item": null,
+            "limit": null,
+            "festival": "Wintersday"
+          }
+        },
+        {
           "id": 791,
           "name": "Mini Magical Reindeer",
           "icon": "https://render.guildwars2.com/file/31A51A321E3EB86F3EAE5B22CC454C504B425B3D/2237592.png",
@@ -32258,7 +32868,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 20 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 20 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32289,7 +32899,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 20 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 20 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32310,7 +32920,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 10 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 10 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32331,7 +32941,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 10 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 10 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32362,7 +32972,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 10 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 10 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32471,7 +33081,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 20 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 20 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32555,7 +33165,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "1 Enchanted Snowball.png Enchanted Snowball + 1 Snow Diamond.png Snow Diamond",
+            "cost": "1 Enchanted Snowball + 1 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32594,7 +33204,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "10,500 Karma Karma + 10 Snow Diamond.png Snow Diamond",
+            "cost": "10,500 Karma Karma + 10 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32614,7 +33224,7 @@
           ],
           "vendor": {
             "name": "Charity Corps Seraph (Wintersday Rewards)",
-            "cost": "21,000 Karma Karma + 20 Snow Diamond.png Snow Diamond",
+            "cost": "21,000 Karma Karma + 20 Snow Diamond",
             "item": null,
             "limit": null,
             "festival": "Wintersday"
@@ -32774,6 +33384,2483 @@
           ]
         }
       ]
+    },
+    {
+      "key": "hall-of-monuments",
+      "label": "Hall of Monuments",
+      "emoji": "🏛️",
+      "page": "Hall of Monuments",
+      "note": "Hall of Monuments rewards: the original Guild Wars Hall of Monuments rewards (free from Kimmes the Historian) and the Monument weapon sets earned in Guild Wars 2. A permanent system, extended with new categories roughly every other month.",
+      "permanent": true,
+      "skins": [
+        {
+          "id": 4582,
+          "name": "Centurions Claw",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/FD01462FAA94A810BEB6F70F93B6A1DEE722999C/65811.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4572,
+          "name": "Chimeric Prism Focus",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/715C550A7A46DD9529B2A3023B5B9C393DA7DAC1/65841.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4573,
+          "name": "Deldrimor Mace",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/46A3E938E82DC01B654C18AE3AF12E14A03102AE/65835.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4578,
+          "name": "Diamond Aegis Shield",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/FF06FFEA35CEC3C9D26F7E21AEA47D64E0AEED0B/65810.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4580,
+          "name": "Fellblade",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/029575A8DBE7D4C7F3D206A45906FBEB6FE60423/65861.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4584,
+          "name": "Fiery Dragon Sword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0EA6645906A4AA54A4DD9502B1319E5FBD47066C/65786.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 802,
+          "name": "Fire God's Heavy Vambraces",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/CFD8A9C60B93A7A50EE72AA9250C3CB4DDC831D4/65796.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 804,
+          "name": "Fire God's Light Vambraces",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/CFD8A9C60B93A7A50EE72AA9250C3CB4DDC831D4/65796.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 800,
+          "name": "Fire God's Medium Vambraces",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/CFD8A9C60B93A7A50EE72AA9250C3CB4DDC831D4/65796.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4569,
+          "name": "Flaming Beacon",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0C7C2D29D80BFD52FCDEA211C3DA2F057C3A6554/65868.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4583,
+          "name": "Gnarled Walking Staff",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/3DD95762302CF908D7D65E69BC7BD5159F1FEC96/65798.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 815,
+          "name": "Heavenly Heavy Bracers",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/65E31007BB974E7BEC573BFB4AAC094C365B92B9/65794.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 814,
+          "name": "Heavenly Light Bracers",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/65E31007BB974E7BEC573BFB4AAC094C365B92B9/65794.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 816,
+          "name": "Heavenly Medium Bracers",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/65E31007BB974E7BEC573BFB4AAC094C365B92B9/65794.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 820,
+          "name": "Heavy Baroque Mask",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/CA160E7A294D21DF6776EB54991D6A074668B52D/65793.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 811,
+          "name": "Heritage Armguards",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/92444D251FF307284D4FEB95AC13B3670EDA6A23/65883.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 817,
+          "name": "Heritage Bandana",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/F5B8C6B406B5F8C62B05D96B0861AD3907ACFE3B/65885.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 799,
+          "name": "Heritage Boots",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/2E0FD4C2BBCD573043089615963F5246BFDAF33F/65880.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 812,
+          "name": "Heritage Gauntlets",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/B0FA1DCB07F2C4100BC4B5BD07BAE6C5D166B3D7/65782.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 813,
+          "name": "Heritage Gloves",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/73714FCAFE23F65F2A1AFB62B137BC922427FE47/65789.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 809,
+          "name": "Heritage Greatcoat",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/EBFE57027126AE12267B31D2B7083C22A2949CB5/65788.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 806,
+          "name": "Heritage Jerkin",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/396C5C705DD72FBECFF2C83DE53014C3103CB9F0/65882.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 796,
+          "name": "Heritage Legguards",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/A546427FBDF50CFFA40E3507FDC1ADF3ED315B94/65881.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 797,
+          "name": "Heritage Legplates",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/AB7105A6C10E9E1B3619D112A67A2E0525C4ED2D/65784.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 810,
+          "name": "Heritage Mantle",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/1762A60EA7017872D35ACC6B0D3CEAACE4279A9A/65792.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 819,
+          "name": "Heritage Masque",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/7706931F057ADFABC3C108540FACD83E12970AF3/65790.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 798,
+          "name": "Heritage Pants",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/DCFC1CCBB0D263E84775DD7016556EA902DADF66/65791.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 808,
+          "name": "Heritage Pauldrons",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/E335545BFF023726040BCA765A049147781E7BEF/65785.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 803,
+          "name": "Heritage Shoes",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/7DA3546D9BAE46C864DC9DF59AADEFD1F0D1ADC1/65787.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 805,
+          "name": "Heritage Shoulderpads",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/FC0B1DA03F46040CDC73D2161370A43525AE22B8/65884.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 801,
+          "name": "Heritage Warboots",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/CB1053C805623A42F10ED5F6636AB336B4355FD3/65780.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 818,
+          "name": "Heritage Warhelm",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/AFDF4A41F965A8EA5BC362FA76442E5813B7C92C/65783.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 807,
+          "name": "Heritage Warplate",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/18DB3D0AF19E0D33982CBC99EF0641F6E1BD955B/65781.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4581,
+          "name": "Icebreaker",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/3AC374685FAEF8F0181D346B0C70A3CEE246095F/65855.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 823,
+          "name": "Icelord's Heavy Diadem",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Heavy",
+          "icon": "https://render.guildwars2.com/file/6BACC4B7A2A3FDABE00AC9C272E7DA5E220EF30A/65795.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 824,
+          "name": "Icelord's Light Diadem",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/6BACC4B7A2A3FDABE00AC9C272E7DA5E220EF30A/65795.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 825,
+          "name": "Icelord's Medium Diadem",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/6BACC4B7A2A3FDABE00AC9C272E7DA5E220EF30A/65795.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4577,
+          "name": "Ithas Longbow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/BDCC012EACCE535DC9F5B3569B45D8C8E7102331/65849.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 821,
+          "name": "Light Baroque Mask",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Light",
+          "icon": "https://render.guildwars2.com/file/CA160E7A294D21DF6776EB54991D6A074668B52D/65793.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4571,
+          "name": "Living Short Bow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0647E21AD16126D233BBBEB432BD6406DB3627E3/65804.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 822,
+          "name": "Medium Baroque Mask",
+          "type": "Armor",
+          "rarity": "Basic",
+          "weight_class": "Medium",
+          "icon": "https://render.guildwars2.com/file/CA160E7A294D21DF6776EB54991D6A074668B52D/65793.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 14418,
+          "name": "Monument Axe",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/7E37F704F4182C5DB095E191321045916D7DD8BB/3846448.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14339,
+          "name": "Monument Dagger",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/A2315BD8E4DFF5C6C7CE326EA7299B024664DDE5/3846464.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14350,
+          "name": "Monument Focus",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/DD590FA970960F4C6A0671224106CF6980084A4B/3846473.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14321,
+          "name": "Monument Greatsword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/750DF4ABC42D114BCC11621BAC24A57B130FA73B/3846483.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14381,
+          "name": "Monument Hammer",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/F279A6E525D8EE6763549E72E59D31024AE04E08/3846491.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14394,
+          "name": "Monument Longbow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0672420F05AB33F21454748009F3CD03CAD96526/3846456.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14410,
+          "name": "Monument Mace",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0124AF06ED0606B1A5D50849DC390B3D7C9B174F/3846499.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14429,
+          "name": "Monument Pistol",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/1E9BC54F09B83DE40EC0CEBBD238C0A5651B41B8/3846507.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14316,
+          "name": "Monument Rifle",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/A67B332D3A643D4A062432A24FBB313464784290/3846515.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14398,
+          "name": "Monument Scepter",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/4BA8A9BC46D24CE042E3A433577A7EC0F6AC973A/3846523.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14344,
+          "name": "Monument Shield",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/084E197F166DEEF3C8013E0A57D34B342C5EEA67/3846531.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14333,
+          "name": "Monument Short Bow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/E7E3417ACF5B62C8050802D768CD51609E017415/3846539.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14382,
+          "name": "Monument Spear",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/1E4C12D56AE3936D1D25ADB1210CB1AEEAC6B8AA/3846548.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14365,
+          "name": "Monument Staff",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/6391AD9114C37BE4611850B5C3A9544CAC0076D5/3846558.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14356,
+          "name": "Monument Sword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/5C9248EEB123A50FEF56062D726934E31BB3274C/3846570.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14347,
+          "name": "Monument Torch",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/06AF0DF70904B10877D7AFB31D906D0C34AD0320/3846582.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14397,
+          "name": "Monument Warhorn",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/5A6E734CFC0C772518A0E9631E48E2C9EF0F905F/3846592.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments achievements"
+          ],
+          "vendor": {
+            "item": "Monument Weapon Selection Box",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Monument weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 4570,
+          "name": "Mountaincall Warhorn",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0F4608EF782E7FDA527820542B07BA5AB11C7D03/65874.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 14445,
+          "name": "Officer's Keepsake Axe",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/A44474276909025678D508A01B16FC72BCD0B046/3846716.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14324,
+          "name": "Officer's Keepsake Dagger",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0DA86616FAF3B6CBF0DCFB053B5A1E700D49DB1B/3846718.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14396,
+          "name": "Officer's Keepsake Focus",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/64CA5D6F6EC60B1C6F0019DB3FF835FA2160E49B/3846719.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14368,
+          "name": "Officer's Keepsake Greatsword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/01201C72957139ABD808CA49A293E90551686700/3846720.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14422,
+          "name": "Officer's Keepsake Hammer",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/4CF11CE31C3A1E450CA97E31B46542A77CEC92C8/3846721.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14383,
+          "name": "Officer's Keepsake Longbow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/1FEF1124BE09A5B70A946D5A92B6E3E135F5DED5/3846717.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14367,
+          "name": "Officer's Keepsake Mace",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/4AF2F4DA18ACBD3310F43D54D4AC52C54B4D544C/3846722.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14407,
+          "name": "Officer's Keepsake Rifle",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/24670B74ADBCD73426EB4B6A365A4BFF4F69059F/3846724.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14366,
+          "name": "Officer's Keepsake Scepter",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/23DFC1C0BE6B3E03DB7F4A0EE8D767EB0E7CC4B6/3846725.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14345,
+          "name": "Officer's Keepsake Shield",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/4A33CC7AC2F0E93641DB2B0BDC6F2A997CA760E9/3846726.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14415,
+          "name": "Officer's Keepsake Spear",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/2BCBE7D60953540DBB90D0511855F43CFB540AAC/3846728.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14395,
+          "name": "Officer's Keepsake Staff",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/4EEDC6FF07DC16F8D734ED13491870D256A9ED77/3846729.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14417,
+          "name": "Officer's Keepsake Sword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/AAB3674B0327590ED6F317E2BE12F6E8250092C7/3846730.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14440,
+          "name": "Officer's Keepsake Torch",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/3770F701150D71E35EE833AE0D3592A31CD5A097/3846731.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14362,
+          "name": "Officer's Keepsake Warhorn",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/EBCB99F0D723F45750EEFA2D08F0A34AE5ED4269/3846732.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: Player vs. Player achievements"
+          ],
+          "vendor": {
+            "item": "Officer's Keepsake Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "Officer's Keepsake weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 4574,
+          "name": "Seathunder Pistol",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/E6AF5BD1DC397CB2D180E242E7A7B72A1B98AE0C/65829.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4575,
+          "name": "Stygian Axe",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/DE914DFEC2C5D790EFC5F99D07B837CEB149F37A/65862.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 14338,
+          "name": "War Memorial Axe",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/763577BA7964CFBD605BE0047AE0EED73207EFEF/3846742.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14393,
+          "name": "War Memorial Dagger",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/C35D3BD4E504C855619C16581C3B4B006F7F2901/3846765.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14360,
+          "name": "War Memorial Focus",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0D5376E9B22F3200E45A9378611D6C3015B6E473/3846776.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14371,
+          "name": "War Memorial Greatsword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/60B1DBED1DF3BD650A3978452A54357CF729237B/3846786.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14399,
+          "name": "War Memorial Hammer",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0CF8079F9300D5BA917BA2E546C4A116FC3DFA25/3846798.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14432,
+          "name": "War Memorial Longbow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/9CF0EA5D9CCEC51CDA066305BBCF27EE98C0A4AC/3846755.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14351,
+          "name": "War Memorial Mace",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/14962DE39A282576BDB3A4B25F07BD92F5E4615C/3846808.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14377,
+          "name": "War Memorial Pistol",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/B7722B5D3014E892E2E8B7FCB8D3CB4E760DCB27/3846821.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14446,
+          "name": "War Memorial Rifle",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/9D90E3212DF2EBD22C58F3D0B91FAB63F6D6BFE1/3846832.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14438,
+          "name": "War Memorial Scepter",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/7C9BA3AB0337D80519DCF60852BA2AF0E3F67F04/3846842.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14314,
+          "name": "War Memorial Shield",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/9F2EBF6962A4AB01C5D6019D466D2FD2777EE896/3846852.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14370,
+          "name": "War Memorial Short Bow",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/03903D7FBB017435D70E10A544DA75CB6AB1202F/3846862.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14317,
+          "name": "War Memorial Spear",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/010E306A1D4177D3BF7508F3161D767226E316A9/3846877.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14411,
+          "name": "War Memorial Staff",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/F84E7B6EC1CD0903BDCCA902620DBEB79760BEFC/3846885.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14372,
+          "name": "War Memorial Sword",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0F2CDFBFCFB84F14499C026B79A3A1C86204D606/3846888.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14330,
+          "name": "War Memorial Torch",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/78C8AA540BEDA909C66352EEDD4D1DE20BDB0B95/3846898.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 14335,
+          "name": "War Memorial Warhorn",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/43F5973CF62457CC0339B30DFF53DE16F7095371/3846909.png",
+          "cats": [
+            "Game updates/2026-12-08"
+          ],
+          "acq": [
+            "vendor",
+            "achievement-reward"
+          ],
+          "ach": [
+            "Hall of Monuments: World vs. World achievements"
+          ],
+          "vendor": {
+            "item": "War Memorial Chest",
+            "limit": null,
+            "name": "Br'eeti (Token Trader, Eye of the North)",
+            "cost": "150 Monumental Token",
+            "festival": "Hall of Monuments",
+            "permanent": true
+          },
+          "set": "War Memorial weapons",
+          "released": "December 8, 2026"
+        },
+        {
+          "id": 4576,
+          "name": "Wayward Wand Scepter",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/0809C81E54F1404CA31F4FA2A74EDD539C1DB1BD/65823.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 4579,
+          "name": "Wheelock Rifle",
+          "type": "Weapon",
+          "rarity": "Basic",
+          "weight_class": null,
+          "icon": "https://render.guildwars2.com/file/08CFDEF20B049CC4C77BEA46E6A8FFCCD8D8503F/65817.png",
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        }
+      ],
+      "minis": [
+        {
+          "id": 4,
+          "name": "Mini Orange Tabby Cat",
+          "icon": "https://render.guildwars2.com/file/E0A25EF9B503E4801967F3AE27C310486BE7CF45/65887.png",
+          "item_id": 20948,
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 5,
+          "name": "Mini Orrian Baby Chicken",
+          "icon": "https://render.guildwars2.com/file/AFBA79AEBAB404C12438B5C43E1A4FFE37C8640C/65886.png",
+          "item_id": 20947,
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 3,
+          "name": "Mini Rockfur Racoon",
+          "icon": "https://render.guildwars2.com/file/107AF7A2AE7EC90C5EF9066A27BB7C320F977CBB/62861.png",
+          "item_id": 20950,
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        },
+        {
+          "id": 2,
+          "name": "Mini Servitor Golem",
+          "icon": "https://render.guildwars2.com/file/B3DC031CFBF3A257A058C4FC41C8450AD510A7CD/65888.png",
+          "item_id": 20949,
+          "cats": [
+            "Kimmes the Historian"
+          ],
+          "acq": [
+            "vendor"
+          ],
+          "vendor": {
+            "name": "Kimmes the Historian",
+            "cost": "free",
+            "item": null,
+            "limit": null,
+            "festival": "Hall of Monuments",
+            "permanent": true
+          }
+        }
+      ],
+      "novelties": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Non-expansion skins, by inferred era (wiki page creation date)
 
-8879 skins in "Core Tyria & non-expansion releases". Dated via wiki first-revision timestamp: 8648. No wiki page found: 231.
+9007 skins in "Core Tyria & non-expansion releases". Dated via wiki first-revision timestamp: 8672. No wiki page found: 335.
 
 This is an approximate "what was current when this skin's wiki page was created" grouping, not an official release-by-expansion mapping - see README.md.
 
@@ -17,5 +17,5 @@ This is an approximate "what was current when this skin's wiki page was created"
 | End of Dragons | 912 |
 | Secrets of the Obscure | 605 |
 | Janthir Wilds | 602 |
-| Visions of Eternity | 526 |
-| unknown (no wiki page found) | 231 |
+| Visions of Eternity | 550 |
+| unknown (no wiki page found) | 335 |

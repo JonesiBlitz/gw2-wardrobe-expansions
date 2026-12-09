@@ -44,7 +44,9 @@
     const where = place ? ` (${place})` : "";
     const what = v.item ? ` as ${v.item}` : "";
     const limit = v.limit ? `, limit ${v.limit}` : "";
-    return `Sold by ${v.name}${where}${what} for ${v.cost}${limit} - only while ${v.festival || "the festival"} is running`;
+    const cost = v.cost ? ` for ${v.cost}` : "";
+    const when = v.permanent ? "" : ` - only while ${v.festival || "the festival"} is running`;
+    return `Sold by ${v.name}${where}${what}${cost}${limit}${when}`;
   }
 
   const state = {
@@ -124,7 +126,7 @@
     if (hasFestivals) {
       const label = document.createElement("span");
       label.className = "tabs-label";
-      label.textContent = "Festivals";
+      label.textContent = "Festivals & events";
       els.festivalTabs.appendChild(label);
     }
     for (const w of DATA.windows) {

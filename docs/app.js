@@ -439,6 +439,31 @@
     els.apiKeyClear.style.display = hasKey ? "" : "none";
   }
 
+  // The green line above the buttons: who/what was synced plus when.
+  let syncSummary = "";
+  let lastSyncAt = null;
+
+  function fmtAgo(ms) {
+    const mins = Math.round(ms / 60000);
+    if (mins < 1) return "just now";
+    if (mins < 60) return `${mins} min ago`;
+    const hours = Math.round(mins / 60);
+    if (hours < 24) return `${hours} h ago`;
+    return `${Math.round(hours / 24)} d ago`;
+  }
+
+  function renderSyncLine() {
+    if (!lastSyncAt) {
+      els.wardrobeSyncLine.style.display = "none";
+      return;
+    }
+    const when = lastSyncAt.toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    els.wardrobeSyncLine.style.display = "";
+    els.wardrobeSyncLine.textContent = `🔑 Wardrobe synced${syncSummary} · last synced ${when} (${fmtAgo(Date.now() - lastSyncAt.getTime())})`;
+    els.wardrobeSyncLine.title = `Last synced ${lastSyncAt.toString()}. It re-syncs automatically on every page load; use Settings → Refresh wardrobe to sync now.`;
+  }
+  setInterval(renderSyncLine, 30000);
+
   async function syncWardrobe(key, { silent } = {}) {
     if (!silent) setStatus("Fetching your unlocked wardrobe…", "pending");
     try {
@@ -460,8 +485,9 @@
         (miniIds ? `, ${miniIds.length.toLocaleString()} minis` : "") +
         (noveltyIds ? `, ${noveltyIds.length.toLocaleString()} novelties` : "");
       setStatus(`✓ Synced${who} — ${counts} unlocked.`, "success");
-      els.wardrobeSyncLine.style.display = "";
-      els.wardrobeSyncLine.textContent = `🔑 Wardrobe synced${who}: ${counts} unlocked.`;
+      syncSummary = `${who}: ${counts} unlocked`;
+      lastSyncAt = new Date();
+      renderSyncLine();
       updateKeyButtons(true);
       render();
       return true;
@@ -470,7 +496,8 @@
       state.unlockedMinis = null;
       state.unlockedNovelties = null;
       setStatus(`Couldn't sync: ${err.message || err}`, "error");
-      els.wardrobeSyncLine.style.display = "none";
+      lastSyncAt = null;
+      renderSyncLine();
       render();
       return false;
     }
@@ -523,7 +550,8 @@
     els.unlockFilter.value = "all";
     updateKeyButtons(false);
     setStatus("Key removed.", "");
-    els.wardrobeSyncLine.style.display = "none";
+    lastSyncAt = null;
+    renderSyncLine();
     render();
   });
 

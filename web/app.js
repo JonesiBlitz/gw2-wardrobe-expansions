@@ -263,6 +263,38 @@
     return div;
   }
 
+  // ── URL <-> state: the selected tab and filters live in the query string so a
+  // refresh or a shared link restores the same view (?tab=&q=&type=&source=&unlock=&acq=).
+  const URL_PARAMS = { tab: "windowKey", q: "search", type: "type", source: "source", unlock: "unlock", acq: "acq" };
+  const URL_DEFAULTS = { windowKey: DATA.windows[0].key, search: "", type: "", source: "", unlock: "all", acq: "" };
+
+  function readUrlState() {
+    const p = new URLSearchParams(location.search);
+    const tab = p.get("tab");
+    if (tab && DATA.windows.some((w) => w.key === tab)) state.windowKey = tab;
+    state.search = (p.get("q") ?? "").trim();
+    state.type = p.get("type") ?? "";
+    const source = p.get("source");
+    state.source = ["wiki-category", "date-inferred", "unknown"].includes(source) ? source : "";
+    const unlock = p.get("unlock");
+    state.unlock = unlock === "unlocked" || unlock === "locked" ? unlock : "all";
+    state.acq = p.get("acq") ?? "";
+    els.search.value = state.search;
+    els.sourceFilter.value = state.source;
+    els.unlockFilter.value = state.unlock;
+  }
+
+  function writeUrlState() {
+    const p = new URLSearchParams();
+    for (const [param, key] of Object.entries(URL_PARAMS)) if (state[key] !== URL_DEFAULTS[key]) p.set(param, state[key]);
+    const qs = p.toString();
+    const next = location.pathname + (qs ? `?${qs}` : "") + location.hash;
+    if (next === location.pathname + location.search + location.hash) return;
+    try {
+      history.replaceState(null, "", next);
+    } catch (e) {}
+  }
+
   function render() {
     const win = currentWindow();
     renderTabs();
@@ -283,6 +315,9 @@
       state.acq = "";
       els.acqFilter.value = "";
     }
+    els.sourceFilter.value = state.source;
+    els.unlockFilter.value = state.unlock;
+    writeUrlState();
 
     const filtered = win.skins.filter(matchesFilters);
     els.resultCount.textContent = `${filtered.length.toLocaleString()} of ${win.count.toLocaleString()} shown`;
@@ -504,6 +539,7 @@
   els.totalWindows.textContent = DATA.windows.filter((w) => !w.event).length;
 
   applyStoredTheme();
+  readUrlState();
   render();
   initWardrobeSync();
 })();

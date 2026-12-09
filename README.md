@@ -23,6 +23,16 @@ Wiki page.
 Needs `npm run all` to have been run first so `web/data.js` (and `docs/`)
 exist.
 
+### Shareable views (query params)
+
+The selected tab and filters are kept in the URL, so a refresh or a shared link
+restores the same view: `?tab=` (a window or festival key such as `festival-halloween`,
+`pof-to-eod`, `unknown`), `q` (search), `type`, `source`, `acq` and `unlock`
+(`unlocked` or `locked`). Defaults are left out, so the plain page has a clean URL,
+and unknown values are ignored. Example:
+`?tab=festival-halloween&type=Weapon&acq=vendor&q=Unchained`. `unlock` is kept even
+before an account is synced and applies once it is.
+
 ### Filtering by your own unlocked skins
 
 Click **Settings** to add a GW2 API key (create one at

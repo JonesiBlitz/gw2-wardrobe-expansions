@@ -287,6 +287,9 @@
   function writeUrlState() {
     const p = new URLSearchParams();
     for (const [param, key] of Object.entries(URL_PARAMS)) if (state[key] !== URL_DEFAULTS[key]) p.set(param, state[key]);
+    // keep the Guides view params (owned by guides.js) when Browse state rewrites the URL
+    const cur = new URLSearchParams(location.search);
+    for (const k of ["view", "guide"]) if (cur.has(k)) p.set(k, cur.get(k));
     const qs = p.toString();
     const next = location.pathname + (qs ? `?${qs}` : "") + location.hash;
     if (next === location.pathname + location.search + location.hash) return;

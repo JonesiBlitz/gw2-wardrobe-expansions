@@ -26,6 +26,12 @@
     </div>
   </header>
 
+  <nav class="view-switch" id="viewSwitch" aria-label="View">
+    <button class="view-btn active" data-view="browse">&#128203; Browse</button>
+    <button class="view-btn" data-view="guides">&#129517; Guides</button>
+  </nav>
+
+  <div id="browseView">
   <nav class="tabs" id="tabs"></nav>
   <nav class="tabs festival-tabs" id="festivalTabs"></nav>
   <div class="window-meta" id="windowMeta"></div>
@@ -66,6 +72,12 @@
     <code>gw2-wardrobe-expansions</code> pipeline &ndash; see <code>README.md</code> for the full
     methodology and re-run <code>npm run all</code> to refresh this page's data.
   </div>
+  </div><!-- /browseView -->
+
+  <section id="guidesView" style="display:none;">
+    <nav class="tabs festival-tabs guide-tabs" id="guideTabs"></nav>
+    <div id="guideBody"></div>
+  </section>
 </div>
 
 <div class="modal-overlay" id="settingsOverlay">
@@ -113,6 +125,8 @@
 </footer>
 
 <script src="data.js"></script>
+<script src="guides-data.js"></script>
+<script src="guides.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

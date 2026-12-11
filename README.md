@@ -33,6 +33,26 @@ and unknown values are ignored. Example:
 `?tab=festival-halloween&type=Weapon&acq=vendor&q=Unchained`. `unlock` is kept even
 before an account is synced and applies once it is.
 
+### Guides view
+
+The **Guides** switch (next to **Browse**) opens a per-festival guide on how to unlock
+*every* skin in a festival, not just the ones you are missing: which time gates to
+prioritise (weekly vendor limits, weekly and annual achievements, the festival end date),
+vendor versus Trading Post costs, and which achievements to tackle. The URL keeps the
+view (`?view=guides&guide=wintersday`) alongside the Browse params.
+
+- Each festival has a sub-tab. **Wintersday** is hand-written (`src/guides/wintersday.mjs`);
+  the other festivals get an auto-generated overview (set table from `data/festivals.json`)
+  and a "detailed strategy coming" note. To add a guide, drop `src/guides/<festival-key>.mjs`
+  in (default-export `{ live, html }`) and run `npm run build:guides`.
+- Prices come **live** from the public `/v2/commerce/prices` endpoint when the page loads
+  (no key needed); Snow Diamond and Snowflake prices turn vendor costs into gold. Hand-written
+  guides mark prices with `data-price`, `data-cost`, `data-price-sum` and `data-verdict`
+  attributes that `web/guides.js` fills in. Item ids for the "buy the whole set" totals are
+  resolved from the wiki once and cached in `data/guide-item-ids.json`.
+- Guide facts (limits, costs, achievement lists) were checked against the API and wiki on the
+  date noted in the guide's source file; re-check them each year.
+
 ### Filtering by your own unlocked skins
 
 Click **Settings** to add a GW2 API key (create one at
@@ -187,6 +207,7 @@ npm run fetch:dates:weightclass  # -> data/weight-class-release-dates.json   (re
 npm run report:eras              # -> out/unmatched-by-era.csv, out/unmatched-by-era.md
 npm run fetch:festivals          # -> data/festivals.json                    (festival tabs, see below)
 npm run fetch:minis              # -> data/minis-novelties.json              (release window for every mini/novelty)
+npm run build:guides             # -> web/guides-data.js                     (Guides view, see below)
 # or just:
 npm run all
 ```

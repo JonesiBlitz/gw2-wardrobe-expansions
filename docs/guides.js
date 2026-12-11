@@ -6,6 +6,8 @@
   const API = "https://api.guildwars2.com/v2";
   const SNOW_DIAMOND = 86627;
   const SNOWFLAKE = 86601;
+  const JORBREAKER = 43320;
+  const CANDY_CORN_COB = 47909;
 
   const els = {
     browseView: document.getElementById("browseView"),
@@ -155,7 +157,7 @@
   }
 
   function miniList(key) {
-    const win = DATA.windows.find((w) => w.key === key);
+    const win = DATA.windows.find((w) => w.key === "festival-" + key) || DATA.windows.find((w) => w.key === key);
     if (!win) return "";
     const minis = win.skins.filter((s) => s.kind === "mini" || s.kind === "novelty");
     if (!minis.length) return "";
@@ -171,7 +173,7 @@
 
   // ── live Trading Post prices ─────────────────────────────────────────
   function collectIds() {
-    const ids = new Set([SNOW_DIAMOND, SNOWFLAKE]);
+    const ids = new Set([SNOW_DIAMOND, SNOWFLAKE, JORBREAKER, CANDY_CORN_COB]);
     for (const el of els.body.querySelectorAll("[data-price]")) ids.add(Number(el.dataset.price));
     for (const el of els.body.querySelectorAll("[data-verdict]")) {
       const m = el.dataset.verdict.match(/price:(\d+)/);
@@ -200,6 +202,8 @@
       const n = Number(v);
       if (k === "gold") copper += n * 10000;
       else if (k === "sd") (sellPrice(SNOW_DIAMOND) ? (copper += n * sellPrice(SNOW_DIAMOND)) : (missing = true));
+      else if (k === "jorb") (sellPrice(JORBREAKER) ? (copper += n * sellPrice(JORBREAKER)) : (missing = true));
+      else if (k === "cob") (sellPrice(CANDY_CORN_COB) ? (copper += n * sellPrice(CANDY_CORN_COB)) : (missing = true));
       else if (k === "flake") (sellPrice(SNOWFLAKE) ? (copper += n * sellPrice(SNOWFLAKE)) : (missing = true));
     }
     return missing ? null : copper;
@@ -245,13 +249,20 @@
         else el.innerHTML = `Vendor is <strong>${gold(tp - vendor)} cheaper</strong>, but limited to 1 per week. The Trading Post gets around the limit.`;
       }
     };
-    if (prices) return apply();
-    apply(); // show "price unavailable" placeholders only after a failed load; until then leave blanks
+    const ids = collectIds();
+    const known = prices ?? new Map();
+    const missing = ids.filter((id) => !known.has(id));
+    if (prices && !missing.length) return apply();
     const wait = els.body.querySelectorAll("[data-price],[data-cost],[data-price-sum]");
     for (const el of wait) el.textContent = "loading price…";
-    loadPrices(collectIds())
-      .then((m) => (prices = m.size ? m : null))
-      .catch(() => (prices = null))
+    loadPrices(missing)
+      .then((m) => {
+        prices = new Map([...known, ...m]);
+        if (!prices.size) prices = null;
+      })
+      .catch(() => {
+        if (!prices) prices = null;
+      })
       .finally(apply);
   }
 

@@ -41,12 +41,16 @@ prioritise (weekly vendor limits, weekly and annual achievements, the festival e
 vendor versus Trading Post costs, and which achievements to tackle. The URL keeps the
 view (`?view=guides&guide=wintersday`) alongside the Browse params.
 
-- Each festival has a sub-tab. **Wintersday** is hand-written (`src/guides/wintersday.mjs`);
-  the other festivals get an auto-generated overview (set table from `data/festivals.json`)
-  and a "detailed strategy coming" note. To add a guide, drop `src/guides/<festival-key>.mjs`
-  in (default-export `{ live, html }`) and run `npm run build:guides`.
+- Each festival has a sub-tab, and all seven (Lunar New Year, Super Adventure Box, Dragon Bash,
+  Festival of the Four Winds, Halloween, Wintersday and Hall of Monuments) are hand-written in
+  `src/guides/<festival-key>.mjs`. A festival without a file there falls back to an
+  auto-generated overview (set table from `data/festivals.json`). To add or change a guide, edit
+  its file (default-export `{ live, html }`) and run `npm run build:guides`. Set `live` to
+  `{ startAt, endAt }` once a festival's dates are announced to get the "live" badge.
+- The festival guides are written from the previous year's run, since the next dates, sets and
+  achievements are not announced. Re-check them when each festival's update notes come out.
 - Prices come **live** from the public `/v2/commerce/prices` endpoint when the page loads
-  (no key needed); Snow Diamond and Snowflake prices turn vendor costs into gold. Hand-written
+  (no key needed); Snow Diamond, Snowflake, Jorbreaker and Candy Corn Cob prices turn vendor costs into gold. Hand-written
   guides mark prices with `data-price`, `data-cost`, `data-price-sum` and `data-verdict`
   attributes that `web/guides.js` fills in. Item ids for the "buy the whole set" totals are
   resolved from the wiki once and cached in `data/guide-item-ids.json`.

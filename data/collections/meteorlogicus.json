@@ -1,0 +1,1360 @@
+{
+ "weapon": "Meteorlogicus",
+ "generatedAt": "2026-12-12T16:53:50.975Z",
+ "collections": [
+  {
+   "achievementId": 2441,
+   "part": 1,
+   "name": "Meteorlogicus I: The Experimental Scepter",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72798,
+     "name": "Blizzard's Chill",
+     "note": "Destroy the Elemental source in the Snowblind Fractal.",
+     "acquisition": "Dropped after destroying the Elemental Source in the Snowblind Fractal.\nde:Kühle des Schneesturms\nes:Escalofrío de ventisca\nfr:Givre du blizzard",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Snowblind Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 74698,
+     "name": "Sandstorm's Grit",
+     "note": "Obtain the grit of the sandstorm from Dust Mites or Dust Mite Twisters in Dry Top during the Sandstorm!",
+     "acquisition": "Dropped by Dust Mites or Dust Mite Twisters in Dry Top during the sandstorm.\nCan also drop from the same enemies in The Silverwastes, Elon Riverlands, Jahai Bluffs and Domain of Kourna.\n=== Contained in ===\nde:Staub des Sandsturms\nes:Arenilla de tormenta de arena\nfr:Rudesse de la tempête de sable",
+     "zones": [
+      "Verdant Brink",
+      "Dry Top",
+      "The Silverwastes"
+     ],
+     "events": [
+      "Sandstorm!"
+     ],
+     "npcs": [
+      "Dust Mites",
+      "Dust Mite Twister"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76486,
+     "name": "Chickenado's Fickleness",
+     "note": "Rescue a chicken from the Chickenado in Dry Top.",
+     "acquisition": "Obtained from catching chickens during the Save the chickens trapped in the dust mite twister event.\nYou must catch the chicken as it lands; picking it up and then dropping it does not count.\nCan also be obtained if you catch a chicken during the Help the Astral Ward collect the objects falling out of the portal event.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Save the chickens trapped in the dust mite twister",
+      "Help the Astral Ward collect the objects falling out of the portal"
+     ],
+     "npcs": [
+      "Chickenado"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Save the chickens trapped in the dust mite twister",
+       "zone": "Dry Top",
+       "coords": [
+        37671,
+        32301
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Help the Astral Ward collect the objects falling out of the portal",
+       "zone": null,
+       "coords": [
+        24240,
+        22166
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73609,
+     "name": "Wind's Force",
+     "note": "Experience the wind of the Cluster of Winds in Dierdre's Steps in Mount Maelstrom.",
+     "acquisition": "Interacting with the Cluster of Wind in the Hidden Garden in Mount Maelstrom.\nde:Kraft des Windes\nes:Fuerza del viento (trofeo)\nfr:Force du vent",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dierdre's Steps",
+      "Hidden Garden"
+     ],
+     "spots": [
+      {
+       "name": "Cluster of Winds",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54238.27,
+        37914.39
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 76214,
+     "name": "Fog's Damp",
+     "note": "Experience the nighttime fog of the Shaemoor Cemetery in Queensdale.",
+     "acquisition": "Entering Shaemoor Cemetery at night, during the fog.\nThe cemetery will only be covered in fog if at least one player spoke to the Priest of Grenth in the area during the day.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Priest of Grenth"
+     ],
+     "places": [
+      "Shaemoor Cemetery"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 74747,
+     "name": "Sun's Light",
+     "note": "Experience the light given off by the Cluster of Light in Dierdre's Steps in Mount Maelstrom.",
+     "acquisition": "Interacting with the Cluster of Light in the Hidden Garden in Mount Maelstrom.\nde:Licht der Sonne\nes:Luz del sol\nfr:Lumière du soleil",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dierdre's Steps",
+      "Hidden Garden"
+     ],
+     "spots": [
+      {
+       "name": "Cluster of Light",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54195,
+        38227
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73367,
+     "name": "Chaos Storm's Trickery",
+     "note": "Experience the trickery of the Chaos Crystal Cavern in Iron Marches.",
+     "acquisition": "Found in the Grand Chest at the end of the Chaos Crystal Cavern jumping puzzle.\nde:Betrugskunst des Chaossturms\nes:Argucia de tormenta del caos\nfr:Duplicité de la tempête chaotique",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Chaos Crystal Cavern"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 73175,
+     "name": "Ocean's Peace",
+     "note": "Experience the peace of the ocean waves by sleeping on the beach in Southsun Cove at nighttime.",
+     "acquisition": "Using the /sleep emote at the Pearl Islet beach in Southsun Cove at night time.\nSee the day-night schedule to know when night time starts.",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pearl Islet"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 72333,
+     "name": "Soothing Mist",
+     "note": "Experience the soothing mist of the hidden grotto of the Garden of Dawn in The Grove.",
+     "acquisition": "Swimming northward in a hidden stream slightly west of The House of Aife point of interest, obtaining a sample at the waterfall.",
+     "zones": [
+      "The Grove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The House of Aife"
+     ],
+     "spots": [
+      {
+       "name": "The House of Aife",
+       "zone": "The Grove",
+       "coords": [
+        43170,
+        37247
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 74404,
+     "name": "Icy Rime",
+     "note": "Obtain Icy Rime from the Ice Elemental summoned by the Champion Svanir Shaman Chief at the Frozen Maw in Wayfarer Foothills.",
+     "acquisition": "Dropped by the Svanir Shaman Chief at the end of the Kill the Svanir shaman chief to break his control over the ice elemental event.\nde:Frostiger Raureif\nes:Escarcha helada\nfr:Givre glacé",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [
+      "Kill the Svanir shaman chief to break his control over the ice elemental"
+     ],
+     "npcs": [
+      "Champion Svanir Shaman Chief"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Champion Svanir Shaman Chief",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56082,
+        29387
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the Svanir shaman chief to break his control over the ice elemental",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56082,
+        29387
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74721,
+     "name": "Ember's Heat",
+     "note": "Obtain the heat of an Ember.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Ember"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 76479,
+     "name": "Flame's Passion",
+     "note": "Defeat Champion Drakin Cinderspire in Iron Marches.",
+     "acquisition": "",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Drakin Cinderspire"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Champion Drakin Cinderspire",
+       "zone": "Iron Marches",
+       "coords": [
+        60177,
+        26022
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 73232,
+     "name": "Ice's Bite",
+     "note": "Find the icy bite of an Ice Elemental.",
+     "acquisition": "=== Dropped by ===\n=== Gathered from ===",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Ice Elemental"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 70626,
+     "name": "Spark's Energy",
+     "note": "Obtain the energy of a spark.",
+     "acquisition": "de:Energie des Funken\nes:Energía de Chispa\nfr:Énergie de l'étincelle",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Air Elemental"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 74416,
+     "name": "Rain's Nourishment",
+     "note": "Experience the nourishing rain of Melandru after cleansing her temple, the Cathedral of Verdance, in Cursed Shore.",
+     "acquisition": "If the Temple of Melandru meta event of Cathedral of Verdance at Cursed Shore has not been completed, then this will need to be conducted first.\nAfter the temple has been cleansed, from the Verdance Waypoint, just walk northeast up the stairs toward the temple, and a popup dialogue option will give you the item.\nIf you complete the event whilst already inside the temple, walk towards the steps to activate the popup.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Temple of Melandru"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Verdance"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2391,
+   "part": 2,
+   "name": "Meteorlogicus II: The Perfected Scepter",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 70790,
+     "name": "The Art of Woodworking: Scepter Core Edition",
+     "note": "Speak to a Master Artificer to discover the art of woodworking.",
+     "acquisition": "Trade the following items to a Master Artificer:\n5 Green Scepter Cores\n5 Soft Scepter Cores\n5 Seasoned Scepter Cores\n5 Hard Scepter Cores\n5 Elder Scepter Cores\n5 Ancient Scepter Cores\n3 Spiritwood Scepter Cores\nde:Die Kunst des Schnitzens: Zepterkern-Ausgabe\nes:El arte de la carpintería: Edición núcleo para cetro\nfr:L'art de la menuiserie : édition du noyau de sceptre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75931,
+     "name": "Polished Scepter Core",
+     "note": "Speak to a Master Artificer to discover the secret to polishing a scepter core.",
+     "acquisition": "de:Polierter Zepterkern\nes:Núcleo para cetro pulido\nfr:Noyau de sceptre poli",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 72819,
+     "name": "The Art of Woodworking: Scepter Rod Edition",
+     "note": "Speak to a Master Artificer to discover the art of woodworking.",
+     "acquisition": "Trade the following items to a Master Artificer:\n5 Green Scepter Rods\n5 Soft Scepter Rods\n5 Seasoned Scepter Rods\n5 Hard Scepter Rods\n5 Elder Scepter Rods\n5 Ancient Scepter Rods\n3 Spiritwood Scepter Rods\nde:Die Kunst des Schnitzens: Zepterstab-Ausgabe\nes:El arte de la carpintería: Edición vara para cetro\nfr:L'art de la menuiserie : édition de la barre de sceptre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 76187,
+     "name": "Balanced Scepter Rod",
+     "note": "Speak to a Master Artificer to discover the secret to balancing a scepter rod.",
+     "acquisition": "de:Ausbalancierter Zepterstab\nes:Vara para cetro equilibrada\nfr:Barre de sceptre équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 71445,
+     "name": "Desert Magics: Scepter Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Zepter-Ausgabe\nes:Magia del desierto: Edición para cetro\nfr:La magie du désert : édition du sceptre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 72712,
+     "name": "Jungle Magics: Scepter Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Zepter-Ausgabe\nes:Magia de la selva: Edición para cetro\nfr:La magie de la jungle : édition du sceptre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 70488,
+     "name": "Old World Magics: Scepter Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Zepter-Ausgabe\nes:Magia del viejo mundo: Edición para cetro\nfr:La magie du vieux monde : édition du sceptre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 70512,
+     "name": "Ancient Water Magics: Scepter Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Zepter-Ausgabe\nes:Magia de agua antigua: Edición para cetro\nfr:La magie de l'eau ancienne : édition du sceptre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 74550,
+     "name": "Stabilizing Magics: Scepter Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Zepter-Ausgabe\nes:Magia estabilizadora: Edición para cetro\nfr:La magie stabilisatrice : édition du sceptre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75494,
+     "name": "Meteorlogicus Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Storm Experiment and training the Magister of Legends mastery.\nde:Meteorlogikus, Band 2\nes:Meteorlógico, volumen 2\nfr:Météorologicus vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74655,
+     "name": "Storm Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2449,
+   "part": 3,
+   "name": "Meteorlogicus III: Storm",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 74150,
+     "name": "Test Subject Captivity",
+     "note": "Clear out Vexa's Lab in Fireheart Rise",
+     "acquisition": "Obtained from the Magnificent Chest at the end of the  Vexa's Lab mini-dungeon after killing Vexa.\nde:Versuchsobjekt-Gefangenschaft\nes:Cautividad de sujetos de prueba\nfr:Captivité du sujet d'expérience",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Vexa"
+     ],
+     "places": [
+      "Vexa's Lab"
+     ],
+     "spots": [
+      {
+       "name": "Vexa",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57792.1,
+        27546
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "dungeon",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 74994,
+     "name": "Intrusion Incarceration",
+     "note": "Spend time in a Peacemaker jail cell in Rata Sum.",
+     "acquisition": "Spend time in a Peacemaker jail cell in Rata Sum. In Rata Sum, leap off of one of the balconies on the outside of the city cube. After you slide all the way down the cube, you will respawn in a Peacemaker Jail Cell.\nde:Einkerkerung der Eindringlinge\nes:Cárcel por intrusión\nfr:Incarcération pour intrusion",
+     "zones": [
+      "Rata Sum"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 74131,
+     "name": "Antagonist Captivity",
+     "note": "Save Zephyrites from Inquest captivity in Dry Top.",
+     "acquisition": "The event appears at xx:05 every hour, and will repeat at xx:20 and xx:35 if it has not succeeded.\nde:Gefangenschaft des Gegenspielers\nes:Cautividad antagonista\nfr:Captivité antagoniste",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Rescue the captive Zephyrites"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Rescue the captive Zephyrites",
+       "zone": "Dry Top",
+       "coords": [
+        38446,
+        32763
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73181,
+     "name": "Forbidden Research",
+     "note": "Kill the Inquest Head Analyst or Corrupted Slayer in the InGenium Research Facility in Blazeridge Steppes.",
+     "acquisition": "de:Verbotene Forschung\nes:Investigación prohibida\nfr:Recherches interdites",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "InGenium Research Facility"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 75802,
+     "name": "Elemental Enthrallment",
+     "note": "Talk to Tillee in Garenhoff about the enslaved elementals in Kessex Hills.",
+     "acquisition": "Talk to Tillee in Garenhoff about the enslaved elementals in Kessex Hills.\nde:Elementar-Bezauberung\nes:Encanto elemental\nfr:Charme élémentaire",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Tillee"
+     ],
+     "places": [
+      "Garenhoff"
+     ],
+     "spots": [
+      {
+       "name": "Tillee",
+       "zone": "Kessex Hills",
+       "coords": [
+        46157,
+        32156
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Garenhoff",
+       "zone": "Kessex Hills",
+       "coords": [
+        46101,
+        32018
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 73237,
+     "name": "Industrial Espionage",
+     "note": "Download Professor Portmatt's research from his lab in Bloodtide Coast.",
+     "acquisition": "Interact with the purple Control Panel on Test Platform 325 at the end of Professor Portmatt's Lab near Aquanarium Hydropost in Bloodtide Coast.",
+     "zones": [
+      "Bloodtide Coast",
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Professor Portmatt's Lab",
+      "Aquanarium Hydropost"
+     ],
+     "spots": [
+      {
+       "name": "Professor Portmatt's Lab",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48484,
+        32796
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Aquanarium Hydropost",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48692,
+        32921
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 75748,
+     "name": "Hostile Takeover",
+     "note": "Take over the Inquest base at Bauxite Alchemicals in Malchor's Leap.",
+     "acquisition": "de:Feindliche Übernahme\nes:Toma de poder hostil\nfr:Domination hostile",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Bauxite Alchemicals"
+     ],
+     "spots": [
+      {
+       "name": "Bauxite Alchemicals",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44114,
+        40096
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 71663,
+     "name": "Feral Retribution",
+     "note": "Help the pact gain control of the Temple of Melandru in Cursed Shore.",
+     "acquisition": "=== Gathered from ===\n=== Rewarded by ===",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Temple of Melandru"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 71779,
+     "name": "Ritual Captivity",
+     "note": "Rescue the captives before the grawl shaman can sacrifice them to the volcano in the Volcanic Fractal.",
+     "acquisition": "Rescuing the captives in the Volcanic Fractal before the Grawl Shaman sacrifices them.\nde:Rituelle Gefangenschaft\nes:Cautividad ritual\nfr:Captivité rituelle",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Champion Grawl Shaman"
+     ],
+     "places": [
+      "Volcanic Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75276,
+     "name": "Colossal Freedom",
+     "note": "Free the Colossus from his captivity in the Cliffside Fractal.",
+     "acquisition": "Found in the chest at the end of the Cliffside Fractal, after freeing the Colossus from his captivity.\nde:Kolossale Freiheit\nes:Libertad colosal\nfr:Liberté colossale",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Colossus (Cliffside Fractal)"
+     ],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 75607,
+     "name": "Hiding from the Light",
+     "note": "Explore the Forsaken Halls in Dredgehaunt Cliffs.",
+     "acquisition": "de:Vor dem Licht verstecken\nes:Escondrijo de la luz\nfr:Fuir la lumière",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Forsaken Halls"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 71166,
+     "name": "Grawl Devotion",
+     "note": "Kill Champion Frainn at The Great Oouo in Timberline Falls.",
+     "acquisition": "de:Grawl-Hingabe\nes:Devoción grawl\nfr:Dévotion grawl",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Frainn"
+     ],
+     "places": [
+      "The Great Oouo"
+     ],
+     "spots": [
+      {
+       "name": "The Great Oouo",
+       "zone": "Timberline Falls",
+       "coords": [
+        53819,
+        35920
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 70917,
+     "name": "Grawl Befuddlement",
+     "note": "Defend Ulfred while he manipulates the grawl in Wayfarer Foothills into worshipping the norn.",
+     "acquisition": "de:Grawl-Benebelung\nes:Ofuscación grawl\nfr:Confusion grawl",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [
+      "Defend Ulfred while he creates the ice sculpture"
+     ],
+     "npcs": [
+      "Ulfred"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Ulfred",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55760.1,
+        31610.9
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend Ulfred while he creates the ice sculpture",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56229,
+        31581
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 70422,
+     "name": "Illusory Rival",
+     "note": "Locate and defeat Orma of Modus Sceleris in Fireheart Rise or Lornar's Pass.",
+     "acquisition": "",
+     "zones": [
+      "Fireheart Rise",
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Orma"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 72770,
+     "name": "Bovine Leadership",
+     "note": "Disguise yourself as a cow and demonstrate combat techniques to the cattle of Wodron Glens in Diessa Plateau.",
+     "acquisition": "de:Rinder-Führerschaft\nes:Liderazgo bovino\nfr:Commandement bovin",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [
+      "Put on a cow disguise and demonstrate techniques to the cows"
+     ],
+     "npcs": [],
+     "places": [
+      "Wodron Glens"
+     ],
+     "spots": [
+      {
+       "name": "Put on a cow disguise and demonstrate techniques to the cows",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57275,
+        28996
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 71028,
+     "name": "Unethical Test Results",
+     "note": "Find the test results from the Weapons Test Engineer in the Molten Furnace Fractal.",
+     "acquisition": "Found in the chest at the end of the Molten Furnace Fractal.\nde:Unethische Testergebnisse\nes:Resultados de pruebas no éticas\nfr:Résultats de test contraire à l'éthique",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Molten Furnace Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 71814,
+     "name": "Quaggan Freedom",
+     "note": "Rescue the quaggan at Moogooloo in Kessex Hills from krait slavery.",
+     "acquisition": "In the Viathan Lake near Viathan Waypoint, talk to a quaggan after freeing it from Debris south of Moogooloo. You can do this as they're swimming away. (Note: This often only will yield a Toxic Hypnoss.)\nRevive a quaggan villager near the surface south of Moogooloo, talk to it before it swims off.\nDestroy Debris south of the Moogooloo Village.\nde:Quaggan-Freiheit\nes:Libertad quaggan\nfr:Liberté quaggan",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Moogooloo"
+     ],
+     "spots": [
+      {
+       "name": "Moogooloo",
+       "zone": "Kessex Hills",
+       "coords": [
+        43263,
+        31269
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 76106,
+     "name": "Mental Discipline",
+     "note": "Help the Pact gain control of the Temple of Lyssa in Malchor's Leap.",
+     "acquisition": "",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Eternal Radiance"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 74944,
+     "name": "Spiritual Fortitude",
+     "note": "Free the captured charr cubs from Bria's control at her manor in Iron Marches.",
+     "acquisition": "de:Seelenstärke\nes:Fortaleza espiritual\nfr:Courage spirituel",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [
+      "Defeat Bria to rescue the captured cubs"
+     ],
+     "npcs": [],
+     "places": [
+      "Bria's Manor"
+     ],
+     "spots": [
+      {
+       "name": "Defeat Bria to rescue the captured cubs",
+       "zone": "Iron Marches",
+       "coords": [
+        61749,
+        29033
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Bria's Manor",
+       "zone": "Iron Marches",
+       "coords": [
+        61772,
+        29039
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 72426,
+     "name": "Inquest Security",
+     "note": "Make your way through the defenses of the Inquest Hexfoundry G-14 in Sparkfly Fen.",
+     "acquisition": "de:Inquestur-Wache\nes:Seguridad de la Inquisa\nfr:Sécurité de l'Enqueste",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hexfoundry Unhinged"
+     ],
+     "spots": [
+      {
+       "name": "Hexfoundry Unhinged",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        50506,
+        38518
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 75132,
+     "name": "Divide and Conquer",
+     "note": "Create conflict by framing the Flame Legion for attacking the Separatist camp at the Oldgate Clearing in Diessa Plateau.",
+     "acquisition": "Complete the event Disguise yourself as a Flame Legion soldier and attack the Separatist camp at Oldgate Clearing in Diessa Plateau.\nde:Teilen und erobern\nes:Divide y vencerás\nfr:Diviser et conquérir",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [
+      "Disguise yourself as a Flame Legion soldier and attack the Separatist camp"
+     ],
+     "npcs": [],
+     "places": [
+      "Oldgate Clearing"
+     ],
+     "spots": [
+      {
+       "name": "Disguise yourself as a Flame Legion soldier and attack the Separatist camp",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57469,
+        29812
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 74262,
+     "name": "Grawl Subversion",
+     "note": "Convince the grawl to help kill the Centurion of Atrox Castrum in Fireheart Rise.",
+     "acquisition": "",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Atrox Castrum"
+     ],
+     "spots": [
+      {
+       "name": "Atrox Castrum",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57383,
+        26941
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 75844,
+     "name": "Hylek Elucidator",
+     "note": "Locate and kill the transformed krait witch in Ventry Bay in Caledon Forest.",
+     "acquisition": "",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [
+      "Locate and kill the transformed krait witch"
+     ],
+     "npcs": [],
+     "places": [
+      "Ventry Bay"
+     ],
+     "spots": [
+      {
+       "name": "Locate and kill the transformed krait witch",
+       "zone": "Caledon Forest",
+       "coords": [
+        43720,
+        34801
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 73787,
+     "name": "Ghostly Persuasion",
+     "note": "Help the Pact gain control of the Temple of Dwayna in Malchor's Leap.",
+     "acquisition": "=== Gathered from ===\n=== Rewarded by ===",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 72185,
+     "name": "Underworld Dominance",
+     "note": "Help Keeper Jonez Deadrun regain control of the Temple of Grenth in Cursed Shore.",
+     "acquisition": "=== Gathered from ===\n=== Rewarded by ===\nde:Unterwelt-Vorherrschaft\nes:Dominio del Inframundo\nfr:Domination de l'Outre-monde",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Temple of Grenth"
+     ],
+     "npcs": [
+      "Keeper Jonez Deadrun"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Keeper Jonez Deadrun",
+       "zone": "Cursed Shore",
+       "coords": [
+        43158.5,
+        45059.1
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 75433,
+     "name": "Pact Supremacy",
+     "note": "Aid the Pact in gaining control over the Temple of Balthazar in Straits of Devastation.",
+     "acquisition": "de:Pakt-Überlegenheit\nes:Supremacía del Pacto\nfr:Suprématie du Pacte",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [
+      "Temple of Balthazar"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 8711,
+     "name": "Jar of Harpy Pheromones",
+     "note": "Purchase from Wark near Terra Combusta in Blazeridge Steppes after rescuing him from the infatuated harpy matriarch.",
+     "acquisition": "The event chain starts with collecting harpy glands for Wark, using a rifle found nearby. You then go back to his camp where an infatuated harpy comes and grabs him. You then have to kill the infatuated harpy and follow him back to camp, where he turns into a vendor. Make sure you buy extra just in case you miss the first time.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Wark"
+     ],
+     "places": [
+      "Terra Combusta"
+     ],
+     "spots": [
+      {
+       "name": "Wark",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63039.6,
+        29289
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 27,
+     "itemId": 77003,
+     "name": "Meteorlogicus Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Perfected Scepter and training the Historian of the Armaments mastery.\nde:Meteorlogikus, Band 3\nes:Meteorlógico, volumen 3\nfr:Météorologicus vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 71886,
+     "name": "Perfected Scepter",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

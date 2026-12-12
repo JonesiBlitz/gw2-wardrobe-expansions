@@ -1,0 +1,1718 @@
+{
+ "weapon": "Frostfang",
+ "generatedAt": "2026-12-12T16:53:36.287Z",
+ "collections": [
+  {
+   "achievementId": 2478,
+   "part": 1,
+   "name": "Frostfang I: The Experimental Axe",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 74075,
+     "name": "Destroyer Jar",
+     "note": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 71517,
+     "name": "Essence of Primordus",
+     "note": "Use a Destroyer Jar after defeating the Megadestroyer in Mount Maelstrom to fill it with essence.",
+     "acquisition": "Using a Destroyer Jar after killing the Worldboss Megadestroyer.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Megadestroyer"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Destroyer Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 72555,
+     "name": "Distilled Essence of Primordus",
+     "note": "Distill your captured Essence of Primordus in the caves below the Dominion Killing Zone in Kessex Hills.",
+     "acquisition": "Using the Essence of Primordus near the Mafic Core below the Dominion Killing Zone in Kessex Hills.",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dominion Killing Zone",
+      "Mafic Core"
+     ],
+     "spots": [
+      {
+       "name": "Mafic Core",
+       "zone": "Kessex Hills",
+       "coords": [
+        45454,
+        32289
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Essence of Primordus",
+       "how": null
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 71118,
+     "name": "Corrupted Jar",
+     "note": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===\nde:Verdorbenes Gefäß\nes:Tarro corrupto\nfr:Jarre corrompue",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 74176,
+     "name": "Essence of Jormag",
+     "note": "Use a Corrupted Jar after defeating the Claw of Jormag in Frostgorge Sound to fill it with essence.",
+     "acquisition": "Using the Corrupted Jar after defeating the Claw of Jormag in Frostgorge Sound.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Claw of Jormag"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Corrupted Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 75960,
+     "name": "Distilled Essence of Jormag",
+     "note": "Distill your captured Essence of Jormag near the frost portal in the Drakkar Spurs region of Frostgorge Sound.",
+     "acquisition": "Using the Essence of Jormag near the Frost Portal in the Drakkar Spurs region of Frostgorge Sound.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Drakkar Spurs"
+     ],
+     "spots": [
+      {
+       "name": "Frost Portal",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        53846,
+        24828
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Essence of Jormag",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 76201,
+     "name": "Evergreen Jar",
+     "note": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 71194,
+     "name": "Essence of Mordremoth",
+     "note": "Use an Evergreen Jar after defeating the Vinewrath in Silverwastes to fill it with essence.",
+     "acquisition": "Use an Evergreen Jar after defeating the Vinewrath in Silverwastes to fill it with essence.",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [
+      "Mordrem Vinewrath"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Mordrem Vinewrath",
+       "zone": "The Silverwastes",
+       "coords": [
+        38114,
+        31184
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Evergreen Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 70782,
+     "name": "Distilled Essence of Mordremoth",
+     "note": "Distill your captured Essence of Mordremoth at the Corpse Grove in Verdant Brink.",
+     "acquisition": "Distill your captured Essence of Mordremoth at the Corpse Grove in Verdant Brink.",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Corpse Grove"
+     ],
+     "spots": [
+      {
+       "name": "The Corpse Grove",
+       "zone": "Verdant Brink",
+       "coords": [
+        34606,
+        31227
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 73216,
+     "name": "Crystal Jar",
+     "note": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===\nde:Kristallgefäß\nes:Tarro de cristal\nfr:Jarre de cristal",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76429,
+     "name": "Essence of Kralkatorrik",
+     "note": "Use a Crystal Jar after defeating the Shatterer in Blazeridge Steppes to fill it with essence.",
+     "acquisition": "Using a Crystal Jar after defeating the Shatterer in Blazeridge Steppes.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "The Shatterer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "The Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crystal Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 74781,
+     "name": "Distilled Essence of Kralkatorrik",
+     "note": "Distill your captured Essence of Kralkatorrik in the branded waterfall above Lake Desolann in the Iron Marches.",
+     "acquisition": "Double-clicking the Essence of Kralkatorrik at the Branded Waterfall in Iron Marches.",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Lake Desolann"
+     ],
+     "spots": [
+      {
+       "name": "Branded Waterfall",
+       "zone": "Iron Marches",
+       "coords": [
+        61875,
+        27354
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 77163,
+     "name": "Vile Jar",
+     "note": "Purchase the recipe for this jar from Grandmaster Craftsman Hobbs.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===\nde:Widerwärtiges Gefäß\nes:Tarro vil\nfr:Jarre ignoble",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 76734,
+     "name": "Essence of Zhaitan",
+     "note": "Use a Vile Jar after defeating Tequatl the Sunless in Sparkfly Fen to fill it with essence.",
+     "acquisition": "Using a Vile Jar after defeating Tequatl the Sunless in Sparkfly Fen.\nMust be in an instance where you participated in Defeat Tequatl the Sunless.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [
+      "Defeat Tequatl the Sunless"
+     ],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Vile Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 72994,
+     "name": "Distilled Essence of Zhaitan",
+     "note": "Distill your captured Essence of Zhaitan at the Gates of Arah in Cursed Shore.",
+     "acquisition": "Distill your captured Essence of Zhaitan at the Gates of Arah in Cursed Shore.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Gates of Arah (point of interest)"
+     ],
+     "spots": [
+      {
+       "name": "Gates of Arah (point of interest)",
+       "zone": "Cursed Shore",
+       "coords": [
+        44693,
+        44112
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2606,
+   "part": 2,
+   "name": "Frostfang II: The Perfected Axe",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73073,
+     "name": "Basic Mithril Axe Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Mithril Axe to a Master Weaponsmith after unlocking the Frostfang II: The Perfected Axe collection.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71468,
+     "name": "The Art of Forging: Axe Blade Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Weaponsmith after completing Basic Mithril Axe Requisition:\n5 Bronze Axe Blades\n5 Iron Axe Blades\n5 Steel Axe Blades\n5 Darksteel Axe Blades\n5 Mithril Axe Blades\n5 Orichalcum Axe Blades\n5 Deldrimor Steel Axe Blades",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76995,
+     "name": "Weighted Axe Blade",
+     "note": "Speak to a Master Weaponsmith to learn the secret of weighting a blade.",
+     "acquisition": "de:Gewichtete Axtschneide\nes:Filo de hacha con peso\nfr:Lame de hache lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 75463,
+     "name": "The Art of Woodworking: Axe Haft Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of woodworking.",
+     "acquisition": "Trade the following items to a Master Weaponsmith after completing Basic Mithril Axe Requisition:\n5 Small Green Hafts\n5 Small Soft Hafts\n5 Small Seasoned Hafts\n5 Small Hard Hafts\n5 Small Elder Hafts\n5 Small Ancient Hafts\n5 Small Spiritwood Hafts",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 72348,
+     "name": "Balanced Axe Haft",
+     "note": "Speak to a Master Weaponsmith to learn the secret of balancing a haft.",
+     "acquisition": "de:Ausbalancierter Axtstiel\nes:Mango de hacha equilibrada\nfr:Manche de hache équilibré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 76145,
+     "name": "Desert Magics: Axe Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Axt-Ausgabe\nes:Magia del desierto: Edición para hacha\nfr:La magie du désert : édition de la hache",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 77200,
+     "name": "Jungle Magics: Axe Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Axt-Ausgabe\nes:Magia de la selva: Edición para hacha\nfr:La magie de la jungle : édition de la hache",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 70723,
+     "name": "Old World Magics: Axe Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Axt-Ausgabe\nes:Magia del viejo mundo: Edición para hacha\nfr:La magie du vieux monde : édition de la hache",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 74551,
+     "name": "Ancient Water Magics: Axe Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Axt-Ausgabe\nes:Magia de agua antigua: Edición para hacha\nfr:La magie de l'eau ancienne : édition de la hache",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 74820,
+     "name": "Stabilizing Magics: Axe Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Axt-Ausgabe\nes:Magia estabilizadora: Edición para hacha\nfr:La magie stabilisatrice : édition de la hache",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76539,
+     "name": "Frostfang Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting Tooth of Frostfang Experiment and training the Magister of Legends mastery.\nde:Frostfang, Band 2\nes:Colmilloescarcha, volumen 2\nfr:Givrecroc vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 76795,
+     "name": "Tooth of Frostfang Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2393,
+   "part": 3,
+   "name": "Frostfang III: Tooth of Frostfang",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75152,
+     "name": "Glacial Imbued Jar",
+     "note": "Double-click to collect ice samples or freeze water in this jar. Purchase Recipe: Glacial Imbued Jar for 5,005 from Grandmaster Craftsman Hobbs in Trader's Forum. Craft with 10 Piles of Coarse Sand, 10 Glacial Cores, 1 Thermocatalytic Reagent and 1 Mithril Ingot.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Pile of Coarse Sand",
+       "how": null
+      },
+      {
+       "name": "Glacial Core",
+       "how": "craft"
+      },
+      {
+       "name": "Thermocatalytic Reagent",
+       "how": null
+      },
+      {
+       "name": "Mithril Ingot",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 75822,
+     "name": "Desert Oasis Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the oasis in Dry Top.",
+     "acquisition": "Use the Glacial Imbued Jar to collect a sample within any of the water pools in Uplands Oasis, north of Vine Bridge Waypoint in Dry Top.\nthumb|upright\nde:Wüstenoase-Wasserprobe\nes:Muestra de oasis del desierto\nfr:Échantillon d'eau d'oasis",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Uplands Oasis"
+     ],
+     "spots": [
+      {
+       "name": "Oasis Waterfall",
+       "zone": "Dry Top",
+       "coords": [
+        37157,
+        32175
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76576,
+     "name": "Elemental Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the Cluster of Waves in Dierdre's Steps in Mount Maelstrom.",
+     "acquisition": "Double-click the Glacial Imbued Jar while standing close to the Cluster of Waves in the Hidden Garden Jumping Puzzle in Dierdre's Steps in Mount Maelstrom.\nde:Elementar-Wasserprobe\nes:Muestra de agua elemental\nfr:Échantillon d'eau élémentaire",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dierdre's Steps",
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 74281,
+     "name": "Irradiated Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the Infinite Coil Reactor.",
+     "acquisition": "Double-click the Glacial Imbued Jar to collect the water sample from the bottom of the pool in the middle of the Infinite Coil Reactor. Near Crucible of Eternity Waypoint.\nde:Bestrahlte Wasserprobe\nes:Muestra de agua irradiada\nfr:Échantillon d'eau irradiée",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Infinite Coil Reactor"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 73136,
+     "name": "Dreamy Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the waterfall near the Ogham Wilds in Caledon Forest.",
+     "acquisition": "Double-click the Glacial Imbued Jar while standing near the waterfall hero challenge in the Ogham Wilds in Caledon Forest.\nde:Traum-Wasserprobe\nes:Muestra de agua soñadora\nfr:Échantillon d'eau onirique",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ogham Wilds"
+     ],
+     "spots": [
+      {
+       "name": "Waterfall",
+       "zone": "Caledon Forest",
+       "coords": [
+        42208,
+        35722
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 74742,
+     "name": "Ancient Spring Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water from the Ancient Cave Spring in Gendarran Fields.",
+     "acquisition": "Use the Glacial Imbued Jar while standing within the waters of the  Ancient Cave Spring hero challenge within , at the south end of Stonebore Vaults in Gendarran Fields. Enter the mine shaft northwest of Traveler's Dale Waypoint.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Stonebore Vaults"
+     ],
+     "spots": [
+      {
+       "name": "Ancient Cave Spring (Gendarran Fields)",
+       "zone": "Gendarran Fields",
+       "coords": [
+        46334,
+        30371
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73468,
+     "name": "Lava-Boiled Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water boiled by the lava flows in Fireheart Rise. In the boiling froth where the lava meets the water below Sloven Pitch Vista — !function(){const t=document.getElementById('gamelink-1');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length, south of Simurgh Waypoint — !function(){const t=document.getElementById('gamelink-2');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length at the border of Sloven Pitch and Cozen Desolation.",
+     "acquisition": "Use the Glacial Imbued Jar in the boiling froth where the lava meets the water below , south of Simurgh Waypoint at the border of Sloven Pitch and Cozen Desolation in Fireheart Rise.",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sloven Pitch",
+      "Simurgh Timberland",
+      "Cozen Desolation"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 77140,
+     "name": "Orvar's Spring Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the waterfall near Orvar's Glen in Sparkfly Fen.",
+     "acquisition": "thumb|right|Waterfall location\nUse the Glacial Imbued Jar to collect water taken from the waterfall near Orvar's Glen Waypoint in Orvar's Glen in Sparkfly Fen.\nde:Orvars-Quelle-Wasserprobe\nes:Muestra de agua de manantial de Orvar\nfr:Échantillon d'eau de la source d'Orvar",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Orvar's Glen"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 75459,
+     "name": "Bramble Pass Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the waterfall near Bramble Pass in Straits of Devastation.",
+     "acquisition": "Double-click the Glacial Imbued Jar to collect the water sample from the waterfall near Bramble Pass in Straits of Devastation. Starting from Plinth Timberland Waypoint\nde:Brombeer-Pass-Wasserprobe\nes:Muestra de agua del Paso de las Zarzas\nfr:Échantillon d'eau du Passage ronceux",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Bramble Pass"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 72787,
+     "name": "Hope Falls Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the Hope Falls in Malchor's Leap.",
+     "acquisition": "Double-clicking the Glacial Imbued Jar to collect the water sample from the Hope Falls in Malchor's Leap.\nde:Hoffnungsfälle-Wasserprobe\nes:Muestra de agua de las Cataratas de Esperanza\nfr:Échantillon d'eau des Chutes de l'Espoir",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hope Falls"
+     ],
+     "spots": [
+      {
+       "name": "Hope Falls",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46328,
+        41430
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 72489,
+     "name": "Pristine Hot-Spring Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water cascading down from the mineral pools of Southsun Cove.",
+     "acquisition": "Double-clicking the Glacial Imbued Jar to collect the water sample from the pools of Southsun Cove. Use Camp Karka Waypoint for nearest Waypoint.\nde:Makellose-Thermalquellen-Wasserprobe\nes:Muestra de agua prístina de fuente termal\nfr:Échantillon d'eau de source chaude immaculée",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 72001,
+     "name": "Cereboth Falls Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the waterfall in the Cereboth Canyon in Kessex Hills.",
+     "acquisition": "Double-click the Glacial Imbued Jar near the location indicated by the map to collect the water sample from the waterfall near Cereboth Canyon in Kessex Hills.\nde:Cereboth-Fälle-Wasserprobe\nes:Muestra de agua de las Cataratas Cereboth\nfr:Échantillon d'eau des Chutes de Cereboth",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cereboth Canyon"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 75257,
+     "name": "Gotala Cascade Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the Gotala Cascade in Brisban Wildlands.",
+     "acquisition": "Double-clicking the Glacial Imbued Jar while near the  in Gotala Cascade  in Brisban Wildlands.\nde:Gotala-Kaskade-Wasserprobe\nes:Muestra de agua de la Cascada Gotala\nfr:Échantillon d'eau de la Cascade de Gotala",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Gotala Cascade"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 77019,
+     "name": "Fellmyst Falls Water Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect and freeze water taken from the Fellmyst Falls in Iron Marches.",
+     "acquisition": "Double-click the Glacial Imbued Jar to collect the water sample from the Fellmyst Falls in Iron Marches. Starting from Gladefall Waypoint\nthumb|Location of the Water Sample\nde:Sinknebel-Fälle-Wasserprobe\nes:Muestra de agua de las Cataratas Nieblabaja\nfr:Échantillon d'eau des Chutes de Malbrume",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Fellmyst Falls"
+     ],
+     "spots": [
+      {
+       "name": "Fellmyst Falls",
+       "zone": "Iron Marches",
+       "coords": [
+        60451,
+        25934
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 74453,
+     "name": "Icebound Plunge Ice Shavings",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from the Icebound Plunge waterfall in Lornar's Pass.",
+     "acquisition": "Double-click the Glacial Imbued Jar to collect ice shavings from the  waterfall in Lornar's Pass.\nde:Eisbindersprung-Eisspäne\nes:Virutas de hielo de la Zambullida en el hielo\nfr:Copeaux de glace de la Chute de Prisonglace",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Icebound Plunge"
+     ],
+     "spots": [
+      {
+       "name": "Icebound Plunge",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51643,
+        32062
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 75098,
+     "name": "Frostgate Falls Ice Shavings",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from the Frostgate Falls in Lornar's Pass.",
+     "acquisition": "Start from Pinnacle Enclave Waypoint in Lornar's Pass. Go to The Dracon Steles and Double-click the Glacial Imbued Jar to collect ice shavings from the Frostgate Falls.\nde:Frosttor-Fälle-Eisspäne\nes:Virutas de hielo de las Cataratas de Puertaescarcha\nfr:Copeaux de glace des Chutes de la Porte de givre",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Frostgate Falls",
+      "The Dracon Steles"
+     ],
+     "spots": [
+      {
+       "name": "The Dracon Steles",
+       "zone": "Lornar's Pass",
+       "coords": [
+        52049,
+        30960
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 74292,
+     "name": "Translucent Ice Crystals",
+     "note": "Hint: Use a Glacial Imbued Jar to collect translucent ice crystals from the cave in the Darkhoof Heights in Snowden Drifts.",
+     "acquisition": "Double-clicking the Glacial Imbued Jar in the cave near the Raven Shaman's Power Source in Snowden Drifts. Starting from Scholar's Cleft Waypoint.\nthumb|Way to Cave\nde:Durchsichtige Eiskristalle\nes:Cristales de hielo translúcido\nfr:Cristaux de glace transparents",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Darkhoof Heights"
+     ],
+     "spots": [
+      {
+       "name": "Raven Shaman's Power Source",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51003,
+        27843
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 77047,
+     "name": "Ice Elemental Residue",
+     "note": "Hint: Use a Glacial Imbued Jar to collect residue from the defeated Ice Elemental summoned by the Svanir Shaman at the Heart of Corruption in Wayfarer Foothills. The Champion Svanir Shaman Chief is a world boss.",
+     "acquisition": "Use the Glacial Imbued Jar at the Glorious Chest after defeating the Champion Svanir Shaman Chief world boss in Frusenfell Creek, Wayfarer Foothills, near Vendrake's Homestead Waypoint.\nRequires Kill the Svanir shaman chief to break his control over the ice elemental at the end of The Frozen Maw meta event chain, which occurs every 2 hours.",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [
+      "Kill the Svanir shaman chief to break his control over the ice elemental",
+      "The Frozen Maw"
+     ],
+     "npcs": [
+      "Greater Ice Elemental",
+      "Champion Svanir Shaman Chief"
+     ],
+     "places": [
+      "Heart of Corruption",
+      "Frusenfell Creek"
+     ],
+     "spots": [
+      {
+       "name": "Kill the Svanir shaman chief to break his control over the ice elemental",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56082,
+        29387
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Champion Svanir Shaman Chief",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56082,
+        29387
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Heart of Corruption",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56139,
+        29381
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 74756,
+     "name": "Ever-Shifting Ice Shavings",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from a lodge in the Barrowstead region of Frostgorge Sound.",
+     "acquisition": "Double-clicking the Glacial Imbued Jar to collect ice shavings inside the lodge east of the   in Frostgorge Sound.\nthumb|The Hut east of the Point of Interest\nde:Ewig wechselnde Eisspäne\nes:Virutas de hielo en cambio constante\nfr:Copeaux de glace mouvante perpétuelle",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Barrowstead"
+     ],
+     "spots": [
+      {
+       "name": "The Barrowstead",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        55105,
+        27408
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 70947,
+     "name": "Blue Ice Shavings",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from Blue Ice Station of Groznev Delve in Frostgorge Sound.",
+     "acquisition": "Double-clicking the Glacial Imbued Jar, starting in Skyheight Steading Waypoint go into the cave in the south, head to Blue Ice Station past the heart southeast of it.\nthumb|Path to the Blue Ice Shavings\nde:Blaue Eisspäne\nes:Virutas de hielo azul\nfr:Copeaux de glace bleue",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Blue Ice Station",
+      "Groznev Delve"
+     ],
+     "spots": [
+      {
+       "name": "Blue Ice Station",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        54648,
+        27468
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 71713,
+     "name": "Ever-Flowing Ice Shavings",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from the Talecrafting Steading in Dredgehaunt Cliffs.",
+     "acquisition": "Double-clicking the Glacial Imbued Jar in the  in Dredgehaunt Cliffs.\nde:Ewig fließende Eisspäne\nes:Virutas de hielo de flujo constante\nfr:Copeaux de glace fluide perpétuelle",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Talecrafting Steading"
+     ],
+     "spots": [
+      {
+       "name": "Talecrafting Steading",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53826,
+        31804
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 74660,
+     "name": "Tribulation Caverns Ice Shavings",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from the large pillar of ice found in the Tribulation Caverns in Dredgehaunt Cliffs.",
+     "acquisition": "Double-clicking the Glacial Imbued Jar in the water near the large pillar of ice found in the Tribulation Caverns in Dredgehaunt Cliffs. Nearest Waypoint is Sorrow's Embrace Waypoint\nIt is not needed to complete the Jumping Puzzle \nde:Trübsalriss-Höhlen-Eisspäne\nes:Virutas de hielo de las Cavernas de la Aflicción\nfr:Copeaux de glace des Tribulations caverneuses",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tribulation Caverns"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 73672,
+     "name": "Sector Zuhl Ice Shavings",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from the freezing cavern of Sector Zuhl in Timberline Falls.",
+     "acquisition": "Use the Glacial Imbued Jar at the ice column in the center of the freezing cavern of Sector Zuhl, north of Foundation 86 Waypoint in Timberline Falls.\nAs soon as you enter the tunnel, take the junction on the right. \nAfter that you will enter a cave with Frost Bats and Grubs. \nHead northeast to a semi-hidden entrance to the next cave. After that you will enter a cave with Murrellows and Pressurized Ice.\nActivate the Glacial Imbued Jar at/on the ice column.",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Frost Bat",
+      "Murellow"
+     ],
+     "places": [
+      "Sector Zuhl"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 72701,
+     "name": "Underground Facility Ice Shavings",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from the ice pillar at the end of the Underground Facility Fractal.",
+     "acquisition": "Use the Glacial Imbued Jar as soon as you reach the end of the  Underground Facility Fractal (scale levels 8, 29, 53, or 81); defeating the final boss is not required.\nde:Untergrundeinrichtung-Eisspäne\nes:Virutas de hielo de la instalación subterránea\nfr:Copeaux de glace bleue du complexe souterrain",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Underground Facility Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 75091,
+     "name": "Snowblind Ice Sample",
+     "note": "Hint: Use a Glacial Imbued Jar to collect ice shavings from the Elemental Source in the Snowblind Fractal.",
+     "acquisition": "Acquired upon defeating the Elemental Source in the Snowblind Fractal (available on Fractal Level ).",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Snowblind Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Glacial Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 75717,
+     "name": "Wayfarer's Living Ice",
+     "note": "Hint: Collect a living ice fragment from an Ice Elemental in Wayfarer Foothills.",
+     "acquisition": "This item is a drop from Ice Elementals only. Icebrood Elementals are considered a different entity.\nCan be found around Crossroads Haven Waypoint in Halvaunt Snowfield, or southeast of Grawlenfjord Waypoint in The Grekvelnn Burrows.\nde:Lebendes Wanderer-Eis\nes:Hielo vivo del Caminante\nfr:Viveglace de voyageur",
+     "zones": [
+      "Wayfarer Foothills",
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Ice Elemental",
+      "Icebrood Elemental"
+     ],
+     "places": [
+      "The Grekvelnn Burrows"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 75424,
+     "name": "Snowden Living Ice",
+     "note": "Hint: Collect a living ice fragment from an Ice Elemental in Snowden Drifts.",
+     "acquisition": "Several Ice Elementals can be found northeast of Snowdrift Haven Waypoint in Hrothgar's Pass.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Ice Elemental"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 74129,
+     "name": "Lornar's Living Ice",
+     "note": "Hint: Collect a living ice fragment from an Ice Elemental in Lornar's Pass.",
+     "acquisition": "Several Ice Elementals can be found southwest of Thunderhorns Waypoint in The Thunderhorns.\nSeveral Ice Elementals can be found east of  in Highfirn Passage.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Ice Elemental"
+     ],
+     "places": [
+      "Highfirn Passage"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 77059,
+     "name": "Timberline Living Ice",
+     "note": "Hint: Collect a living ice fragment from an Ice Elemental in Timberline Falls.",
+     "acquisition": "Some Ice Elementals can be found south of Iron Veil Waypoint in The Iron Veil, on the frozen lake and in the underground cave.",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Ice Elemental"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 75445,
+     "name": "Frostgorge Living Ice",
+     "note": "Hint: Collect a living ice fragment from an Ice Elemental in Frostgorge Sound.",
+     "acquisition": "Many Ice Elementals can be found within the ice trenches of Trionic Lattice, southwest of the Earthshake Waypoint. Not to be confused with Icebrood Elementals.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Ice Elemental",
+      "Icebrood Elemental"
+     ],
+     "places": [
+      "Trionic Lattice"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 76066,
+     "name": "Fireheart Living Ice",
+     "note": "Hint: Collect a living ice fragment from an Ice Elemental in Fireheart Rise.",
+     "acquisition": "Plenty of Ice Elementals can be found in Icespear's Shelf south of Snow Ridge Camp Waypoint.\nde:Lebendes Feuerherz-Eis\nes:Hielo vivo del Corazón de Fuego\nfr:Viveglace de Flambecœur",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Ice Elemental"
+     ],
+     "places": [
+      "Icespear's Shelf"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 31,
+     "itemId": 72140,
+     "name": "Gendarran Living Ice",
+     "note": "Hint: Collect a living ice fragment from an Ice Elemental in Gendarran Fields.",
+     "acquisition": "Many Ice Elementals can be found around Icegate Waypoint in Icegate Gorge.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Ice Elemental"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 32,
+     "itemId": 70738,
+     "name": "Frostfang Vol. 3",
+     "note": "Hint: Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "de:Frostfang, Band 3\nes:Colmilloescarcha, volumen 3\nfr:Givrecroc vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 33,
+     "itemId": 71910,
+     "name": "Perfected Axe",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

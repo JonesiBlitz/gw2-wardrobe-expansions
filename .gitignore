@@ -1,1 +1,4 @@
 node_modules/
+# personal route built from an account's progress
+data/collections/my-plan.*
+data/collections/plan.json

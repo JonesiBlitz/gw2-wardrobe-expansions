@@ -1,0 +1,1574 @@
+{
+ "weapon": "The Moot",
+ "generatedAt": "2026-12-12T16:54:14.981Z",
+ "collections": [
+  {
+   "achievementId": 2177,
+   "part": 1,
+   "name": "The Moot I: The Experimental Mace",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 74553,
+     "name": "Cave Troll Trowel",
+     "note": "Hint: Dropped by Cave Trolls found in caves around Central Tyria.",
+     "acquisition": "de:Höhlentroll-Traufel\nes:Desplantador de trol de cueva\nfr:Truelle de troll des cavernes",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Cave Troll"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75489,
+     "name": "Colocal Claw",
+     "note": "Hint: Dropped by Colocal found in Dry Top and Harathi Hinterlands.",
+     "acquisition": "de:Colocal-Klaue\nes:Garra de colocal\nfr:Griffe de colocal",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Colocal"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76913,
+     "name": "Giant Devourer Stinger",
+     "note": "Hint: Dropped by the Veteran Giant Devourer in Ascalon.",
+     "acquisition": "de:Riesiger Verschlingerstachel\nes:Aguijón de devorador gigante\nfr:Dard de dévoreur géant",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Giant Devourer"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 70427,
+     "name": "Giant Shark Tooth",
+     "note": "Hint: Dropped by the Reef Shark in Sawtooth Bay at Southsun Cove.",
+     "acquisition": "",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Reef Shark"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 72799,
+     "name": "Ice Wurm Tooth",
+     "note": "Hint: Dropped by Ice Wurms in the Shiverpeaks.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Ice Wurm"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 73197,
+     "name": "Jellyfish Beast Jelly",
+     "note": "Hint: Dropped by the Jellyfish Beast in the Aquatic Ruins Fractal.",
+     "acquisition": "de:Quallenbestien-Gallert\nes:Gelatina de bestia medusa\nfr:Gelée de méduse monstrueuse",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jellyfish Beast"
+     ],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 75859,
+     "name": "Karka Queen Claw",
+     "note": "Hint: Dropped by the Karka Queen in Southsun Cove.",
+     "acquisition": "",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 71009,
+     "name": "Ice Drake Broodmother Scale",
+     "note": "Hint: Dropped by an Ice Drake Broodmother in the Shiverpeaks or Fireheart Rise.",
+     "acquisition": "de:Eislindwurm-Brutmutter-Schuppe\nes:Escama de progenitora draco de hielo\nfr:Écaille de génitrice drake des glaces",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Ice Drake Broodmother"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 73500,
+     "name": "Marsh Drake Broodmother Scale",
+     "note": "Hint: Dropped by the Marsh Drake Broodmother in Metrica Province.",
+     "acquisition": "de:Sumpflindwurm-Brutmutter-Schuppe\nes:Escama de progenitora draco de marisma\nfr:Écaille de génitrice drake des marais",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Marsh Drake Broodmother"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 74792,
+     "name": "Reef Drake Broodmother Scale",
+     "note": "Hint: Dropped by the Reef Drake Broodmother in Southsun Cove.",
+     "acquisition": "de:Rifflindwurm-Brutmutter-Schuppe\nes:Escama de progenitora draco de arrecife\nfr:Écaille de génitrice drake des récifs",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Reef Drake Broodmother"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 71657,
+     "name": "Risen Drake Broodmother Scale",
+     "note": "Hint: Dropped by a Risen Drake Broodmother in Orr.",
+     "acquisition": "de:Auferstandene-Lindwurm-Brutmutter-Schuppe\nes:Escama de progenitora draco resurgida\nfr:Écaille de génitrice drake trépassée",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Risen Drake Broodmother"
+     ],
+     "places": [
+      "Ruins of Orr"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 77023,
+     "name": "River Drake Broodmother Scale",
+     "note": "Hint: Dropped by a River Drake Broodmother in Kryta or Ascalon.",
+     "acquisition": "de:Flusslindwurm-Brutmutter-Schuppe\nes:Escama de progenitora draco de río\nfr:Écaille de génitrice drake de rivière",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "River Drake Broodmother"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 77126,
+     "name": "Rock Drake Broodmother Scale",
+     "note": "Hint: Dropped by a Rock Drake Broodmother in the Plains of Ashford.",
+     "acquisition": "de:Felslindwurm-Brutmutter-Schuppe\nes:Escama de progenitora draco de roca\nfr:Écaille de génitrice drake rocheuse",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [
+      "Rock Drake Broodmother"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Rock Drake Broodmother",
+       "zone": "Plains of Ashford",
+       "coords": [
+        58745.7,
+        30103.6
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 72888,
+     "name": "Salamander Drake Broodmother Scale",
+     "note": "Hint: Dropped by a Salamander Drake Broodmother in Ascalon or Dry Top.",
+     "acquisition": "",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Salamander Drake Broodmother"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2291,
+   "part": 2,
+   "name": "The Moot II: The Perfected Mace",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76836,
+     "name": "Basic Mithril Mace Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Mithril Mace to a Master Weaponsmith after purchasing The Moot Vol. 2.\nde:Requirierung von Standard-Mithril-Streitkolben\nes:Requisa de maza de mithril básica\nfr:Réquisition de masse en mithril basique",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 71365,
+     "name": "The Art of Forging: Mace Head Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Weaponsmith after acquiring Basic Mithril Mace Requisition:\n10 Bronze Mace Heads\n10 Iron Mace Heads\n10 Steel Mace Heads\n10 Darksteel Mace Heads\n10 Mithril Mace Heads\n10 Orichalcum Mace Heads\n3 Deldrimor Steel Mace Heads\nde:Die Kunst des Schmiedens: Streitkolbenkopf-Ausgabe\nes:El arte de la forja: Edición cabeza para maza\nfr:L'art de la forge : édition de la tête de masse",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 71987,
+     "name": "Weighted Mace Head",
+     "note": "Create to demonstrate your ability as a Weaponsmith- only has value as part of this collection",
+     "acquisition": "de:Gewichteter Streitkolbenkopf\nes:Cabeza para maza con peso\nfr:Tête de masse lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73179,
+     "name": "The Art of Woodworking: Mace Haft Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of woodworking.",
+     "acquisition": "Show any Master Weaponsmith:\n10 Small Green Hafts\n10 Small Soft Hafts\n10 Small Seasoned Hafts\n10 Small Hard Hafts\n10 Small Elder Hafts\n10 Small Ancient Hafts\n3 Small Spiritwood Hafts\nde:Die Kunst des Schnitzens: Streitkolbenstiel-Ausgabe\nes:El arte de la carpintería: Edición mango para maza\nfr:L'art de la menuiserie : édition de la manche de masse",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 76074,
+     "name": "Balanced Mace Haft",
+     "note": "Create to demonstrate your ability as a Weaponsmith- only has value as part of this collection",
+     "acquisition": "de:Ausbalancierter Streitkolbenstiel\nes:Mango para maza equilibrado\nfr:Manche de masse équilibré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 76034,
+     "name": "Superior Mace Forging Tools",
+     "note": "Demonstrate your ability to build the needed tools for Maces- only has value as part of this collection",
+     "acquisition": "de:Überlegene Streitkolben-Schmiedewerkzeuge\nes:Herramientas para forjar mazas superiores\nfr:Outil de forge de masse supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 76534,
+     "name": "Desert Magics: Mace Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "Acquired after crafting the The Energizer Experiment.\nde:Wüstenmagie: Streitkolben-Ausgabe\nes:Magia del desierto: Edición para maza\nfr:La magie du désert : édition de la masse",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 76259,
+     "name": "Jungle Magics: Mace Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "Available only after crafting the The Energizer Experiment.\nde:Dschungelmagie: Streitkolben-Ausgabe\nes:Magia de la selva: Edición para maza\nfr:La magie de la jungle : édition de la masse",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73968,
+     "name": "Old World Magics: Mace Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "Available only after crafting the The Energizer Experiment.\nde:Altweltmagie: Streitkolben-Ausgabe\nes:Magia del viejo mundo: Edición para maza\nfr:La magie du vieux monde : édition de la masse",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 70946,
+     "name": "Ancient Water Magics: Mace Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "Available after crafting the The Energizer Experiment.\nde:Uralte Wassermagie: Streitkolben-Ausgabe\nes:Magia de agua antigua: Edición para maza\nfr:La magie de l'eau ancienne : édition de la masse",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74943,
+     "name": "Herbal Magics: Mace Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "Available after crafting the The Energizer Experiment.\nde:Kräutermagie: Streitkolben-Ausgabe\nes:Magia de hierbas: Edición para maza\nfr:La magie des herbes : édition de la masse",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 75755,
+     "name": "Stabilizing Magics: Mace Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "Available after crafting the The Energizer Experiment.\nde:Stabilisierende Magie: Streitkolben-Ausgabe\nes:Magia estabilizadora: Edición para maza\nfr:La magie stabilisatrice : édition de la masse",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74733,
+     "name": "The Moot Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting The Energizer Experiment and training the Magister of Legends mastery.\nde:Der Bierrat, Band 2\nes:El Festín, volumen 2\nfr:La Herse vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 70610,
+     "name": "The Energizer Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2374,
+   "part": 3,
+   "name": "The Moot III: The Energizer",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73351,
+     "name": "Blood Orange",
+     "note": "Dropped by Taidha Covington in Bloodtide Coast.",
+     "acquisition": "Dropped by Taidha Covington in Bloodtide Coast.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Admiral Taidha Covington"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75154,
+     "name": "Flaming Fire Flakes",
+     "note": "Dropped by the Fire Elementals in Metrica Province and Iron Marches.",
+     "acquisition": "",
+     "zones": [
+      "Metrica Province",
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [
+      "Fire Elemental"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 71299,
+     "name": "Gummy Wurms",
+     "note": "Dropped by the Jungle Wurm in Caledon Forest.",
+     "acquisition": "Dropped by the Jungle Wurm in Caledon Forest.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [
+      "Defeat the great jungle wurm"
+     ],
+     "npcs": [
+      "Great Jungle Wurm"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Great Jungle Wurm",
+       "zone": "Caledon Forest",
+       "coords": [
+        42367,
+        33177
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the great jungle wurm",
+       "zone": "Caledon Forest",
+       "coords": [
+        42367,
+        33177
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 74239,
+     "name": "Rock Candy",
+     "note": "Dropped by Modniir Ulgoth in Harathi Hinterlands.",
+     "acquisition": "Dropped by Modniir Ulgoth in Harathi Hinterlands",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Modniir Ulgoth"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Modniir Ulgoth",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48900,
+        26239
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 70496,
+     "name": "Karka Cake",
+     "note": "Dropped by the Karka Queen in Southsun Cove.",
+     "acquisition": "Dropped by the Karka Queen in Southsun Cove",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 72664,
+     "name": "Crunchy Grasshopper",
+     "note": "Found while harvesting herbs.",
+     "acquisition": "Randomly acquired while harvesting herbs.\nMany herbs can be found around",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73409,
+     "name": "Honeypot Ant",
+     "note": "Found while harvesting fruit.",
+     "acquisition": "Randomly acquired while gathering from fruit nodes, such as:\nOmnomberries\nStrawberry Patch\nSugar Pumpkin (node)\nBlueberry Bush\nGrapes\nButternut Squash (node)\nand maybe many more.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 71940,
+     "name": "Indigo Mushroom Milkshake",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72761,
+     "name": "Mashed Purple Potatoes",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76103,
+     "name": "Plate of Mushrooms Yakkington",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 72742,
+     "name": "Piece of Orrian Sea Urchin Roe Sushi",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 74385,
+     "name": "Piece of Undersea Wurm Sushi",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 72243,
+     "name": "Stein of Ancient Deldrimor Ale",
+     "note": "Purchased from Arcanist Vance in the ruins of the Granite Citadel in Dredgehaunt Cliffs after helping him study the Dwarven relics.",
+     "acquisition": "",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Arcanist Vance"
+     ],
+     "places": [
+      "Granite Citadel"
+     ],
+     "spots": [
+      {
+       "name": "Arcanist Vance",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        54217,
+        33883
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 75831,
+     "name": "Bottle of Ancient Orrian Wine",
+     "note": "Found tangled up in coral found around the Orrian peninsula.",
+     "acquisition": "Randomly obtained while gathering Coral in the Ruins of Orr.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ruins of Orr"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 75381,
+     "name": "Stein of Kyesjard Special Reserve",
+     "note": "Purchased from Scholar Tholin in the Timberline Falls after partaking of the moot.",
+     "acquisition": "de:Humpen mit dreifach Destilliertem aus Kyesjard\nes:Jarra de reserva especial Kyesjard\nfr:Chope de la réserve spéciale de Kyesjard",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Tholin"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Tholin",
+       "zone": "Timberline Falls",
+       "coords": [
+        52142,
+        34960
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 76183,
+     "name": "Bottle of Shelp's Moonshine",
+     "note": "Purchased from Shelp in Blazeridge Steppes after helping the peaceful ogres of Degun Shun.",
+     "acquisition": "de:Flasche mit Shelps Schwarzbrand\nes:Botella de aguardiente de Shelp\nfr:Bouteille d'alcool de contrebande de Shelp",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Shelp"
+     ],
+     "places": [
+      "Degun Shun"
+     ],
+     "spots": [
+      {
+       "name": "Shelp",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63508,
+        30209
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 8549,
+     "name": "Flask of Meatoberfest Ale",
+     "note": "Purchased from Oxnard Bonestrap in Village of Butcher's Block.",
+     "acquisition": "de:Flasche mit Fleischoberfestbier\nes:Frasco de cerveza del Carnoberfest\nfr:Flasque de bière du Viandoberfest",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [
+      "Oxnard Bonestrap"
+     ],
+     "places": [
+      "Village of Butcher's Block"
+     ],
+     "spots": [
+      {
+       "name": "Oxnard Bonestrap",
+       "zone": "Diessa Plateau",
+       "coords": [
+        56863.78,
+        28500.49
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 72907,
+     "name": "Pour One Out for the Lost Spirits",
+     "note": "Honor Owl, Wolverine, and Ox by pouring out a Draught of Hunter's Ale at their shrines.",
+     "acquisition": "Interact with the Shrine to Owl, the Shrine to Wolverine or the Shrine to Ox in Lost Spirits' Hallow in Hoelbrak with a Draught of Hunter's Ale in your inventory.",
+     "zones": [
+      "Hoelbrak"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Lost Spirits' Hallow"
+     ],
+     "spots": [
+      {
+       "name": "Lost Spirits' Hallow",
+       "zone": "Hoelbrak",
+       "coords": [
+        54352,
+        30685
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Draught of Hunter's Ale",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 72909,
+     "name": "Dancing with Abaddon",
+     "note": "Dance in front of the statue of Abaddon in the Durmand Priory's secret archives.",
+     "acquisition": "Using the /dance emote in front of the statue of Abaddon in the Durmand Priory's secret archives. Gain access to the Secret Archives by speaking to Ogden Stonehealer in the Office.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Durmand Priory (instance)",
+      "Special Collections"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 70644,
+     "name": "Dancing for Balthazar",
+     "note": "Dance for Balthazar at the Altar of Balthazar[sic] in his Temple in Orr.",
+     "acquisition": "/dance at the Altar of Betrayal at the Cathedral of Glorious Victory in the Straits of Devastation.\nde:Tanzen für Balthasar\nes:Bailar para Balthazar\nfr:Danser pour Balthazar",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Altar of Betrayal",
+      "Cathedral of Glorious Victory"
+     ],
+     "spots": [
+      {
+       "name": "Altar of Betrayal",
+       "zone": "Straits of Devastation",
+       "coords": [
+        47878,
+        41085
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 72123,
+     "name": "Dance for Dwayna",
+     "note": "Dance for Dwayna at the Altar of Dwayna, in her Temple in Orr.",
+     "acquisition": "Dance for Dwayna at the Altar of Dwayna, in her Temple in Orr.\nde:Tanz für Dwayna\nes:Baila para Dwayna\nfr:Danser pour Dwayna",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [
+      {
+       "name": "Altar of Dwayna",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44788,
+        40582
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 70519,
+     "name": "Dance for Evon Gnashblade",
+     "note": "Show off your dance moves to Evon Gnashblade in Lion's Arch.",
+     "acquisition": "Dance in front of Evon Gnashblade in Lion's Arch.\nde:Tanz für Evon Schlitzklinge\nes:Baila para Evon Filorrechina\nfr:Danser pour Evon Grincelame",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Evon Gnashblade"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 70928,
+     "name": "Dance for Grenth",
+     "note": "Dance for Grenth at the Altar of Grenth[sic], in his Temple in Orr.",
+     "acquisition": "Dance at the Temple of Grenth in the Cathedral of Silence.\nde:Tanz für Grenth\nes:Baila para Grenth\nfr:Danser pour Grenth",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Altar of Murdered Dreams",
+      "Cathedral of Silence"
+     ],
+     "spots": [
+      {
+       "name": "Altar of Murdered Dreams",
+       "zone": "Cursed Shore",
+       "coords": [
+        43244,
+        45035
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 74583,
+     "name": "Dance for Lyssa",
+     "note": "Dance for Lyssa at the Altar of Lyssa, in her Temple in Orr.",
+     "acquisition": "Dance at the Altar of Lyssa in the Cathedral of Eternal Radiance.\nde:Tanz für Lyssa\nes:Baila para Lyssa\nfr:Danser pour Lyssa",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Eternal Radiance"
+     ],
+     "spots": [
+      {
+       "name": "Altar of Lyssa",
+       "zone": "Malchor's Leap",
+       "coords": [
+        45910,
+        40312
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 74391,
+     "name": "Dance for Melandru",
+     "note": "Dance for Melandru at the Altar of Melandru[sic], in her Temple in Orr.",
+     "acquisition": "Dance at the Temple of Melandru in the Cathedral of Verdance.\nde:Tanz für Melandru\nes:Baila para Melandru\nfr:Danser pour Melandru",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Altar of the Withered Heart",
+      "Cathedral of Verdance"
+     ],
+     "spots": [
+      {
+       "name": "Altar of the Withered Heart",
+       "zone": "Cursed Shore",
+       "coords": [
+        44058,
+        43082
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 72960,
+     "name": "Dance for the Queen",
+     "note": "Show off your dance moves to Jennah, Queen of Kryta.",
+     "acquisition": "Dance in front of Queen Jennah in her throne room in Divinity's Reach.",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [
+      "Queen Jennah"
+     ],
+     "places": [
+      "Queen's Throne Room"
+     ],
+     "spots": [
+      {
+       "name": "Queen's Throne Room",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44016,
+        27058
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 72866,
+     "name": "Dance for the Skritt King",
+     "note": "Show off your dance moves to the King of the Skritt in Brisban Wildlands.",
+     "acquisition": "Dance in front of the Skritt King in Skrittsburgh Center.\nde:Tanz für den Skritt-König\nes:Baila para el rey skritt\nfr:Danser pour le roi skritt",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Skritt King"
+     ],
+     "places": [
+      "Skrittsburgh Center"
+     ],
+     "spots": [
+      {
+       "name": "Skritt King",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        40997,
+        32012
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 70586,
+     "name": "Dance Like You Are Free",
+     "note": "Dance within the walls of a jail cell.",
+     "acquisition": "Use the /dance emote while in the Peacemaker's jail cell in Rata Sum.\nUse the /dance emote while in the Seraph jail cells in Seraph Headquarters, in Divinity's Reach.\nUse the /dance emote while in the Warden's jail cell in Nightshade Garden, in The Grove.\nde:Tanzt, als wärt Ihr frei\nes:Baila como si fueras libre\nfr:Danser comme si tu étais libre",
+     "zones": [
+      "Rata Sum",
+      "Divinity's Reach",
+      "The Grove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Seraph Headquarters",
+      "Nightshade Garden"
+     ],
+     "spots": [
+      {
+       "name": "Seraph Headquarters",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44101,
+        27113
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 75602,
+     "name": "Celebrate Bear",
+     "note": "Set off fireworks at Bearstone Shrine in Lornar's Pass.",
+     "acquisition": "Use any piece of fireworks in front of Bearstone Shrine in Lornar's Pass. Fireworks are available year-round for 32 copper each.\nde:Feier für die Bärin\nes:Venerar a la Osa\nfr:Célébrer l'Ourse",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Bearstone Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Bearstone Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50565,
+        32128
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Fireworks",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 75111,
+     "name": "Celebrate Raven",
+     "note": "Set off fireworks at Ravenbeak Shrine in Lornar's Pass.",
+     "acquisition": "Use any piece of fireworks in front of Ravenbeak Shrine in Lornar's Pass. Fireworks are available year-round for 32 copper each.\nde:Feier für den Raben\nes:Venerar al Cuervo\nfr:Célébrer le Corbeau",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ravenbeak Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Ravenbeak Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50825,
+        30574
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Fireworks",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 76370,
+     "name": "Celebrate Snow Leopard",
+     "note": "Set off fireworks at Leopardshadow Shrine in Lornar's Pass.",
+     "acquisition": "Use any piece of fireworks in front of Leopardshadow Shrine in Lornar's Pass. Fireworks are available year-round for 32 copper each.\nde:Feier für die Schneeleopardin\nes:Venerar a la Pantera de las Nieves\nfr:Célébrer la Panthère des neiges",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Leopardshadow Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Leopardshadow Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51278,
+        30155
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Fireworks",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 31,
+     "itemId": 75442,
+     "name": "Celebrate Wolf",
+     "note": "Set off fireworks at Wolfpaw Shrine in Lornar's Pass.",
+     "acquisition": "Use any piece of fireworks in front of Wolfpaw Shrine in Lornar's Pass. Fireworks are available year-round for 32 copper each.\nde:Feier für den Wolf\nes:Venerar al Lobo\nfr:Célébrer le Loup",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wolfpaw Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Wolfpaw Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51492,
+        34329
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Fireworks",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 32,
+     "itemId": 75843,
+     "name": "Respect Dragon",
+     "note": "Show your respect for the power of Dragon by saluting the dragon totem at the center of The Barrowstead in Frostgorge Sound.",
+     "acquisition": "Use the /salute emote next to the dragon totem in The Barrowstead in Frostgorge Sound.\nde:Drachen respektieren\nes:Respetar al dragón\nfr:Respecter le dragon",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Jormag"
+     ],
+     "places": [
+      "The Barrowstead"
+     ],
+     "spots": [
+      {
+       "name": "The Barrowstead",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        55105,
+        27408
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 33,
+     "itemId": 72054,
+     "name": "The Moot Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Perfected Mace and training the Historian of the Armaments mastery.\nde:Der Bierrat, Band 3\nes:El Festín, volumen 3\nfr:La Herse vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 34,
+     "itemId": 74020,
+     "name": "Perfected Mace",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

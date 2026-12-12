@@ -1,0 +1,3283 @@
+{
+ "weapon": "Astralaria",
+ "generatedAt": "2026-12-12T16:53:30.226Z",
+ "collections": [
+  {
+   "achievementId": 2571,
+   "part": 1,
+   "name": "Astralaria I: The Device",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73464,
+     "name": "Orrian Celestial Codex",
+     "note": "Hint: Found in the chest at the end of the Buried Archives jumping puzzle in Cursed Shore.",
+     "acquisition": "",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Buried Archives"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 72753,
+     "name": "Rising Stars",
+     "note": "Hint: Discover and read \"Rising Stars\", the ancient jotun astronomy book in the Durmand Priory library in Lornar's Pass.",
+     "acquisition": "Given after reading the \"Rising Stars\" book in the Durmand Priory library in Lornar's Pass.\nde:Aufgehende Sterne\nes:Estrellas nacientes (trofeo)\nfr:Lever d'étoiles",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 74545,
+     "name": "Ponder the World",
+     "note": "Hint: Ponder the world map on the floor of the Chamber of Ministers in Divinity's Reach.",
+     "acquisition": "Use the /ponder emote while standing within the Chamber of Ministers in Divinity's Reach.\nde:Über die Welt nachgrübeln\nes:Reflexiona sobre el mundo\nfr:S'interroger sur le monde",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Chamber of Ministers"
+     ],
+     "spots": [
+      {
+       "name": "Chamber of Ministers",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44015,
+        27503
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 354,
+     "name": "Mini Holographic Zinn",
+     "note": "Hint: Obtained from completing the Zinn Study Guide achievement.",
+     "acquisition": "=== Achievement ===\n=== Sold by ===\nThe miniature was not initially a reward for completing the achievement. If a player completed the achievement before the miniature was added, they can obtain it via Zinn's Print-o-Matic.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [
+      "Zinn's Print-o-Matic"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Zinn's Print-o-Matic",
+       "zone": "Tangled Depths",
+       "coords": [
+        37582.5,
+        35065.1
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 74482,
+     "name": "Oola's Study on Ancient Magic",
+     "note": "Hint: Found in the treasure room of Old Oola's Lab in the Akk Wilds of Metrica Province.",
+     "acquisition": "Found in the chest at the end of Old Oola's Lab in the Akk Wilds of Metrica Province.\nIt is possible to jump directly to the last chest without doing the event",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Old Oola Lab",
+      "Akk Wilds"
+     ],
+     "spots": [
+      {
+       "name": "Old Oola Lab",
+       "zone": "Metrica Province",
+       "coords": [
+        42046,
+        35525
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 75013,
+     "name": "Timeworn Forgotten Parchment",
+     "note": "Hint: Found in an Exalted chest within the trial rooms of Tarir, the Forgotten City of Auric Basin.",
+     "acquisition": "Found in an Exalted Chest within the trial rooms of Tarir, the Forgotten City of Auric Basin.\nAlso drops from Exalted Chests that spawn around outposts after completing meta events.",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tarir, the Forgotten City"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 71209,
+     "name": "Timeworn Forgotten Tablet",
+     "note": "Hint: Attained from the Fallen Masks adventure in the Forgotten City of Auric Basin by reaching a rank of bronze or better.",
+     "acquisition": "",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tarir, the Forgotten City"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 74769,
+     "name": "Dwarven Runestones Vol. 1",
+     "note": "Hint: Found in the treasure-room chest within the Forsaken Halls of Dredgehaunt Cliffs.",
+     "acquisition": "Loot the Dwarven Treasure chest after defeating the Veteran Fleshgrazer boss in Help Gerrvid search the ruins for treasure, the final event of the  Forsaken Fortune mini-dungeon in Forsaken Halls, Dredgehaunt Cliffs.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [
+      "Help Gerrvid search the ruins for treasure"
+     ],
+     "npcs": [
+      "Veteran Fleshgrazer"
+     ],
+     "places": [
+      "Forsaken Fortune",
+      "Forsaken Halls"
+     ],
+     "spots": [
+      {
+       "name": "Help Gerrvid search the ruins for treasure",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        54357,
+        31457
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "dungeon",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 70494,
+     "name": "Dwarven Runestones Vol. 2",
+     "note": "Hint: Found in the chest in the Tomb of Blackpowder within Kapellenburg in Dredgehaunt Cliffs.",
+     "acquisition": "Found in the chest in the Tomb of Blackpowder within Kapellenburg in Dredgehaunt Cliffs.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tomb of Blackpowder",
+      "Kapellenburg"
+     ],
+     "spots": [
+      {
+       "name": "Tomb of Blackpowder",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52857,
+        33766
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 71039,
+     "name": "Omadd's Lost Notes",
+     "note": "Hint: Search Omadd's Machine within the Cavern of Shining Lights of Dry Top to find his notes.",
+     "acquisition": "After waiting a few seconds in front of Omadd's Machine, an interaction appears that allows the player to take Omadd's Lost Notes.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Omadd's Machine",
+      "Cavern of the Shining Lights"
+     ],
+     "spots": [
+      {
+       "name": "Omadd's Machine",
+       "zone": "Dry Top",
+       "coords": [
+        36798,
+        33348
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 73909,
+     "name": "Leaning Grade Runestone Rubbing",
+     "note": "Hint: Take a rubbing of one of the jotun runestones near Leaning Grade in Dredgehaunt Cliffs.",
+     "acquisition": "Climb onto the large stone you see when facing Northwest in the center to interact with the Ancient Runestone located east of Leaning Grade in Dredgehaunt Cliffs.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Leaning Grade"
+     ],
+     "spots": [
+      {
+       "name": "Leaning Grade",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52658,
+        32979
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 71399,
+     "name": "Ghost Stones Runestone Rubbing",
+     "note": "Hint: Take a rubbing of one of the jotun runestone near Ghost Stones in Dredgehaunt Cliffs.",
+     "acquisition": "Stepping between the two Ancient Runestones at Ghost Stones will initiate an interaction.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ghost Stones"
+     ],
+     "spots": [
+      {
+       "name": "Ghost Stones",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52692,
+        32353
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 72215,
+     "name": "Heimdahl's Stand Runestone Rubbing",
+     "note": "Hint: Take a rubbing of one of the jotun runestone monument near Heimdahl's Last Stand in Dredgehaunt Cliffs.",
+     "acquisition": "Interacting with the Ancient Runestone southwest of Steelbrachen Waypoint in Dredgehaunt Cliffs.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Heimdahl's Last Stand"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 73428,
+     "name": "Azabe Qabar Gravestone Rubbing",
+     "note": "Hint: Take a rubbing of the ancient casket in the Azabe Qabar, Royal Tombs in Cursed Shore.",
+     "acquisition": "Interacting with the Inscribed Casket Hero Challenge at Reliquary Vault in Cursed Shore.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Azabe Qabar, the Royal Tombs",
+      "Reliquary Vault"
+     ],
+     "spots": [
+      {
+       "name": "Inscribed Casket",
+       "zone": "Cursed Shore",
+       "coords": [
+        44390,
+        43758
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Reliquary Vault",
+       "zone": "Cursed Shore",
+       "coords": [
+        44343,
+        43753
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 75104,
+     "name": "Pouch of Jotun Runestones",
+     "note": "Hint: Offered for purchase by Albin Chronicler in Wayfarer Foothills after successfully helping trade with the jotun tribe.",
+     "acquisition": "",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Albin Chronicler"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Albin Chronicler",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55257,
+        29617
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 73295,
+     "name": "Primeval Runescroll",
+     "note": "Hint: Search the buried chests of Dry Top once they have been uncovered during a sandstorm.",
+     "acquisition": "de:Urzeitliche Runen-Schriftrolle\nes:Pergamino de runas primigenio\nfr:Parchemin de runes primitif",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 73005,
+     "name": "Mists Knowledge Crystal",
+     "note": "Hint: Found in the Cliffside Fractal chest.",
+     "acquisition": "Found in the chest after completing the Cliffside Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 72234,
+     "name": "Ancient Royal Runescroll",
+     "note": "Hint: Found in the chest deep within King Jalis's Refuge in Snowden Drifts.",
+     "acquisition": "Found in the Splendid Chest after completing the King Jalis's Refuge jumping puzzle in Snowden Drifts.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "King Jalis's Refuge",
+      "King Jalis's Refuge (jumping puzzle)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 70747,
+     "name": "Deliver Notes to Ogden Stonehealer",
+     "note": "Hint: After completing your collection of ancient knowledge, speak with Ogden in the Durmand Priory library about your findings so that he may continue with research of his own.",
+     "acquisition": "Speak to Ogden Stonehealer in the Durmand Priory instance, accessed by the west side of the Heart of the Priory, or by Arcanist Timble if a member of the Durmand Priory. Contrary to what the collection hint states, he is to be found in Steward Gixx's office, not in the library itself. Steward Gixx's office is behind the northeastern door in the Priory Archives.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Ogden Stonehealer",
+      "Arcanist Timble",
+      "Steward Gixx"
+     ],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [
+      {
+       "name": "Heart of the Priory",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50515,
+        31062
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Arcanist Timble",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50640,
+        31266
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2447,
+   "part": 2,
+   "name": "Astralaria II: The Apparatus",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76004,
+     "name": "The Art of Forging: Axe Blade Edition Vol. 2",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging. (Complete the Basic Axe Requisition first which unlocks this, then craft the variety of axe blades)",
+     "acquisition": "Trade the following to a Master Weaponsmith after completing the Basic Axe Requisition:\nBronze Axe Blade (10)\nIron Axe Blade (10)\nSteel Axe Blade (10)\nDarksteel Axe Blade (10)\nMithril Axe Blade (10)\nOrichalcum Axe Blade (10)\nDeldrimor Steel Axe Blade (5)\nde:Die Kunst des Schmiedens: Axtschneiden-Ausgabe, Band 2\nes:El arte de la forja: Edición filo para hacha, volumen 2\nfr:L'art de la forge : édition de la lame de hache, Vol. 2",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 71520,
+     "name": "Honed Axe Blade",
+     "note": "Speak to a Master Weaponsmith to discover the secret to honing a blade. (Craft the recipe unlocked by completing The Art of Forging: Axe Blade Edition Vol. 2)",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 76619,
+     "name": "The Art of Woodworking: Axe Haft Edition Vol. 2",
+     "note": "Speak to a Master Weaponsmith to discover the art of woodworking. (Complete the Basic Axe Requisition first which unlocks this, then craft the variety of axe hafts)",
+     "acquisition": "Trade the following to a Master Weaponsmith after completing the Basic Axe Requisition:\nSmall Green Haft (10)\nSmall Soft Haft (10)\nSmall Seasoned Haft (10)\nSmall Hard Haft (10)\nSmall Elder Haft (10)\nSmall Ancient Haft (10)\nSmall Spiritwood Haft (5)\nde:Die Kunst des Schnitzens: Axtstiel-Ausgabe, Band 2\nes:El arte de la carpintería: Edición mango para hacha, volumen 2\nfr:L'art de la menuiserie : édition de la hampe de hache, Vol. 2",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 74901,
+     "name": "Weighted Axe Haft",
+     "note": "Speak to a Master Weaponsmith to discover the secret to weighting a haft. (Craft the recipe unlocked by completing The Art of Woodworking: Axe Haft Edition Vol. 2)",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 75145,
+     "name": "Precise Axe Forging Tools",
+     "note": "Speak to a Master Weaponsmith to discover the secrets of precision forging tools.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 72604,
+     "name": "Basic Axe Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort. (Craft 250 Basic Mithril Axe)",
+     "acquisition": "Trade 250 Basic Mithril Axes to a Master Weaponsmith after unlocking the Astralaria II: The Apparatus collection.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 75565,
+     "name": "Desert Magics: Axe Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "Available from Scholar Mossi only after crafting The Device.\nde:Wüstenmagie: Axt-Ausgabe, Band 2\nes:Magia del desierto: Edición para hacha, volumen 2\nfr:La magie du désert : édition de la hache, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 73016,
+     "name": "Jungle Magics: Axe Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "Available from Scholar Mossi only after crafting The Device.\nde:Dschungelmagie: Axt-Ausgabe, Band 2\nes:Magia de la selva: Edición para hacha, volumen 2\nfr:La magie de la jungle : édition de la hache, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73488,
+     "name": "Old World Magics: Axe Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "Available from Scholar Mossi only after crafting The Device.\nde:Altweltmagie: Axt-Ausgabe, Band 2\nes:Magia del viejo mundo: Edición para hacha, volumen 2\nfr:La magie du vieux monde : édition de la hache, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 72373,
+     "name": "Ancient Water Magics: Axe Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "Available from Scholar Mossi only after crafting The Device.\nde:Uralte Wassermagie: Axt-Ausgabe, Band 2\nes:Magia de agua antigua: Edición para hacha, volumen 2\nfr:La magie de l'eau ancienne : édition de la hache, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 71265,
+     "name": "Herbal Magics: Axe Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "Available from Scholar Mossi only after crafting The Device.\nde:Kräutermagie: Axt-Ausgabe, Band 2\nes:Magia de hierbas: Edición para hacha, volumen 2\nfr:La magie des herbes : édition de la hache, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 73030,
+     "name": "Stabilizing Magics: Axe Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "Available from Scholar Mossi only after crafting The Device.\nde:Stabilisierende Magie: Axt-Ausgabe, Band 2\nes:Magia estabilizadora: Edición para hacha, volumen 2\nfr:La magie stabilisatrice : édition de la hache, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 76925,
+     "name": "Astralaria Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 70989,
+     "name": "The Device",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2433,
+   "part": 3,
+   "name": "Astralaria III: The Mechanism",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75640,
+     "name": "Meteorite Ingot",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch. (Recipe produces 25).",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 75684,
+     "name": "Ultrahot Sphere",
+     "note": "Use the Searing Cauldron near Ironhead Lake in Iron Marches to combine the Wyvern's Liquid Fire, Elemental Flames, Destroyer's Heat, a Flame Effigy Embers, and a Fire Imbued Heart, to create the Ultra Hot Sphere.",
+     "acquisition": "Take the following items to the Searing Cauldron in Ironhead Lake.\nDestroyer's Heat\nElemental Flames\nFire Imbued Heart\nFlame Effigy Embers\nWyvern's Liquid Fire\nNote you need to make sure that there are no Quartz Crystals in your inventory",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ironhead Lake"
+     ],
+     "spots": [
+      {
+       "name": "Searing Cauldron",
+       "zone": "Iron Marches",
+       "coords": [
+        60936,
+        29599
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Wyvern's Liquid Fire",
+       "how": null
+      },
+      {
+       "name": "Elemental Flames",
+       "how": "buy"
+      },
+      {
+       "name": "Destroyer's Heat",
+       "how": "buy"
+      },
+      {
+       "name": "Flame Effigy Embers",
+       "how": "buy"
+      },
+      {
+       "name": "Fire Imbued Heart",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76241,
+     "name": "Aurillium Capsule",
+     "note": "The recipe for this is contained in the Heat Containment Units recipes, offered for sale by Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73121,
+     "name": "Wyvern's Liquid Fire",
+     "note": "Gathered by being struck by the Legendary Matriarch Wyvern's Fire Breath at Matriarch's Perch in the canopy of Verdant Brink during nighttime with the Aurillium Capsule in your inventory.",
+     "acquisition": "With the Aurillium Capsule in inventory, be struck by the Legendary Matriarch Wyvern's fiery Wyvern Breath attack during Kill the wyvern matriarch occurring at night at  up in the Canopy over Pact Encampment in Verdant Brink. The event starts 25 mins into the Night and the Enemy meta event when the Pact Choppers appear.",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [
+      "Kill the wyvern matriarch",
+      "Night and the Enemy"
+     ],
+     "npcs": [
+      "Legendary Wyvern Matriarch"
+     ],
+     "places": [
+      "Matriarch's Perch",
+      "Canopy over Pact Encampment"
+     ],
+     "spots": [
+      {
+       "name": "Night and the Enemy",
+       "zone": "Verdant Brink",
+       "coords": [
+        35061,
+        31731
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Aurillium Capsule",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 76946,
+     "name": "Thaumanova Flames Siphon",
+     "note": "Offered for purchase by CLEAN Researcher Borpp at the Thaumanova Reactor in Metrica Province after successfully helping the CLEAN krewe.",
+     "acquisition": "",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "C.L.E.A.N. Researcher Borpp"
+     ],
+     "places": [
+      "Thaumanova Reactor"
+     ],
+     "spots": [
+      {
+       "name": "C.L.E.A.N. Researcher Borpp",
+       "zone": "Metrica Province",
+       "coords": [
+        40479,
+        34061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 73627,
+     "name": "Elemental Flames",
+     "note": "Gathered by looting the Legendary Fire Elemental's chest in the Thaumanova Reactor of Metrica Province with the Thaumanova Flames Siphon in your inventory.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Fire Elemental"
+     ],
+     "places": [
+      "Thaumanova Reactor"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Thaumanova Flames Siphon",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74361,
+     "name": "Quartz Vial",
+     "note": "The recipe for this is contained in the Heat Containment Units recipes, offered for sale by Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 71653,
+     "name": "Destroyer's Heat",
+     "note": "Gathered by looting the Megadestroyer's chest in Mount Maelstrom with the Quartz Vial in your inventory.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Hitze des Zerstörers\nes:Calor del destructor\nfr:Chaleur du destructeur",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Megadestroyer"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Quartz Vial",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73918,
+     "name": "Obsidian Magma Container",
+     "note": "The recipe for this is contained in the Heat Containment Units recipes, offered for sale by Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 73953,
+     "name": "Flame Effigy Embers",
+     "note": "Gathered by looting the Champion Flame Effigy in Fireheart Rise with the Obsidian Magma Container in your inventory.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Flame Legion Effigy"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Obsidian Magma Container",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76978,
+     "name": "Mists Imbued Jar",
+     "note": "The recipe for this is contained in the Heat Containment Units recipes, offered for sale by Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 76016,
+     "name": "Fire Imbued Heart",
+     "note": "Gathered by looting the Legendary Imbued Shaman in the Volcanic Fractal while having the Mists Imbued Jar in your inventory.",
+     "acquisition": "Dropped by Legendary Imbued Shaman (must have Mists Imbued Jar in your inventory).\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Legendary Imbued Shaman"
+     ],
+     "places": [
+      "Volcanic Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mists Imbued Jar",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74651,
+     "name": "Technomancy Blueprint",
+     "note": "Take the Stabilizing Gyroscope, the Aetherblade Gearbox Mechanism, the Steam Cogs, and the Charr Helicopter Gearbox to the Craftsman's Workbench in the Durmand Priory library to create the Technomancy Blueprint.",
+     "acquisition": "Created by taking the following items to the Craftsman's Workbench in The Durmand Priory research room:\nAetherblade Gearbox Mechanism\nCharr Helicopter Gearbox\nSteam Cogs\nStabilizing Gyroscope\nde:Technomantie-Blaupause\nes:Plano de tecnomancia\nfr:Plan de technomancie",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Stabilizing Gyroscope",
+       "how": "buy"
+      },
+      {
+       "name": "Aetherblade Gearbox Mechanism",
+       "how": "buy"
+      },
+      {
+       "name": "Steam Cogs",
+       "how": "buy"
+      },
+      {
+       "name": "Charr Helicopter Gearbox",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 72155,
+     "name": "Stabilizing Gyroscope",
+     "note": "Found in the chest at the end of the Molten Boss Fractal after defeating the leaders of the Molten Alliance.",
+     "acquisition": "Found in the chest at the end of the Molten Boss Fractal after defeating the two champions, if you have unlocked the Astralaria III: The Mechanism collection.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Stabilisierungs-Gyroskop\nes:Giroscopio estabilizador\nfr:Gyroscope stabilisateur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Molten Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "vendor",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 73450,
+     "name": "Aetherblade Gearbox Mechanism",
+     "note": "Found in the chest at the top of the Second Aetherblade Site in Gendarran Fields.",
+     "acquisition": "=== Gathered from ===\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Ätherklingen-Getriebemechanismus\nes:Mecanismo de la caja de engranajes filoetéreo\nfr:Mécanisme du boîtier d'engrenage étherlame",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Second Aetherblade Site"
+     ],
+     "spots": [
+      {
+       "name": "Second Aetherblade Site",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48071,
+        30686
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 70475,
+     "name": "Steam Cogs",
+     "note": "Harvested from steam creatures.",
+     "acquisition": "Drops from Steam creatures.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 73873,
+     "name": "Charr Helicopter Gearbox",
+     "note": "Salvaged from the charr helicopter entangled in vines in the northeast of the SCAR Field Operations in Tangled Depths.",
+     "acquisition": "Found by interacting with the Crashed Chopper entangled in vines in the northeast of the SCAR Field Operations in Tangled Depths. thumb|right|location of the Crashed Chopper\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Charr-Helikoptergetriebe\nes:Caja de engranajes de helicóptero charr\nfr:Boîtier d'engrenage d'hélicoptère charr",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "SCAR Bivouac"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 76626,
+     "name": "Mists Enchanted Mechanism",
+     "note": "Found in the chest at the end of Uncategorized Fractal.",
+     "acquisition": "Found in the chest at the end of Uncategorized Fractal if you have unlocked the Astralaria III: The Mechanism collection.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Nebelverzauberter Mechanismus\nes:Mecanismo encantado de la Niebla\nfr:Mécanisme des Brumes enchanté",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Uncategorized Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 73846,
+     "name": "Elder Dragons and Star Navigation Theories Vol. III",
+     "note": "Found in the chest inside the treasure room of Vexa's Lab in Fireheart Rise.",
+     "acquisition": "Found inside the Magnificent Chest at the end of the Vexa's Lab minidungeon in Fireheart Rise.\nde:Theorien über Alt-Drachen und Sternennavigation, Band III\nes:Teorías de los dragones ancianos y la navegación estelar, volumen III\nfr:Théories sur les dragons ancestraux et la navigation astrale volume III",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Vexa's Lab"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 74965,
+     "name": "Ancient Orrian Compass",
+     "note": "Looted from the Champion Risen Captain, found inside the Chapel of Lady Glaive in Straits of Devastation.",
+     "acquisition": "de:Uralter orrianischer Kompass\nes:Brújula orriana antigua\nfr:Ancienne boussole orrienne",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Risen Captain"
+     ],
+     "places": [
+      "Chapel of Lady Glaive"
+     ],
+     "spots": [
+      {
+       "name": "Chapel of Lady Glaive",
+       "zone": "Straits of Devastation",
+       "coords": [
+        47401,
+        40610
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 70590,
+     "name": "Damaged Airship Compass",
+     "note": "Found inside the wreckage of the airship crashed in Mossheart Walk in Auric Basin.",
+     "acquisition": "Found inside the wreckage of the airship crashed in Mossheart Walk in Auric Basin. You receive it by interacting with a pile of scrap next to a cylinder in the north end of the balloon. The easiest way to find it is to climb the hill right next to the Exalted Pylon near Endurance Crash Site (the pylon does not necessarily have to be active for the bridge leading to it to exist but it may make it easier), then glide through a rip in the balloon and immediately turn right. The pile of scrap is has no name, but can be interacted with.\nOne way of getting to the pylon without the bridge being active is to take the mushrooms in the valley, and repeatedly press spacebar until you begin gliding at the zenith of the higher bounce. Immediately lean glide towards the pylon platform. If you have aimed and timed correctly, you will reach the top of the platform and can continue on to the hill.\nde:Kompass des defekten Luftschiffs\nes:Brújula de aeronave dañada\nfr:Boussole d'aéronef endommagée",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Mossheart Walk",
+      "Endurance Crash Site"
+     ],
+     "spots": [
+      {
+       "name": "Endurance Crash Site",
+       "zone": "Auric Basin",
+       "coords": [
+        34819,
+        34618
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 70443,
+     "name": "Salvaged Compass",
+     "note": "Found in the chest at the end of Drydock Scratch in the Silverwastes.",
+     "acquisition": "=== Gathered from ===",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Retrospective Runaround"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 71026,
+     "name": "Wondrous Compass",
+     "note": "Take the \"Elder Dragons and Star Navigation Theories Vol. III,\" the Skritt Salvaged Compass, the Damaged Airship Compass and the Ancient Orrian Compass to Scarlet's home in Dry Top, and use her workbench to create the Wondrous Compass.",
+     "acquisition": "Take the following items to Scarlet's Workbench in Prosperity (located in the basement of her house), Dry Top:\nAncient Orrian Compass\nDamaged Airship Compass\nElder Dragons and Star Navigation Theories Vol. III\nSalvaged Compass",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [
+      "Scarlet Briar"
+     ],
+     "places": [
+      "Town of Prosperity"
+     ],
+     "spots": [
+      {
+       "name": "Town of Prosperity",
+       "zone": "Dry Top",
+       "coords": [
+        38123,
+        32610
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Salvaged Compass",
+       "how": null
+      },
+      {
+       "name": "Damaged Airship Compass",
+       "how": null
+      },
+      {
+       "name": "Ancient Orrian Compass",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 76507,
+     "name": "Rune Enchanted Rings",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 72193,
+     "name": "Pact Airship Strut",
+     "note": "Gained by completing the Flying Circus adventure in Verdant Brink with a rank of silver or better.",
+     "acquisition": "Complete the Flying Circus adventure in Verdant Brink with a rank of silver or better and open the Flying Circus: Silver container you receive.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Flying Circus: Silver",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 73200,
+     "name": "Divinity's Reach's Garden Rings",
+     "note": "Ponder the rings in the central garden in Divinity's Reach.",
+     "acquisition": "Use the /ponder emote while standing in the central garden in Divinity's Reach. You must be standing on or near the point of interest marker.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Central Plaza"
+     ],
+     "spots": [
+      {
+       "name": "Central Plaza",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44013,
+        27323
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 74765,
+     "name": "Tail of the Star God Fragment",
+     "note": "Found on the grawl around the Tail of the Star God in Blazeridge Steppes.",
+     "acquisition": "Dropped by grawl in the vicinity of Tail of the Star God located at Pockmark Roughs in Blazeridge Steppes.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tail of the Star God",
+      "Pockmark Roughs"
+     ],
+     "spots": [
+      {
+       "name": "Tail of the Star God",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63195,
+        31008
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 70810,
+     "name": "Ley-Line Bezoar",
+     "note": "Looted from the Legendary Chak Gerent map meta event completion chest in Tangled Depths.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Chak Gerent"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 70659,
+     "name": "Runed Sphere Casing",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 72519,
+     "name": "Ancient Runed Tablet",
+     "note": "Found in Admiral Taidha Covington's chest after defeating her on Laughing Gull Island in Bloodtide Coast.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Uralte runenverzierte Tafel\nes:Tabla con runas antigua\nfr:Tablette à runes ancienne",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Kill Admiral Taidha Covington"
+     ],
+     "npcs": [
+      "Admiral Taidha Covington"
+     ],
+     "places": [
+      "Laughing Gull Island"
+     ],
+     "spots": [
+      {
+       "name": "Kill Admiral Taidha Covington",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48871,
+        33547
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 30,
+     "itemId": 71924,
+     "name": "Cosmic Mechanism",
+     "note": "Take the Mists Enchanted Mechanism, the Technomancy Blueprint, the Ancient Runed Tablet and 10 Meteorite Ingots to the Craftsman's Workbench in the Durmand Priory Library to create the Cosmic Mechanism.",
+     "acquisition": "Take the following items to Craftsman's Workbench in the Durmand Priory research room:\nMists Enchanted Mechanism\nTechnomancy Blueprint\nAncient Runed Tablet\nMeteorite Ingot (10)",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mists Enchanted Mechanism",
+       "how": "buy"
+      },
+      {
+       "name": "Technomancy Blueprint",
+       "how": null
+      },
+      {
+       "name": "Ancient Runed Tablet",
+       "how": "buy"
+      },
+      {
+       "name": "Meteorite Ingot",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 31,
+     "itemId": 77114,
+     "name": "Astralaria Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Requires training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 32,
+     "itemId": 75974,
+     "name": "The Apparatus",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2268,
+   "part": 4,
+   "name": "Astralaria IV: The Cosmos",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 74607,
+     "name": "Celestial Cartographer's Gear",
+     "note": "Take the Sextant, Astrolabe, Incomplete Star Charts, and Star Charter's Bag along with Ogden's Notes to the Durmand Priory, and use the Cartographer's Workbench to create the Celestial Cartographer's Gear.",
+     "acquisition": "Take the following items to Cartographer's Workbench in the Durmand Priory library:\nAstrolabe\nIncomplete Star Charts\nOgden's Notes\nSextant\nStar Charter's Bag",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Sextant",
+       "how": null
+      },
+      {
+       "name": "Astrolabe",
+       "how": null
+      },
+      {
+       "name": "Incomplete Star Charts",
+       "how": null
+      },
+      {
+       "name": "Star Charter's Bag",
+       "how": "craft"
+      },
+      {
+       "name": "Ogden's Notes",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 74008,
+     "name": "Sextant",
+     "note": "Take the Counterweighting Mechanism, Dredge Cogs, Magnification Lens, and Hollow Saurian Bone to the Durmand Priory and use the Cartographer's Workbench to craft a Sextant.",
+     "acquisition": "Take the following items to Cartographer's Workbench in the Durmand Priory library:\nCounterweighting Mechanism\nDredge Cogs\nHollow Saurian Bone\nMagnification Lens",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Counterweighting Mechanism",
+       "how": "craft"
+      },
+      {
+       "name": "Dredge Cogs",
+       "how": null
+      },
+      {
+       "name": "Magnification Lens",
+       "how": null
+      },
+      {
+       "name": "Hollow Saurian Bone",
+       "how": null
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 73886,
+     "name": "Astrolabe",
+     "note": "Take the Ancient Charting Device, Ancient Planetarium Slide, Finely Tuned Watchwork Mechanism, and Flawless Ancient Karka Husk to the Durmand Priory and use the Cartographer's Workbench to craft an Astrolabe.",
+     "acquisition": "Take the following items to Cartographer's Workbench in the Durmand Priory library:\nAncient Charting Device\nAncient Planetarium Slide\nFinely Tuned Watchwork Mechanism\nFlawless Ancient Karka Husk",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ancient Charting Device",
+       "how": null
+      },
+      {
+       "name": "Ancient Planetarium Slide",
+       "how": null
+      },
+      {
+       "name": "Finely Tuned Watchwork Mechanism",
+       "how": "craft"
+      },
+      {
+       "name": "Flawless Ancient Karka Husk",
+       "how": null
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 76841,
+     "name": "Incomplete Star Charts",
+     "note": "Found in the chest inside the treasure room of the Collapsed Observatory in Kessex Hills.",
+     "acquisition": "Found in the chest inside the treasure room of the Collapsed Observatory in Kessex Hills.",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Collapsed Observatory"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 73153,
+     "name": "Star Charter's Bag",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 70965,
+     "name": "Weighted Golem Cube",
+     "note": "Found in the chest after defeating the Inquest Golem Mark II in Mount Maelstrom.",
+     "acquisition": "",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Inquest Golem Mark II"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Inquest Golem Mark II",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53952,
+        38922.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 71208,
+     "name": "Counterweighting Mechanism",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75885,
+     "name": "Dredge Cogs",
+     "note": "Found by looting the Champion Dredge Commissar at Tribulation Rift in Dredgehaunt Cliffs.",
+     "acquisition": "Found by looting the chest after defeating the Champion Dredge Commissar. The chest is located inside the small room that the Dredge Commissar emerges from at Tribulation Rift in Dredgehaunt Cliffs, slightly south- east of Tomb of Morlog.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Dredge Commissar"
+     ],
+     "places": [
+      "Tribulation Rift",
+      "Tomb of Morlog"
+     ],
+     "spots": [
+      {
+       "name": "Champion Dredge Commissar",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52542,
+        34410
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Tomb of Morlog",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52471,
+        34404
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 70444,
+     "name": "Magnification Lens",
+     "note": "Found by looting the Eye of Zhaitan while helping the Pact capture the Promenade of the Gods in Cursed Shore or during the event Kill the Eye of Zhaitan patrolling the King's Passage in Malchor's Leap. Successfully completing the defense event for the Gates of Arah will also yield this item.",
+     "acquisition": "=== Dropped by ===\n=== Rewarded by ===",
+     "zones": [
+      "Malchor's Leap",
+      "Cursed Shore"
+     ],
+     "events": [
+      "Kill the Eye of Zhaitan patrolling the King's Passage",
+      "Ensure that the Pact holds the Gates of Arah"
+     ],
+     "npcs": [
+      "Champion Eye of Zhaitan"
+     ],
+     "places": [
+      "Promenade of the Gods"
+     ],
+     "spots": [
+      {
+       "name": "Kill the Eye of Zhaitan patrolling the King's Passage",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44572,
+        41105
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Ensure that the Pact holds the Gates of Arah",
+       "zone": "Cursed Shore",
+       "coords": [
+        44649,
+        44133
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76181,
+     "name": "Hollow Saurian Bone",
+     "note": "Occasionally looted from saurians in Auric Basin.",
+     "acquisition": "=== Dropped by ===\nHas a chance of dropping from saurians. Despite the description, this drop is not limited to Auric Basin, but instead can be acquired from any saurian in any map.\n=== Contained in ===",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 75641,
+     "name": "Ancient Charting Device",
+     "note": "Found in the chest after defeating the statue of Dwayna or looted from Risen Priestess of Dwayna or Risen Lieutenant located at the Cathedral of Zephyrs in Malchor's Leap.",
+     "acquisition": "Found in the chest after Defeat the possessed statue of Dwayna located at the Cathedral of Zephyrs in Malchor's Leap.\nCan also be found as a reward from either of the two temple defense events while the Pact control the temple:\nProtect the Cathedral of Zephyrs (Risen Lieutenant).\nProtect the Cathedral of Zephyrs (Risen Priestess of Dwayna).",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Defeat the possessed statue of Dwayna",
+      "Defeat the Risen Priestess of Dwayna",
+      "Protect the Cathedral of Zephyrs (Risen Lieutenant)",
+      "Protect the Cathedral of Zephyrs (Risen Priestess of Dwayna)"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the possessed statue of Dwayna",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44778,
+        40631
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the Risen Priestess of Dwayna",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44802,
+        40582
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the Cathedral of Zephyrs (Risen Lieutenant)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44825,
+        40925
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the Cathedral of Zephyrs (Risen Priestess of Dwayna)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44825,
+        40925
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 70499,
+     "name": "Ancient Planetarium Slide",
+     "note": "Found in chest after defeating the Legendary Risen High Wizard in Cursed Shore.",
+     "acquisition": "During either event in Cursed Shore:\nDefeat the Risen High Wizard and secure the Promenade of the Gods\nEnsure that the Pact holds the Gates of Arah\n=== Gathered from ===\n=== Dropped by ===",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Defeat the Risen High Wizard and secure the Promenade of the Gods",
+      "Ensure that the Pact holds the Gates of Arah"
+     ],
+     "npcs": [
+      "Risen High Wizard"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the Risen High Wizard and secure the Promenade of the Gods",
+       "zone": "Cursed Shore",
+       "coords": [
+        44575,
+        44173
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Ensure that the Pact holds the Gates of Arah",
+       "zone": "Cursed Shore",
+       "coords": [
+        44649,
+        44133
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 72422,
+     "name": "Finely Tuned Watchwork Mechanism",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 76589,
+     "name": "Flawless Ancient Karka Husk",
+     "note": "Found in the chest after defeating the Legendary Karka Queen in Southsun Cove.",
+     "acquisition": "",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 72583,
+     "name": "Krait Oil",
+     "note": "Occasionally found while looting a krait's possessions.",
+     "acquisition": "Has a chance to drop from Krait.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 75147,
+     "name": "Swamp-Cured Leather",
+     "note": "Looted from the Mossman in the Swampland Fractal.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "The Mossman"
+     ],
+     "places": [
+      "Swampland Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 72052,
+     "name": "Soft Fur",
+     "note": "Found in the treasure room of the Windy Cave in Lornar's Pass.",
+     "acquisition": "Found in the Grand Chest at the end of the Windy Cave in Lornar's Pass.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Windy Cave"
+     ],
+     "spots": [
+      {
+       "name": "Windy Cave",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51050,
+        30562
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 75279,
+     "name": "Ogden's Notes",
+     "note": "Speak with Ogden in the Durmand Priory in Lornar's Pass to get his notes.",
+     "acquisition": "Speak with Ogden in the Durmand Priory in Lornar's Pass to get his notes when you have unlocked the Astralaria IV: The Cosmos collection.\nInside the instance, Ogden can be found in Gixx's office, which is located on the northeast side of the instance.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Ogden Stonehealer"
+     ],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 75587,
+     "name": "Tuning Instruments",
+     "note": "Take The Long Way Around to loot this from the Grand Chest near Fryxx in Straits of Devastation.",
+     "acquisition": "Found in the Grand Chest near Fryxx in Straits of Devastation after completing The Long Way Around.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Fryxx"
+     ],
+     "places": [
+      "The Long Way Around"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Fryxx",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49657.91,
+        40210.67
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 71955,
+     "name": "Watchwork Pivots",
+     "note": "Found in the chest at the end of the Aetherblade Fractal.",
+     "acquisition": "Found in the chest at the end of the Aetherblade Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aetherblade Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 76393,
+     "name": "Tyrian Constellation Almanac",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 70806,
+     "name": "Human Constellation Chapter",
+     "note": "Combine the four human star charts into the Human Constellation Chapter.",
+     "acquisition": "Received when combining the following star charts:\nStar Chart: Eye of Grenth\nStar Chart: Gnarl of Melandru\nStar Chart: Hounds of Balthazar\nStar Chart: Kormir's Scales of Order",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 75810,
+     "name": "Star Chart: Eye of Grenth",
+     "note": "During the night, use the Celestial Cartographer's Gear near the chest at the top of the Vizier's Tower in the Straits of Devastation to chart the human constellation Eye of Grenth.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear near the chest at the top of the Vizier's Tower in the Straits of Devastation.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Vizier's Tower"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 77205,
+     "name": "Star Chart: Gnarl of Melandru",
+     "note": "During the night, use the Celestial Cartographer's Gear near the Sylvan Chest after uncovering the secrets of the hidden garden in Mount Maelstrom to chart the human constellation, Gnarl of Melandru.",
+     "acquisition": "See the image on the right for a location reference, as the location to use the gizmo during the night is not at the Sylvan Chest platform, and the text description is somewhat awkward.\nFirst climb up to the chest platform in the Hidden Garden jumping puzzle. Turn left slightly and observe a canopy provided by two or three large leaves, with a few bracket mushroom steps leading upwards. Follow the mushroom steps. You will find yourself on the a large branch above the leaf canopy. Facing away from the chest, follow the branch, use two mushroom brackets and a small root to climb onto a floating rock. This is the place to use your Celestial Cartographer's Gear gizmo (with a view of a vine bridge with many mushrooms leading to the Cluster of Light above.\nIf this doesn't work for you, make sure that the cycle is on night.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [
+      {
+       "name": "Cluster of Light",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54195,
+        38227
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 73899,
+     "name": "Star Chart: Hounds of Balthazar",
+     "note": "During the night, use the Celestial Cartographer's Gear at Balthazar's Rest in Auric Basin.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear in Balthazar's Room at Balthazar's Rest in Auric Basin.",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Balthazar's Rest"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 71762,
+     "name": "Star Chart: Kormir's Scales of Order",
+     "note": "During the night, use the Celestial Cartographer's Gear in the Ossan Quarter of Divinity's Reach.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear while standing at the base of a pillar with a statue on top in the northwest part of the Ossan Quarter of Divinity's Reach. Standing on top of the statue will not work.\nStanding in the park area of Ossan Quarter also works, but you have to be at ground level.",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ossan Quarter"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 72522,
+     "name": "Charr Constellation Chapter",
+     "note": "Combine the four charr star charts into the Charr Constellation Chapter.",
+     "acquisition": "Received when combining the following star charts:\nStar Chart: Cauldron\nStar Chart: Claw of the Khan-Ur\nStar Chart: Siege Devourer\nStar Chart: Unnamed Soldier",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 72675,
+     "name": "Star Chart: Cauldron",
+     "note": "Use the Celestial Cartographer's Gear near the chest after completing the Urban Battleground Fractal.",
+     "acquisition": "Use the Celestial Cartographer's Gear after capturing The Courtyard in Urban Battleground Fractal where the final chest would spawn.\nIf you cannot see the chest, the location is west of the circle where the Fire Caller crafts his fireball; approximately 1/3 of the way between that circle and the building with the blue stained glass window. The Red Iris Flower grows at that location.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 75403,
+     "name": "Star Chart: Unnamed Soldier",
+     "note": "During the night, use the Celestial Cartographer's Gear near the chest at the end of Wall Breach Blitz in Diessa Plateau.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear while standing by the raven near the Hero challenge at the end of Wall Breach Blitz jumping puzzle in Diessa Plateau.",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wall Breach Blitz"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 70445,
+     "name": "Star Chart: Siege Devourer",
+     "note": "During the night, use the Celestial Cartographer's Gear at Steeleye Span in Blazeridge Steppes.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear while standing atop the metal pipe just below the opening in the roof (above the waypoint) at Steeleye Span in Blazeridge Steppes.\nOr use a mount to reach the roof, and use it whilst above the opening.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Steeleye Span"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 72841,
+     "name": "Star Chart: Claw of the Khan-Ur",
+     "note": "During the night, climb up to the canopy in Verdant Brink to the Pact wreckage above Stonetwist Paths and use the Celestial Cartographer's Gear near the Maguuma Mastery Insight.",
+     "acquisition": "During the night, climb up to the canopy in Verdant Brink to the Pact wreckage above Stonetwist Paths and use the Celestial Cartographer's Gear near the Holdfast Hollow Mastery Insight north of Matriarch's Perch.\nThe easiest way to reach this point is to make use of the massive updraft that spawns when the Legendary Wyvern Matriarch dies.\nNote that achievement requires night cycle and it doesn't follow the map meta \"daybreak\" timer.",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [
+      "Night and the Enemy"
+     ],
+     "npcs": [
+      "Legendary Wyvern Matriarch"
+     ],
+     "places": [
+      "Stonetwist Paths",
+      "Canopy over Pact Encampment",
+      "Matriarch's Perch"
+     ],
+     "spots": [
+      {
+       "name": "Night and the Enemy",
+       "zone": "Verdant Brink",
+       "coords": [
+        35061,
+        31731
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 31,
+     "itemId": 70710,
+     "name": "Norn Constellation Chapter",
+     "note": "Combine the four norn star charts into the Norn Constellation Chapter.",
+     "acquisition": "Received when combining the following star charts:\nStar Chart: Great Spirit Bear\nStar Chart: Great Spirit Raven\nStar Chart: Great Spirit Snow Leopard\nStar Chart: Great Spirit Wolf",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 32,
+     "itemId": 73159,
+     "name": "Star Chart: Great Spirit Bear",
+     "note": "During the night, use the Celestial Cartographer's Gear near Shifting Waves, who stands in Snow Climb at Frostgorge Sound.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear near Shifting Waves, who stands in Snow Climb at Frostgorge Sound.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Shifting Waves"
+     ],
+     "places": [
+      "Snow Climb"
+     ],
+     "spots": [
+      {
+       "name": "Shifting Waves",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        56277,
+        24857
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 33,
+     "itemId": 74892,
+     "name": "Star Chart: Great Spirit Raven",
+     "note": "During the night, use the Celestial Cartographer's Gear near the chest of the Griffonrook Run in Lornar's Pass.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear near the chest at the end of the Griffonrook Run (jumping puzzle) in Lornar's Pass.\nYou do not need to complete the jumping puzzle with the bomb in order to use the Celestial Cartographer's Gear.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Griffonrook Run",
+      "Griffonrook Run (jumping puzzle)"
+     ],
+     "spots": [
+      {
+       "name": "Griffonrook Run (jumping puzzle)",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50716,
+        33363
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 34,
+     "itemId": 76864,
+     "name": "Star Chart: Great Spirit Wolf",
+     "note": "During the night, use the Celestial Cartographer's Gear near the chest of the Tribulation Rift Scaffolding in Dredgehaunt Cliffs.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear right beside the chest at the end of the Tribulation Rift Scaffolding jumping puzzle in Dredgehaunt Cliffs. (This is near the chest right across from the vista. Do not enter the cave puzzle.)",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tribulation Rift Scaffolding"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 35,
+     "itemId": 71088,
+     "name": "Star Chart: Great Spirit Snow Leopard",
+     "note": "During the night, use the Celestial Cartographer's Gear near the chest of the Shattered Ice Ruins in Frostgorge Sound.",
+     "acquisition": "During the night, use the Celestial Cartographer's Gear near the chest at the end of the Shattered Ice Ruins jumping puzzle in Frostgorge Sound.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Shattered Ice Ruins"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Celestial Cartographer's Gear",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 36,
+     "itemId": 72382,
+     "name": "Cosmic Power",
+     "note": "Combine the Magic of the Elder Dragons, Power of the Ley Lines, Energy of the Mists, and a Vision Crystal to create the Cosmic Power.",
+     "acquisition": "Acquired by combining the following (by double-clicking on any of the first 3):\nEnergy of the Mists\nMagic of the Elder Dragons\nPower of the Ley Lines\nVision Crystal",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Magic of the Elder Dragons",
+       "how": null
+      },
+      {
+       "name": "Power of the Ley Lines",
+       "how": null
+      },
+      {
+       "name": "Energy of the Mists",
+       "how": null
+      },
+      {
+       "name": "Vision Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 37,
+     "itemId": 72387,
+     "name": "Magic of the Elder Dragons",
+     "note": "After gathering the four elder dragons' magic, combine them into the Magic of the Elder Dragons.",
+     "acquisition": "Acquired by combining the following (double-clicking on any of them):\nJormag's Magic\nKralkatorrik's Magic\nMordremoth's Magic\nZhaitan's Magic",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 38,
+     "itemId": 76677,
+     "name": "Zhaitan's Magic",
+     "note": "Obtained from the chest after defeating Tequatl the Sunless in Sparkfly Fen.",
+     "acquisition": "",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 39,
+     "itemId": 72122,
+     "name": "Jormag's Magic",
+     "note": "Obtained from the chest after defeating Claw of Jormag in Frostgorge Sound.",
+     "acquisition": "",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Claw of Jormag"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 40,
+     "itemId": 74429,
+     "name": "Kralkatorrik's Magic",
+     "note": "Obtained from the chest after defeating the Shatterer in Blazeridge Steppes.",
+     "acquisition": "",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "The Shatterer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "The Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 41,
+     "itemId": 74692,
+     "name": "Mordremoth's Magic",
+     "note": "Obtained from the chest after defeating Mordremoth in Dragon's Stand. (See also Ley-Line Font Energy below.)",
+     "acquisition": "",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [],
+     "npcs": [
+      "Mordremoth"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 42,
+     "itemId": 70696,
+     "name": "Power of the Ley Lines",
+     "note": "Combine the four energies to create the Power of the Ley Lines.",
+     "acquisition": "Acquired by combining the following (by double-clicking on either of the components):\nExalted Energy\nLey-Line Font Energy\nLey-Line Hub Energy\nLey-Line Stream Energy",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 43,
+     "itemId": 76037,
+     "name": "Ley-Line Hub Energy",
+     "note": "Energy gathered from earning a rank of silver or better in the Ley-Line Run adventure in Tangled Depths.",
+     "acquisition": "",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 44,
+     "itemId": 74417,
+     "name": "Ley-Line Stream Energy",
+     "note": "Energy gathered while ley-line gliding through the Ley-Line Confluence in Tangled Depths.",
+     "acquisition": "Gathered by passing through the place of power at the top of the cave in the east of the Ley-Line Confluence waypoint in Tangled Depths.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ley-Line Confluence"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 45,
+     "itemId": 73313,
+     "name": "Exalted Energy",
+     "note": "Energy gathered by earning silver or better in the On Wings of Gold adventure located inside Auric Basin.",
+     "acquisition": "",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 46,
+     "itemId": 73438,
+     "name": "Ley-Line Font Energy",
+     "note": "Energy gathered from communing with the hero challenge point near Serenity's Cove in Dragon's Stand.",
+     "acquisition": "Commune with the Dragon Overlook, found near Serenity's Cove in Dragon's Stand.",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Serenity's Cove"
+     ],
+     "spots": [
+      {
+       "name": "Serenity's Cove",
+       "zone": "Dragon's Stand",
+       "coords": [
+        34185,
+        37842
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Dragon Overlook",
+       "zone": "Dragon's Stand",
+       "coords": [
+        34154,
+        37852
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 47,
+     "itemId": 71594,
+     "name": "Energy of the Mists",
+     "note": "Combine the four Mists energies to create the Energy of the Mists.",
+     "acquisition": "Acquired by combining the following (by double-clicking on any of them):\nEcho of the Foefire\nMemory of the Ages\nTomb of the Primeval Kings Fragment\nWhisper of Jade Wind",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 48,
+     "itemId": 72397,
+     "name": "Whisper of Jade Wind",
+     "note": "An artifact full of Mists energy found in the chest after defeating the Jade Maw in the Solid Ocean Fractal.",
+     "acquisition": "Looted from the chest after defeating the Jade Maw in the Solid Ocean Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jade Maw"
+     ],
+     "places": [
+      "Solid Ocean Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 49,
+     "itemId": 73942,
+     "name": "Memory of the Ages",
+     "note": "Mists energy found by communing with the Temple of the Ages hero challenge in Queensdale.",
+     "acquisition": "Commune with the Temple of the Ages hero challenge in Queensdale without any Quartz Crystals in your inventory, or having already converted Quartz to Charged Quartz at a place of power.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Temple of the Ages"
+     ],
+     "spots": [
+      {
+       "name": "Temple of the Ages (hero challenge)",
+       "zone": "Queensdale",
+       "coords": [
+        45136,
+        29864
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Temple of the Ages",
+       "zone": "Queensdale",
+       "coords": [
+        45151,
+        29776
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 50,
+     "itemId": 75410,
+     "name": "Echo of the Foefire",
+     "note": "A wisp of Foefire and Mists energy occasionally found when killing those cursed by the Foefire.",
+     "acquisition": "Drops from Ascalonian ghosts\nDrops from Deranged Spirit in Bloodstone Fen.\nDrops from Bloodstone ghosts in Mistburned Barrens.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Deranged Spirit"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 51,
+     "itemId": 76882,
+     "name": "Tomb of the Primeval Kings Fragment",
+     "note": "An artifact laced with Mists energy, granted by Sage Salim in the Forgotten City of Tarir in Auric Basin after training the Exalted Acceptance Mastery ability.",
+     "acquisition": "Talk to Sage Salim in the Forgotten City of Tarir in Auric Basin after training the Exalted Acceptance Mastery ability.",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Sage Salim"
+     ],
+     "places": [
+      "Tarir, the Forgotten City"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 52,
+     "itemId": 72051,
+     "name": "Astralaria Vol. 4",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Scholar of Secrets ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting The Mechanism and training the Scholar of Secrets mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 53,
+     "itemId": 71426,
+     "name": "The Mechanism",
+     "note": "Crafted from a recipe received by completing the Astralaria III: The Mechanism collection.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

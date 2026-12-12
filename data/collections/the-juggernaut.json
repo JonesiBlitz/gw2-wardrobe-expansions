@@ -1,0 +1,2214 @@
+{
+ "weapon": "The Juggernaut",
+ "generatedAt": "2026-12-12T16:54:13.592Z",
+ "collections": [
+  {
+   "achievementId": 2438,
+   "part": 1,
+   "name": "The Juggernaut I: The Experimental Hammer",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71030,
+     "name": "Ponder the Mighty Oouo",
+     "note": "Ponder the Mighty Oouo rock formation in the Guilty Tears area of Timberline Falls.",
+     "acquisition": "Ponder the Mighty Oouo rock formation in the Guilty Tears region of Timberline Falls.\nThe rock formation is found due east of Ogduk Waypoint. Stand on the rocks with the orange lines and type /ponder.\nWaypoint\nOgduk Waypoint\nde:Über den Mächtigen Oouo nachgrübeln\nes:Reflexiona sobre el poderoso Oouo\nfr:S'interroger sur le Grand Oouo",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Great Oouo",
+      "Guilty Tears"
+     ],
+     "spots": [
+      {
+       "name": "The Great Oouo",
+       "zone": "Timberline Falls",
+       "coords": [
+        53819,
+        35920
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71851,
+     "name": "Ponder the Godskull",
+     "note": "Ponder the Godskull rock formation found in the Apostate Wastes area of Fireheart Rise.",
+     "acquisition": "Ponder the Godskull rock formation found in the Apostate Wastes region of Fireheart Rise. Southwest of Apostate Waypoint, stand just south of the Renown Heart NPC Wupwup Chief and type /ponder.\nWaypoint\nApostate Waypoint\nde:Über den Gottschädel nachgrübeln\nes:Reflexiona sobre el cráneo divino\nfr:S'interroger sur le Crâne divin",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Wupwup Chief"
+     ],
+     "places": [
+      "God's Skull",
+      "Apostate Wastes"
+     ],
+     "spots": [
+      {
+       "name": "God's Skull",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57052,
+        27423
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Wupwup Chief",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57080,
+        27331
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "renown heart"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 76652,
+     "name": "Ponder the Ascalonian Statue",
+     "note": "Ponder the statue of an Ascalonian Hero inside the Urban Battleground Fractal.",
+     "acquisition": "Use /ponder in front of the large Ascalonian soldier statue in the center of the final courtyard area of the Urban Battleground Fractal. The statue itself will be destroyed by the Veteran Flame Legion Fire Shaman when he arrives to start the ritual, but the achievement can still be triggered.\nYou must be standing in front of the statue. It faces towards the city, away from the chapel where Captain Ashym spawns.\nStand slightly below the grassy hillock where the circular base of the statue is (i.e., not too close) for it to register the emote.\nde:Über die Ascalon-Statue nachgrübeln\nes:Reflexiona sobre la estatua ascaloniana\nfr:S'interroger sur la statue ascalonienne",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Veteran Flame Legion Fire Shaman",
+      "Captain Ashym"
+     ],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 74923,
+     "name": "Ponder the Wytchmire",
+     "note": "Ponder the twisted faces formed by the rotting trees of Wychmire Swamp in Caledon Forest.",
+     "acquisition": "Ponder the twisted faces formed by the rotting trees of Wychmire Swamp in Caledon Forest. Nearby waypoints that can be used to reach the swamp are Falias Thorp Waypoint and 1345.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wychmire Swamp"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 72344,
+     "name": "Ponder the Temple of Ages",
+     "note": "Ponder the ruins of the Temple of the Ages in Queensdale.",
+     "acquisition": "Use /ponder at the ruins of the  in the Godslost Swamp near Godslost Waypoint in Queensdale.\nde:Über den Tempel der Zeitalter nachgrübeln\nes:Reflexiona sobre el Templo de las Edades\nfr:S'interroger sur le Temple des Âges",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Temple of the Ages",
+      "Godslost Swamp"
+     ],
+     "spots": [
+      {
+       "name": "Temple of the Ages",
+       "zone": "Queensdale",
+       "coords": [
+        45151,
+        29776
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 73660,
+     "name": "Ponder Serenity Temple",
+     "note": "Ponder the Serenity Temple in Blazeridge Steppes.",
+     "acquisition": "Ponder the Serenity Temple in Blazeridge Steppes. A short distance northwest of Refuge Sanctum Waypoint, stand near the Serenity Temple and type /ponder.\nWaypoint\nRefuge Sanctum Waypoint\nde:Über den Tempel der Gelassenheit nachgrübeln\nes:Reflexiona sobre el Templo de la Serenidad\nfr:S'interroger sur le Temple de la Sérénité",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Serenity Temple",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62585,
+        30664
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 74012,
+     "name": "Ponder Lord Beetlestone",
+     "note": "Ponder the statue of Lord Beetlestone found in Beetletun in Queensdale.",
+     "acquisition": "Use /ponder in front of the statue of Lord Caudecus Beetlestone and his dogs, found next to renown heart NPC  Paden, west of Beetletun Waypoint.\nde:Über Fürst Beetlestone nachgrübeln\nes:Reflexiona sobre Lord Piedramazo\nfr:S'interroger sur le seigneur Beetlestone",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Minister Caudecus",
+      "Paden"
+     ],
+     "places": [
+      "Shire of Beetletun"
+     ],
+     "spots": [
+      {
+       "name": "Paden",
+       "zone": "Queensdale",
+       "coords": [
+        45852,
+        28430
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "renown heart"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75407,
+     "name": "Ponder Jora",
+     "note": "Ponder the Statue of Jora found at the Wurmhowl Spikes of the Wayfarer Foothills.",
+     "acquisition": "Ponder the Statue of Jora found at the Wurmhowl Spikes of the Wayfarer Foothills. Southeast from Crossroads Haven Waypoint, or Northeast from Halvaunt Waypoint up on a rise, stand before the Statue and type /ponder.\nWaypoints\nCrossroads Haven Waypoint\nHalvaunt Waypoint",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wurmhowl Spikes"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 72233,
+     "name": "Ponder Ferro the Butcher",
+     "note": "Ponder the statue of Ferro the Butcher that was erected in the Black Citadel.",
+     "acquisition": "Ponder the statue of Ferro the Butcher that was erected in the Black Citadel.\nWaypoints\nDiessa Gate Waypoint\nMemorial Waypoint",
+     "zones": [
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Statue of Ferro the Butcher",
+       "zone": "Black Citadel",
+       "coords": [
+        57107.4,
+        30225.4
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 71859,
+     "name": "Ponder Kalla Scorchrazor",
+     "note": "Ponder the statue of Kalla Scorchrazer that was erected in the Black Citadel.",
+     "acquisition": "Ponder the statue of Kalla Scorchrazer that was erected in the Black Citadel.\nWaypoints\nDiessa Gate Waypoint\nMemorial Waypoint",
+     "zones": [
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Statue of Kalla Scorchrazor",
+       "zone": "Black Citadel",
+       "coords": [
+        57108,
+        30282.9
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 75405,
+     "name": "Ponder Boles Deathrain",
+     "note": "Ponder the statue of Boles Deathrain that was erected in the Black Citadel.",
+     "acquisition": "Ponder the statue of Boles Deathrain that was erected in the Black Citadel.\nWaypoints\nDiessa Gate Waypoint\nMemorial Waypoint",
+     "zones": [
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Statue of Boles Deathrain",
+       "zone": "Black Citadel",
+       "coords": [
+        57060.1,
+        30232.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 71701,
+     "name": "Ponder Nox Darkheart",
+     "note": "Ponder the statue of Nox Darkheart that was erected in the Black Citadel.",
+     "acquisition": "Ponder the statue of Nox Darkheart that was erected in the Black Citadel.\nWaypoints\nDiessa Gate Waypoint\nMemorial Waypoint",
+     "zones": [
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Statue of Nox Darkheart",
+       "zone": "Black Citadel",
+       "coords": [
+        57059.2,
+        30284.2
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 72038,
+     "name": "Ponder Ofela Soulcleave",
+     "note": "Ponder the statue of Ofela Soulcleave that was erected in the Black Citadel.",
+     "acquisition": "Ponder the statue of Ofela Soulcleave that was erected in the Black Citadel.\nWaypoints\nDiessa Gate Waypoint\nMemorial Waypoint",
+     "zones": [
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Statue of Ofela Soulcleave",
+       "zone": "Black Citadel",
+       "coords": [
+        57114.9,
+        30357.2
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 74835,
+     "name": "Ponder Violo Raptorgaze",
+     "note": "Ponder the statue of Violo Raptorgaze that was erected in the Black Citadel.",
+     "acquisition": "Ponder the statue of Violo Raptorgaze that was erected in the Black Citadel.\nWaypoints\nDiessa Gate Waypoint\nMemorial Waypoint",
+     "zones": [
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Statue of Violo Raptorgaze",
+       "zone": "Black Citadel",
+       "coords": [
+        57068,
+        30361
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 76035,
+     "name": "Ponder Stonewright's Steading",
+     "note": "Ponder the statues that were created by Eir Stegalkin at her steading in Hoelbrak",
+     "acquisition": "Ponder the statues that were created by Eir Stegalkin at her steading in Hoelbrak. Enter the nearby instance, then stand in the doorway of the steading, looking out at the completed statues and type /ponder.\nWaypoints\nEastern Watchpost Waypoint\nde:Über das Steinmacher-Gehöft nachgrübeln\nes:Reflexiona sobre la Finca del Cantero\nfr:S'interroger sur la Maison de Sculpteroche",
+     "zones": [
+      "Hoelbrak"
+     ],
+     "events": [],
+     "npcs": [
+      "Eir Stegalkin"
+     ],
+     "places": [
+      "Stonewright's Steading"
+     ],
+     "spots": [
+      {
+       "name": "Stonewright's Steading",
+       "zone": "Hoelbrak",
+       "coords": [
+        54016,
+        31160
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 74972,
+     "name": "Ponder the Ossan Statue",
+     "note": "Ponder the Elonian statue overlooking the entrance to the Ossan district of Divinity's Reach.",
+     "acquisition": "Use /ponder in front of the Statue at the entrance gates to the Ossan Quarter in Divinity's Reach, next to Ossan Waypoint. It is directly beneath .\nde:Über die Ossa-Statue nachgrübeln\nes:Reflexiona sobre la estatua de Ossa\nfr:S'interroger sur la statue d'Ossa",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ossan Quarter"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 73982,
+     "name": "Ponder the Rurikton Statues",
+     "note": "Ponder the statues decorating the Rurikton District of Divinity's Reach.",
+     "acquisition": "Ponder the statues decorating the Rurikton District of Divinity's Reach. Stand near the fountain in the center, then type /ponder.\nWaypoint\nRurikton Waypoint\nde:Über die Rurikstadt-Statue nachgrübeln\nes:Reflexiona sobre las estatuas de Rurikton\nfr:S'interroger sur les statues de Rurikton",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Rurikton"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 73475,
+     "name": "Ponder the Cobiah Marriner Statue.",
+     "note": "Ponder the Cobiah Marriner statue in the memorial to the fallen in Lion's Arch.",
+     "acquisition": "Ponder the Cobiah Marriner statue in the memorial to the fallen in Lion's Arch. Southwest of Western Ward Waypoint, stand at the Marriner Plaque at the center of the memorial, then type /ponder.\nWaypoint\nWestern Ward Waypoint\nde:Über die Statue von Cobiah Marriner nachgrübeln\nes:Reflexiona sobre la estatua de Cobiah Marriner.\nfr:S'interroger sur la statue de Cobiah Marrin.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Field of the Fallen"
+     ],
+     "spots": [
+      {
+       "name": "Field of the Fallen",
+       "zone": "Lion's Arch",
+       "coords": [
+        48221,
+        31266
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 71347,
+     "name": "Ponder the Victory Cenotaph",
+     "note": "Ponder the Victory Cenotaph erected at Charr's Triumph in the Plains of Ashford.",
+     "acquisition": "Ponder the Victory Cenotaph erected at Charr's Triumph in the Plains of Ashford. Southeast of Temperus Point Waypoint, stand before the statue at Victory Cenotaph and type /ponder.",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Victory Cenotaph",
+      "Charr's Triumph"
+     ],
+     "spots": [
+      {
+       "name": "Victory Cenotaph",
+       "zone": "Plains of Ashford",
+       "coords": [
+        59350,
+        31090
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 75927,
+     "name": "Ponder the Ebonhawke Memorial",
+     "note": "Ponder the memorial statue located within the fortress of Ebonhawke.",
+     "acquisition": "Ponder the memorial statue located within the fortress of Ebonhawke. Located at  The Hawke Heart in the center of town, Southwest of Hawkgates Waypoint, stand before the memorial statue and type /ponder.\nWaypoint\nHawkgates Waypoint",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Stronghold of Ebonhawke",
+      "The Hawke Heart"
+     ],
+     "spots": [
+      {
+       "name": "The Hawke Heart",
+       "zone": "Fields of Ruin",
+       "coords": [
+        62003,
+        35193
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 75454,
+     "name": "Ponder the Cleansed Balthazar Temple",
+     "note": "Ponder the statue of Balthazar after cleansing the Cathedral of Glorious Victory.",
+     "acquisition": "Ponder the statue of Balthazar after cleansing the Cathedral of Glorious Victory. After the event chain is completed and the Temple is cleansed, stand near the Karma merchant facing the statue and type /ponder.\nWaypoint\nGlorious Victory Waypoint\nde:Über den gereinigten Balthasar-Tempel nachgrübeln\nes:Reflexiona sobre el Templo de Balthazar purificado\nfr:S'interroger sur le temple de Balthazar purifié",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Glorious Victory"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 74145,
+     "name": "Ponder the Cleansed Lyssa Temple",
+     "note": "Ponder the Cathedral of Eternal Radiance after cleansing it of orrian corruption.",
+     "acquisition": "Use 685 to reach the shrine in the middle of the Cathedral of Eternal Radiance.\nWith the cleansing event completed (this does not have to be recently done), stand slightly away from  Altar of Lies, and type /ponder.\nde:Über den gereinigten Lyssa-Tempel nachgrübeln\nes:Reflexiona sobre el Templo de Lyssa purificado\nfr:S'interroger sur le temple de Lyssa purifié",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Eternal Radiance",
+      "Altar of Lies"
+     ],
+     "spots": [
+      {
+       "name": "Altar of Lies",
+       "zone": "Malchor's Leap",
+       "coords": [
+        45903,
+        40337
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 76321,
+     "name": "Ponder the Cleansed Dwayna Temple",
+     "note": "Ponder the Cathedral of Zephyrs after is has been cleansed of orrian corruption.",
+     "acquisition": "Ponder the Cathedral of Zephyrs after is has been cleansed of orrian corruption. Stand on the platform near  Altar of Tempests facing the statues, and type /ponder.\nWaypoint\nTempest Waypoint\nde:Über den gereinigten Dwayna-Tempel nachgrübeln\nes:Reflexiona sobre el Templo de Dwayna purificado\nfr:S'interroger sur le temple de Dwayna purifié",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs",
+      "Altar of Tempests"
+     ],
+     "spots": [
+      {
+       "name": "Altar of Tempests",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44788,
+        40629
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 73241,
+     "name": "Ponder the Cleansed Melandru Temple",
+     "note": "Ponder the Cathedral of Verdance after cleansing it of Orrian coruption.",
+     "acquisition": "Ponder the Cathedral of Verdance after cleansing it of Orrian coruption.\nWaypoint\nVerdance Waypoint\nde:Über den gereinigten Melandru-Tempel nachgrübeln\nes:Reflexiona sobre el Templo de Melandru purificado\nfr:S'interroger sur le temple de Melandru purifié",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Defend the Pact interrupter device while it charges to cleanse the temple"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Verdance"
+     ],
+     "spots": [
+      {
+       "name": "Defend the Pact interrupter device while it charges to cleanse the temple",
+       "zone": "Cursed Shore",
+       "coords": [
+        44081,
+        43064
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 73425,
+     "name": "Ponder the Cleansed Grenth Temple",
+     "note": "Ponder the Cathedral of Silence after cleansing it of Orrian coruption.",
+     "acquisition": "Stand within the Cathedral of Silence at the Altar of Murdered Dreams after cleansing it of Orrian coruption, and type /ponder. Make sure to be close to the Statue of Grenth (Hero Challenge) and near the light that shining on the floor.\nWaypoint\nMurdered Dreams Waypoint\nde:Über den gereinigten Grenth-Tempel nachgrübeln\nes:Reflexiona sobre el Templo de Grenth purificado\nfr:S'interroger sur le temple de Grenth purifié",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Cover Keeper Jonez Deadrun as he performs the cleansing ritual"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Silence",
+      "Altar of Murdered Dreams"
+     ],
+     "spots": [
+      {
+       "name": "Cover Keeper Jonez Deadrun as he performs the cleansing ritual",
+       "zone": "Cursed Shore",
+       "coords": [
+        43162,
+        45057
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Altar of Murdered Dreams",
+       "zone": "Cursed Shore",
+       "coords": [
+        43244,
+        45035
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 76008,
+     "name": "Kneel before the Nageling Giant",
+     "note": "Kneel before the Champion Giant when he attacks the town of Nageling in Diessa Plateau.",
+     "acquisition": "Kneel before the Champion Giant when he attacks the town of Nageling in Diessa Plateau.",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [
+      "Defeat the giant assaulting the Town of Nageling"
+     ],
+     "npcs": [
+      "Champion Giant"
+     ],
+     "places": [
+      "Town of Nageling"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the giant assaulting the Town of Nageling",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57704,
+        29408
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 76356,
+     "name": "Kneel before the Mighty Kol",
+     "note": "Kneel before Kol Skullsmasher, who resides near the Hidden Ourobon in the Harathi Hinterlands.",
+     "acquisition": "/kneel before Kol Skullsmasher, who resides near the Hidden Ourobon in the Harathi Hinterlands.\nWaypoint\nBarricade Camp Waypoint",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Kol Skullsmasher"
+     ],
+     "places": [
+      "Hidden Ourobon"
+     ],
+     "spots": [
+      {
+       "name": "Champion Kol Skullsmasher",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        49175.8,
+        27129.3
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 72635,
+     "name": "Kneel before the Legendary Sand Giant",
+     "note": "Kneel before the Legendary Sand Giant in the Unswept Uplands of Dry Top.",
+     "acquisition": "Use the /kneel emote before the Legendary Sand Giant, who spawns only during Defeat the legendary giant before the sandstorm dissipates, in the Unswept Uplands, east of Vine Bridge Waypoint, of Dry Top.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Defeat the legendary giant before the sandstorm dissipates"
+     ],
+     "npcs": [
+      "Legendary Sand Giant"
+     ],
+     "places": [
+      "Unswept Uplands"
+     ],
+     "spots": [
+      {
+       "name": "Legendary Sand Giant",
+       "zone": "Dry Top",
+       "coords": [
+        37283,
+        32911
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the legendary giant before the sandstorm dissipates",
+       "zone": "Dry Top",
+       "coords": [
+        37283,
+        32911
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 70751,
+     "name": "Kneel before Gort",
+     "note": "Kneel before Gort, who resides in Kessex Hills at Gort's Pit.",
+     "acquisition": "Use the /kneel emote in front of Gort, found at Gort's Pit, Cereboth Canyon in Kessex Hills.\nde:Vor Gort knien\nes:Arrodíllate ante Gort\nfr:S'agenouiller devant Gort",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Gort"
+     ],
+     "places": [
+      "Gort's Pit",
+      "Cereboth Canyon"
+     ],
+     "spots": [
+      {
+       "name": "Gort",
+       "zone": "Kessex Hills",
+       "coords": [
+        45740,
+        31426
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Gort's Pit",
+       "zone": "Kessex Hills",
+       "coords": [
+        45742,
+        31381
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 70774,
+     "name": "Kneel before Fen",
+     "note": "Kneel before Fen, who resides near the Bonerattler Caverns of the Harathi Hinterlands.",
+     "acquisition": "Use the /kneel emote before Fen, who resides near the Bonerattler Caverns of the Harathi Hinterlands. He can be found near the northern entrance to the caves.\nWaypoint\nDemetra Waypoint",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Fen"
+     ],
+     "places": [
+      "Bonerattler Caverns"
+     ],
+     "spots": [
+      {
+       "name": "Fen",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        46518.9,
+        27984.3
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 73522,
+     "name": "Kneel before Tomtom",
+     "note": "Kneel before Tomtom, who resides in Lornar's Pass near Stonescatter Wash in Griffonrook Run.",
+     "acquisition": "Use the /kneel emote in front of Tomtom, found near south from the Stonescatter Waypoint at Stonescatter Wash.\nTo reach him, either go to Griffonrook Run and follow the steps for the Beaker's Empty Belly achievement or use your springer to jump over the outcrop south of Olia's Clearing.\nde:Vor Tomtom knien\nes:Arrodíllate ante Tomtom\nfr:S'agenouiller devant Tomtom",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Tomtom"
+     ],
+     "places": [
+      "Stonescatter Wash",
+      "Griffonrook Run",
+      "Olia's Clearing"
+     ],
+     "spots": [
+      {
+       "name": "Tomtom",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50531.3,
+        32761.5
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Olia's Clearing",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50571,
+        32497
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 31,
+     "itemId": 73099,
+     "name": "Kneel before the Colossus",
+     "note": "Kneel before the Colossus in the Cliffside Fractal after freeing him from his bonds.",
+     "acquisition": "Kneel before the Colossus in the Cliffside Fractal after freeing him from his bonds.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Colossus (Cliffside Fractal)"
+     ],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2241,
+   "part": 2,
+   "name": "The Juggernaut II: The Perfected Hammer",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76741,
+     "name": "Basic Mithril Hammer Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort. (250x Basic Mithril Hammer)",
+     "acquisition": "Trade 250 Basic Mithril Hammers to a Master Weaponsmith.\nde:Requirierung von Standard-Mithril-Hämmern\nes:Requisa de martillo de mithril básico\nfr:Réquisition de marteau en mithril basique",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 73739,
+     "name": "The Art of Forging: Hammer Head Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging. (10x Bronze, 10x Iron, 10x Steel, 10x Darksteel, 10x Mithril, 10x Orichalcum, 5x Deldrimor Steel Hammer Heads)",
+     "acquisition": "Trade the following items to a Master Weaponsmith:\n10 Bronze Hammer Heads\n10 Iron Hammer Heads\n10 Steel Hammer Heads\n10 Darksteel Hammer Heads\n10 Mithril Hammer Heads\n10 Orichalcum Hammer Heads\n5 Deldrimor Steel Hammer Heads\nde:Die Kunst des Schmiedens: Hammerkopf-Ausgabe\nes:El arte de la forja: Edición para cabeza de martillo\nfr:L'art de la forge : édition de la tête de marteau",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 75204,
+     "name": "Mithril Hammer Head Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort. (250x Mithril Hammer Head)",
+     "acquisition": "Trade 250 Mithril Hammer Heads to a Master Weaponsmith.\nde:Requirierung von Mithril-Hammerköpfen\nes:Requisa de cabeza de martillo de mithril\nfr:Réquisition de tête de marteau en mithril",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 75751,
+     "name": "Weighted Hammer Head",
+     "note": "Speak to a Master Weaponsmith to learn the secret to weighting a weapon head. (Recipe earned by doing the above)",
+     "acquisition": "de:Ausbalancierter Hammerkopf\nes:Cabeza de martillo con peso\nfr:Tête de marteau lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 70461,
+     "name": "The Art of Woodworking: Hammer Haft Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of woodworking. (10x Green, 10x Soft, 10x Seasoned, 10x Hard, 10x Elder, 10x Ancient, 5x Spiritwood Large Hafts)",
+     "acquisition": "Trade the following items to a Master Weaponsmith:\n10 Large Green Hafts\n10 Large Soft Hafts\n10 Large Seasoned Hafts\n10 Large Hard Hafts\n10 Large Elder Hafts\n10 Large Ancient Hafts\n5 Large Spiritwood Hafts\nde:Die Kunst des Schnitzens: Hammerstiel-Ausgabe\nes:El arte de la carpintería: Edición para mango de martillo\nfr:L'art de la menuiserie : édition du manche de marteau",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 76323,
+     "name": "Elder Hammer Haft Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort. (250x Large Elder Hafts)",
+     "acquisition": "Trade 250 Large Elder Hafts to a Master Weaponsmith.\nde:Requirierung von Alten Hammerstielen\nes:Requisa de mango de martillo ancestral\nfr:Réquisition de manche de marteau ancestral",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73588,
+     "name": "Balanced Hammer Haft",
+     "note": "Speak to a Master Weaponsmith to discover the secret to balancing a haft. (Recipe earned by doing the above)",
+     "acquisition": "de:Ausbalancierter Hammerstiel\nes:Mango de martillo equilibrado\nfr:Manche de marteau équilibré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 72578,
+     "name": "Superior Hammer Forging Tools",
+     "note": "Speak to a Master Weaponsmith to learn the secrets of superior forging tools. (Recipe)",
+     "acquisition": "de:Überlegene Hammer-Schmiedewerkzeuge\nes:Herramientas para forjar martillos superiores\nfr:Outil de forge de marteau supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 74708,
+     "name": "Desert Magics: Hammer Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Hammer-Ausgabe\nes:Magia del desierto: Edición para martillo\nfr:La magie du désert : édition du marteau",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 72034,
+     "name": "Jungle Magics: Hammer Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Hammer-Ausgabe\nes:Magia de la selva: Edición para martillo\nfr:La magie de la jungle : édition du marteau",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76031,
+     "name": "Old World Magics: Hammer Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Hammer-Ausgabe\nes:Magia del viejo mundo: Edición para martillo\nfr:La magie du vieux monde : édition du marteau",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 70896,
+     "name": "Ancient Water Magics: Hammer Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Hammer-Ausgabe\nes:Magia de agua antigua: Edición para martillo\nfr:La magie de l'eau ancienne : édition du marteau",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75941,
+     "name": "Herbal Magics: Hammer Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Hammer-Ausgabe\nes:Magia de hierbas: Edición para martillo\nfr:La magie des herbes : édition du marteau",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 75924,
+     "name": "Stabilizing Magics: Hammer Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Hammer-Ausgabe\nes:Magia estabilizadora: Edición para martillo\nfr:La magie stabilisatrice : édition du marteau",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 74082,
+     "name": "The Juggernaut Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track. (10k Karma)",
+     "acquisition": "is required to purchase this item.\nde:Der Moloch, Band 2\nes:El Juggernaut, volumen 2\nfr:Le Mastodonte vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 74163,
+     "name": "The Colossus Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2468,
+   "part": 3,
+   "name": "The Juggernaut III: The Colossus",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72910,
+     "name": "Ooze Terrarium",
+     "note": "A container used to store and combine ooze essences to create a pet ooze. Recipe sold by Grandmaster Craftsman Hobbs.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 74411,
+     "name": "House a Tiny Blood Ooze",
+     "note": "Use your Ooze Terrarium to house a tiny ooze gathered from blood oozes.",
+     "acquisition": "Use your Ooze Terrarium to house a Tiny Blood Ooze gathered from Blood Oozes.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Blood Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ooze Terrarium",
+       "how": "craft"
+      },
+      {
+       "name": "Tiny Blood Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 73363,
+     "name": "House a Tiny Blue Ooze",
+     "note": "Use your Ooze Terrarium to house a tiny ooze gathered from blue oozes.",
+     "acquisition": "Use your Ooze Terrarium to house a Tiny Blue Ooze gathered from Blue Oozes.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Blue Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ooze Terrarium",
+       "how": "craft"
+      },
+      {
+       "name": "Tiny Blue Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 76078,
+     "name": "House a Tiny Red Ooze",
+     "note": "Use your Ooze Terrarium to house a tiny ooze gathered from red oozes.",
+     "acquisition": "Use your Ooze Terrarium to house a Tiny Red Ooze gathered from Red Oozes.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Red Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ooze Terrarium",
+       "how": "craft"
+      },
+      {
+       "name": "Tiny Red Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 74575,
+     "name": "House a Tiny Toxic Ooze",
+     "note": "Use your Ooze Terrarium to house a tiny ooze gathered from toxic oozes.",
+     "acquisition": "Use your Ooze Terrarium to house a Tiny Toxic Ooze gathered from Toxic Oozes.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Toxic Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ooze Terrarium",
+       "how": "craft"
+      },
+      {
+       "name": "Tiny Toxic Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 72723,
+     "name": "House a Tiny Translucent Ooze",
+     "note": "Use your Ooze Terrarium to house a tiny ooze gathered from translucent oozes.",
+     "acquisition": "Use your Ooze Terrarium to house a Tiny Translucent Ooze gathered from Translucent Oozes.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Translucent Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ooze Terrarium",
+       "how": "craft"
+      },
+      {
+       "name": "Tiny Translucent Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 75785,
+     "name": "House a Tiny Yellow Ooze",
+     "note": "Use your Ooze Terrarium to house a tiny ooze gathered from yellow oozes.",
+     "acquisition": "Use your Ooze Terrarium to house a Tiny Yellow Ooze gathered from Yellow Oozes.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Yellow Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ooze Terrarium",
+       "how": "craft"
+      },
+      {
+       "name": "Tiny Yellow Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 73406,
+     "name": "House a Glob of Chromatic Ooze",
+     "note": "Use your Ooze Terrarium to house a tiny ooze gathered from chromatic oozes.",
+     "acquisition": "Use your Ooze Terrarium to house a Glob of Chromatic Ooze gathered from Chromatic Oozes.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Chromatic Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ooze Terrarium",
+       "how": "craft"
+      },
+      {
+       "name": "Glob of Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 74113,
+     "name": "Tiny Chromatic Ooze",
+     "note": "Created by combining ooze essences in the Ooze Terrarium.",
+     "acquisition": "Fill up your Ooze Terrarium with all the oozes listed before.\nde:Winziger chromatischer Schleim\nes:Légamo cromático minúsculo\nfr:Limon chromatique minuscule",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ooze Terrarium",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 70921,
+     "name": "Intoxicated Ooze",
+     "note": "Feed Ooze Booze to your Tiny Chromatic Ooze. Doctor Bleent in Metrica Province has been conducting brewing experiments on ooze.",
+     "acquisition": "Feed a Bottle of Experimental Ooze Booze to your Tiny Chromatic Ooze.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Doctor Bleent"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Doctor Bleent",
+       "zone": "Metrica Province",
+       "coords": [
+        41417,
+        35604
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Bottle of Experimental Ooze Booze",
+       "how": "buy"
+      },
+      {
+       "name": "Tiny Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 75384,
+     "name": "Expanding Ooze",
+     "note": "Feed Growth Tonic to your Tiny Chromatic Ooze. Chieftain Seegor of Degun Shun has been known to offer the brew after helping his tribe.",
+     "acquisition": "Feed Growth Tonic to your Tiny Chromatic Ooze.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Chieftain Seegor"
+     ],
+     "places": [
+      "Degun Shun"
+     ],
+     "spots": [
+      {
+       "name": "Chieftain Seegor",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63757,
+        30241.6
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Growth Tonic",
+       "how": "buy"
+      },
+      {
+       "name": "Tiny Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 75627,
+     "name": "Inscrutable Ooze",
+     "note": "Feed Mystery Meat to your Tiny Chromatic Ooze. A common food enjoyed by norn and charr alike.",
+     "acquisition": "Feed a Stick of Mystery Meat to your Tiny Chromatic Ooze.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Stick of Mystery Meat",
+       "how": "buy"
+      },
+      {
+       "name": "Tiny Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 71505,
+     "name": "Incubated Ooze",
+     "note": "Feed Petri Dish Delight to your Tiny Chromatic Ooze. Gastronome Plikk has expanded her selection to include this traditional asuran delicacy.",
+     "acquisition": "Feed a Petri Dish Delight to your Tiny Chromatic Ooze.",
+     "zones": [
+      "Rata Sum"
+     ],
+     "events": [],
+     "npcs": [
+      "Gastronome Plikk"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Petri Dish Delight",
+       "how": "buy"
+      },
+      {
+       "name": "Tiny Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 77188,
+     "name": "Stimulated Ooze",
+     "note": "Feed Murellow Stimulant Snack to your Tiny Chromatic Ooze. Rykskott has been known to use this snack while training murellow in Dredgehaunt Cliffs.",
+     "acquisition": "Feed a Murellow Stimulant Snack to your Tiny Chromatic Ooze.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Murellow Trainer Rykskott",
+      "Murellow"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Murellow Trainer Rykskott",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52368,
+        33828
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Murrellow Stimulant Snack",
+       "how": "buy"
+      },
+      {
+       "name": "Tiny Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 72636,
+     "name": "Experimental Ooze",
+     "note": "Feed Experimental Remnant to your Tiny Chromatic Ooze. Rakkan offers this food for a reasonable price after defeating the Risen Broodmother in Cursed Shore.",
+     "acquisition": "Feed an Experimental Remnant to your Tiny Chromatic Ooze.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Destroy the Risen broodmother to free Rakkan"
+     ],
+     "npcs": [
+      "Rakkan"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Rakkan",
+       "zone": "Cursed Shore",
+       "coords": [
+        43651.7,
+        42359.7
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Destroy the Risen broodmother to free Rakkan",
+       "zone": "Cursed Shore",
+       "coords": [
+        43331,
+        42171
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Experimental Remnant",
+       "how": "buy"
+      },
+      {
+       "name": "Tiny Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 72322,
+     "name": "Disgruntled Ooze",
+     "note": "Feed Grumble Cakes to your Tiny Chromatic Ooze. This delightful cake can sometimes be found in the Dragon Chest after defeating the Shatterer.",
+     "acquisition": "Feed a Grumble Cake to your Tiny Chromatic Ooze.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "The Shatterer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "The Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Grumble Cake",
+       "how": null
+      },
+      {
+       "name": "Tiny Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 72709,
+     "name": "Mystic Chromatic Ooze",
+     "note": "Created after feeding food items to your Tiny Chromatic Ooze.",
+     "acquisition": "Feed your Tiny Chromatic Ooze all the items listed in before.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Tiny Chromatic Ooze",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 74392,
+     "name": "Singed Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and go into the lava at the heart of Mount Maelstrom.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and go into the lava at the heart of Mount Maelstrom. Walk into the lava northwest of Maelstrom's Waypoint, just north of where the two promontories jut out over the lava.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 74587,
+     "name": "Frozen Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and enter the icy grave when fighting Claw of Jormag.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and enter the Icy Grave when fighting Claw of Jormag.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Claw of Jormag"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 75432,
+     "name": "Electrified Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and get hit by the electrified ground while fighting the Golem Mark II.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and get hit by the electrified ground while fighting the Golem Mark II.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Inquest Golem Mark II"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Inquest Golem Mark II",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53952,
+        38922.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 75702,
+     "name": "Flattened Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and get flattened by a Stomper in the Molten Furnace Fractal.",
+     "acquisition": "During the last fight of the Molten Furnace Fractal coat yourself with Mystic Chromatic Ooze and stand directly underneath a Stomper (the weapons test causing shockwaves) to be flattened.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Molten Furnace Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 72512,
+     "name": "Digested Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and get eaten by the Jellyfish Beast in the Aquatic Ruins Fractal.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and get eaten by the Jellyfish Beast in the Aquatic Ruins Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jellyfish Beast"
+     ],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 71080,
+     "name": "Irradiated Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and enter the radiation chamber in the Thaumanova Fractal.",
+     "acquisition": "This can be obtained in the Cooling Chamber of the Thaumanova Reactor Fractal.\nMake sure to have your Ooze on before entering. You only need enter the first section, not the main room.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 71124,
+     "name": "Phytotoxic Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and gather all 3 varieties of phytotoxin from the Crimson Jungle Worm.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and gather all three varieties of Phytotoxin Cloud during the event Defeat the crimson head of the great jungle wurm as part of the Triple Trouble meta-event in Bloodtide Coast.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Defeat the crimson head of the great jungle wurm",
+      "Triple Trouble"
+     ],
+     "npcs": [
+      "Phytotoxin Cloud"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the crimson head of the great jungle wurm",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        49502,
+        34609
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Triple Trouble",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        49693,
+        34901
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 70515,
+     "name": "Agonized Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and take Agony Damage in the Fractals of the Mist.",
+     "acquisition": "Use the Mystic Chromatic Ooze and take Agony damage in the Fractals of the Mists.\nThis can be done in the Mistlock Observatory, at the agony test next to Chronicle Mistwalker.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Chronicle Mistwalker"
+     ],
+     "places": [
+      "Fractals of the Mists",
+      "Mistlock Observatory"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 74864,
+     "name": "Poisoned Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and get hit by the poisoned environment while fighting Old Tom in the Uncategorized Fractal.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and get hit by the poisoned environment while fighting Old Tom in the Uncategorized Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Old Tom"
+     ],
+     "places": [
+      "Uncategorized Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 75651,
+     "name": "Gravewater Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and take damage in Tequatl's watery grave.",
+     "acquisition": "Use the Mystic Chromatic Ooze and enter the Watery Grave beneath the beach at Splintered Coast. You can either do this:\nDuring the fight with Tequatl by being hit by one of his melee AoE attacks, launched when Tequatl flies away at 75%, 50% and 25% (Tequatl is often stunned at 50% and 25% preventing it from using the attack).\nAfter the fight by interacting with the Watery Grave portal to the west of the chest in the water (by the Krewe Researcher, on the face of a cliff).",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Tequatl the Sunless",
+      "Krewe Researcher"
+     ],
+     "places": [
+      "Splintered Coast"
+     ],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Watery Grave",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48287,
+        38597
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 27,
+     "itemId": 70517,
+     "name": "Corrupted Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and be affected by Corruption while fighting the Risen Priest of Grenth.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and be affected by Corruption while fighting the Risen Priest of Grenth.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Risen Priest of Grenth"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 73928,
+     "name": "Aerated Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and fall for 10 seconds without touching the ground.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and fall for 10 seconds without touching the ground.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 71524,
+     "name": "Polarized Ooze",
+     "note": "Coat yourself with your Mystic Chromatic Ooze and get hit by lasers in the Spekks's Laboratory jumping puzzle.",
+     "acquisition": "Coat yourself with your Mystic Chromatic Ooze and get hit by the lasers at the end of the Spekks's Laboratory jumping puzzle.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Spekks's Laboratory"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mystic Chromatic Ooze",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 30,
+     "itemId": 70631,
+     "name": "The Juggernaut Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Der Moloch, Band 3\nes:El Juggernaut, volumen 3\nfr:Le Mastodonte vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 31,
+     "itemId": 71134,
+     "name": "Perfected Hammer",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

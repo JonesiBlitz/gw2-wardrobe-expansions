@@ -1,0 +1,1790 @@
+{
+ "weapon": "Sunrise",
+ "generatedAt": "2026-12-12T16:54:03.601Z",
+ "collections": [
+  {
+   "achievementId": 2253,
+   "part": 1,
+   "name": "Sunrise I: The Experimental Daysword",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73334,
+     "name": "Homeland Reclaimer",
+     "note": "Hint: Help the charr reclaim their homeland in the Urban Battleground Fractal.",
+     "acquisition": "Found in the final chest after completing the Urban Battleground Fractal.\nde:Heimat-Rückeroberer\nes:Reclamador del hogar\nfr:Récupérateur de la terre natale",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 75968,
+     "name": "Sunbringer",
+     "note": "Hint: Loot from the chest after defeating Tequatl the Sunless.",
+     "acquisition": "de:Sonnenbringer\nes:Portador del sol\nfr:Porteur du soleil",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 76043,
+     "name": "Sacrifice Savior",
+     "note": "Hint: Save the captives from sacrifice and defeat the grawl shaman in the Volcanic Fractal.",
+     "acquisition": "Found in the final chest after completing the Volcanic Fractal.\nde:Opferretter\nes:Salvador del sacrificio\nfr:Sauveur des sacrifiés",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Volcanic Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73330,
+     "name": "Hinterlands Liberator",
+     "note": "Hint: Free captives from their imprisonment by bandits or centaurs in Harathi Hinterlands.",
+     "acquisition": "",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 77260,
+     "name": "Caledon Liberator",
+     "note": "Hint: Defend (or free) the quaggans of Soggorsort from krait slavers in Caledon Forest.",
+     "acquisition": "de:Caledon-Befreier\nes:Libertador de Caledon\nfr:Libérateur de Caledon",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Soggorsort"
+     ],
+     "spots": [
+      {
+       "name": "Soggorsort",
+       "zone": "Caledon Forest",
+       "coords": [
+        43736,
+        33569
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 72890,
+     "name": "Kessex Liberator",
+     "note": "Hint: Free the quaggan hatchlings imprisoned by the krait in Viathan Lake at the heart of Kessex Hills.",
+     "acquisition": "de:Kessex-Befreier\nes:Libertador de Kessex\nfr:Libérateur de Kessex",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Viathan Lake"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73682,
+     "name": "Brisban Liberator",
+     "note": "Hint: Defend (or free) the skritt from enslavement from the Nightmare Court at Zinder Slope in Brisban Wildlands.",
+     "acquisition": "de:Brisban-Befreier\nes:Libertador de las Brisbanas\nfr:Libérateur de Brisban",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Zinder Slope"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 72814,
+     "name": "Zephyrite Liberator",
+     "note": "Hint: Rescue the captive Zephyrites from the Inquest in Dry Top.",
+     "acquisition": "de:Zephyriten-Befreier\nes:Libertador cefirita\nfr:Libérateur des Zéphyrites",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Rescue the captive Zephyrites"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Rescue the captive Zephyrites",
+       "zone": "Dry Top",
+       "coords": [
+        38446,
+        32763
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 70457,
+     "name": "Hawke Liberator",
+     "note": "Hint: Defend (or free) the villagers of Halkor Meadows from harpy captivity in Fields of Ruin.",
+     "acquisition": "de:Falke-Befreier\nes:Libertador de Halcón\nfr:Libérateur de Noirfaucon",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Halkor Meadows"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 72942,
+     "name": "Hylek Defender",
+     "note": "Hint: Help the hylek defend the Zintl Holy Grounds in Sparkfly Fen.",
+     "acquisition": "",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Zintl Holy Grounds"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 75069,
+     "name": "Blazeridge Defender",
+     "note": "Hint: Help defend the Steeleye Span when it is being attacked by branded creatures.",
+     "acquisition": "Successfully complete any of the events related to The Steeleye Span meta event in Steeleye Span, around the Steeleye Waypoint.\nThe event Protect Tribune Steelgrip does not award the trophy, however it is quickly followed up by a repair event which does on a success.\nde:Flammenkamm-Verteidiger\nes:Defensor de las Crestafulgurante\nfr:Défenseur de la strie flamboyante",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "The Steeleye Span",
+      "Protect Tribune Steelgrip"
+     ],
+     "npcs": [],
+     "places": [
+      "Steeleye Span"
+     ],
+     "spots": [
+      {
+       "name": "Protect Tribune Steelgrip",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62474,
+        31667
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 76300,
+     "name": "Lornar's Defender",
+     "note": "Hint: Defend Lornar's Pass from an insurgence of steam creatures.",
+     "acquisition": "",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 72128,
+     "name": "World Defender",
+     "note": "Hint: Defeat the Shadow Behemoth as he attempts to cross over from the Underworld.",
+     "acquisition": "de:Welt-Verteidiger\nes:Defensor del mundo\nfr:Défenseur du monde",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Defeat the shadow behemoth"
+     ],
+     "npcs": [
+      "Shadow Behemoth"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the shadow behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Shadow Behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 76045,
+     "name": "Savior of the Moletariate",
+     "note": "Hint: Help aid the dredge rebellion in Frostgorge Sound.",
+     "acquisition": "",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 72434,
+     "name": "Settlement Supporter",
+     "note": "Hint: Help defend the settlements on Southsun Cove by defeating the Karka Queen.",
+     "acquisition": "",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2278,
+   "part": 2,
+   "name": "Sunrise II: The Perfected Daysword",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 70927,
+     "name": "Basic Mithril Daysword Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Give 250 Basic Mithril Greatswords to a Master Weaponsmith after acquiring Sunrise Vol. 2.\nde:Requirierung von Standard-Mithril-Tagschwertern\nes:Requisa de espada de día de mithril básica\nfr:Réquisition d'épée diurne en mithril basique",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71760,
+     "name": "The Art of Forging: Daysword Blade Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Give the following items to a Master Weaponsmith after acquiring the Basic Mithril Daysword Requisition:\nBronze Greatsword Blade (10)\nIron Greatsword Blade (10)\nSteel Greatsword Blade (10)\nDarksteel Greatsword Blade (10)\nMithril Greatsword Blade (10)\nOrichalcum Greatsword Blade (10)\nDeldrimor Steel Greatsword Blade (5)\nde:Die Kunst des Schmiedens: Tagschwertschneiden-Ausgabe\nes:El arte de la forja: Edición para filo de espada de día\nfr:L'art de la forge : édition de la lame d'épée diurne",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 73335,
+     "name": "Mithril Daysword Blade Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Give 250 Mithril Greatsword Blades to a Master Weaponsmith after acquiring the Basic Mithril Daysword Requisition.\nde:Requirierung von Mithril-Tagschwertschneiden\nes:Requisa de filo de espada de día de mithril\nfr:Réquisition de lame d'épée diurne en mithril",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 72101,
+     "name": "Weighted Daysword Blade",
+     "note": "Speak to a Master Weaponsmith to learn the secret of weighting a blade.",
+     "acquisition": "de:Gewichtete Tagschwertschneide\nes:Filo de espada de día con peso\nfr:Lame d'épée diurne lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 71169,
+     "name": "The Art of Forging: Daysword Hilt Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Give the following items to a Master Weaponsmith after acquiring the Basic Mithril Daysword Requisition:\nBronze Greatsword Hilt (10)\nIron Greatsword Hilt (10)\nSteel Greatsword Hilt (10)\nDarksteel Greatsword Hilt (10)\nMithril Greatsword Hilt (10)\nOrichalcum Greatsword Hilt (10)\nDeldrimor Steel Greatsword Hilt (5)\nde:Die Kunst des Schmiedens: Tagschwertheft-Ausgabe\nes:El arte de la forja: Edición para empuñadura de espada de día\nfr:L'art de la forge : édition de garde d'épée diurne",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 73385,
+     "name": "Mithril Daysword Hilt Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Give 250 Mithril Greatsword Hilts to a Master Weaponsmith after acquiring the Basic Mithril Daysword Requisition.\nde:Requirierung von Mithril-Tagschwertheften\nes:Requisa de empuñadura de espada de día de mithril\nfr:Réquisition de garde d'épée diurne en mithril",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 76945,
+     "name": "Balanced Daysword Hilt",
+     "note": "Speak to a Master Weaponsmith to learn the secret of balancing a hilt.",
+     "acquisition": "de:Ausbalanciertes Tagschwertheft\nes:Empuñadura de espada de día equilibrada\nfr:Garde d'épée diurne équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 71619,
+     "name": "Superior Daysword Forging Tools",
+     "note": "Speak to a Master Weaponsmith to learn the secrets of superior forging tools.",
+     "acquisition": "de:Überlegene Tagschwert-Schmiedewerkzeuge\nes:Herramientas para forjar espadas de día superiores\nfr:Outils de forge d'épée diurne supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72788,
+     "name": "Desert Magics: Daysword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Tagschwert-Ausgabe\nes:Magia del desierto: Edición para espada diurna\nfr:La magie du désert : édition de l'épée diurne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 70643,
+     "name": "Jungle Magics: Daysword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Tagschwert-Ausgabe\nes:Magia de la selva: Edición para espada diurna\nfr:La magie de la jungle : édition de l'épée diurne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 77111,
+     "name": "Old World Magics: Daysword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Tagschwert-Ausgabe\nes:Magia del viejo mundo: Edición para espada diurna\nfr:La magie du vieux monde : édition de l'épée diurne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 72281,
+     "name": "Ancient Water Magics: Daysword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Tagschwert-Ausgabe\nes:Magia de agua antigua: Edición para espada diurna\nfr:La magie de l'eau ancienne : édition de l'épée diurne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 71506,
+     "name": "Herbal Magics: Daysword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Tagschwert-Ausgabe\nes:Magia de hierbas: Edición para espada diurna\nfr:La magie des herbes : édition de l'épée diurne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 72536,
+     "name": "Stabilizing Magics: Daysword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Tagschwert-Ausgabe\nes:Magia estabilizadora: Edición para espada diurna\nfr:La magie stabilisatrice : édition de l'épée diurne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 71799,
+     "name": "Sunrise Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 70853,
+     "name": "Dawn Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2630,
+   "part": 3,
+   "name": "Sunrise III: Dawn",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75966,
+     "name": "Illuminator",
+     "note": "Hint: Recipe purchased from Grandmaster Craftsman Hobbs. Purchase Recipe: Illuminator for 5,005 from Grandmaster Craftsman Hobbs in Trader's Forum.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 72808,
+     "name": "Hidden Sunlight",
+     "note": "Hint: Use the Illuminator to capture the Cluster of Light in the Hidden Garden jumping puzzle in Mount Maelstrom. This is just one of the four possible entrances, for the full list, check Hidden Garden jumping puzzle for more info.",
+     "acquisition": "Double-click your Illuminator in front of the Cluster of Light in the Hidden Garden jumping puzzle in Mount Maelstrom.\nThe Cluster of Light is found at the highest point of the puzzle, atop the large tree, past the Sylvan Chest.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [
+      {
+       "name": "Cluster of Light",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54195,
+        38227
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Sylvan Chest",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54212,
+        38205
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 76769,
+     "name": "Smoky Sunlight",
+     "note": "Hint: Use the Illuminator to capture the light at the top of the Cliffside Fractal.",
+     "acquisition": "Double-click your Illuminator at the top of the Cliffside Fractal where the final fight occurs, near the fence with the Raven.\nde:Rauchiges Sonnenlicht\nes:Luz solar humeante\nfr:Rayon de soleil enfumé",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Raven (NPC)"
+     ],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 76213,
+     "name": "Guiding Light",
+     "note": "Hint: Use the Illuminator to capture the light at the top of the Lion's Arch Lighthouse.",
+     "acquisition": "Double-click the Illuminator while standing at the top of , the lighthouse in the south of Sanctum Harbor in Lion's Arch, southwest of Claw Island Portage Waypoint.\nde:Leitendes Licht\nes:Luz guía\nfr:Guide lumineux",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Phoenix Roost",
+      "Sanctum Harbor"
+     ],
+     "spots": [
+      {
+       "name": "Phoenix Roost",
+       "zone": "Lion's Arch",
+       "coords": [
+        48715,
+        32076
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 74992,
+     "name": "Wealdwood Light",
+     "note": "Hint: Use the Illuminator on the Pyrite Peninsula in Malchor's Leap. Activate near the light orb of the Metal Forest hero challenge in The Wealdwood — !function(){const t=document.getElementById('gamelink-6');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Double-click your Illuminator near the Metal Forest, found north from the Waste Hollows Waypoint on the Pyrite Peninsula in Malchor's Leap.\nde:Freiwald-Licht\nes:Luz de Bosqueclaro\nfr:Lumière du Bois de Weald",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula",
+      "The Wealdwood"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "The Wealdwood",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46686,
+        40202
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 72533,
+     "name": "Golden Orrian Light",
+     "note": "Hint: Use the Illuminator to capture light from The Wreck of the Golden Vanity in Cursed Shore. Activate near the underwater light orb at The Wreck of the Golden Vanity — !function(){const t=document.getElementById('gamelink-8');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length by the Captain's Log hero challenge.",
+     "acquisition": "Double-click your Illuminator in front of the Orrian Power Orb, a glowing ball found near the Captain's Log hero challenge within the Harrowed Sea, northwest from Meddler's Waypoint.\nde:Goldenes orrianisches Licht\nes:Luz dorada orriana\nfr:Lumière dorée orrienne",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Wreck of the Golden Vanity",
+      "Harrowed Sea"
+     ],
+     "spots": [
+      {
+       "name": "The Wreck of the Golden Vanity",
+       "zone": "Cursed Shore",
+       "coords": [
+        43109,
+        43577
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Captain's Log",
+       "zone": "Cursed Shore",
+       "coords": [
+        43126,
+        43568
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Orrian Power Orb",
+       "zone": "Cursed Shore",
+       "coords": [
+        43112,
+        43569
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73572,
+     "name": "Bioluminescence",
+     "note": "Hint: Pick up a luminous plant in the Aquatic Ruins Fractal and use the Illuminator to capture its light.",
+     "acquisition": "Pick up a Luminous Plant during the dark path of the Aquatic Fractal.\nDespite the hint, no activation of the Illuminator is required.\nde:Biolumineszenz\nes:Bioluminiscencia (trofeo)\nfr:Bioluminescence",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75125,
+     "name": "Radioactive Brightness",
+     "note": "Hint: Loot this after killing the Thaumanova Anomaly in the Thaumanova Reactor Fractal, and use the Illuminator to capture its light. Automatically looted from the end chest without using the Illuminator.",
+     "acquisition": "Found in the chest after killing the Thaumanova Anomaly in the Thaumanova Reactor Fractal.\nActivation of the Illuminator is not required, nor is even having the Illuminator in your inventory.\nde:Radioaktive Helligkeit\nes:Brillo radioactivo\nfr:Luminosité radioactive",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Thaumanova Anomaly"
+     ],
+     "places": [
+      "Thaumanova Reactor Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 77062,
+     "name": "Frosty Glow",
+     "note": "Hint: Use the Illuminator to capture the light of the glowing ice pillar in Underground Facility Fractal.",
+     "acquisition": "Double-click your Illuminator close to the ice pillar, found in the final room of the Underground Facility Fractal.\nde:Frostiges Leuchten\nes:Resplandor de escarcha\nfr:Lueur de givre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Underground Facility Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 74488,
+     "name": "Stormlight",
+     "note": "Hint: Use the Illuminator to capture the light after killing Mai Trin in her boss fractal.",
+     "acquisition": "Double-click your Illuminator in the boss room of the Captain Mai Trin Boss Fractal.\nDespite the hint, you don't have to defeat the boss, just use the Illuminator in the boss room.\nde:Sturmlicht\nes:Luz de tormenta\nfr:Lumière d'orage",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Mai Trin"
+     ],
+     "places": [
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74896,
+     "name": "Branded Glow",
+     "note": "Hint: Use the Illuminator to capture the light near the end chest of the Branded Mine jumping puzzle in Fields of Ruin.",
+     "acquisition": "Double-click your Illuminator near the Grand Chest found at the end of the Branded Mine jumping puzzle in Fields of Ruin.\nde:Gebrandmarktes Leuchten\nes:Resplandor marcado\nfr:Lueur stigmatisée",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Branded Mine"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 76144,
+     "name": "Chaotic Light",
+     "note": "Hint: Use the Illuminator to capture the light near the end chest of the Chaos Crystal Cavern jumping puzzle in Iron Marches.",
+     "acquisition": "Double-click your Illuminator at the location of the Grand Chest at the end of the Chaos Crystal Cavern jumping puzzle in Iron Marches.\nde:Chaotisches Licht\nes:Luz caótica\nfr:Lumière chaotique",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Chaos Crystal Cavern"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74399,
+     "name": "Watery Glow",
+     "note": "Hint: Use the Illuminator to capture the light of the glowing waterfall in Demongrub Pits in Queensdale.",
+     "acquisition": "Double-click the Illuminator at the midpoint of the waterfall found at the end of the Demongrub Pits (jumping puzzle).\nClimb up the waterfall by following the rocks on the left side, behind the Grand Chest. Once you've made your way atop the waterfall, drop down to the second level where you can use the Illuminator.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Demongrub Pits",
+      "Demongrub Pits (jumping puzzle)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 72646,
+     "name": "Collapsed Skylight",
+     "note": "Hint: Use the Illuminator to capture the light near the end chest of The Collapsed Observatory jumping puzzle in Kessex Hills.",
+     "acquisition": "Double-click the Illuminator near the Grand Chest found at the end of the The Collapsed Observatory jumping puzzle in Kessex Hills.\nde:Eingestürzte Luke\nes:Luz celestial derrumbada\nfr:Azumière effondrée",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Collapsed Observatory"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 76261,
+     "name": "Fawcett's Sunbeam",
+     "note": "Hint: Use the Illuminator to capture one of the sunbeams in the cavern near the end of the Fawcett's Bounty jumping puzzle in Harathi Hinterlands.",
+     "acquisition": "Double-click your Illuminator at one of the two yellow beams of light found underwater, near the end of the Fawcett's Bounty jumping puzzle in Harathi Hinterlands.\nde:Fawcetts Sonnenstrahl\nes:Rayo de sol de Fawcett\nfr:Rayon de soleil de Fawcett",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Fawcett's Bounty"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 74400,
+     "name": "Illusory Light",
+     "note": "Hint: Use the Illuminator to capture the light of energy beams at the top of the Second Aetherblade Site in Gendarran Fields. In the Not So Secret jumping puzzle in Broadhollow Bluffs, take the route to the Diving Goggles. Activate while standing on the floating cloaking device high above the airship, the source of the four light blue energy beams that radiate out to cloak the entire base. Carefully jump down onto it from the platform just before the Diving Goggles.",
+     "acquisition": "Follow the route that is normally taken through the Not So Secret jumping puzzle to reach the diving goggles. On the penultimate platform, turn around to face the orb floating on the energy beams, and jump across to it. Once there, double-click your Illuminator.\nde:Illusionäres Licht\nes:Luz ilusoria\nfr:Lumière illusoire",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Second Aetherblade Site",
+      "Not So Secret",
+      "Broadhollow Bluffs"
+     ],
+     "spots": [
+      {
+       "name": "Second Aetherblade Site",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48071,
+        30686
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 76079,
+     "name": "Leylight",
+     "note": "Hint: Use the Illuminator to capture a glowing stream of ley-line energy in the Cavern of the Shining Lights in Dry Top.",
+     "acquisition": "Double-click your Illuminator near a ley-line energy stream in the Cavern of the Shining Lights in Dry Top.\nThe closest functional ley-line stream can be found in the western portion of the cavern, along the north wall just before getting to the room with Omadd's Machine.\nde:Ley-Licht\nes:Luz ley\nfr:Lumière des lignes de force",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cavern of the Shining Lights",
+      "Omadd's Machine"
+     ],
+     "spots": [
+      {
+       "name": "Omadd's Machine",
+       "zone": "Dry Top",
+       "coords": [
+        36798,
+        33348
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 70614,
+     "name": "Griffonrook Glow",
+     "note": "Hint: Use the Illuminator to capture the light near the teleportation stone at the bottom of Griffonrook Run in Lornar's Pass.The entrance to the puzzle is located underwater on the left or west side of the river.",
+     "acquisition": "Enter the Griffonrook Run jumping puzzle and locate the Teleportation Stone. Once you're in front of it, double-click your Illuminator.\nThe Teleportation Stone can be found on the lower level, before starting the jumping puzzle.\nde:Greifen-Turm-Leuchten\nes:Resplandor de Torre del Grifo\nfr:Lueur de Griffonroc",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Griffonrook Run",
+      "Griffonrook Run (jumping puzzle)"
+     ],
+     "spots": [
+      {
+       "name": "Griffonrook Run (jumping puzzle)",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50716,
+        33363
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 77051,
+     "name": "Dwayna's Light",
+     "note": "Hint: Use the Illuminator to capture the light at the purified Dwayna shrine in Malchor's Leap.If the Temple of Dwayna is contested, you will need to defeat the possessed statue of Dwayna before you can activate your Illuminator.",
+     "acquisition": "Double-click your Illuminator in front of the Altar of Dwayna, found at the Cathedral of Zephyrs in Malchor's Leap.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Defeat the possessed statue of Dwayna"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the possessed statue of Dwayna",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44778,
+        40631
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Altar of Dwayna",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44788,
+        40582
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 74215,
+     "name": "Misty Glow",
+     "note": "Hint: Use the Illuminator to capture the light of the hidden grotto in the Grove. To reach the hidden grotto, head west from Ronan's Waypoint — !function(){const t=document.getElementById('gamelink-23');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length and go north. There will be a small pond which holds the entrance (west of The House of Aife). Continue swimming through the underwater cave until you reach the surface of the grotto.",
+     "acquisition": "Double-click your Illuminator while inside the hidden grotto of the Grove.\nTo reach the hidden grotto, head from Ronan's Waypoint and go north. There will be a small pond which holds the entrance (west of The House of Aife). Continue swimming through the underwater cave until you reach the surface of the grotto.\nde:Nebeliges Leuchten\nes:Resplandor de niebla\nfr:Lueur brumeuse",
+     "zones": [
+      "The Grove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ronan's Bower",
+      "The House of Aife"
+     ],
+     "spots": [
+      {
+       "name": "The House of Aife",
+       "zone": "The Grove",
+       "coords": [
+        43170,
+        37247
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 71451,
+     "name": "Tropical Sunlight",
+     "note": "Hint: Use the Illuminator to capture the light on the island at the end of the Skipping Stones jumping puzzle in Southsun Cove.",
+     "acquisition": "Double-click your Illuminator at the small island found opposite the Grand Chest, at the end of the Skipping Stones jumping puzzle.\nAny location on the island works, as long as you've passed the broken ship.\nde:Tropisches Sonnenlicht\nes:Luz solar tropical\nfr:Rayon de soleil tropical",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Skipping Stones"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 74945,
+     "name": "Demetra's Illumination",
+     "note": "Hint: Use the Illuminator to capture the light near the Dwayna statue in the Ruins of Holy Demetra in Harathi Hinterlands.",
+     "acquisition": "Activate the Illuminator in front of the Statue of Dwayna found within the  in the Ruins of Holy Demetra.\nde:Demetras Erleuchtung\nes:Iluminación de Demetra\nfr:Illumination de Demetra",
+     "zones": [
+      "Divinity's Reach",
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ruins of Holy Demetra"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 71263,
+     "name": "Icy Light",
+     "note": "Hint: Use the Illuminator to capture the sunbeam in the caves near Krok's Ruin in Frostgorge Sound.",
+     "acquisition": "Double-click your Illuminator in front of the Kodan Flagstand closest to Krok's Ruin, found east from the Groznev Waypoint.\nThe Flagstand does not need to be captured in order to use the Illuminator. Flagstand located South East of Krok's Ruin.\nde:Eisiges Licht\nes:Luz helada\nfr:Lumière glacée",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Krok's Ruin"
+     ],
+     "spots": [
+      {
+       "name": "Krok's Ruin",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        54104,
+        27452
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 74572,
+     "name": "Loreclaw's Light",
+     "note": "Hint: Use the Illuminator to capture the sunbeam in the treasure room of the Loreclaw Expanse jumping puzzle in Plains of Ashford.",
+     "acquisition": "Double-click your Illuminator inside the room with a Treasure Chest, found after jumping through a waterfall. The easiest place in the treasure room to do so is by the Journal located on the floor near the chest.\nTo reach the Treasure Chest you must enter the Loreclaw Expanse jumping puzzle in Plains of Ashford, and reach the waterfall, which is found about halfway through the jumping puzzle.\nde:Sagenklauen-Licht\nes:Luz de Garrafolclore\nfr:Lumière de Fablegriffe",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Loreclaw Expanse",
+      "Loreclaw Expanse (jumping puzzle)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 76555,
+     "name": "Ghostly Light",
+     "note": "Hint: Use the Illuminator to capture the light near the ghostly treasure at Fort Cadence in Sparkfly Fen.The treasure is located in front of Veteran Captain Ferrine, near the Spooky Luka the Disbeliever hero challenge.",
+     "acquisition": "Double-click the Illuminator in front of the hoard of ghostly treasure found by Veteran Captain Ferrine on the bottom floor of The Shattered Keep, near the  Spooky Luka the Disbeliever hero challenge. The entrance is north of Fort Cadence Waypoint in Sparkfly Fen.\nde:Geisterhaftes Licht\nes:Luz fantasmal\nfr:Lumière fantomatique",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Captain Ferrine",
+      "Spooky Luka the Disbeliever"
+     ],
+     "places": [
+      "The Shattered Keep",
+      "Fort Cadence"
+     ],
+     "spots": [
+      {
+       "name": "Spooky Luka the Disbeliever",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49646,
+        35505
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 73900,
+     "name": "Cleansing Light",
+     "note": "Hint: Use the Illuminator to capture the sunbeam in the caves near Lightfoot Passage in Straits of Devastation.",
+     "acquisition": "Double-click your Illuminator underneath the sunbeam found in a cave system north of Cadrigan's Jetty.\nTo reach the cave, start from the Fort Trinity Waypoint and go southeast.\nde:Reinigendes Licht\nes:Luz purificadora\nfr:Lumière purifiante",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Lightfoot Passage",
+      "Cadrigan's Jetty"
+     ],
+     "spots": [
+      {
+       "name": "Cadrigan's Jetty",
+       "zone": "Straits of Devastation",
+       "coords": [
+        50297,
+        40730
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 75721,
+     "name": "Unguent Illumination",
+     "note": "Hint: Use the Illuminator to capture the sunbeam in the Unguent Den in Mount Maelstrom.",
+     "acquisition": "Double-click your Illuminator at the beam of light inside the cave found in the Unguent Den in Mount Maelstrom.\nTo reach the cave, start from the Gauntlet Waypoint and go west.\nde:Salben-Lichtschein\nes:Iluminación de ungüento\nfr:Illumination de l'onguent",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Unguent Den"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 75327,
+     "name": "Jeztar Glow",
+     "note": "Hint: Use the Illuminator to capture the sunbeam in the hidden cave behind Jeztar Falls in Metrica Province.The entrance to the hidden cave is located underwater, below the bridge of floating arrow tiles in front of the waterfall in eastern Jeztar Falls.",
+     "acquisition": "Double-click your Illuminator on the patch of green land found inside the cave at Jeztar Falls.\nTo find the cave (and its entrance), head east of the Jeztar Falls Waypoint, towards the waterfall. Go underwater through a cave system until you reach the surface level of the cave. The patch of green land can be found near the Veteran Crazy Inquest Researcher.\nde:Jeztar-Leuchten\nes:Resplandor de Jeztar\nfr:Lueur de Jeztar",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Crazy Inquest Researcher"
+     ],
+     "places": [
+      "Jeztar Falls"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 77264,
+     "name": "Luminate Illumination",
+     "note": "Hint: Use the Illuminator to capture one of the light beams at Luminates Plant in Metrica Province.",
+     "acquisition": "Double-click your Illuminator near one of the two yellow light beams found in front of the buildings at Luminates Plant.\nIt is enough to stand in front of the beam to activate the Illuminator.\nde:Lichtschein der Luminatin\nes:Iluminación de los Luminosos\nfr:Illumination de Luminaria",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Luminates Plant"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 72029,
+     "name": "Aurora's Glow",
+     "note": "Hint: Use the Illuminator to capture light from the glowing plants at Aurora's Remains in Brisban Wildlands. Need to circle around to the east from the Triforge Point Waypoint — !function(){const t=document.getElementById('gamelink-34');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length, then head south across Thaumacore Inquiry Center — !function(){const t=document.getElementById('gamelink-35');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length, then head west to Aurora's Remains.",
+     "acquisition": "Double-click your Illuminator near a glowing plant at Aurora's Remains.\nAny of the plants that match the appearance trigger the Illuminator.\nde:Auroras Leuchten\nes:Resplandor de Aurora\nfr:Lueur d'Aurora",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aurora's Remains",
+      "Vandal's Claim",
+      "Thaumacore Inquiry Center"
+     ],
+     "spots": [
+      {
+       "name": "Thaumacore Inquiry Center",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        39263,
+        32723
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 73189,
+     "name": "Irradiated Light",
+     "note": "Hint: Use the Illuminator to capture the light of the glowing green beam in the Thaumanova Reactor in Metrica Province after the shield is disabled.In order for the Illuminator to activate, the hole's barrier must be deactivated by a fully charged Matrix Cube Key.You must NOT jump into the hole.",
+     "acquisition": "Double-click the Illuminator in front of the hole in the center of the Thaumanova Reactor in Metrica Province. Do not jump into the hole itself; you must stand next to the control panel in front of the hole.\nIn order for the Illuminator to activate, the hole must not be covered by a barrier. To deactivate the barrier, a fully charged Matrix Cube Key is required.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      },
+      {
+       "name": "Matrix Cube Key",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 31,
+     "itemId": 77104,
+     "name": "Soft Glow",
+     "note": "Hint: Use the Illuminator to capture the Sloftly Glowing Light[sic] skill challenge in Gendarran Fields.",
+     "acquisition": "Double-click your Illuminator in front of the Softly Glowing Light hero challenge found inside the Janusian Caves, southeast of the Junction Haven Waypoint.\nde:Weiches Leuchten\nes:Resplandor tenue\nfr:Douce lueur",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Janusian Caves"
+     ],
+     "spots": [
+      {
+       "name": "Softly Glowing Light",
+       "zone": "Gendarran Fields",
+       "coords": [
+        50307,
+        30255
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Janusian Caves",
+       "zone": "Gendarran Fields",
+       "coords": [
+        50284,
+        30224
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 32,
+     "itemId": 72818,
+     "name": "Phosphorescent Glow",
+     "note": "Hint: Use the Illuminator to capture the phosphorescent glow from the light of the Inquest terminals in the Aetherblade Fractal.",
+     "acquisition": "Double-click your Illuminator in front of the Laboratory Equipment in the last room of the Aetherblade Fractal.\nThe Laboratory Equipment can be found near the first activated Elite Aetherblade Golem.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Elite Aetherblade Golem"
+     ],
+     "places": [
+      "Aetherblade Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Illuminator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 33,
+     "itemId": 73272,
+     "name": "Sunrise Vol. 3",
+     "note": "Purchase for 5 + 10,003 from Grandmaster Craftsman Hobbs in Trader's Forum. Requires Historian of the Armaments in the Legendary Crafting mastery track.",
+     "acquisition": "and crafting Perfected Daysword are required to purchase this item.\nde:Sonnenaufgang, Band 3\nes:Amanecer, volumen 3\nfr:Aurore vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 34,
+     "itemId": 75163,
+     "name": "Perfected Daysword",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

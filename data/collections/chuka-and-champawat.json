@@ -1,0 +1,3885 @@
+{
+ "weapon": "Chuka and Champawat",
+ "generatedAt": "2026-12-12T16:53:35.109Z",
+ "collections": [
+  {
+   "achievementId": 2920,
+   "part": 1,
+   "name": "Chuka and Champawat I: Hunter's Journal",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78152,
+     "name": "Hunter's Journal",
+     "note": "Speak with Bagred the Hunter in Snowden Drifts to learn to craft a book that Bagred can use to create a Hunter's Journal.",
+     "acquisition": "Bring a Crude Leather Book to Bagred the Hunter.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Bagred the Hunter"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Bagred the Hunter",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51804,
+        28969
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crude Leather Book",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 78399,
+     "name": "Hunter's Journal: Entry 1",
+     "note": "Speak with Researcher Hrappa at Voloxian Passage in Metrica Province, then examine Brill Alliance Monitors.",
+     "acquisition": "Speak with the renown heart NPC Researcher Hrappa, then interact with one of the nearby Brill Alliance Monitors.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Researcher Hrappa"
+     ],
+     "places": [
+      "Voloxian Passage"
+     ],
+     "spots": [
+      {
+       "name": "Researcher Hrappa",
+       "zone": "Metrica Province",
+       "coords": [
+        40787,
+        35553
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "renown heart"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 78349,
+     "name": "Hunter's Journal: Entry 2",
+     "note": "Follow Tiger Tracks east to Tiger Tracks Leading to Caledon Forest in Akk Wilds.",
+     "acquisition": "You will follow tiger tracks for a ways until finding a den, prompting the next entry.\nFrom the Desider Atum Waypoint, you will see \"Tiger Tracks\" at regular intervals heading southeast",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Akk Wilds"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 78560,
+     "name": "Hunter's Journal: Entry 3",
+     "note": "Speak with Atzintli in at Zopatl Grounds in Caledon Forest.",
+     "acquisition": "You need to help Atzintli before you can acquire the third entry.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Atzintli"
+     ],
+     "places": [
+      "Zopatl Grounds"
+     ],
+     "spots": [
+      {
+       "name": "Atzintli",
+       "zone": "Caledon Forest",
+       "coords": [
+        43669,
+        34707
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Zopatl Grounds",
+       "zone": "Caledon Forest",
+       "coords": [
+        43775,
+        34802
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 78478,
+     "name": "Hunter's Journal: Entry 4",
+     "note": "Examine Signs of Tiger Habitation in southern Glencarn Sperrins to fight Chuka and Champawat.",
+     "acquisition": "You will face the two Legendary tigers, Chuka and Champawat. One will run off immediately. The other will take 1/3 damage before running off and allowing you to chase. It will disappear into the brush, prompting the next entry.",
+     "zones": [
+      "Metrica Province",
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Chuka",
+      "Legendary Champawat"
+     ],
+     "places": [
+      "Glencarn Sperrins"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 78285,
+     "name": "Hunter's Journal: Entry 5",
+     "note": "Speak with Lionguard Liella at Lion Point in Southsun Cove.",
+     "acquisition": "Talk to Lionguard Liella.",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Lionguard Liella"
+     ],
+     "places": [
+      "Lion Point"
+     ],
+     "spots": [
+      {
+       "name": "Lionguard Liella",
+       "zone": "Southsun Cove",
+       "coords": [
+        45573,
+        35610
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 78147,
+     "name": "Hunter's Journal: Entry 6",
+     "note": "Follow Tiger Tracks west to the Tiger Attack Victim, then back east to Tiger Tracks Leading to Sparkfly Fen.",
+     "acquisition": "Lionguard Liella will send you tracking tiger tracks to the west. Eventually you will come to a Tiger Attack Victim. It will be several days old and prompt you to continue following the tracks. These will lead you back east through the reef drakes and into eventually to the far east coast of the island. If you go back to Kiel's Outpost Waypoint and head east you can skip these.\nInteracting with the Tiger Tracks Leading to Sparkfly Fen will give you entry VI completion in the collection.",
+     "zones": [
+      "Metrica Province",
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Lionguard Liella"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Tiger Attack Victim",
+       "zone": "Southsun Cove",
+       "coords": [
+        44606,
+        35650
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Tiger Tracks Leading to Sparkfly Fen",
+       "zone": "Southsun Cove",
+       "coords": [
+        46726,
+        36192
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Lionguard Liella",
+       "zone": "Southsun Cove",
+       "coords": [
+        45573,
+        35610
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 78500,
+     "name": "Hunter's Journal: Entry 7",
+     "note": "Examine Signs of Tiger Habitation on the cliffs above The Tower of Modius in Sparkfly Fen to fight the tigers again.",
+     "acquisition": "The Signs of Tiger Habitation will be found directly beneath the vista just south of The Tower of Modius. From there make your way up the cliffs as if you were headed to the Orvanic Cliffs Vista.\nInteracting with the Signs of Tiger Habitation on top of the cliff will summon both legendary tigers. You will need to fight Chuka to 50% health before they flee, unlocking journal entry VII. Afterwards there will be a trail of Tiger Blood leading down the cliff.",
+     "zones": [
+      "Metrica Province",
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Tower of Modius",
+      "Orvanic Shore"
+     ],
+     "spots": [
+      {
+       "name": "The Tower of Modius",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48456,
+        36444
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 78430,
+     "name": "Hunter's Journal: Entry 8",
+     "note": "Follow Bloody Tracks Leading to Lornar's Pass northeast through Bloodtide Coast to the Bloody Tracks into Ettin Territory at Demon's Maw in Lornar's Pass.",
+     "acquisition": "Drop down the cliff. At the jungle floor a set of ghostly tigers will head off from the Tiger Blood, pointing you to the northeast. Each further instance of Tiger Blood will generate a ghost, pointing you in the direction to go. These will eventually lead you to Bloody Tracks Leading to Bloodtide Coast, just north of Braggi's Stead Waypoint in the far northeast of the map.\nGo through the portal to get into Bloodtide Coast and find more Tiger Blood leading you northward. These will take you all the way to the entrance to Lornar's Pass, south of Lostwreck Waypoint.\nThe Tiger Blood trail continues in Lornar's Pass a short way to the Bloody Tracks into Ettin Territory. Interacting with this will give you entry VIII.",
+     "zones": [
+      "Bloodtide Coast",
+      "Lornar's Pass",
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Demon's Maw"
+     ],
+     "spots": [
+      {
+       "name": "Bloody Tracks Leading to Lornar's Pass",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        50311.9,
+        34208.8
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Bloody Tracks into Ettin Territory",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50866.7,
+        34331.5
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Bloody Tracks Leading to Bloodtide Coast",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        50062,
+        35596.1
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 78640,
+     "name": "Hunter's Journal: Entry 9",
+     "note": "Complete Free Venpa and help her reach safety (39) at Twoheaded Meadows.",
+     "acquisition": "Complete the quest chain starting with Give Orson components for his ettin-proof suit to complete entry IX.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [
+      "Free Venpa and help her reach safety",
+      "Give Orson components for his ettin-proof suit"
+     ],
+     "npcs": [],
+     "places": [
+      "Twoheaded Meadows"
+     ],
+     "spots": [
+      {
+       "name": "Free Venpa and help her reach safety",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51058,
+        34438
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Twoheaded Meadows",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51053,
+        34444
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Give Orson components for his ettin-proof suit",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51082,
+        34350
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 78469,
+     "name": "Hunter's Journal: Entry 10",
+     "note": "Complete the Tribulation Caverns jumping puzzle in Dredgehaunt Cliffs and examine Tiger Signs to fight and kill Chuka. Follow Tiger Tracks Leading to Hoelbrak to Hoelbrak.",
+     "acquisition": "Jump over to Tribulation Rift in Dredgehaunt Cliffs. You will need to complete both jumping puzzles to reach the  Tiger Signs. Interacting will summon both tigers — with Chuka still at 50% health. You will need to kill him to complete entry X. Champawat will escape, leaving a trail of Frozen Tiger Tracks to follow.",
+     "zones": [
+      "Dredgehaunt Cliffs",
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Chuka",
+      "Legendary Champawat"
+     ],
+     "places": [
+      "Tribulation Caverns",
+      "Tribulation Rift"
+     ],
+     "spots": [
+      {
+       "name": "Tiger Signs",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52374.8,
+        34028.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 78628,
+     "name": "Hunter's Journal: Entry 11",
+     "note": "Follow Frozen Tiger Tracks northeast through Hoelbrak and Wayfarer Foothills to the Tiger Tracks Leading to Diessa Plateau in south Frusenfell Creek.",
+     "acquisition": "There will be Frozen Tiger Tracks leading out of the cave and eventually all the way into Hoelbrak, north of Graupel Waypoint. The tracks will lead through Hoelbrak into Wayfarer Foothills and to the east side of the map. Interacting with the Tiger Tracks Leading to Diessa Plateau will give you entry XI.",
+     "zones": [
+      "Dredgehaunt Cliffs",
+      "Hoelbrak",
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Frusenfell Creek"
+     ],
+     "spots": [
+      {
+       "name": "Tiger Tracks Leading to Diessa Plateau",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56202.3,
+        29762.9
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 78444,
+     "name": "Hunter's Journal: Entry 12",
+     "note": "Speak with Primus Kurr in the Town of Nolan in Diessa Plateau, then follow the Faded Tiger Tracks and speak with Anya Fairmind in the Strawberry Patches to the west.",
+     "acquisition": "Primus Kurr is in the Town of Nolan, just outside the gate to the Black Citadel. He'll point you to the ruins to the west where, if you look around, you can find Faded Tiger Tracks that lead you into Anya Fairmind's jumping puzzle. Finishing the conversation with Anya will give you entry XII.",
+     "zones": [
+      "Diessa Plateau",
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [
+      "Primus Kurr",
+      "Anya Fairmind"
+     ],
+     "places": [
+      "Town of Nolan"
+     ],
+     "spots": [
+      {
+       "name": "Primus Kurr",
+       "zone": "Diessa Plateau",
+       "coords": [
+        56844.81,
+        29793.65
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Anya Fairmind",
+       "zone": "Diessa Plateau",
+       "coords": [
+        56404,
+        29821
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 78381,
+     "name": "Hunter's Journal: Entry 13",
+     "note": "Complete the Crimson Plateau jumping puzzle and examine Signs of Tiger Habitation to fight Champawat.",
+     "acquisition": "After talking to Anya, you will see Tiger Tracks at the top of the cave leading east. You don't need to try and reach them, just go straight to Reaper's Corridor to start the puzzle. The Show Me option of the journal will circle the first set of Tiger Tracks that you can find. Go though the jumping puzzle to find the Signs of Tiger Habitation near the end chest. Investigate the Signs to spawn the tiger. It will start at 66% health and flee when you get it to 50%, unlocking the next journal entry.",
+     "zones": [
+      "Diessa Plateau",
+      "Metrica Province",
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Champawat"
+     ],
+     "places": [
+      "Crimson Plateau",
+      "Reaper's Corridor"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 78671,
+     "name": "Hunter's Journal: Entry 14",
+     "note": "The tracks in Diessa Plateau lead southeast to the Tiger Tracks Leading into the Plains of Ashford in Breachwater Lake. Head into Plains of Ashford and speak with Latres Bladebane at Spirit Hunter Camp by the Spirit Hunter Camp Waypoint — !function(){const t=document.getElementById('gamelink-1');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in Devast District.",
+     "acquisition": "Talking to Latres Bladebane will give you the next journal entry.",
+     "zones": [
+      "Diessa Plateau",
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [
+      "Latres Bladebane"
+     ],
+     "places": [
+      "Breachwater Lake",
+      "Spirit Hunter Camp",
+      "Devast District"
+     ],
+     "spots": [
+      {
+       "name": "Tiger Tracks Leading into the Plains of Ashford",
+       "zone": "Diessa Plateau",
+       "coords": [
+        59301.3,
+        29878.1
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Latres Bladebane",
+       "zone": "Plains of Ashford",
+       "coords": [
+        59878.5,
+        30759.6
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 78175,
+     "name": "Hunter's Journal: Entry 15",
+     "note": "Examine Signs of Tiger Habitation in Ascalon Basin east of Loreclaw Waypoint — !function(){const t=document.getElementById('gamelink-2');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "The journal will direct you to Loreclaw Waypoint. It's tempting to think that the next clue is in the puzzle, but you really only need to travel east along the shore to find Signs of Tiger Habitation. Investigating will give you the next journal entry.",
+     "zones": [
+      "Metrica Province",
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ascalon Basin",
+      "Loreclaw Expanse"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 78291,
+     "name": "Hunter's Journal: Entry 16",
+     "note": "Speak with the Traveling Priestess in the Secluded Glen in the northwest corner of Fields of Ruin.",
+     "acquisition": "Speaking to the priestess will give you the next journal entry.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Traveling Priestess"
+     ],
+     "places": [
+      "Secluded Glen"
+     ],
+     "spots": [
+      {
+       "name": "Traveling Priestess",
+       "zone": "Fields of Ruin",
+       "coords": [
+        61575,
+        32788
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 78274,
+     "name": "Hunter's Journal: Entry 17",
+     "note": "Examine Obscured Tiger Tracks in Gillfarn Plains, south of Rosko's Campsite Waypoint — !function(){const t=document.getElementById('gamelink-3');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length, then speak with Captain Carbins at Rosko's Campsite in Halkor Meadows.",
+     "acquisition": "Tiger tracks will be visible just south of Thunderbreak Waypoint. They will take you southeast to Obscured Tiger Tracks just south of Rosko's Campsite Waypoint and north of Gillscale Pond. From the Obscured Tiger Tracks head northeast to Halkor Meadows and find Captain Carbins. Talking to the captain will give you the next journal entry.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Captain Carbins"
+     ],
+     "places": [
+      "Gillfarn Plains",
+      "Halkor Meadows",
+      "Rosko's Campsite",
+      "Gillscale Pond"
+     ],
+     "spots": [
+      {
+       "name": "Obscured Tiger Tracks",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63513.9,
+        33065.9
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Captain Carbins",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63679,
+        32951
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Gillscale Pond",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63576,
+        33322
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 78141,
+     "name": "Hunter's Journal: Entry 18",
+     "note": "Examine Signs of Tiger Habitation on the cliff to the east to fight and kill Champawat.",
+     "acquisition": "Even though the text says \"I go north\" the \"Show Me\" directs you to the southeast. You will need to take the ramps up the scaffolding to get onto the bluff, then jump across some standing stones to the the eastern cliff where you will find the Tiger Tracks. Follow these to the Signs of Tiger Habitation. Interact with these to bring out Legendary Champawat for the final battle. Once the tiger is dead you will be given the last journal entry.",
+     "zones": [
+      "Metrica Province",
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Champawat"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 78426,
+     "name": "Hunter's Journal: Entry 19",
+     "note": "Return to Bagred the Hunter to complete the journal.",
+     "acquisition": "Turning your journal into Bagred will reward you with the Completed Hunter's Journal.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Bagred the Hunter"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Bagred the Hunter",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51804,
+        28969
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Completed Hunter's Journal",
+       "how": null
+      }
+     ],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2990,
+   "part": 1,
+   "name": "Chuka and Champawat I: The Hunt",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78310,
+     "name": "Hunter's Journal",
+     "note": "Speak with Bagred the Hunter, a scout at the end of a bridge southwest of Snowdrift Haven Waypoint in Snowden Drifts, to learn to craft a book that Bagred can use to create a hunter's journal.",
+     "acquisition": "Bring a Crude Leather Book to Bagred the Hunter.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Bagred the Hunter"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Bagred the Hunter",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51804,
+        28969
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crude Leather Book",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 78464,
+     "name": "Completed Hunter's Journal",
+     "note": "Complete the Chuka and Champawat I: Hunter's Journal subcollection.",
+     "acquisition": "After collecting the 19 journal entries for the subcollection Chuka and Champawat I: Hunter's Journal, return to Bagred the Hunter to receive the completed journal.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Bagred the Hunter"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Bagred the Hunter",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51804,
+        28969
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 78518,
+     "name": "Hunter's Kit",
+     "note": "Speak with Bagred the Hunter, a scout at the end of a bridge southwest of Snowdrift Haven Waypoint in Snowden Drifts, to learn this huntsman's recipe.",
+     "acquisition": "",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Bagred the Hunter"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Bagred the Hunter",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51804,
+        28969
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 78593,
+     "name": "Tiger Musk",
+     "note": "Drops rarely from tigers.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Tiger"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 78149,
+     "name": "Warm-Up Hunt",
+     "note": "Slay the Giant Boar in Queen's Forest in Queensdale.",
+     "acquisition": "de:Jagdvorbereitungen\nes:Caza de calentamiento\nfr:Chasse d'échauffement",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Hunt and slay the giant boar"
+     ],
+     "npcs": [],
+     "places": [
+      "Queen's Forest"
+     ],
+     "spots": [
+      {
+       "name": "Hunt and slay the giant boar",
+       "zone": "Queensdale",
+       "coords": [
+        45079,
+        28414
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 23916,
+     "name": "Seraph Medal of Stealth",
+     "note": "Purchased from Seraph Watchman Morina in Brisban Wildlands.",
+     "acquisition": "",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Seraph Watchman Morina"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Seraph Watchman Morina",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41006,
+        31228
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 78404,
+     "name": "Hunter's Bane",
+     "note": "Defeat the largos before it kills Silent Snowfall or Defeat the largos before it kills Ice Raking at Exile Waypoint in Snowden Drifts.",
+     "acquisition": "Completing the Defeat the largos before it kills Ice Raking or Defeat the largos before it kills Silent Snowfall events, which occur in Song of Final Exile as part of the Kodan Claw meta event.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [
+      "Defeat the largos before it kills Silent Snowfall",
+      "Defeat the largos before it kills Ice Raking",
+      "The Kodan Claw"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the largos before it kills Silent Snowfall",
+       "zone": "Snowden Drifts",
+       "coords": [
+        52948,
+        29351
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the largos before it kills Ice Raking",
+       "zone": "Snowden Drifts",
+       "coords": [
+        52948,
+        29351
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "The Kodan Claw",
+       "zone": "Snowden Drifts",
+       "coords": [
+        53061,
+        29368
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2921,
+   "part": 2,
+   "name": "Chuka and Champawat II: Ambush",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78697,
+     "name": "Basic Short-Bow Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort. 175 Basic Elder Short Bow",
+     "acquisition": "Trade 175 Basic Elder Short Bow to a Master Huntsman. The recipe is listed under Legendary Component and can be gained by speaking to a Master Huntsman.\nde:Requirierung von Standard-Kurzbögen\nes:Requisa de arco corto básico\nfr:Réquisition d'arc court simple",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 78610,
+     "name": "The Art of Woodworking: Short-Bow Stave Edition Vol. 2",
+     "note": "Speak to a Master Huntsman to discover the art of woodworking. 10 Green Short-Bow Staves 10 Soft Short-Bow Staves 10 Seasoned Short-Bow Staves 10 Hard Short-Bow Staves 10 Elder Short-Bow Staves 10 Ancient Short-Bow Staves 1 Spiritwood Short-Bow Stave",
+     "acquisition": "Trade the following to a Master Huntsman after acquiring Elder Short Bow Stave Requisition:\n10 Green Short-Bow Staves\n10 Soft Short-Bow Staves\n10 Seasoned Short-Bow Staves\n10 Hard Short-Bow Staves\n10 Elder Short-Bow Staves\n10 Ancient Short-Bow Staves\n1 Spiritwood Short-Bow Stave\nde:Die Kunst des Schnitzens: Kurzbogenstab-Ausgabe, Band 2\nes:El arte de la carpintería: Edición duela para arco corto, volumen 2\nfr:L'art de la menuiserie : édition de la hampe d'arc court, Vol. 2",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 78232,
+     "name": "Elder Short Bow Stave Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort. 175 Elder Short-Bow Stave",
+     "acquisition": "For The Dreamer, trade 250 Elder Short-Bow Stave to a Master Huntsman after getting Basic Elder Short Bow Requisition.\nFor Chuka and Champawat, trade 175 Elder Short-Bow Stave to a Master Huntsman after getting Basic Short-Bow Requisition.\nde:Requirierung von Alten Kurzbogenstäben\nes:Requisa de duela para arco corto ancestral\nfr:Réquisition de hampe d'arc court ancestrale",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 78270,
+     "name": "Runed Short-Bow Stave",
+     "note": "Speak to a Master Huntsman to learn the secret to balancing a stave.",
+     "acquisition": "de:Runenverzierter Kurzbogenstab\nes:Duela para arco corto con runas\nfr:Hampe d'arc court sertie",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 78631,
+     "name": "The Art of Tanning: Short-Bow String Edition Vol. 2",
+     "note": "Speak to a Master Huntsman to discover the art of tanning. 10 Rawhide Strings 10 Thin Strings 10 Coarse Strings 10 Rugged Strings 10 Thick Strings 10 Hardened Strings 1 Elonian String",
+     "acquisition": "Trade the following to a Master Huntsman after acquiring Thick Short Bow String Requisition:\n10 Rawhide Strings\n10 Thin Strings\n10 Coarse Strings\n10 Rugged Strings\n10 Thick Strings\n10 Hardened Strings\n1 Elonian String\nde:Die Kunst der Gerberei: Kurzbogensehnen-Ausgabe, Band 2\nes:El arte de curtir: Edición para cuerda de arco corto, volumen 2\nfr:L'art du tannage : édition de la corde d'arc court, Vol. 2",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 78176,
+     "name": "Thick Short Bow String Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort. 150 Thick String",
+     "acquisition": "For The Dreamer, trade 250 Thick String to a Master Huntsman after getting Basic Elder Short Bow Requisition.\nFor Chuka and Champawat, trade 150 Thick String to a Master Huntsman after getting Basic Short-Bow Requisition.\nde:Requirierung von Dicken Kurzbogensehnen\nes:Requisa de cuerda de arco corto gruesa\nfr:Réquisition de grosse corde d'arc court épaisse",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 78218,
+     "name": "Imbued Short-Bow String",
+     "note": "Speak to a Master Huntsman to learn the secret to reinforcing strings.",
+     "acquisition": "de:Durchdrungene Kurzbogensehne\nes:Cuerda de arco corto imbuida\nfr:Corde d'arc court enchantée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 78693,
+     "name": "Precise Short-Bow Woodworking Tools",
+     "note": "Speak to a Master Huntsman to learn the secrets of superior woodworking tools.",
+     "acquisition": "de:Präzise Kurzbogen-Schnitzwerkzeuge\nes:Herramientas de carpintería precisas de arco corto\nfr:Outils de travail du bois pour arc court précis",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 78653,
+     "name": "Desert Magics: Short-Bow Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Kurzbogen-Ausgabe, Band 2\nes:Magia del desierto: Edición para arco corto, volumen 2\nfr:La magie du désert : édition de l'arc court, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 78605,
+     "name": "Jungle Magics: Short-Bow Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 200 Geodes)",
+     "acquisition": "de:Dschungelmagie: Kurzbogen-Ausgabe, Band 2\nes:Magia de la selva: Edición para arco corto, volumen 2\nfr:La magie de la jungle : édition de l'arc court, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 78265,
+     "name": "Old World Magics: Short-Bow Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Kurzbogen-Ausgabe, Band 2\nes:Magia del viejo mundo: Edición para arco corto, volumen 2\nfr:La magie du vieux monde : édition de l'arc court, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 78254,
+     "name": "Ancient Water Magics: Short-Bow Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Kurzbogen-Ausgabe, Band 2\nes:Magia de agua antigua: Edición para arco corto, volumen 2\nfr:La magie de l'eau ancienne : édition de l'arc court, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 78639,
+     "name": "Herbal Magics: Short-Bow Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Kurzbogen-Ausgabe, Band 2\nes:Magia de hierbas: Edición para arco corto, volumen 2\nfr:La magie des herbes : édition de l'arc court, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 78679,
+     "name": "Stabilizing Magics: Short-Bow Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Kurzbogen-Ausgabe, Band 2\nes:Magia estabilizadora: Edición para arco corto, volumen 2\nfr:La magie stabilisatrice : édition de l'arc court, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 78134,
+     "name": "Chuka and Champawat Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting The Hunt and training the Magister of Legends mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 78330,
+     "name": "The Hunt",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2946,
+   "part": 3,
+   "name": "Chuka and Champawat III: Naturalist's Journal",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78290,
+     "name": "Naturalist's Journal",
+     "note": "Head to Fields of Ruin and complete Defend Cymbel and Nia from the ogres trying to steal their pets or Help Nia rescue Cymbel's hounds, then give a Crude Leather Book to Cymbel.",
+     "acquisition": "Bring a Crude Leather Book to Cymbel.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [
+      "Defend Cymbel and Nia from the ogres trying to steal their pets",
+      "Help Nia rescue Cymbel's hounds"
+     ],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defend Cymbel and Nia from the ogres trying to steal their pets",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64140,
+        34962
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Help Nia rescue Cymbel's hounds",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64081,
+        34909
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crude Leather Book",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 78277,
+     "name": "Naturalist's Journal: Entry 1",
+     "note": "Speak with the Aqualimit Leader at Fisher's Beach Bend in Metrica Province.",
+     "acquisition": "Speak with the Aqualimit Leader at Fisher's Beach Bend.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Aqualimit Leader"
+     ],
+     "places": [
+      "Fisher's Beach Bend"
+     ],
+     "spots": [
+      {
+       "name": "Aqualimit Leader",
+       "zone": "Metrica Province",
+       "coords": [
+        40174,
+        35377
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Fisher's Beach Bend",
+       "zone": "Metrica Province",
+       "coords": [
+        40357,
+        35007.8
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 78510,
+     "name": "Naturalist's Journal: Entry 2",
+     "note": "Head northwest from the Aqualimit Leader and investigate the Tiger Tracks Leading from Tangled Depths on the cliff nearby.",
+     "acquisition": "Head northwest from the Aqualimit Leader at Fisher's Beach Bend until you see Tiger Tracks Leading from Tangled Depths midway up the cliff-face.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Aqualimit Leader"
+     ],
+     "places": [
+      "Fisher's Beach Bend"
+     ],
+     "spots": [
+      {
+       "name": "Aqualimit Leader",
+       "zone": "Metrica Province",
+       "coords": [
+        40174,
+        35377
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Fisher's Beach Bend",
+       "zone": "Metrica Province",
+       "coords": [
+        40357,
+        35007.8
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 78266,
+     "name": "Naturalist's Journal: Entry 3",
+     "note": "Speak with Shrael Backstab after securing the SCAR Bivouac outpost in Tangled Depths.",
+     "acquisition": "Talk to Shrael Backstab in the SCAR Bivouac in Tangled Depths.\nShrael Backstab only becomes interactable after finishing the Protect the cannon until the Mordrem migration is stopped event.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [
+      "Outpost: SCAR Bivouac",
+      "Protect the cannon until the Mordrem migration is stopped"
+     ],
+     "npcs": [
+      "Shrael Backstab"
+     ],
+     "places": [
+      "SCAR Bivouac"
+     ],
+     "spots": [
+      {
+       "name": "Outpost: SCAR Bivouac",
+       "zone": "Tangled Depths",
+       "coords": [
+        38132,
+        35555
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the cannon until the Mordrem migration is stopped",
+       "zone": "Tangled Depths",
+       "coords": [
+        38290,
+        35686
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 78587,
+     "name": "Naturalist's Journal: Entry 4",
+     "note": "Follow the Tiger Tracks northeast from Shrael, up to the vista at Cascade Descent, and investigate the Tiger Den nestled behind a large root.",
+     "acquisition": "Interact with the Tiger Den for SCAR Lane:\nThis den is disheveled and clearly abandoned.\nLook closer.\nAmong the detritus is a broken arrow that appears to have once belonged to a Mordrem guard.\nLeave.",
+     "zones": [
+      "Metrica Province",
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cascade Descent"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 78413,
+     "name": "Naturalist's Journal: Entry 5",
+     "note": "Investigate the Tiger Blood on the eastern cliff above Fumerol Caves in Verdant Brink.",
+     "acquisition": "Head to the northeast corner at the top of the Wyvern Cliffs to investigate the Tiger Blood:\nThere was clearly a struggle here. A tiger died and was dragged a short distance before being picked up and carried. Mordrem tracks lead north.\nI've seen enough.",
+     "zones": [
+      "Sparkfly Fen",
+      "Verdant Brink"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Fumerol Caves",
+      "Wyvern Cliffs"
+     ],
+     "spots": [
+      {
+       "name": "Fumerol Caves",
+       "zone": "Verdant Brink",
+       "coords": [
+        35714,
+        31043
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 78607,
+     "name": "Naturalist's Journal: Entry 6",
+     "note": "Head to the end of Old Oola Lab in Metrica Province and interact with the Signs of Tiger Habitation.",
+     "acquisition": "Head to the end of Old Oola Lab in Metrica Province and interact with the Signs of Tiger Habitation. No need to enter the Lab, rather use Skyscale or Springer at the end to skip.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Old Oola Lab"
+     ],
+     "spots": [
+      {
+       "name": "Old Oola Lab",
+       "zone": "Metrica Province",
+       "coords": [
+        42046,
+        35525
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 78535,
+     "name": "Naturalist's Journal: Entry 7",
+     "note": "Interact with the Tiger Den at the top of the Dreamdark Enclave (Dark Reverie) jumping puzzle in Caledon Forest.",
+     "acquisition": "Interact with the Tiger Den at the top of the Dreamdark Enclave (Dark Reverie) jumping puzzle. No need to complete the jumping puzzle, rather use your Skyscale to fly close to the end of the puzzle where you will be forced to dismount and fall on the edge of the ledge where you can walk to the tiger's den.\nThis den is quite small. It looks like it was abandoned before it was completed.\nLeave.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dreamdark Enclave",
+      "Dark Reverie"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 78646,
+     "name": "Naturalist's Journal: Entry 8",
+     "note": "Interact with the Tiger Den at the top of the Skipping Stones jumping puzzle in Southsun Cove.",
+     "acquisition": "Interact with the Tiger Den at the top of the Skipping Stones jumping puzzle:\nThis den was abandoned shortly after it was made.\nLeave.",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Skipping Stones"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 78192,
+     "name": "Naturalist's Journal: Entry 9",
+     "note": "Defeat the Champion Reef Rider at the end of the Skipping Stones jumping puzzle.",
+     "acquisition": "Defeat the Champion Reef Rider at the end of the Skipping Stones jumping puzzle.",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Reef Rider"
+     ],
+     "places": [
+      "Skipping Stones"
+     ],
+     "spots": [
+      {
+       "name": "Champion Reef Rider",
+       "zone": "Southsun Cove",
+       "coords": [
+        44681,
+        35728
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 78633,
+     "name": "Naturalist's Journal: Entry 10",
+     "note": "Interact with the Tiger Den above The Tower of Modius in Sparkfly Fen.",
+     "acquisition": "Interact with the Tiger Den above The Tower of Modius in Sparkfly Fen:\nThis den was abandoned shortly after it was made.\nLeave.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Tower of Modius"
+     ],
+     "spots": [
+      {
+       "name": "The Tower of Modius",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48456,
+        36444
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 78371,
+     "name": "Naturalist's Journal: Entry 11",
+     "note": "Interact with the Tiger Den in the rocks near Twoheaded Meadows in Lornar's Pass.",
+     "acquisition": "Interact with the Tiger Den in the rocks near Twoheaded Meadows:\nThis den has been disturbed by ettins.\nLeave.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Twoheaded Meadows"
+     ],
+     "spots": [
+      {
+       "name": "Twoheaded Meadows",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51053,
+        34444
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 78541,
+     "name": "Naturalist's Journal: Entry 12",
+     "note": "Interact with the Tiger Den in the Crimson Plateau jumping puzzle in Diessa Plateau.",
+     "acquisition": "Interact with the Tiger Den in the Crimson Plateau jumping puzzle in Diessa Plateau:\nA small tiger den is nestled between the roots of this tree. It looks abandoned.\nLeave.",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Crimson Plateau"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 78666,
+     "name": "Naturalist's Journal: Entry 13",
+     "note": "Interact with the Tiger Den in the Loreclaw Expanse jumping puzzle in the Plains of Ashford.",
+     "acquisition": "Interact with the Tiger Den in the Loreclaw Expanse jumping puzzle in the Plains of Ashford:\nA small tiger den is nestled between the roots of this tree. It looks abandoned.\nLeave.",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Loreclaw Expanse",
+      "Loreclaw Expanse (jumping puzzle)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 78513,
+     "name": "Naturalist's Journal: Entry 14",
+     "note": "Interact with the Tiger Den on the cliffs above Halkor Meadows in the Fields of Ruin.",
+     "acquisition": "Interact with the Tiger Den on the cliffs above Halkor Meadows in the Fields of Ruin:\nA small tiger den is nestled between the roots of this tree. It looks abandoned.\nLeave.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Halkor Meadows"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 78527,
+     "name": "Naturalist's Journal: Entry 15",
+     "note": "Return to Cymbel.",
+     "acquisition": "Speak with Cymbel.\nIf Defend Cymbel and Nia from the ogres trying to steal their pets is currently in progress Cymbel refuses to talk to you.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [
+      "Defend Cymbel and Nia from the ogres trying to steal their pets"
+     ],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend Cymbel and Nia from the ogres trying to steal their pets",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64140,
+        34962
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2951,
+   "part": 3,
+   "name": "Chuka and Champawat III: Tigris",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78279,
+     "name": "Cymbel's Trust",
+     "note": "Talk to Cymbel at Cymbel's Rescue in the Fields of Ruin after completing any event involving her hounds.",
+     "acquisition": "Complete any of the following events and speak with Cymbel:\nDefend Cymbel and Nia from the ogres trying to steal their pets\nHelp Nia rescue Cymbel's hounds\nde:Cymbels Vertrauen\nes:Confianza de Cymbel\nfr:Confiance de Cymbel",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [
+      "Defend Cymbel and Nia from the ogres trying to steal their pets",
+      "Help Nia rescue Cymbel's hounds"
+     ],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend Cymbel and Nia from the ogres trying to steal their pets",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64140,
+        34962
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Help Nia rescue Cymbel's hounds",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64081,
+        34909
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 78120,
+     "name": "Naturalist's Journal",
+     "note": "Bring a crude leather book to Cymbel after gaining her trust.",
+     "acquisition": "Bring a Crude Leather Book to Cymbel.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crude Leather Book",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 78521,
+     "name": "Completed Naturalist's Journal",
+     "note": "Complete the Naturalist's Journal subcollection.",
+     "acquisition": "After collecting the 16 journal entries for the subcollection Chuka and Champawat III: Naturalist's Journal, return to Cymbel to receive the completed journal.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 78150,
+     "name": "Verdant Brink Tiger Refuge Sign",
+     "note": "Complete the meta-event at the Ordnance Corps outpost in Verdant Brink.",
+     "acquisition": "",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [
+      "Outpost: The Ordnance Corps"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Outpost: The Ordnance Corps",
+       "zone": "Verdant Brink",
+       "coords": [
+        34364,
+        31382
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 78135,
+     "name": "Tangled Depths Tiger Refuge Sign",
+     "note": "Complete the meta-event at the Teku Nuhoch outpost in Tangled Depths.",
+     "acquisition": "de:Schild: Tigerzuflucht Verschlungene Tiefen\nes:Señal de refugio del tigre de Profundidades Enredadas\nfr:Pancarte de réfugié du tigre des Profondeurs verdoyantes",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [
+      "Outpost: Teku Nuhoch"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Outpost: Teku Nuhoch",
+       "zone": "Tangled Depths",
+       "coords": [
+        36752,
+        35289
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 78132,
+     "name": "Dragon's Stand Tiger Refuge Sign",
+     "note": "Defeat the Mouth of Mordremoth in Dragon's Stand.",
+     "acquisition": "de:Schild: Tigerzuflucht Widerstand des Drachen\nes:Señal de refugio del tigre de Defensa del Dragón\nfr:Pancarte de réfugié du tigre du Repli du Dragon",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [
+      "Dragon's Stand (meta event)"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 78347,
+     "name": "Brisban Jaguar Refuge Sign",
+     "note": "Complete any bandit event near the Wendon Steps or Gnashar's Hills in Brisban Wildlands.",
+     "acquisition": "de:Schild: Jaguarzuflucht Brisban\nes:Señal de refugio del jaguar brisbano\nfr:Pancarte de réfugié du jaguar des Terres sauvages de Brisban",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Wendon Steps",
+      "Gnashar's Hills"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 78435,
+     "name": "Frostgorge Leopard Refuge Sign",
+     "note": "Defeat the Champion Ice Drake Broodmother in Frostgorge Sound.",
+     "acquisition": "de:Schild: Leopardenzuflucht Eisklamm\nes:Señal de refugio del leopardo de Gorjaescarcha\nfr:Pancarte de réfugié du léopard du Détroit des Gorges glacées",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [
+      "Defeat the champion (Champion Ice Drake Broodmother)"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the champion (Champion Ice Drake Broodmother)",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        54615,
+        26671
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 78465,
+     "name": "Timberline Wildlife Refuge Sign",
+     "note": "Complete any Risen event near Serpent Stones in Timberline Falls.",
+     "acquisition": "de:Schild: Wildzuflucht Baumgrenze\nes:Señal de refugio de la fauna de Linarbórea\nfr:Pancarte de réfugié de la faune des Chutes de la Canopée",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Serpent Stones"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 78286,
+     "name": "Snowden Wildlife Refuge Sign",
+     "note": "Defeat the champion icebrood goliath near Tromigar Valley in Snowden Drifts.",
+     "acquisition": "de:Schild: Wildzuflucht Schneekuhle\nes:Señal de refugio de la fauna de Guaridanieve\nfr:Pancarte de réfugié de la faune des Congères d'Antreneige",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [
+      "Defeat the champion icebrood goliath"
+     ],
+     "npcs": [],
+     "places": [
+      "Tromigar Valley"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the champion icebrood goliath",
+       "zone": "Snowden Drifts",
+       "coords": [
+        53510,
+        28287
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 78420,
+     "name": "Dredgehaunt Lynx Refuge Sign",
+     "note": "Complete any event at the Kenning Testing Ground near Theign Spiritwalk in Dredgehaunt Cliffs.",
+     "acquisition": "de:Schild: Luchszuflucht Schauflerschreck\nes:Señal de refugio del lince de Guaridadraga\nfr:Pancarte de réfugié du lynx des Falaises de Hantedraguerre",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Kenning Testing Ground",
+      "Theign Spiritwalk"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 78716,
+     "name": "Vigil Cat Sitter",
+     "note": "Give a Slab of Poultry Meat to each of Elena's Kitties near the Mire Sea in Mount Maelstrom.",
+     "acquisition": "Go to Oxbow Isle Waypoint with two Slabs of Poultry Meat in your inventory. Both of Elena's Kitties are located in a tent just northwest of the waypoint behind Warmaster Elena. Give a Slab of Poultry Meat to each of the cats once to obtain the item.\nde:Schildwachen-Katzenhüter\nes:Cuidagatos de la Vigilia\nfr:Protecteur félin des Veilleurs",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Elena's Kitty",
+      "Warmaster Elena"
+     ],
+     "places": [
+      "The Mire Sea"
+     ],
+     "spots": [
+      {
+       "name": "Elena's Kitty",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        52750,
+        38955
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Warmaster Elena",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        52756,
+        38952
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Slab of Poultry Meat",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 78220,
+     "name": "Pact Cat Sitter",
+     "note": "Give a Slab of Poultry Meat to each of the three cats in Caer Aval in Straits of Devastation.",
+     "acquisition": "Enter the instance for Caer Aval with three Slabs of Poultry Meat in your inventory. Harley, Maddy and Leo are all found together under the tent on your left. Give a Slab of Poultry Meat to each of the cats once to obtain the item.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [
+      "Harley",
+      "Maddy",
+      "Leo"
+     ],
+     "places": [
+      "Caer Aval"
+     ],
+     "spots": [
+      {
+       "name": "Caer Aval",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49934,
+        40163
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Harley",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49971.2,
+        40168
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Maddy",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49967.1,
+        40176.3
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Leo",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49971.9,
+        40174.2
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Slab of Poultry Meat",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 78317,
+     "name": "Royal Cat Sitter",
+     "note": "Give a Slab of Poultry Meat to Shadow in the Queen's Throne Room in Divinity's Reach.",
+     "acquisition": "Go to Palace Waypoint with a Slab of Poultry Meat in your inventory. Enter the Queen's Throne Room instance and give the Slab of Poultry Meat to Shadow on the north side of the instance.\nde:Königlicher Katzenhüter\nes:Cuidagatos real\nfr:Protecteur félin royal",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [
+      "Shadow"
+     ],
+     "places": [
+      "Queen's Throne Room"
+     ],
+     "spots": [
+      {
+       "name": "Queen's Throne Room",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44016,
+        27058
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Slab of Poultry Meat",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 78251,
+     "name": "Master of the Cliff",
+     "note": "Threaten the Colossus in the Cliffside fractal after freeing him from his bonds.",
+     "acquisition": "Use the /threaten emote in the direction of the Colossus after freeing him from his bonds by defeating the Legendary Archdiviner in the Cliffside Fractal.\nde:Meister der Felswand\nes:Maestro del precipicio\nfr:Maître de la falaise",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Legendary Archdiviner"
+     ],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 78545,
+     "name": "Fiercest Feline",
+     "note": "Defeat Old Tom in the Uncategorized fractal.",
+     "acquisition": "Defeat Old Tom in the Uncategorized Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Old Tom"
+     ],
+     "places": [
+      "Uncategorized Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 78376,
+     "name": "Cat's Grace",
+     "note": "Defeat Captain Mai Trin in her fractal.",
+     "acquisition": "Defeat Captain Mai Trin in the Captain Mai Trin Boss Fractal.\nde:Katzenanmut\nes:Gracia gatuna\nfr:Grâce du chat",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Mai Trin"
+     ],
+     "places": [
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 78567,
+     "name": "Souvenir Cat Ears",
+     "note": "Defeat Captain Ashym in the Urban Battleground fractal.",
+     "acquisition": "Defeat Captain Ashym in the Urban Battleground Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Ashym"
+     ],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 78213,
+     "name": "Chuka and Champawat Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting The Ambush and training the Historian of the Armaments mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 78524,
+     "name": "The Ambush",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2913,
+   "part": 4,
+   "name": "Chuka and Champawat IV: Baby Book",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78657,
+     "name": "Baby Book",
+     "note": "A blank journal for an expectant tiger mother. Double-click to access your tiger den.Talk to Cymbel in Fields of Ruin.",
+     "acquisition": "Bring a Crude Leather Book to Cymbel (Only if Chuka and Champawat IV: A Nontraditional Family is active and Tiger Den Map is already acquired).",
+     "zones": [
+      "Mount Maelstrom",
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crude Leather Book",
+       "how": "craft"
+      },
+      {
+       "name": "Tiger Den Map",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 78191,
+     "name": "Notes on Tiger Nesting Materials",
+     "note": "Hint: Craft Tiger Nesting Materials and deposit them at your den.Recipe is obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Tiger Nesting Materials in your inventory.\nde:Anmerkungen zum Lagermaterial für Tiger\nes:Notas sobre los materiales de cubil de tigres\nfr:Précis sur les matériaux à nid pour tigre",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Tiger Nesting Materials",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 78691,
+     "name": "Notes on Heat Stone Usage",
+     "note": "Hint: Craft a Heat Stone and deposit it at your den.Recipe obtained from merchants in Dry Top.",
+     "acquisition": "Interact with the Tiger Den while you have a Heat Stone in your inventory.\nde:Anmerkungen zum Gebrauch von Hitzesteinen\nes:Notas sobre el uso de piedras de calor\nfr:Précis d'utilisation de la pierre de chaleur",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Heat Stone",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 78299,
+     "name": "Simple Notes on Artificial Tiger Milk",
+     "note": "Hint: Craft Artificial Tiger Milk and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have an Artificial Tiger Milk in your inventory.\nde:Einfache Anmerkungen zu Ersatzmilch für Tiger\nes:Notas sencillas sobre la leche de tigre artificial\nfr:Précis simple sur le lait de tigresse artificiel",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Artificial Tiger Milk",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 78140,
+     "name": "Detailed Notes on Artificial Tiger Milk",
+     "note": "Hint: Craft Nutritional Tiger Milk and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Nutritional Tiger Milk in your inventory. Artificial Tiger Milk must have been handed in first.\nde:Ausführliche Anmerkungen zu Ersatzmilch für Tiger\nes:Notas detalladas sobre la leche de tigre artificial\nfr:Précis détaillé sur le lait de tigresse artificiel",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Nutritional Tiger Milk",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 78551,
+     "name": "Advanced Notes on Artificial Tiger Milk",
+     "note": "Hint: Craft Infused Tiger Milk and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Infused Tiger Milk in your inventory. Nutritional Tiger Milk must have been handed in first.",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Infused Tiger Milk",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 78118,
+     "name": "Simple Notes on Solid Food",
+     "note": "Hint: Craft Basic Tiger Food and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Tiger Food in your inventory.\nde:Einfache Anmerkungen zu fester Nahrung\nes:Notas sencillas sobre comida sólida\nfr:Précis simple sur la nourriture solide",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Tiger Food",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 78124,
+     "name": "Detailed Notes on Solid Food",
+     "note": "Hint: Craft Nutritional Tiger Food and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Nutritional Tiger Food in your inventory. Tiger Food must have been handed in first.\nde:Ausführliche Anmerkungen zu fester Nahrung\nes:Notas detalladas sobre comida sólida\nfr:Précis détaillé sur la nourriture solide",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Nutritional Tiger Food",
+       "how": "craft"
+      },
+      {
+       "name": "Tiger Food",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 78123,
+     "name": "Advanced Notes on Solid Food",
+     "note": "Hint: Craft Infused Tiger Food and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Infused Tiger Food in your inventory. Nutritional Tiger Food must have been handed in first.",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Infused Tiger Food",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 78632,
+     "name": "Notes on Tiger Play",
+     "note": "Hint: Craft a Tough Leather Ball and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Tough Leather Ball in your inventory.\nde:Anmerkungen zum Tigerspiel\nes:Notas sobre cómo juegan los tigres\nfr:Précis sur les activités du tigre",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Tough Leather Ball",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 78418,
+     "name": "Notes on Claw Care",
+     "note": "Hint: Craft a Tiger Scratching Post and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have a Tiger Scratching Post in your inventory.",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Tiger Scratching Post",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 78491,
+     "name": "Notes on Napping",
+     "note": "Hint: After completing the Tiger Scratching Post, craft a Tiger Pole and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Tiger Pole in your inventory.",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Tiger Pole",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 78257,
+     "name": "Notes on Exercise",
+     "note": "Hint: After completing the Tiger Pole, craft a Tiger Gym and deposit it at your den.Recipe obtained from Cymbel.",
+     "acquisition": "Interact with the Tiger Den while you have Tiger Gym in your inventory.",
+     "zones": [
+      "Fields of Ruin",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [
+      "Tiger Den"
+     ],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Tiger Gym",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 78520,
+     "name": "Memories of the Mother",
+     "note": "Hint: Talk to Shaman Sigarr in Wayfarer Foothills.",
+     "acquisition": "Interact with the Place of Champawat's Death on the cliff side near Halkor Meadows, north east of Rancher Jenneth:\nThe legendary tiger Champawat fell in battle here.\n(if you have a Lesser Vision Crystal in your inventory)\nUse the Lesser Vision Crystal.\nLeave.\nde:Erinnerungen an die Mutter\nes:Recuerdos de la madre\nfr:Souvenirs de la mère",
+     "zones": [
+      "Wayfarer Foothills",
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Shaman Sigarr",
+      "Rancher Jenneth"
+     ],
+     "places": [
+      "Halkor Meadows"
+     ],
+     "spots": [
+      {
+       "name": "Shaman Sigarr",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55063,
+        31488
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Rancher Jenneth",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63904,
+        33089
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Lesser Vision Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 78278,
+     "name": "Memories of the Father",
+     "note": "Hint: Talk to Shaman Sigarr in Wayfarer Foothills.",
+     "acquisition": "Interact with the Place of Chuka's Death at the end of the Tribulation Caverns jumping puzzle:\nThe legendary tiger Chuka fell in battle here.\n(if you have a Lesser Vision Crystal in your inventory)\nUse the Lesser Vision Crystal.\nLeave.\nde:Erinnerungen an den Vater\nes:Recuerdos del padre\nfr:Souvenirs du père",
+     "zones": [
+      "Wayfarer Foothills",
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Shaman Sigarr"
+     ],
+     "places": [
+      "Tribulation Caverns"
+     ],
+     "spots": [
+      {
+       "name": "Shaman Sigarr",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55063,
+        31488
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Lesser Vision Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2933,
+   "part": 4,
+   "name": "Chuka and Champawat IV: Secluded Tour",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78410,
+     "name": "List of Secluded Locations",
+     "note": "Talk to Cymbel in Fields of Ruin.",
+     "acquisition": "Talk to Cymbel in Fields of Ruin.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 78346,
+     "name": "Griffonrook Feasibility Report",
+     "note": "Hint: Complete the Griffonrook Run jumping puzzle in Lornar's Pass.",
+     "acquisition": "Approach the final chest in the Griffonrook Run jumping puzzle.\nOpening the chest or carrying the bomb to the chest is not required.\nCan be acquired while skipping the entirety of the puzzle using a combination of mounts and Bond of Faith to approach the final chest on top of the cliff just south west of the False Lake Waypoint.\nde:Greifenturmstrecke: Durchführbarkeitsbericht\nes:Informe de viabilidad de la Torre del Grifo\nfr:Rapport de faisabilité de la Piste de Griffonroc",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Griffonrook Run (jumping puzzle)"
+     ],
+     "spots": [
+      {
+       "name": "Griffonrook Run (jumping puzzle)",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50716,
+        33363
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 78114,
+     "name": "Rebel's Seclusion Feasibility Report",
+     "note": "Hint: Loot the Splendid Chest in Rebel's Seclusion in Fireheart Rise.",
+     "acquisition": "Reach the Splendid Chest at in Rebel's Seclusion, as per the Rebel's Seclusion achievement. Opening the chest is not necessary.\nde:Unterschlupf der Rebellen: Durchführbarkeitsbericht\nes:Informe de viabilidad del Aislamiento del Rebelde\nfr:Rapport de faisabilité de la Solitude du Rebelle",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Rebel's Seclusion",
+      "Rebel's Seclusion (mini-dungeon)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "dungeon",
+      "chest"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 78284,
+     "name": "Collapsed Observatory Feasibility Report",
+     "note": "Hint: Complete the Collapsed Observatory jumping puzzle in Kessex Hills.",
+     "acquisition": "Reach the chest at the end of the jumping puzzle. Neither opening the chest nor defeating the troll is necessary.\nde:Eingestürztes Observatorium: Durchführbarkeitsbericht\nes:Informe de viabilidad del Observatorio Derrumbado\nfr:Rapport de faisabilité de l'Observatoire effondré",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Collapsed Observatory"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 78439,
+     "name": "Craze's Folly Feasibility Report",
+     "note": "Hint: Complete the Craze's Folly jumping puzzle in Blazeridge Steppes.",
+     "acquisition": "Reach the chest at the end of the jumping puzzle. Neither opening the chest nor defeating the troll is necessary.\nYou can get the Craze's Folly Feasibility Report needed for Chuka and Champawat IV: Secluded Tour without completing the puzzle:\nFrom , walk to the north side of the room and look for the tunnel there. This is the exit tunnel for the puzzle: walk to the end of it and you should receive the report without having to go through the puzzle properly.\nde:Crazes Torheit: Durchführbarkeitsbericht\nes:Informe de viabilidad del Capricho de Insanio\nfr:Rapport de faisabilité de la Folie de Delirius",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Craze's Folly"
+     ],
+     "spots": [
+      {
+       "name": "Craze's Folly",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63542,
+        28727
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 78360,
+     "name": "Demongrub Pits Feasibility Report",
+     "note": "Hint: Complete the Demongrub Pits jumping puzzle in Queensdale.",
+     "acquisition": "Reach the chest at the end of the Demongrub Pits jumping puzzle. Opening the chest is not necessary.\nde:Dämonenraupen-Gruben: Durchführbarkeitsbericht\nes:Informe de viabilidad de los Fosos Larvademonio\nfr:Rapport de faisabilité des Fosses de l'engeance",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Demongrub Pits (jumping puzzle)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 78703,
+     "name": "Fawcett's Bounty Feasibility Report",
+     "note": "Hint: Complete the Fawcett's Bounty jumping puzzle in Harathi Hinterlands.",
+     "acquisition": "Reach the chest at the end of the jumping puzzle. Opening the chest is not necessary.\nde:Fawcetts Beute: Durchführbarkeitsbericht\nes:Informe de viabilidad del Botín de Fawcett\nfr:Rapport de faisabilité du butin de Fawcett",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Fawcett's Bounty"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 78516,
+     "name": "Lightfoot Passage Feasibility Report",
+     "note": "Hint: Reach the vista in Lightfoot Passage in the Straits of Devastation.",
+     "acquisition": "The trophy is earned by walking a few steps past the vista, not by interacting with it.\nde:Leichtfuß-Passage: Durchführbarkeitsbericht\nes:Informe de viabilidad del Pasaje Pasoligero\nfr:Rapport de faisabilité du Passage de Lestepied",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Lightfoot Passage"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 78366,
+     "name": "Hidden Garden Feasibility Report",
+     "note": "Hint: Find the den location in the Hidden Garden jumping puzzle.",
+     "acquisition": "Interact with the Potential Tiger Den Location below and to the East of the Cluster of Winds in the Hidden Garden jumping puzzle.\nde:Verborgener Garten: Durchführbarkeitsbericht\nes:Informe de viabilidad del Jardín Oculto\nfr:Rapport de faisabilité du Jardin caché",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [
+      {
+       "name": "Cluster of Winds",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54238.27,
+        37914.39
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 78712,
+     "name": "Comprehensive Feasibility Report",
+     "note": "Talk to Cymbel in Fields of Ruin after scouting all of the locations.",
+     "acquisition": "Talk to Cymbel in Fields of Ruin after scouting all of the locations.\nde:Umfassender Durchführbarkeitsbericht\nes:Informe de viabilidad completo\nfr:Rapport de faisabilité complet",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2943,
+   "part": 4,
+   "name": "Chuka and Champawat IV: Tiger Training Guide",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78127,
+     "name": "Tiger Training Guide",
+     "note": "Talk to Cymbel in Fields of Ruin after obtaining the Baby Book.",
+     "acquisition": "Bring a Crude Leather Book to Cymbel once you've acquired the Baby Book.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crude Leather Book",
+       "how": "craft"
+      },
+      {
+       "name": "Baby Book",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 78570,
+     "name": "Lesson: Avoid Inquest",
+     "note": "Defeat the Golem Mark II in Mount Maelstrom while carrying a tiger cub.",
+     "acquisition": "Defeat the Golem Mark II in Mount Maelstrom while carrying a tiger cub.\nde:Lektion: Wie man die Inquestur meidet\nes:Lección: evitar a la Inquisa\nfr:Leçon : éviter l'Enqueste",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Defeat the Inquest's golem Mark II"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the Inquest's golem Mark II",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53989,
+        38924
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 78157,
+     "name": "Lesson: Avoid Bandits",
+     "note": "Defeat Taida Covington in Bloodtide Coast while carrying a tiger cub.",
+     "acquisition": "Defeat Taidha Covington in Bloodtide Coast while carrying a tiger cub.\nde:Lektion: Wie man Banditen meidet\nes:Lección: evitar bandidos\nfr:Leçon : éviter les bandits",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Kill Admiral Taidha Covington"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Kill Admiral Taidha Covington",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48871,
+        33547
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 78684,
+     "name": "Lesson: Avoid Centaurs",
+     "note": "Defeat Ulgoth the Modniir in Harathi Hinterlands while carrying a tiger cub.",
+     "acquisition": "Defeat Ulgoth the Modniir in Harathi Hinterlands while carrying a tiger cub.\nde:Lektion: Wie man Zentauren meidet\nes:Lección: evitar centauros\nfr:Leçon : éviter les Centaures",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [
+      "Defeat Ulgoth the Modniir and his minions"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat Ulgoth the Modniir and his minions",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        49080,
+        26179
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 78683,
+     "name": "Lesson: Avoid Dragons",
+     "note": "Defeat the Shatterer in Blazeridge Steppes while carrying a tiger cub.",
+     "acquisition": "Defeat the Shatterer in Blazeridge Steppes while carrying a tiger cub.\nde:Lektion: Wie man Drachen meidet\nes:Lección: evitar dragones\nfr:Leçon : éviter les dragons",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "Slay the Shatterer"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Slay the Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 78467,
+     "name": "Lesson: Hunting",
+     "note": "Defeat the Champion Ram near Krongar Pass in Timberline Falls while carrying a tiger cub.",
+     "acquisition": "Defeat the Champion Ram near Krongar Pass in Timberline Falls while carrying a tiger cub.\nde:Lektion: Jagen\nes:Lección: caza\nfr:Leçon : la chasse",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Ram"
+     ],
+     "places": [
+      "Krongar Pass"
+     ],
+     "spots": [
+      {
+       "name": "Champion Ram",
+       "zone": "Timberline Falls",
+       "coords": [
+        51907,
+        35129
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 78138,
+     "name": "Lesson: Gathering",
+     "note": "Defeat the Vinewrath in the Silverwastes while carrying a tiger cub.",
+     "acquisition": "Defeat the Vinewrath in the Silverwastes while carrying a tiger cub.\nde:Lektion: Sammeln\nes:Lección: recolección\nfr:Leçon : la récolte",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [],
+     "npcs": [
+      "Mordrem Vinewrath (NPC)"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 78706,
+     "name": "Lesson: The Way of the Jungle",
+     "note": "Complete the Noble Crash Site meta-event in Verdant Brink while carrying a tiger cub.",
+     "acquisition": "Complete the Noble Crash Site meta-event in Verdant Brink by defeating the wyvern while carrying a tiger cub.\nde:Lektion: Das Leben im Dschungel\nes:Lección: el estilo de la selva\nfr:Leçon : la voie de la jungle",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [
+      "Outpost: Noble Crash Site",
+      "Defeat the wyvern so the Pact helicopter can land"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Outpost: Noble Crash Site",
+       "zone": "Verdant Brink",
+       "coords": [
+        34120,
+        32198
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the wyvern so the Pact helicopter can land",
+       "zone": "Verdant Brink",
+       "coords": [
+        34427,
+        32433
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 78237,
+     "name": "Lesson: Extinct Creatures",
+     "note": "Defeat Risen Gorillas in Cursed Shore while carrying a tiger cub.",
+     "acquisition": "Has a chance to drop from Risen Gorillas in Cursed Shore while carrying a tiger cub.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Risen Gorilla"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 78233,
+     "name": "Lesson: Deception",
+     "note": "Defeat the Bandit-Trained Broodmother near Wynchona Woods in Harathi Hinterlands while carrying a tiger cub.",
+     "acquisition": "Defeat the bandits' pet broodmother near Wynchona Woods in Harathi Hinterlands, while carrying a tiger cub.\nde:Lektion: Täuschung\nes:Lección: engaño\nfr:Leçon : la duperie",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [
+      "Defeat the bandits' pet broodmother"
+     ],
+     "npcs": [],
+     "places": [
+      "Wynchona Woods"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the bandits' pet broodmother",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        46788,
+        27777
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 78183,
+     "name": "Lesson: Caring",
+     "note": "Complete the Coddler's Cove jumping puzzle near Mellagan's Grotto in Timberline Falls while carrying a tiger cub.",
+     "acquisition": "Complete the Coddler's Cove jumping puzzle near Mellagan's Grotto in Timberline Falls while carrying a tiger cub.\nde:Lektion: Fürsorge\nes:Lección: cuidados\nfr:Leçon : les soins",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Coddler's Cove",
+      "Mellaggan's Grotto"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 78139,
+     "name": "Lesson: Remembrance",
+     "note": "Protect Fen as he makes his way into the Bonerattler Caverns in Harathi Hinterlands while carrying a tiger cub.",
+     "acquisition": "Protect Fen as he makes his way into the Bonerattler Caverns in Harathi Hinterlands while carrying a tiger cub.\nde:Lektion: Gedenken\nes:Lección: recuerdo\nfr:Leçon : les souvenirs",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [
+      "Protect Fen as he makes his way into the Bonerattler Caverns"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Protect Fen as he makes his way into the Bonerattler Caverns",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        46522,
+        27972
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 78352,
+     "name": "Lesson: Friendship",
+     "note": "Talk to Tholaun near Almuten Estates in Gendarran Fields and fulfill his request while carrying a tiger cub.",
+     "acquisition": "Talk to Tholaun near Almuten Estates to receive the Recipe: Small Flute, and present him with the completed Small Flute.\nde:Lektion: Freundschaft\nes:Lección: amistad\nfr:Leçon : l'amitié",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Tholaun"
+     ],
+     "places": [
+      "Almuten Estates"
+     ],
+     "spots": [
+      {
+       "name": "Tholaun",
+       "zone": "Gendarran Fields",
+       "coords": [
+        49362,
+        29890
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Recipe: Small Flute",
+       "how": null
+      },
+      {
+       "name": "Small Flute",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 78421,
+     "name": "Lesson: Adventure",
+     "note": "Protect the Lupikids as they search for treasure near Cornucopian Fields in Gendarran Fields while carrying a tiger cub.",
+     "acquisition": "Protect the Lupikids as they search for treasure near Cornucopian Fields in Gendarran Fields while carrying a tiger cub.\nde:Lektion: Abenteuer\nes:Lección: aventura\nfr:Leçon : l'aventure",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [
+      "Protect the Lupikids as they search for treasure"
+     ],
+     "npcs": [],
+     "places": [
+      "Cornucopian Fields"
+     ],
+     "spots": [
+      {
+       "name": "Protect the Lupikids as they search for treasure",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48906,
+        30093
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2974,
+   "part": 4,
+   "name": "Chuka and Champawat IV: A Nontraditional Family",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 78425,
+     "name": "Tigris",
+     "note": "This weapon is used to craft the legendary shortbow Chuka and Champawat.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Chuka and Champawat",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 78173,
+     "name": "List of Secluded Locations",
+     "note": "Talk to Cymbel in Fields of Ruin.",
+     "acquisition": "Talk to Cymbel in Fields of Ruin.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 78373,
+     "name": "Tiger Den Map",
+     "note": "Complete the List of Secluded Locations subcollection and talk to Cymbel.",
+     "acquisition": "=== Sold by ===\nAdditional copies of this item are available for purchase once the achievement has been completed.\n=== Achievements ===",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 78267,
+     "name": "Baby Book",
+     "note": "Bring a Crude Leather Book and talk to Cymbel in Fields of Ruin after obtaining the Tiger Den Map.",
+     "acquisition": "Bring a Crude Leather Book to Cymbel (Only if Chuka and Champawat IV: A Nontraditional Family is active and Tiger Den Map is already acquired).",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crude Leather Book",
+       "how": "craft"
+      },
+      {
+       "name": "Tiger Den Map",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 78246,
+     "name": "Completed Baby Book",
+     "note": "Complete the Baby Book of your cubs' first moments and talk to Cymbel.",
+     "acquisition": "de:Abgeschlossenes Baby-Tagebuch\nes:Libro de crianza completo\nfr:Livre infantile terminé\nCategory:Legendary collection related rewards",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 78707,
+     "name": "Tiger Training Guide",
+     "note": "Bring another crude leather book and talk to Cymbel in Fields of Ruin after obtaining the Baby Book.",
+     "acquisition": "Bring a Crude Leather Book to Cymbel once you've acquired the Baby Book.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Baby Book",
+       "how": null
+      },
+      {
+       "name": "Crude Leather Book",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 78665,
+     "name": "Annotated Tiger Training Guide",
+     "note": "Complete the Tiger Training Guide which is covered in notes and drawings and talk to Cymbel.",
+     "acquisition": "de:Kommentierter Leitfaden der Tigeraufzucht\nes:Guía de entrenamiento de tigres con anotaciones\nfr:Guide d'entraînement du Tigre annoté\nCategory:Legendary collection related rewards",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Cymbel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cymbel",
+       "zone": "Fields of Ruin",
+       "coords": [
+        64129,
+        34949
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 396,
+     "name": "Mini Tiger Spirit",
+     "note": "Complete the Spirit of the Tiger achievement and unlock this miniature in your wardrobe.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 78654,
+     "name": "Chuka and Champawat Vol. 4",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Scholar of Secrets ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting Tigris and training the Scholar of Secrets mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    }
+   ]
+  }
+ ]
+}

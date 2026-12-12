@@ -13,6 +13,8 @@
     "report:eras": "node src/reportEras.mjs",
     "build:web": "node src/buildWebData.mjs",
     "build:guides": "node src/buildGuides.mjs",
+    "fetch:collections": "node src/fetchCollections.mjs --all",
+    "build:legendary": "node src/planCollections.mjs",
     "build:docs": "node src/buildDocs.mjs",
     "serve": "node src/serve.mjs",
     "all": "npm run fetch:skins && npm run fetch:wiki && npm run build && npm run fetch:dates && npm run fetch:dates:weightclass && npm run report:eras && npm run fetch:festivals && npm run fetch:minis && npm run build:web && npm run build:guides && npm run build:docs",

@@ -1,0 +1,3773 @@
+{
+ "weapon": "HOPE",
+ "generatedAt": "2026-12-12T16:53:40.793Z",
+ "collections": [
+  {
+   "achievementId": 2450,
+   "part": 1,
+   "name": "HOPE I: Research",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 70866,
+     "name": "Hylek Alchemy Apprentice Tome",
+     "note": "Purchased from Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls.",
+     "acquisition": "",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist"
+     ],
+     "places": [
+      "Hunting Banks"
+     ],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 75622,
+     "name": "Hylek Alchemy Chapter 1: Poisons",
+     "note": "Use a character with the Huntsman crafting profession to craft Vial of Potent Hylek Poison. Speak to Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls to start the Hylek Poison's Test.",
+     "acquisition": "Learn how to craft Vial of Potent Hylek Poison from the Alchemy Supplies at the end of Tears of Itlaocol mini-dungeon.\nSpeak to Atlalli with the Vial of Potent Hylek Poison in the one's inventory. Use the Vial and initiate combat. After beating Atlalli, players will be credited with this item in their collection.",
+     "zones": [
+      "Timberline Falls",
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist"
+     ],
+     "places": [
+      "Hunting Banks",
+      "Tears of Itlaocol"
+     ],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Vial of Potent Hylek Poison",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft",
+      "dungeon"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 73976,
+     "name": "Vial of Potent Hylek Poison",
+     "note": "The secrets to crafting a quality hylek poison can be found among the alchemy supplies hidden in the treasure room of the Tears of Itlaocol in Caledon Forest.",
+     "acquisition": "To acquire the recipe, interact with the Alchemy Supplies at the end of the  Tears of Itlaocol mini-dungeon in Wychmire Swamp, Caledon Forest. The recipe will automatically be learned on your account. The entrance is south from Falias Thorp Waypoint in the .",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tears of Itlaocol",
+      "Wychmire Swamp"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft",
+      "dungeon"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73582,
+     "name": "Mosquito Blood",
+     "note": "EVENT: Harvested from Veteran Mosquitos in Caledon Forest.",
+     "acquisition": "Dropped by the Female Mosquito during the stop the female mosquito before she reaches the male mosquito swarm event. This event starts directly south of Morgan's Spiral entrance, and makes its way to The Verdence.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [
+      "Stop the female mosquito before she reaches the male mosquito swarm"
+     ],
+     "npcs": [
+      "Female Mosquito"
+     ],
+     "places": [
+      "Morgan's Spiral",
+      "The Verdence"
+     ],
+     "spots": [
+      {
+       "name": "Stop the female mosquito before she reaches the male mosquito swarm",
+       "zone": "Caledon Forest",
+       "coords": [
+        43833,
+        35933
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 71446,
+     "name": "Deadly Nightshade",
+     "note": "Found growing alone near the vista of Lightfoot Passage in Straits of Devastation.",
+     "acquisition": "Climb to the vista inside Lightfoot Passage to the southeast of Thunderhead Waypoint in the Straits of Devastation, then interact with the Deadly Nightshade. Choose the option to \"Carefully cut the flower near the ground.\"",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Lightfoot Passage"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 72154,
+     "name": "Hylek Dart Poison Gland",
+     "note": "Found on the Hylek of Morgatl Grounds in Caledon Forest.",
+     "acquisition": "Dropped by hylek found in Morgatl Grounds in Caledon Forest.\nThey also can be obtained from the hylek involved in the nearby events, such as Defend Annwen's wardens from the hylek raid or Liberate the Hamlet of Annwen from hylek invaders.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [
+      "Defend Annwen's wardens from the hylek raid",
+      "Liberate the Hamlet of Annwen from hylek invaders"
+     ],
+     "npcs": [],
+     "places": [
+      "Morgatl Grounds"
+     ],
+     "spots": [
+      {
+       "name": "Morgatl Grounds",
+       "zone": "Caledon Forest",
+       "coords": [
+        43709,
+        33164
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend Annwen's wardens from the hylek raid",
+       "zone": "Caledon Forest",
+       "coords": [
+        43414,
+        33271
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Liberate the Hamlet of Annwen from hylek invaders",
+       "zone": "Caledon Forest",
+       "coords": [
+        43405,
+        33271
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 71920,
+     "name": "Hylek Alchemy Chapter 2: Healing Breath",
+     "note": "Use a character with the Huntsman crafting profession to craft Vial of Healing Breath. Speak to Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls to start the Hylek Medicine's Test.",
+     "acquisition": "Collect Recipe: Vial of Healing Breath from Matlal at Eukaryan Caves in Kessex Hills\nSpeak to Atlalli with the Vial of Healing Breath in your inventory. Use the Vial and initiate the interaction. After healing Atlalli over a period of time, you will be credited with this item in your collection.",
+     "zones": [
+      "Timberline Falls",
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist",
+      "Matlal"
+     ],
+     "places": [
+      "Hunting Banks",
+      "Eukaryan Caves"
+     ],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Matlal",
+       "zone": "Kessex Hills",
+       "coords": [
+        43761,
+        31851
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Vial of Healing Breath",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 71269,
+     "name": "Vial of Healing Breath",
+     "note": "Recipe purchased from Matlal after successfully helping her collect truffles for her starving tribe in the Eukaryan Caves of Kessex Hills.",
+     "acquisition": "The recipe is purchased with karma from renown heart vendor Matlal in the Eukaryan Caves of Kessex Hills. Swim northeast from Ireko Tradecamp Waypoint to reach her.\nWaypoint\nIreko Tradecamp Waypoint",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Matlal"
+     ],
+     "places": [
+      "Eukaryan Caves"
+     ],
+     "spots": [
+      {
+       "name": "Matlal",
+       "zone": "Kessex Hills",
+       "coords": [
+        43761,
+        31851
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor",
+      "renown heart"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73881,
+     "name": "Michotl Tribe's Herbs",
+     "note": "Offered for purchase by Cook Huelic after helping the Michotl Tribe within the Michoan Marsh of Metrica Province.",
+     "acquisition": "",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Cook Huelic"
+     ],
+     "places": [
+      "Michoan Marsh"
+     ],
+     "spots": [
+      {
+       "name": "Cook Huelic",
+       "zone": "Metrica Province",
+       "coords": [
+        41062,
+        35136
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 70861,
+     "name": "Jar of Wurmswort",
+     "note": "Found in the Great Jungle Wurm's chest in the Wychmire Swamp of Caledon Forest.",
+     "acquisition": "=== Gathered from ===\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Great Jungle Wurm"
+     ],
+     "places": [
+      "Wychmire Swamp"
+     ],
+     "spots": [
+      {
+       "name": "Great Jungle Wurm",
+       "zone": "Caledon Forest",
+       "coords": [
+        42367,
+        33177
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 70940,
+     "name": "Raw Honey",
+     "note": "South from waypoint across the water from Duran Brothers' Docks. Purchase from Fiona Hastings in the apiary near Claypool in Queensdale after successfully completing defending her beehives from hungry bears.",
+     "acquisition": "Fiona is located south of Vale Waypoint.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Defend the beehives from hungry bears"
+     ],
+     "npcs": [
+      "Fiona Hastings"
+     ],
+     "places": [
+      "Duran Brothers' Docks",
+      "Township of Claypool"
+     ],
+     "spots": [
+      {
+       "name": "Duran Brothers' Docks",
+       "zone": "Queensdale",
+       "coords": [
+        43110,
+        30146
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Fiona Hastings",
+       "zone": "Queensdale",
+       "coords": [
+        42971,
+        30048
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend the beehives from hungry bears",
+       "zone": "Queensdale",
+       "coords": [
+        42954,
+        30066
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 72672,
+     "name": "Filtered Honey",
+     "note": "Use a character with the Huntsman crafting profession to craft Filtered Honey. Recipe purchased from Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls after getting Raw Honey.",
+     "acquisition": "=== Recipe ===\nThe required Recipe: Filtered Honey can only be acquired after purchasing Raw Honey.\nRaw Honey is purchased from  Fiona Hastings, located at her apiary south of Vale Waypoint, on the northwest bank of the lake in Clayent Falls, Queensdale.\nRecipe: Filtered Honey can then be purchased from Atlalli, Master Alchemist, outside the gate east of Eztlitl Grounds Waypoint in Timberline Falls.",
+     "zones": [
+      "Timberline Falls",
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist",
+      "Fiona Hastings"
+     ],
+     "places": [
+      "Hunting Banks",
+      "Clayent Falls"
+     ],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Fiona Hastings",
+       "zone": "Queensdale",
+       "coords": [
+        42971,
+        30048
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 76523,
+     "name": "Mamnoon Aloe",
+     "note": "Speak with Nochtli in the Prospect Valley of Dry Top about how to find this rare aloe.",
+     "acquisition": "Speak with Nochtli after sparring with her at  Sparring Rock in Dry Top. To find her, use the Prosperity Waypoint and run south to the mouth of the small canyon. Use the first Wind Crystal you find to jump up the canyon wall to the west, then make your way further southwest to the Sparring Rock. Nochtli will be beneath it in a small cave to the southwest if her event is not currently active.\nWaypoint\nProsperity Waypoint",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Challenge and spar with Nochtli"
+     ],
+     "npcs": [
+      "Nochtli"
+     ],
+     "places": [
+      "Prospect Valley",
+      "Sparring Rock"
+     ],
+     "spots": [
+      {
+       "name": "Challenge and spar with Nochtli",
+       "zone": "Dry Top",
+       "coords": [
+        37695,
+        33120
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Sparring Rock",
+       "zone": "Dry Top",
+       "coords": [
+        37777,
+        33027
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 76697,
+     "name": "Hylek Alchemy Chapter 3: Sun God's Breath",
+     "note": "Use a character with the Huntsman crafting profession to craft Sun God's Breath Flask. Speak to Atlalli, the Master Alchemist in the Hunting Banks of Timberline Falls to start the Sun God's Breath Test.",
+     "acquisition": "Collect Recipe: Sun God's Breath Flask from Cuadinti at Astrozintli Forelands in Sparkfly Fen\nSpeak to Atlalli, Master Alchemist with the Sun God's Breath Flask in your inventory. Use the flask on the River Fireflies in the area. After killing five firefies, you will be credited with this item in your collection.",
+     "zones": [
+      "Timberline Falls",
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist",
+      "Cuadinti",
+      "River Firefly"
+     ],
+     "places": [
+      "Hunting Banks",
+      "Astrozintli Forelands"
+     ],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Cuadinti",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49223,
+        36780
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Sun God's Breath Flask",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft",
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 70893,
+     "name": "Sun God's Breath Flask",
+     "note": "Offered for purchase by Cuadinti after helping him prepare Southwatch Post near the Astrozintli Forelands in Sparkfly Fen.",
+     "acquisition": "",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Cuadinti"
+     ],
+     "places": [
+      "Southwatch Post",
+      "Astrozintli Forelands"
+     ],
+     "spots": [
+      {
+       "name": "Cuadinti",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49223,
+        36780
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Southwatch Post",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49209,
+        36770
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 70447,
+     "name": "Frog's Breath",
+     "note": "Found in Champion Mayatl the Fierce's chest near the Temple of Ameyalli in Verdant Brink.",
+     "acquisition": "Found in the chest that spawns after defeating Champion Mayatl the Fierce in Verdant Brink.\nRequires the Itzel Leadership mastery in order to begin the fight with Mayatl, and open the chest afterwards.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Mayatl the Fierce"
+     ],
+     "places": [
+      "Temple of Ameyalli"
+     ],
+     "spots": [
+      {
+       "name": "Temple of Ameyalli",
+       "zone": "Verdant Brink",
+       "coords": [
+        36096,
+        31379
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 75232,
+     "name": "Sun God's Vial",
+     "note": "Offered for purchase by heart vendor Atzintli after helping the Atzintli and Topatl tribes battle the krait in the Ventry Bay of Caledon Forest.",
+     "acquisition": "Purchased from Atzintli found near the Sperrins Waypoint.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Atzintli"
+     ],
+     "places": [
+      "Ventry Bay"
+     ],
+     "spots": [
+      {
+       "name": "Atzintli",
+       "zone": "Caledon Forest",
+       "coords": [
+        43669,
+        34707
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 74253,
+     "name": "Fire Bug Larva",
+     "note": "Attained from the Bugs in the Branches adventure of Jaka Itzel in Verdant Brink by reaching a rank of silver or better.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Jaka Itzel"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 74596,
+     "name": "Bloomhunger Sap",
+     "note": "Harvested from the Bloomhunger in the Swamplands Fractal.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Bloomhunger"
+     ],
+     "places": [
+      "Swampland Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 75861,
+     "name": "Complete Hylek Alchemy Tome",
+     "note": "Complete this book by recording the three Hylek Alchemy Chapters in your Hylek Alchemy Apprentice Tome by passing each of Atlalli's tests with the tome in your inventory.",
+     "acquisition": "Recording the three Hylek Alchemy Chapters:\nHylek Alchemy Chapter 1: Poisons\nHylek Alchemy Chapter 2: Healing Breath\nHylek Alchemy Chapter 3: Sun God's Breath",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Hylek Alchemy Apprentice Tome",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2354,
+   "part": 2,
+   "name": "HOPE II: Development",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 74773,
+     "name": "The Art of Woodworking: Pistol Frame Edition Vol. 2",
+     "note": "Speak to a Master Huntsman to discover the art of woodworking.",
+     "acquisition": "Trade the following items to a Master Huntsman after acquiring Basic Pistol Requisition:\n10 Green Pistol Frames\n10 Soft Pistol Frames\n10 Seasoned Pistol Frames\n10 Hard Pistol Frames\n10 Elder Pistol Frames\n10 Ancient Pistol Frames\n5 Spiritwood Pistol Frames",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 74900,
+     "name": "Mechanical Pistol Frame",
+     "note": "Speak to a Master Huntsman to discover the secret to mechanical pistol frames.",
+     "acquisition": "de:Mechanischer Pistolenrahmen\nes:Armazón para pistola mecánica\nfr:Monture de pistolet mécanique",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 71850,
+     "name": "The Art of Forging: Pistol Barrel Edition Vol. 2",
+     "note": "Speak to a Master Huntsman to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Huntsman after acquiring Basic Pistol Requisition:\n10 Bronze Pistol Barrels\n10 Iron Pistol Barrels\n10 Steel Pistol Barrels\n10 Darksteel Pistol Barrels\n10 Mithril Pistol Barrels\n10 Orichalcum Pistol Barrels\n5 Deldrimor Steel Pistol Barrels\nde:Die Kunst des Schmiedens: Pistolenlauf-Ausgabe, Band 2\nes:El arte de la forja: Edición cañón para pistola, volumen 2\nfr:L'art de la forge : édition du canon de pistolet, Vol. 2",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 76018,
+     "name": "Precise Pistol Barrel",
+     "note": "Speak to a Master Huntsman to discover the secret to precise pistol barrels.",
+     "acquisition": "de:Präziser Pistolenlauf\nes:Cañón para pistola de precisión\nfr:Canon de pistolet précis",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 71818,
+     "name": "Precise Pistol Forging Tools",
+     "note": "Speak to a Master Huntsman to learn the secrets of precision forging tools.",
+     "acquisition": "The recipe for this item is taught by Master Huntsman. There is no recipe sheet item (or if there is, it is auto-consumed).\nde:Präzise Pistolen-Schmiedewerkzeuge\nes:Herramientas para forjar pistolas de precisión\nfr:Outils de forge de pistolet précis",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 77216,
+     "name": "Basic Pistol Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Mithril Pistol to a Master Huntsman after unlocking the HOPE II: Development collection.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 77048,
+     "name": "Desert Magics: Pistol Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Pistolen-Ausgabe, Band 2\nes:Magia del desierto: Edición para pistola, volumen 2\nfr:La magie du désert : édition du pistolet, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 77241,
+     "name": "Jungle Magics: Pistol Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Pistolen-Ausgabe, Band 2\nes:Magia de la selva: Edición para pistola, volumen 2\nfr:La magie de la jungle : édition du pistolet, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 70481,
+     "name": "Old World Magics: Pistol Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Pistolen-Ausgabe, Band 2\nes:Magia del viejo mundo: Edición para pistola, volumen 2\nfr:La magie du vieux monde : édition du pistolet, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76188,
+     "name": "Ancient Water Magics: Pistol Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Pistolen-Ausgabe, Band 2\nes:Magia de agua antigua: Edición para pistola, volumen 2\nfr:La magie de l'eau ancienne : édition du pistolet, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 71897,
+     "name": "Herbal Magics: Pistol Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Pistolen-Ausgabe, Band 2\nes:Magia de hierbas: Edición para pistola, volumen 2\nfr:La magie des herbes : édition du pistolet, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 73750,
+     "name": "Stabilizing Magics: Pistol Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Pistolen-Ausgabe, Band 2\nes:Magia estabilizadora: Edición para pistola, volumen 2\nfr:La magie stabilisatrice : édition du pistolet, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75780,
+     "name": "HOPE Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting Research and training the Magister of Legends mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 70960,
+     "name": "Research",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2556,
+   "part": 3,
+   "name": "HOPE III: Prototype",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75989,
+     "name": "Experimental Reactor",
+     "note": "Take the five reactor components to the Snaff Memorial Lab in Rata Sum, and use the Synergetics Workstation to create the Experimental Reactor.",
+     "acquisition": "Collect the five reactor components and take them to the Synergetics Workstation in the Snaff Memorial Lab to create the Experimental Reactor.\nDamaged Reactor Housing\nGolem Capacitor\nOld Tom's New Reactor\nAspect Elemental Reactor\nAetherized Capacitor",
+     "zones": [
+      "Rata Sum"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Snaff Memorial Lab"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71121,
+     "name": "Damaged Reactor Housing",
+     "note": "A reactor component looted from the chest after defeating the Fire Elemental located in the Thaumanova Reactor of Metrica Province.",
+     "acquisition": "de:Beschädigtes Reaktorgehäuse\nes:Cubierta de reactor dañada\nfr:Chambre de réacteur endommagée",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [
+      "Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core",
+       "zone": "Metrica Province",
+       "coords": [
+        40350,
+        33744
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 75483,
+     "name": "Golem Capacitor",
+     "note": "A reactor component looted from the chest after defeating Inquest Golem Mark II in Mount Maelstrom.",
+     "acquisition": "de:Golem-Kondensator\nes:Condensador de gólem\nfr:Condensateur golemique",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Defeat the Inquest's golem Mark II"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the Inquest's golem Mark II",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53989,
+        38924
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 76443,
+     "name": "Old Tom's New Reactor",
+     "note": "A reactor component found in the chest at the end of the Uncategorized Fractal.",
+     "acquisition": "Found in the final chest at the end of the Uncategorized Fractal (levels ).\nde:Neuer Reaktor des Alten Tom\nes:Reactor nuevo del Viejo Tom\nfr:Nouveau réacteur de Gros Tom",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Uncategorized Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 74782,
+     "name": "Aspect Elemental Reactor",
+     "note": "A reactor component gathered from looting the Inquest Experimental Aspect Suit in Dry Top.",
+     "acquisition": "de:Aspekt-Elementar-Reaktor\nes:Reactor elemental de los Aspectos\nfr:Réacteur d'aspect élémentaire",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Defeat the Inquest's experimental Aspect suit"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the Inquest's experimental Aspect suit",
+       "zone": "Dry Top",
+       "coords": [
+        36811,
+        32971
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 74541,
+     "name": "Aetherized Capacitor",
+     "note": "A reactor component looted from the chest at the end of the Captain Mai Trin Boss Fractal.",
+     "acquisition": "Found in the final chest at the end of the Captain Mai Trin Boss Fractal (levels 18, 42, 72, and 95).\nde:Ätherisierter Kondensator\nes:Condensador etéreo\nfr:Condensateur éthéré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 76567,
+     "name": "Thaumanova Anomaly Spark",
+     "note": "Found in the chest at the end of the Thaumanova Reactor Fractal.",
+     "acquisition": "Found in the chest at the end of the Thaumanova Reactor Fractal (levels ).\nde:Thaumanova-Anomalie-Funke\nes:Chispa de anomalía de Taumanova\nfr:Étincelle de l'Anomalie de Thaumanova",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75050,
+     "name": "Perpetual Energy Coil",
+     "note": "Recipe offered for purchase by Kamma after successfully helping her test her experimental weapon at the United Arcanist Lab in Sparkfly Fen. Requires Energized Branded Crystal, Experimental Reactor, Infinitely Spiraled Device and Sabotaged Weapon Parts.",
+     "acquisition": "de:Ewige Energiespule\nes:Espiral de energía perpetua\nfr:Bobine d'énergie perpétuelle",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Kamma"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Kamma",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48608,
+        38148
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 71137,
+     "name": "Infinitely Spiraled Device",
+     "note": "Found by looting the Champion Infinity Coil Commander in Mount Maelstrom.",
+     "acquisition": "",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Toil for the Coil"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 73503,
+     "name": "Sabotaged Weapon Parts",
+     "note": "Purchase from Lightbringer Krentch after successfully helping the Order of Whispers sabotage Inquest weapon tests on the hylek village of Tzanopl Grounds in Mount Maelstrom.",
+     "acquisition": "Purchasable after unlocking HOPE III: Prototype.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Lightbringer Krentch"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Lightbringer Krentch",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53416,
+        39776
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 73369,
+     "name": "Energized Branded Crystal",
+     "note": "Collect the five crystal charges to energize the Empty Branded Crystal.",
+     "acquisition": "Once you have gained Omadd's Crystal Charge, the Chak Crystal Charge, the Chaos Crystal Charge, the Hexfoundry Crystal Charge, and the Ley-Line Crystal Charge, you can acquire this item by double-clicking the Empty Branded Crystal in your inventory. It will automatically replace the Empty Branded Crystal in your inventory.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Omadd's Crystal Charge",
+       "how": null
+      },
+      {
+       "name": "Chak Crystal Charge",
+       "how": null
+      },
+      {
+       "name": "Chaos Crystal Charge",
+       "how": null
+      },
+      {
+       "name": "Hexfoundry Crystal Charge",
+       "how": null
+      },
+      {
+       "name": "Ley-Line Crystal Charge",
+       "how": null
+      },
+      {
+       "name": "Empty Branded Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 71872,
+     "name": "Empty Branded Crystal",
+     "note": "Found in the chest after defeating the Shatterer in Blazeridge Steppes.",
+     "acquisition": "",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "Slay the Shatterer"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Slay the Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 73393,
+     "name": "Omadd's Crystal Charge",
+     "note": "Use the Empty Branded Crystal to gain a crystal charge near Omadd's Machine at the Cavern of the Shining Lights in Dry Top.",
+     "acquisition": "Travel to the  in Dry Top. Once you are near the machine, use the Empty Branded Crystal to be awarded the item for the collection.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Omadd's Machine",
+      "Cavern of the Shining Lights"
+     ],
+     "spots": [
+      {
+       "name": "Omadd's Machine",
+       "zone": "Dry Top",
+       "coords": [
+        36798,
+        33348
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Empty Branded Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 75775,
+     "name": "Chak Crystal Charge",
+     "note": "Use the Empty Branded Crystal to gain a crystal charge inside the chak nest near the Ley Line Node in Tangled Depths.",
+     "acquisition": "Take the Bouncing Mushroom north of the  to ascend to the beginning of the Ley-Line Run adventure, and use the Empty Branded Crystal once you are next to the Spark.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ley Line Node"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Empty Branded Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 76859,
+     "name": "Chaos Crystal Charge",
+     "note": "Use the Empty Branded Crystal to gain a crystal charge near the chest at the end of the Chaos Crystal Cavern in Iron Marches.",
+     "acquisition": "Using the Empty Branded Crystal near the Grand Chest at the end of the Chaos Crystal Cavern jumping puzzle.\nIt is not necessary to successfully complete the jumping puzzle - simply stand under the final chest and use the crystal.",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Chaos Crystal Cavern"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Empty Branded Crystal",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 71975,
+     "name": "Hexfoundry Crystal Charge",
+     "note": "Use the Empty Branded Crystal to gain a crystal charge near the chest of the foundry under Darkweather Rise in Sparkfly Fen.",
+     "acquisition": "Navigate through the Hexfoundry Unhinged jumping puzzle. At the final chest, use the Empty Branded Crystal while standing near the chest to gain credit for the Hexfoundry Crystal Charge for your collection.\nThe secondary chest found midway through the puzzle will not give you the Charge.\nThis item does not actually enter your inventory.\nde:Fluchgießerei-Kristall-Aufladung\nes:Carga de cristal de la Hexafundición\nfr:Charge cristalline de l'Hexfonderie",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hexfoundry Unhinged"
+     ],
+     "spots": [
+      {
+       "name": "Hexfoundry Unhinged",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        50506,
+        38518
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 73458,
+     "name": "Ley-Line Crystal Charge",
+     "note": "Use the Empty Branded Crystal to gain a crystal charge after earning rank silver or better in the Ley-Line Run adventure in Tangled Depths.",
+     "acquisition": "Use the Empty Branded Crystal to gain a crystal charge after earning a rank of silver or better in the Ley-Line Run adventure in Tangled Depths.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Empty Branded Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 74000,
+     "name": "Perplexing Energized Cube",
+     "note": "Found in the chest in the depths of Cubular Fells in Mount Maelstrom.",
+     "acquisition": "Found in the Grand Chest after finishing the Conundrum Cubed jumping puzzle in Mount Maelstrom.\nde:Verblüffender energetisierter Würfel\nes:Cubo energizado desconcertante\nfr:Mystérieux cube alimenté",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Conundrum Cubed"
+     ],
+     "spots": [
+      {
+       "name": "Conundrum Cubed",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        50626,
+        37792
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 70418,
+     "name": "Alkaline Solution",
+     "note": "Purchase the recipe for the Unstable Energy Concoction from Atlalli, Master Alchemist in the Hunting Banks of Timberline Falls. Requires the 4 items above as ingredients.",
+     "acquisition": "de:Alkalische Lösung\nes:Solución alcalina\nfr:Solution alcaline",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 75976,
+     "name": "Charged Auric Particles",
+     "note": "Gathered by earning a rank of silver or better in the On Wings of Gold adventure in Auric Basin.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 73264,
+     "name": "Golden Oxide Compound",
+     "note": "Gathered by looting the Champion Gold Ooze inside the cave at Westwatch Patch in Auric Basin.",
+     "acquisition": "",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Auran the Golden Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 73764,
+     "name": "Ley-Line Mercuric Compound",
+     "note": "Occasionally looted from veteran chak lobbers in Tangled Depths.",
+     "acquisition": "",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 74016,
+     "name": "Nuhoch Saliva",
+     "note": "Gathered from a Nuhoch Spittoon near the Hero Challenge at Stonetwist Paths in Verdant Brink.",
+     "acquisition": "Interact with the Nuhoch Spittoon near the Stonetwist Paths Hero challenge. This can be easily accessed by using the nearby Nuhoch Wallow, or you can glide down to the ledge it is on.",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Stonetwist Paths"
+     ],
+     "spots": [
+      {
+       "name": "Nuhoch Alchemical Energy",
+       "zone": "Verdant Brink",
+       "coords": [
+        35532,
+        31514
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 73563,
+     "name": "Synergetic Generator",
+     "note": "Take the Perplexing Energized Cube, the Perpetual Energy Coil, Alkaline Solution, and the Thaumanova Anomaly Spark to the Snaff Memorial Lab in Rata Sum and use the Synergetics Workstation to create a Synergetic Generator.",
+     "acquisition": "Take the Perplexing Energized Cube, the Perpetual Energy Coil, the Alkaline Solution, and the Thaumanova Anomaly Spark to the Snaff Memorial Lab in Rata Sum and use the Synergetics Workstation to create the Synergetic Generator.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Rata Sum"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Snaff Memorial Lab"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Perplexing Energized Cube",
+       "how": null
+      },
+      {
+       "name": "Perpetual Energy Coil",
+       "how": "craft"
+      },
+      {
+       "name": "Alkaline Solution",
+       "how": "craft"
+      },
+      {
+       "name": "Thaumanova Anomaly Spark",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 73715,
+     "name": "Proximity Test: Tequatl",
+     "note": "Take the Synergetic Generator to Sparkfly Fen and test the energy reactions near the chest after defeating Tequatl the Sunless.",
+     "acquisition": "After defeating Tequatl the Sunless, stand near the Dragon Chest and double-click the Synergetic Generator to gain credit for this Proximity Test in your collection.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [
+      "Defeat Tequatl the Sunless"
+     ],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Synergetic Generator",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 70625,
+     "name": "Proximity Test: Goemm's Lab",
+     "note": "Take the Synergetic Generator to Goemm's Lab in Metrica Province and test the energy reactions near the chest.",
+     "acquisition": "Use the Synergetic Generator near the reward chest after defeating Goemm the Mad.\nYou can use the Reactor during your fight with Goemm when you are standing on the main platform where you fight him.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Goemm the Mad"
+     ],
+     "places": [
+      "Goemm's Lab"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Synergetic Generator",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 74460,
+     "name": "Proximity Test: Inquest Specialist",
+     "note": "Take the Synergetic Generator to the abandoned mine in Dry Top and attempt to sabotage the Inquest Synergetics Panel. After defeating the Inquest Synergetics Expert, use the device to test the energy reactions in the area.",
+     "acquisition": "Entry to the Abandoned Mine is only possible during the events Defeat the champion N4-SR before the Inquest can lock down their base (at XX:05, XX:20 and XX:35) and Rescue the captive Zephyrites (at XX:10 and XX:25). \nParticipation is optional; the location of the panel is in the furthest chamber from the entrance and requires Zephyrite Aspect Crystals to access, so you may be forced to join in to get them.\nYou have until the event timer elapses to finish the Proximity Test. After that, you are teleported back outside.\nInteracting with the panel starts the event Kill the Inquest Synergetics Expert, spawning the Veteran Inquest Synergetics Expert. Another Veteran and some basic enemies roam the area, so you may want to eliminate those first.\nOnce the Inquest Synergetics Expert is dead, use the Synergetic Reactor to gain credit for the Proximity Test in your collection.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Defeat the champion N4-SR before the Inquest can lock down their base",
+      "Rescue the captive Zephyrites",
+      "Kill the Inquest Synergetics Expert"
+     ],
+     "npcs": [
+      "Veteran Inquest Synergetics Expert"
+     ],
+     "places": [
+      "Abandoned Mine"
+     ],
+     "spots": [
+      {
+       "name": "Abandoned Mine",
+       "zone": "Dry Top",
+       "coords": [
+        38489,
+        32808
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the champion N4-SR before the Inquest can lock down their base",
+       "zone": "Dry Top",
+       "coords": [
+        38510,
+        32637
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Rescue the captive Zephyrites",
+       "zone": "Dry Top",
+       "coords": [
+        38446,
+        32763
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the Inquest Synergetics Expert",
+       "zone": "Dry Top",
+       "coords": [
+        38429,
+        32667
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Synergetic Generator",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 27,
+     "itemId": 71106,
+     "name": "Proximity Test: Megadestroyer",
+     "note": "Take the Synergetic Generator to Mount Maelstrom and test the energy reactions near the chest after defeating the Megadestroyer.",
+     "acquisition": "After killing the Megadestroyer, stand near the chest and double-click the Synergetic Generator to get credit for this Proximity Test in your collection.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Kill the megadestroyer before it blows everyone up"
+     ],
+     "npcs": [
+      "Megadestroyer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Kill the megadestroyer before it blows everyone up",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        51937,
+        39388
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Synergetic Generator",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 75160,
+     "name": "Proximity Test: Fungus Among Us Adventure",
+     "note": "Take the Synergetic Generator to Auric Basin and test the energy reactions after gaining a rank of silver or better in the adventure A Fungus Among Us.",
+     "acquisition": "Double-click the Synergetic Generator after attaining Bronze or better rank in A Fungus Among Us.\nIf you do not get credit, try resetting the adventure and clicking on the Generator several times. Additionally, some players have reported success by using the Synergetic Generator by the Strongbox from the \"Endurance\" after the waterfall while transformed.\nthumb|240px|right|Screenshot of obtaining the item",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Synergetic Generator",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 71004,
+     "name": "HOPE Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting Development and training the Historian of the Armaments mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 30,
+     "itemId": 70743,
+     "name": "Development",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2250,
+   "part": 4,
+   "name": "HOPE IV: The Catalyst",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76498,
+     "name": "Transcendent Energy",
+     "note": "Take the Charged Dwarven Spell Trap, Energized Soul Battery Fragment, Case of Corrupted Crystalline Phials, and Chaotic Magics to the Metal Forest on Pyrite Peninsula in Malchor's Leap to combine them into Transcendent Energy.",
+     "acquisition": "With the Charged Dwarven Spell Trap, Energized Soul Battery Fragment, Case of Corrupted Crystalline Phials, and Chaotic Magics in your inventory, commune with the Metal Forest Hero Point challenge and select the appropriate option. The Transcendent Energy will be added to your inventory.\nMake sure to not have any Quartz Crystal in your inventory. Because the dialog option may not appear.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Dwarven Spell Trap",
+       "how": "buy"
+      },
+      {
+       "name": "Energized Soul Battery Fragment",
+       "how": null
+      },
+      {
+       "name": "Case of Corrupted Crystalline Phials",
+       "how": "buy"
+      },
+      {
+       "name": "Chaotic Magics",
+       "how": null
+      },
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75338,
+     "name": "Dwarven Spell Trap",
+     "note": "Speak with Ogden, in the Durmand Priory within Lornar's Pass, to obtain this.",
+     "acquisition": "Ogden can be found in the Durmand Priory instance, accessed from the portcullis southwest of .\nHe is found in Gixx's office, the northeast room in the instance which is accessed by the Office Door. \nOccasionally the office door is closed and can't be opened. In this case, leave the instance and reenter it.\nOne cause of this issue is opening the Lecture Hall Doors before the office door. Be sure not to open these or the office door will not be accessible.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Ogden Stonehealer",
+      "Steward Gixx"
+     ],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 75283,
+     "name": "Fleshreaver's Magic",
+     "note": "Activate the Dwarven Spell Trap before defeating the Fleshreaver inside the cave at Onager Bivouac in Fireheart Rise to collect its ancient magic.",
+     "acquisition": "Activate the Dwarven Spell Trap before defeating the Fleshreaver inside the cave at Onager Bivouac in Fireheart Rise. The Veteran Fleshreaver is a regular spawn not attached to any events, and spawns in the back of the cave by the dead soldiers and the Rich Platinum node.\nItem does not actually enter your inventory.\nThe fleshreaver located at Onager Bivouac respawns every 15 minutes.\nde:Fleischreißer-Magie\nes:Magia del saqueador de carne\nfr:Magie d'écorcheur",
+     "zones": [
+      "Queensdale",
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Fleshreaver"
+     ],
+     "places": [
+      "Onager Bivouac"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 70803,
+     "name": "Karka Queen's Magic",
+     "note": "Activate the Dwarven Spell Trap before defeating the Legendary Karka Queen in Southsun Cove to collect her ancient magic.",
+     "acquisition": "Activate the Dwarven Spell Trap before defeating the Legendary Karka Queen in Southsun Cove.\nYou must get kill credit on the Karka Queen in order to earn this item. You or a party member must be among the first 50 units to score a hit on the creature for this to be possible (a unit being either a single individual or a player party).\nde:Karka-Königin-Magie\nes:Magia de la reina karka\nfr:Magie de la reine karka",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 74106,
+     "name": "Fleshgrazer's Magic",
+     "note": "Activate the Dwarven Spell Trap before defeating Fleshgrazer inside Forsaken Fortune in Dredgehaunt Cliffs to collect its ancient magic.",
+     "acquisition": "Activate the Dwarven Spell Trap before defeating the boss Fleshgrazer from the Forsaken Fortune mini-dungeon in Dredgehaunt Cliffs.\nItem does not actually enter your inventory.\nde:Ausweider-Magie\nes:Magia del arrasacarne\nfr:Magie de déchiqueteur",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Fleshgrazer"
+     ],
+     "places": [
+      "Forsaken Fortune"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "dungeon",
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 77237,
+     "name": "Soul Battery Fragment",
+     "note": "Speak with Countess Anise in the Throne Room of Divinity's Reach to obtain the Soul Battery Fragment.",
+     "acquisition": "Speaking with Countess Anise in the Queen's Throne Room of Divinity's Reach.",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [
+      "Countess Anise"
+     ],
+     "places": [
+      "Queen's Throne Room"
+     ],
+     "spots": [
+      {
+       "name": "Queen's Throne Room",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44016,
+        27058
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 75443,
+     "name": "Risen High Wizard Soul Energy",
+     "note": "Activate the Soul Battery Fragment before defeating the Legendary Risen High Wizard at the Narthex in Cursed Shore to capture its soul energy.",
+     "acquisition": "Activate the Soul Battery Fragment before defeating the Legendary Risen High Wizard at the Narthex in Cursed Shore.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Risen High Wizard"
+     ],
+     "places": [
+      "The Narthex"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 72976,
+     "name": "Risen King Soul Energy",
+     "note": "Activate the Soul Battery Fragment before defeating the Risen King, located inside the Reliquary Vault of Cursed Shore, to capture its soul energy.",
+     "acquisition": "Activate the Soul Battery Fragment before defeating the Risen King, located inside the Reliquary Vault of Cursed Shore.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Risen King"
+     ],
+     "places": [
+      "Reliquary Vault"
+     ],
+     "spots": [
+      {
+       "name": "Reliquary Vault",
+       "zone": "Cursed Shore",
+       "coords": [
+        44343,
+        43753
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 71693,
+     "name": "Risen Knight Soul Energy",
+     "note": "Activate the Soul Battery Fragment before defeating the Champion Risen Knight, located near the Dwayna Statue in Malchor's Leap, to capture its soul energy.",
+     "acquisition": "Activate the Soul Battery Fragment before defeating the Champion Risen Knight, located near the Dwayna Statue in Malchor's Leap.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Kill the Risen knight that stalks the path through the ruins"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Kill the Risen knight that stalks the path through the ruins",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44995,
+        41186
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Statue of Dwayna (Karst Plains)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44998,
+        41263
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 74374,
+     "name": "Karas the Undying's Soul Energy",
+     "note": "Activate the Soul Battery Fragment before defeating Karas the Undying, west of Rayhan Bayt in Malchor's Leap, to capture its soul energy.",
+     "acquisition": "Activate the Soul Battery Fragment before defeating Karas the Undying, west of Rayhan Bayt in Malchor's Leap.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Defeat Karas the Undying"
+     ],
+     "npcs": [
+      "Karas the Undying"
+     ],
+     "places": [
+      "Rayhan Bayt"
+     ],
+     "spots": [
+      {
+       "name": "Rayhan Bayt",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46634,
+        41218
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat Karas the Undying",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46464,
+        41177
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74294,
+     "name": "Pure Crystalline Phial",
+     "note": "Speak with the Priestess of Dwayna, at the Plaza of Dwayna in Divinity's Reach, to purchase a Pure Crystalline Phial.",
+     "acquisition": "",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [
+      "Priestess of Dwayna"
+     ],
+     "places": [
+      "Plaza of Dwayna"
+     ],
+     "spots": [
+      {
+       "name": "Priestess of Dwayna",
+       "zone": "Divinity's Reach",
+       "coords": [
+        43980.4,
+        27899.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 72285,
+     "name": "Branded Crystalline Phial",
+     "note": "Corrupt a Pure Crystalline Phial in your inventory by defeating a Veteran Branded Spark found east of Skara Braevus in Blazeridge Steppes.",
+     "acquisition": "The player must have a Pure Crystalline Phial in their inventory.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Branded Spark"
+     ],
+     "places": [
+      "Skara Braevus"
+     ],
+     "spots": [
+      {
+       "name": "Skara Braevus",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62275,
+        28990
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Pure Crystalline Phial",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74520,
+     "name": "Icebrood Crystalline Phial",
+     "note": "Corrupt a Pure Crystalline Phial in your inventory by defeating the Champion Icebrood Quaggan located inside the cave in the south of Leopard's Tail Valley in Frostgorge Sound.",
+     "acquisition": "The player must have a Pure Crystalline Phial in their inventory.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Icebrood Quaggan"
+     ],
+     "places": [
+      "Leopard's Tail Valley"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Pure Crystalline Phial",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 76900,
+     "name": "Risen Crystalline Phial",
+     "note": "Corrupt a Pure Crystalline Phial in your inventory by defeating the Champion Risen Wraith at the Cathedral of Eternal Radiance in Malchor's Leap.",
+     "acquisition": "Defeat the Champion Risen Wraith at the Cathedral of Eternal Radiance in Malchor's Leap with a Pure Crystalline Phial in your inventory.",
+     "zones": [
+      "Straits of Devastation",
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Risen Wraith"
+     ],
+     "places": [
+      "Cathedral of Eternal Radiance"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Pure Crystalline Phial",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 74620,
+     "name": "Mordrem-Influenced Crystalline Phial",
+     "note": "Corrupt a Pure Crystalline Phial in your inventory by defeating Vinetooth Prime inside Vinetooth's Den in Auric Basin.",
+     "acquisition": "The player must have a Pure Crystalline Phial in their inventory.",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Vinetooth Prime"
+     ],
+     "places": [
+      "Vinetooth Den"
+     ],
+     "spots": [
+      {
+       "name": "Legendary Vinetooth Prime",
+       "zone": "Auric Basin",
+       "coords": [
+        35213,
+        33374
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Vinetooth Den",
+       "zone": "Auric Basin",
+       "coords": [
+        35212,
+        33365
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Pure Crystalline Phial",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 72286,
+     "name": "Dhuum-Touched Crystalline Phial",
+     "note": "Corrupt a Pure Crystalline Phial in your inventory by defeating the Shadow Behemoth when it arises in Godslost Swamp in Queensdale.",
+     "acquisition": "With a Pure Crystalline Phial in inventory, Defeat the shadow behemoth.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor:",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Defeat the shadow behemoth"
+     ],
+     "npcs": [
+      "Shadow Behemoth"
+     ],
+     "places": [
+      "Godslost Swamp"
+     ],
+     "spots": [
+      {
+       "name": "Shadow Behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the shadow behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Pure Crystalline Phial",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 74752,
+     "name": "Case of Corrupted Crystalline Phials",
+     "note": "Combine five different corrupted crystalline phials into the Case of Corrupted Crystalline Phials.",
+     "acquisition": "Combine Branded Crystalline Phial, Dhuum-Touched Crystalline Phial, Icebrood Crystalline Phial, Mordrem-Influenced Crystalline Phial, and Risen Crystalline Phial by double-clicking one of them while all are in your inventory.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Branded Crystalline Phial",
+       "how": null
+      },
+      {
+       "name": "Dhuum-Touched Crystalline Phial",
+       "how": "buy"
+      },
+      {
+       "name": "Icebrood Crystalline Phial",
+       "how": "buy"
+      },
+      {
+       "name": "Mordrem-Influenced Crystalline Phial",
+       "how": null
+      },
+      {
+       "name": "Risen Crystalline Phial",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 72047,
+     "name": "Chaotic Magics",
+     "note": "Gather and combine the three chaotic energies with a piece of Crystallized Magic to create the Chaotic Magic.",
+     "acquisition": "The hints forget to mention the necessary step for completing the Chaotic Magics. With the Crystallized Magic, Force of the Searing, Ectoplasmic Vapor, and Ley-Line Hub Radiation in your inventory, double-click the Crystallized Magic. Chaotic Magics will be added to your inventory.\nThis will consume the four constituents.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Crystallized Magic",
+       "how": "buy"
+      },
+      {
+       "name": "Force of the Searing",
+       "how": "buy"
+      },
+      {
+       "name": "Ectoplasmic Vapor",
+       "how": null
+      },
+      {
+       "name": "Ley-Line Hub Radiation",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 73630,
+     "name": "Crystallized Magic",
+     "note": "Found by looting the chest in Spekk's Laboratory in Caledon Forest.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Kristallisierte Magie (Sammlung)\nes:Magia cristalizada\nfr:Magie cristallisée",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Spekks's Laboratory"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 75243,
+     "name": "Force of the Searing",
+     "note": "With the Crystallized Magic in your inventory, gather the searing's chaotic energy by looting the chest at the end of the Urban Battlegrounds Fractal.",
+     "acquisition": "Found in the chest at the end of the Urban Battleground Fractal.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Kraft des Großen Feuers\nes:Fuerza de la Devastación\nfr:Force de la Fournaise",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Crystallized Magic",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 71601,
+     "name": "Ectoplasmic Vapor",
+     "note": "With the Crystallized Magic in your inventory, gather chaotic ectoplasmic energy by looting the Ascalonian ghosts found at the Old Piken Ruins in Iron Marches.",
+     "acquisition": "Dropped by Ascalonian ghosts around Old Piken Ruins in Iron Marches, while you have the Crystallized Magic in your inventory.",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Old Piken Ruins"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Crystallized Magic",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 71192,
+     "name": "Ley-Line Hub Radiation",
+     "note": "With the Crystallized Magic in your inventory, gather chaotic ley-line energy by defeating earth elementals near Omadd's Machine within the Cavern of the Shining Lights in Dry Top.",
+     "acquisition": "Dropped by Earth Elementals near Omadd's Machine within the Cavern of the Shining Lights in Dry Top, with the Crystallized Magic in your inventory.\nde:Ley-Linien-Knoten-Strahlung\nes:Radiación de centro de líneas ley\nfr:Radiation du point de convergence des lignes de force",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [
+      "Earth Elemental"
+     ],
+     "places": [
+      "Omadd's Machine",
+      "Cavern of the Shining Lights"
+     ],
+     "spots": [
+      {
+       "name": "Omadd's Machine",
+       "zone": "Dry Top",
+       "coords": [
+        36798,
+        33348
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crystallized Magic",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 73832,
+     "name": "Alchemical Catalyst",
+     "note": "Take the Concentrated Volatile Substance, Ichor Alkahest, Arachnid Venom Decanter, and Concentrated Maguuma Bacteria to the Alchemy Mixing Table near Atlalli, Master Alchemist, in the Hunting Banks of Timberline Falls, to create the Alchemical Catalyst.",
+     "acquisition": "Take the Concentrated Volatile Substance, Ichor Alkahest, Arachnid Venom Decanter, and Concentrated Maguuma Bacteria to the Alchemy Mixing Table near Atlalli, Master Alchemist in the Hunting Banks of Timberline Falls.\nde:Alchemistischer Katalysator\nes:Catalizador alquímico\nfr:Catalyseur alchimique",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist"
+     ],
+     "places": [
+      "Hunting Banks"
+     ],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Concentrated Volatile Substance",
+       "how": "buy"
+      },
+      {
+       "name": "Ichor Alkahest",
+       "how": "buy"
+      },
+      {
+       "name": "Arachnid Venom Decanter",
+       "how": "buy"
+      },
+      {
+       "name": "Concentrated Maguuma Bacteria",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 75649,
+     "name": "Concentrated Volatile Substance",
+     "note": "With an Empty Hylek Flask in your inventory, mix the four volatile ingredients to form the Concentrated Volatile Substance.",
+     "acquisition": "With an Empty Hylek Flask in your inventory, mix a Sulfuric Egg, Slimemold, Crystallized Chaos, and Naphthenic Acid to form the Concentrated Volatile Substance.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Empty Hylek Flask",
+       "how": "craft"
+      },
+      {
+       "name": "Sulfuric Egg",
+       "how": "buy"
+      },
+      {
+       "name": "Slimemold",
+       "how": "buy"
+      },
+      {
+       "name": "Crystallized Chaos",
+       "how": "buy"
+      },
+      {
+       "name": "Naphthenic Acid",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 76760,
+     "name": "Empty Hylek Flask",
+     "note": "Recipe purchased from Atlalli, Mastery[sic] Alchemist at the Hunting Banks of Timberline Falls.",
+     "acquisition": "",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist"
+     ],
+     "places": [
+      "Hunting Banks"
+     ],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 73523,
+     "name": "Sulfuric Egg",
+     "note": "A volatile ingredient looted from the Veteran Harpy Matriarch after rescuing Wark from the infatuated harpy inside the western ruins of the Shattered Palisades in Blazeridge Steppes.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Schwefel-Ei\nes:Huevo sulfúrico\nfr:Œuf sulfurique",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Infatuated Harpy Matriarch",
+      "Wark"
+     ],
+     "places": [
+      "Shattered Palisades"
+     ],
+     "spots": [
+      {
+       "name": "Wark",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63039.6,
+        29289
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 71970,
+     "name": "Slimemold",
+     "note": "A volatile ingredient occasionally looted from toxic oozes.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Schleimschimmel\nes:Moho mucilaginoso\nfr:Moisissure visqueuse",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Toxic Ooze"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 27,
+     "itemId": 76132,
+     "name": "Crystallized Chaos",
+     "note": "A volatile ingredient looted from Vilnia Shadowsong near the Raven Shaman's Power Source hidden within Darkhoof Heights in Snowden Drifts.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Kristallisiertes Chaos\nes:Caos cristalizado\nfr:Chaos cristallisé",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Vilnia Shadowsong"
+     ],
+     "places": [
+      "Darkhoof Heights"
+     ],
+     "spots": [
+      {
+       "name": "Vilnia Shadowsong",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51047.3,
+        27897
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Raven Shaman's Power Source",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51003,
+        27843
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 72477,
+     "name": "Naphthenic Acid",
+     "note": "A volatile ingredient looted from the Mordrem Wyvern at Matriarch's Perch in Verdant Brink.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Wyvern Matriarch"
+     ],
+     "places": [
+      "Matriarch's Perch"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 76395,
+     "name": "Ichor Alkahest",
+     "note": "With an Empty Hylek Flask in your inventory, mix all four ichors together to create the Ichor Alkahest.",
+     "acquisition": "Combine the Common Chak Ichor, Royal Wasp Ichor, Branded Devourer Ichor, and Royal Chak Ichor in an Empty Hylek Flask\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Empty Hylek Flask",
+       "how": "craft"
+      },
+      {
+       "name": "Common Chak Ichor",
+       "how": null
+      },
+      {
+       "name": "Royal Wasp Ichor",
+       "how": null
+      },
+      {
+       "name": "Branded Devourer Ichor",
+       "how": "buy"
+      },
+      {
+       "name": "Royal Chak Ichor",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 30,
+     "itemId": 72864,
+     "name": "Ichor Extraction Technique",
+     "note": "Speak with Atlalli, the Mastery Alchemist, at the Hunting Grounds in Timberline Falls, to learn his secret ichor extraction technique.",
+     "acquisition": "Speak with Atlalli, Master Alchemist, at the Hunting Banks in Timberline Falls.",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Atlalli, Master Alchemist"
+     ],
+     "places": [
+      "Hunting Banks"
+     ],
+     "spots": [
+      {
+       "name": "Atlalli, Master Alchemist",
+       "zone": "Timberline Falls",
+       "coords": [
+        53274,
+        36466
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 31,
+     "itemId": 75450,
+     "name": "Common Chak Ichor",
+     "note": "After learning the special technique, achieve a rank silver or better in the Haywire Punch-o-Matic Battle adventure within the Rata Novus Lane of Tangled Depths to gather the chak's ichor.",
+     "acquisition": "Achieve silver rank or better in the Haywire Punch-o-Matic Battle adventure.\nde:Sekret von Gewöhnlichen Chak\nes:Icor de chak común\nfr:Sanies de chak commun",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Rata Novus Lane"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 32,
+     "itemId": 71656,
+     "name": "Royal Wasp Ichor",
+     "note": "After learning the special technique, defeat the Champion Wasp Queen near the Ebonhawke Delegation in Fields of Ruin to gather her ichor.",
+     "acquisition": "Defeat the Champion Wasp Queen during the Kill the giant wasps in the Ebonhawke Delegation event.\nde:Sekret von Königlichen Wespen\nes:Icor de avispa real\nfr:Sanies de guêpe royale",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [
+      "Kill the giant wasps in the Ebonhawke Delegation"
+     ],
+     "npcs": [
+      "Champion Wasp Queen"
+     ],
+     "places": [
+      "Ebonhawke Delegation"
+     ],
+     "spots": [
+      {
+       "name": "Champion Wasp Queen",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63155,
+        33998
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Ebonhawke Delegation",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63123,
+        33937
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the giant wasps in the Ebonhawke Delegation",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63155,
+        33998
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 33,
+     "itemId": 75124,
+     "name": "Branded Devourer Ichor",
+     "note": "After learning the special technique, defeat the Champion Branded Devourer Queen inside The Infestation in Iron Marches or the Champion Giant Branded Devourer in Sniper's Woods in Fields of Ruin to gather the ichor.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Iron Marches",
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Branded Devourer Queen",
+      "Champion Giant Branded Devourer"
+     ],
+     "places": [
+      "The Infestation",
+      "Sniper's Woods"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 34,
+     "itemId": 72040,
+     "name": "Royal Chak Ichor",
+     "note": "After learning the special technique, defeat the Legendary Chak Gerent in Tangled Depths to gather its ichor.",
+     "acquisition": "Defeat the Legendary Chak Gerent and successfully complete the King of the Jungle meta event. The item is found in the bouncy map meta reward chest that is awarded after waiting until the very end of the meta event. It doesn't come from the Gerent's Chest.\nA minimum of 75% participation is needed to obtain the item.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Sekret von Königlichen Chak\nes:Icor de chak real\nfr:Sanies de chak royal",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [
+      "King of the Jungle"
+     ],
+     "npcs": [
+      "Legendary Chak Gerent"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 35,
+     "itemId": 71877,
+     "name": "Arachnid Venom Decanter",
+     "note": "With an Empty Hylek Flask in your inventory, mix the four spider venoms to create the Arachnid Venom Decanter.",
+     "acquisition": "Combine Canyon Spider Queen's Venom, Enraged Spider Queen's Venom, Gargantula's Venom, and Toxic Spider Queen's Venom in a Empty Hylek Flask.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Arachnidengift-Dekanter\nes:Garrafa de veneno arácnido\nfr:Décanteur à venin d'arachnide",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Empty Hylek Flask",
+       "how": "craft"
+      },
+      {
+       "name": "Canyon Spider Queen's Venom",
+       "how": "buy"
+      },
+      {
+       "name": "Enraged Spider Queen's Venom",
+       "how": "buy"
+      },
+      {
+       "name": "Gargantula's Venom",
+       "how": "buy"
+      },
+      {
+       "name": "Toxic Spider Queen's Venom",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 36,
+     "itemId": 71813,
+     "name": "Spider Venom Extraction Technique",
+     "note": "Speak with Eda in Queensdale to learn her spider venom extraction technique.",
+     "acquisition": "Speak with Farmer Eda in the Shaemoor Fields in Queensdale.\nShe won't speak when Clear the orchard of spiders for Farmer Eda event is active. \nde:Spinnengift-Extraktionstechnik\nes:Técnica de extracción de veneno de araña\nfr:Technique d'extraction de venin d'araignée",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Clear the orchard of spiders for Farmer Eda"
+     ],
+     "npcs": [
+      "Farmer Eda"
+     ],
+     "places": [
+      "Shaemoor Fields"
+     ],
+     "spots": [
+      {
+       "name": "Farmer Eda",
+       "zone": "Queensdale",
+       "coords": [
+        42834.8,
+        28302.3
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Clear the orchard of spiders for Farmer Eda",
+       "zone": "Queensdale",
+       "coords": [
+        42831,
+        28388
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 37,
+     "itemId": 71500,
+     "name": "Gargantula's Venom",
+     "note": "After learning the special technique, defeat Gargantula inside the cave at Wynchona Woods in Harathi Hinterlands and loot her venom.",
+     "acquisition": "Defeat Gargantula inside the cave at Wynchona Woods in Harathi Hinterlands.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Gargantulas Gift\nes:Veneno de Gargántula\nfr:Venin de Gargantula",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Gargantula"
+     ],
+     "places": [
+      "Wynchona Woods"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 38,
+     "itemId": 71353,
+     "name": "Toxic Spider Queen's Venom",
+     "note": "After learning the special technique, defeat the Toxic Spider Queen just north of the Togatl Grounds in Kessex Hills and loot her venom.",
+     "acquisition": "Defeat the Toxic Spider Queen just north of the Togatl Grounds in Kessex Hills.\nThe identical spider that appears near Gap Waypoint will also reward the item.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Gift der Toxischen Spinnenkönigin\nes:Veneno de reina araña tóxica\nfr:Venin de reine araignée toxique",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Toxic Spider Queen"
+     ],
+     "places": [
+      "Togatl Grounds"
+     ],
+     "spots": [
+      {
+       "name": "Togatl Grounds",
+       "zone": "Kessex Hills",
+       "coords": [
+        43953,
+        31588
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 39,
+     "itemId": 73063,
+     "name": "Canyon Spider Queen's Venom",
+     "note": "After learning the special technique, defeat the Champion Canyon Spider Queen located inside the Sweltering Canyons of Fireheart Rise and loot her venom.",
+     "acquisition": "=== Dropped by ===\nDefeat the Canyon Spider Queen during Help Gunnkell hunt down the champion canyon spider queen, located inside the Sweltering Canyons of Fireheart Rise.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Gift der Schluchtspinnenkönigin\nes:Veneno de reina araña de cañón\nfr:Venin de reine araignée des canyons",
+     "zones": [
+      "Bloodtide Coast",
+      "Fireheart Rise"
+     ],
+     "events": [
+      "Help Gunnkell hunt down the champion canyon spider queen"
+     ],
+     "npcs": [
+      "Champion Canyon Spider Queen"
+     ],
+     "places": [
+      "Sweltering Canyons"
+     ],
+     "spots": [
+      {
+       "name": "Help Gunnkell hunt down the champion canyon spider queen",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58098,
+        25719
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 40,
+     "itemId": 77202,
+     "name": "Enraged Spider Queen's Venom",
+     "note": "After learning the special technique, defeat the Enraged Spider Queen outside the mansion of Almuten Estates in Gendarran Fields and loot her venom.",
+     "acquisition": "Dropped by the Champion Enraged Spider Queen outside the mansion of Almuten Estates in Gendarran Fields.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Gift der Wütenden Spinnenkönigin\nes:Veneno de reina araña enfurecida\nfr:Venin de reine araignée enragée",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Enraged Spider Queen"
+     ],
+     "places": [
+      "Almuten Estates"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 41,
+     "itemId": 73661,
+     "name": "M-PEC",
+     "note": "Speak with Jett, along the southern road exiting Griffonfall in Auric Basin, to obtain the M-PEC.",
+     "acquisition": "Speak with Jett in Griffonfall in southern Auric Basin to obtain the M-PEC. The area is walled off during the early stages of the Auric Basin meta, so you may need to finish some events or use advanced travel techniques from masteries to reach him.",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Jett"
+     ],
+     "places": [
+      "Griffonfall (Auric Basin)"
+     ],
+     "spots": [
+      {
+       "name": "Jett",
+       "zone": "Auric Basin",
+       "coords": [
+        33865.4,
+        34899.3
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 42,
+     "itemId": 71081,
+     "name": "Concentrated Maguuma Bacteria",
+     "note": "With an Empty Hylek Flask in your inventory, mix the six jungle bacteria to create the Concentrated Maguuma Bacteria.",
+     "acquisition": "Combine the Volatile Spores, Bloodsucker Enzymes, Beetle Juice, Frothy Troll Saliva, Malodorous Mucus, and Salivary Stone in an Empty Hylek Flask\nde:Konzentrierte Maguuma-Bakterien\nes:Bacterias concentradas de Maguuma\nfr:Concentré de bactéries de Maguuma",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Empty Hylek Flask",
+       "how": "craft"
+      },
+      {
+       "name": "Bloodsucker Enzymes",
+       "how": "buy"
+      },
+      {
+       "name": "Frothy Troll Saliva",
+       "how": "buy"
+      },
+      {
+       "name": "Malodorous Mucus",
+       "how": "buy"
+      },
+      {
+       "name": "Salivary Stone",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 43,
+     "itemId": 73825,
+     "name": "Mushroom Emperor's Volatile Spores",
+     "note": "Activate the M-PEC before defeating a Champion Mushroom Emperor in Tangled Depths or Dragon's Stand to gather its spores.",
+     "acquisition": "Activate the M-PEC before defeating a Champion Mushroom Emperor in Tangled Depths or Dragon's Stand to gather its spores.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Tangled Depths",
+      "Dragon's Stand"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Mushroom Emperor"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 44,
+     "itemId": 73941,
+     "name": "Bloodsucker Enzymes",
+     "note": "Activate the M-PEC before defeating a Veteran Bloodsucker inside the caves of Auric Basin to gather its enzymes.",
+     "acquisition": "Activating the M-PEC before defeating a Veteran Vampire Beast Bloodsucker.\nSeveral Bloodsuckers can be found in the caves around Vinetooth Den.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Blutsauger-Enzyme\nes:Enzimas de chupasangre\nfr:Enzymes de sangsue",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Vampire Beast Bloodsucker"
+     ],
+     "places": [
+      "Vinetooth Den"
+     ],
+     "spots": [
+      {
+       "name": "Vinetooth Den",
+       "zone": "Auric Basin",
+       "coords": [
+        35212,
+        33365
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 45,
+     "itemId": 73341,
+     "name": "Beetle Juice",
+     "note": "Activate the M-PEC before defeating the Veteran Follower of Zintl outside the Capitzel Grounds in Auric Basin to gather their beetle's juice.",
+     "acquisition": "Hint: Activate the M-PEC before defeating the Veteran Follower of Zintl outside the Capitzel Grounds in Auric Basin to gather their beetle's juice.\nThe Veteran Follower of Zintl occasionally appears on the \"island\" just south of the camp at Wanderer's Waypoint in Tarnished Treetop. If left alone, it will run north till it reaches just outside the camp, and disappear for a while, before respawning again and repeating the same thing.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Käfersaft\nes:Zumo de escarabajos\nfr:Jus de scarabée",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Follower of Zintl"
+     ],
+     "places": [
+      "Capitzel Grounds"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 46,
+     "itemId": 75681,
+     "name": "Frothy Troll Saliva",
+     "note": "Activate the M-PEC before defeating a Veteran Deep Cave Troll found inside the damp caverns in either Auric Basin or Tangled Depths to gather its saliva.",
+     "acquisition": "Activate the M-PEC before defeating a Veteran Deep-Cave Troll found inside the damp caverns in either Auric Basin or Tangled Depths.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Auric Basin",
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Deep-Cave Troll"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 47,
+     "itemId": 71417,
+     "name": "Malodorous Mucus",
+     "note": "Activate the M-PEC before defeating a Champion Arrowhead at Arrowhead Vale in Auric Basin to gather its mucus.",
+     "acquisition": "Hint: Activate the M-PEC before defeating a Champion Arrowhead at Arrowhead Vale in Auric Basin to gather its mucus.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Arrowhead"
+     ],
+     "places": [
+      "Arrowhead Vale"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 48,
+     "itemId": 75907,
+     "name": "Salivary Stone",
+     "note": "Activate the M-PEC before defeating a Champion Stonehead near the Griffonfall Pylon in Auric Basin to gather its salivary stone.",
+     "acquisition": "Activate the M-PEC before defeating a Champion Stonehead near the Griffonfall Pylon in Auric Basin\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Mordrem Stonehead Alpha"
+     ],
+     "places": [
+      "Griffonfall (Auric Basin)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 49,
+     "itemId": 76886,
+     "name": "Catalytic Converter",
+     "note": "To complete the Catalytic Converter, combine the jungle dragon cores with the Incomplete Catalytic Converter and a Vision Crystal by channeling the Ancient Power Core inside the secret lab beneath the Decayed Hive in Tangled Depths.",
+     "acquisition": "Combine Blademaster's Core, Axemaster's Core, Stavemaster's Core, and Mordremoth's Core with an Incomplete Catalytic Converter and a Vision Crystal by channelling the Ancient Power Core inside the secret lab beneath the Decayed Hive in Tangled Depths.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Decayed Hive"
+     ],
+     "spots": [
+      {
+       "name": "Ancient Power Core",
+       "zone": "Tangled Depths",
+       "coords": [
+        37670,
+        34206
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Incomplete Catalytic Converter",
+       "how": null
+      },
+      {
+       "name": "Vision Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Blademaster's Core",
+       "how": null
+      },
+      {
+       "name": "Axemaster's Core",
+       "how": "buy"
+      },
+      {
+       "name": "Stavemaster's Core",
+       "how": null
+      },
+      {
+       "name": "Mordremoth's Core",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 50,
+     "itemId": 75165,
+     "name": "Incomplete Catalytic Converter",
+     "note": "Speak with G.O.X. 2.0 at Zinn's Office, located inside the Rata Novus Command Center in Tangled Depths, to gain the Incomplete Catalytic Converter.",
+     "acquisition": "Speaking with G.O.X. 2.0 at Zinn's Office, located inside the Rata Novus Command Center in Tangled Depths.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [
+      "G.O.X. 2.0",
+      "Zinn"
+     ],
+     "places": [
+      "Rata Novus Command Center"
+     ],
+     "spots": [
+      {
+       "name": "Rata Novus Command Center",
+       "zone": "Tangled Depths",
+       "coords": [
+        37649,
+        35111
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Zinn",
+       "zone": null,
+       "coords": [
+        26171.1,
+        23172.4
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 51,
+     "itemId": 76364,
+     "name": "Blademaster's Core",
+     "note": "After obtaining the Incomplete Catalytic Converter, gather the Blademaster's jungle dragon core by defeating Mordremoth's commander near the Central Blighting Tower in Dragon's Stand.",
+     "acquisition": "Given after completing Defeat Mordremoth's commander",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [
+      "Defeat Mordremoth's commander"
+     ],
+     "npcs": [
+      "Legendary Blademaster Diarmid"
+     ],
+     "places": [
+      "Central Blighting Tower"
+     ],
+     "spots": [
+      {
+       "name": "Defeat Mordremoth's commander",
+       "zone": "Dragon's Stand",
+       "coords": [
+        35737,
+        37803
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 52,
+     "itemId": 76384,
+     "name": "Axemaster's Core",
+     "note": "After obtaining the Incomplete Catalytic Converter, gather the Axemaster's jungle dragon core by defeating Mordremoth's commander near the Southern Blighting Tower in Dragon's Stand.",
+     "acquisition": "Given after completing Defeat Axemaster Hareth\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [
+      "Defeat Axemaster Hareth"
+     ],
+     "npcs": [
+      "Legendary Axemaster Hareth"
+     ],
+     "places": [
+      "Southern Blighting Tower"
+     ],
+     "spots": [
+      {
+       "name": "Defeat Axemaster Hareth",
+       "zone": "Dragon's Stand",
+       "coords": [
+        36097,
+        38068
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 53,
+     "itemId": 75078,
+     "name": "Stavemaster's Core",
+     "note": "After obtaining the Incomplete Catalytic Converter, gather the Stavemaster's jungle dragon core by defeating Mordremoth's commander near the Northern Blighting Tower in Dragon's Stand.",
+     "acquisition": "Defeat Mordremoth's Commander.",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [
+      "Defeat Mordremoth's Commander"
+     ],
+     "npcs": [
+      "Legendary Stavemaster Adryn"
+     ],
+     "places": [
+      "Northern Blighting Tower"
+     ],
+     "spots": [
+      {
+       "name": "Defeat Mordremoth's Commander",
+       "zone": "Dragon's Stand",
+       "coords": [
+        34981,
+        37230
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 54,
+     "itemId": 72586,
+     "name": "Mordremoth's Core",
+     "note": "After obtaining the Incomplete Catalytic Converter, gather Mordremoth's core by slaying the Elder Dragon in Dragon's Stand.",
+     "acquisition": "After obtaining the incomplete catalytic converter, gather Mordremoth's core by slaying the Elder Dragon in Dragon's Stand.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [],
+     "npcs": [
+      "Mordremoth"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 55,
+     "itemId": 76280,
+     "name": "Energized Soul Battery Fragment",
+     "note": "Gather four soul energies to power the Soul Battery Fragment.",
+     "acquisition": "Automatically replaces the Soul Battery Fragment in your inventory once you have used it to collect the four soul energies",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Soul Battery Fragment",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 56,
+     "itemId": 75944,
+     "name": "Charged Dwarven Spell Trap",
+     "note": "Use the Dwarven Spell Trap after gathering the three ancient magics to completely charge it.",
+     "acquisition": "After obtaining the Karka Queen's Magic, the Fleshreaver's Magic, and the Fleshgrazer's Magic, the Dwarven Spell Trap will be replaced by the Charged Dwarven Spell Trap.\nIf the Dwarven Spell Trap is not replaced by the charged version, double-clicking it should serve to charge it after the three magics have been earned.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\nde:Aufgeladene Zwergen-Zauberfalle\nes:Trampa de hechizo de los enanos cargada\nfr:Piège à sort nain chargé",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Dwarven Spell Trap",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 57,
+     "itemId": 75742,
+     "name": "HOPE Vol. 4",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Scholar of Secrets ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting Prototype and training the Scholar of Secrets mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 58,
+     "itemId": 76399,
+     "name": "Prototype",
+     "note": "This weapon is used to craft the legendary pistol HOPE.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "HOPE",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

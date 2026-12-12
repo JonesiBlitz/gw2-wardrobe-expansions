@@ -1,0 +1,1563 @@
+{
+ "weapon": "The Predator",
+ "generatedAt": "2026-12-12T16:54:17.946Z",
+ "collections": [
+  {
+   "achievementId": 2534,
+   "part": 1,
+   "name": "The Predator I: The Experimental Rifle",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76724,
+     "name": "Functional Steam Gizmo",
+     "note": "Collect a functional Steam Gizmo from a steam creature found primarily in Lornar's Pass.",
+     "acquisition": "Dropped by steam creatures found primarily in Lornar's Pass.\nde:Zweckmäßiges Dampf-Gerät\nes:Artilugio de vapor funcional\nfr:Gadget à vapeur fonctionnel",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75366,
+     "name": "Salvaged Aetherblade Power Source",
+     "note": "Collect an Aetherblade Power Source from the Aetherblade Base in the Broadhollow Bluffs of Gendarran Fields.",
+     "acquisition": "de:Geborgene Ätherklingen-Energiequelle\nes:Fuente de energía reciclada filoetérea\nfr:Source d'énergie étherlame recyclée",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Not So Secret",
+      "Broadhollow Bluffs"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76408,
+     "name": "Scarlet's Research Notes",
+     "note": "Find Scarlet's research notes in her secret lair in Dry Top.",
+     "acquisition": "Found in Scarlet's secret base in Dry Top. The entrance is located in a building on the west side of the Town of Prosperity.\nThe notebook is located in the room with the two Canyon Spiders. It has no nameplate and will not be highlighted if the Show Enemy Names (default ) is pressed. It will be highlighted if mouseovered with post-processing set to at least low. It's on the floor to the right as you enter the space.\nde:Scarlets Forschungsnotizen\nes:Notas de la investigación de Scarlet\nfr:Notes de recherche de Scarlet",
+     "zones": [
+      "Dry Top",
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Scarlet Briar",
+      "Canyon Spider"
+     ],
+     "places": [
+      "Town of Prosperity"
+     ],
+     "spots": [
+      {
+       "name": "Town of Prosperity",
+       "zone": "Dry Top",
+       "coords": [
+        38123,
+        32610
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Notebook (Prospect Valley)",
+       "zone": "Dry Top",
+       "coords": [
+        38029,
+        32639
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 74088,
+     "name": "Scarlet's Prototype Mechanism",
+     "note": "Find the prototype mechanism left behind in Scarlet's hideout in Lornar's Pass.",
+     "acquisition": "Found in Scarlet's Secret Lair, on the table by the exit, and standing on the diagram next to the Scarlet Briar's Journal, 3rd Fragment.\nAccess to the lair is provided by the Connecting the Pieces step of Battle for Lion's Arch, part of Living World Season 1.\nCan also be accessed by replaying the story chapter and entering for the story achievements.\nde:Scarlets Prototyp-Mechanismus\nes:Prototipo de mecanismo de Scarlet\nfr:Prototype de mécanisme de Scarlet",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Scarlet's Secret Lair"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 72492,
+     "name": "Dredge Sniper Rifle",
+     "note": "Find and kill the Grey Terror somewhere near the Grey Road in Dredgehaunt Cliffs.",
+     "acquisition": "Dropped by The Grey Terror in Dredgehaunt Cliffs.\nde:Schaufler-Scharfschützen-Gewehr\nes:Rifle de francotirador draga\nfr:Fusil de précision draguerre",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "The Grey Terror"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 75867,
+     "name": "\"Black Powder and Its Uses\"",
+     "note": "Read the book on black powder found inside the Durmand Priory in Lornar's Pass.",
+     "acquisition": "The book is located in the Durmand Priory instance. It is in the library across from the kitchen on the first level of the instance.\nTo get into the library, speak to Arcanist Timble.\nde:\"Schwarzpulver und seine Verwendung\"\nes:\"Pólvora negra y sus usos\"\nfr:La poudre noire et ses usages",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Arcanist Timble"
+     ],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [
+      {
+       "name": "Arcanist Timble",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50640,
+        31266
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 71143,
+     "name": "Prototype Dredge Weapon",
+     "note": "Find the Prototype Dredge Weapon in Wayfarer Foothills.",
+     "acquisition": "Found lying on the ground in Moleberia in Wayfarer Foothills, in front of the hut with a door, and a pipe sticking out of its roof.  The hut is in the middle of the mine, with the weapon on the north side.\nleft|thumb\nes:Prototipo de arma draga (trofeo)",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Moleberia"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 72574,
+     "name": "Molten Engineer Notes",
+     "note": "Notes found in the chest from the Molten Furnace Fractal on the weapons testing being done by the Molten Engineers.",
+     "acquisition": "Found in the chest at the end of the Molten Furnace Fractal.\nde:Notizen eines Ingenieurs der Feurigen\nes:Notas de ingeniero fundido\nfr:Notes sur l'ingénierie de la Fusion",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Molten Furnace Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72174,
+     "name": "Iron Legion Schematics",
+     "note": "Purchased from Legionnaire Crunchbone in Fields of Ruin after assisting the charr delegation.",
+     "acquisition": "Sold by Legionnaire Crunchbone in Fields of Ruin after assisting the charr delegation.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Legionnaire Crunchbone"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Legionnaire Crunchbone",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63396,
+        33625
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 23637,
+     "name": "Sweptweave Schematic",
+     "note": "Purchased from Torruh Sweptweave after helping her disrupt the Separatist activities.",
+     "acquisition": "",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Torruh Sweptweave"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Torruh Sweptweave",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62961,
+        32244
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 23686,
+     "name": "Intercepted Inquest Calculations",
+     "note": "Purchased from EVAC-U-ATOR 9000 on the Jinx Isle in Malchor's Leap after defeating the Mark V Golem.",
+     "acquisition": "",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [
+      "EVAC-U-ATOR 9000",
+      "Champion Mark V Golem"
+     ],
+     "places": [
+      "Jinx Isle"
+     ],
+     "spots": [
+      {
+       "name": "EVAC-U-ATOR 9000",
+       "zone": "Malchor's Leap",
+       "coords": [
+        43791.2,
+        40319.3
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 72552,
+     "name": "Pact Sniper Rifle",
+     "note": "Collected from a barrel of sniper rifles from the Dry Step Mesas of Verdant Brink.",
+     "acquisition": "Collected from a barrel of Pale Reaver Rifles from the Dry Step Mesas of Verdant Brink near the Torching Tendrils Adventure.\nThe barrel is located on the plateau with the bonfire overlooking the Dry Step Meases, next to Historian Avaellon. It can only be interacted with during the events Destroy the Mordrem breachers to cut off enemy reinforcements and Plant explosives from the crashed choppers on the colossal vine's weak points.\nThe Destroy the Mordrem breachers to cut off enemy reinforcements event starts immediately after nighttime transitions into day.",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [
+      "Destroy the Mordrem breachers to cut off enemy reinforcements",
+      "Plant explosives from the crashed choppers on the colossal vine's weak points"
+     ],
+     "npcs": [
+      "Historian Avaellon"
+     ],
+     "places": [
+      "Dry Step Mesas"
+     ],
+     "spots": [
+      {
+       "name": "Historian Avaellon",
+       "zone": "Verdant Brink",
+       "coords": [
+        36453,
+        32022
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Destroy the Mordrem breachers to cut off enemy reinforcements",
+       "zone": "Verdant Brink",
+       "coords": [
+        36316,
+        31888
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Plant explosives from the crashed choppers on the colossal vine's weak points",
+       "zone": "Verdant Brink",
+       "coords": [
+        36316,
+        31888
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 76126,
+     "name": "Mai Trin Airship Weapons Manual",
+     "note": "Weapon manual for Mai Trin's airship obtained from Mai Trin's chest after defeating her in her boss fractal.",
+     "acquisition": "Found in the chest after completing the Captain Mai Trin Boss Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Mai Trin"
+     ],
+     "places": [
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 73568,
+     "name": "Thaumanova Research Notes",
+     "note": "Acquire the notes of the researchers from the chest inside the Thaumanova Reactor Fractal.",
+     "acquisition": "Found in the chest after completing the Thaumanova Reactor Fractal in the Fractals of the Mists.\nde:Thaumanova-Forschungsnotizen\nes:Notas de la investigación de Taumanova\nfr:Notes de recherche de Thaumanova",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor Fractal",
+      "Fractals of the Mists"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 8733,
+     "name": "Experimental Rifle",
+     "note": "Purchased from Agent Livilla in the Karst Plains of Malchor's Leap after defeating the Inquest Ornithologist.",
+     "acquisition": "",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [
+      "Agent Livilla",
+      "Champion Inquest Ornithologist"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Agent Livilla",
+       "zone": "Malchor's Leap",
+       "coords": [
+        45030,
+        41328
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 73463,
+     "name": "Asuran Experimental Weapon",
+     "note": "Collect an experimental weapon from a weapon rack near the Quandry Scratch in Mount Maelstrom.",
+     "acquisition": "Using the Asuran Experimental Weapon Rack in Quandry Scratch in Mount Maelstrom. The rack is near Sik'klak, north of New Skrittstead. \nleft|thumb|Location.\nde:Experimentelle Asura-Waffe\nes:Arma experimental asura\nfr:Arme expérimentale d'Asura",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Sik'klak"
+     ],
+     "places": [
+      "Quandry Scratch",
+      "New Skrittstead"
+     ],
+     "spots": [
+      {
+       "name": "Sik'klak",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        51559,
+        38065
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "New Skrittstead",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        51506,
+        38141
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 70953,
+     "name": "Decrypted Weapons Research",
+     "note": "Decrypt Professor Portmatt's weapon research from the console inside his lab in Bloodtide Coast.",
+     "acquisition": "Use the Control Panel at the end of Professor Portmatt's Lab next to the Magnificent Chest.",
+     "zones": [
+      "Bloodtide Coast",
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Professor Portmatt's Lab"
+     ],
+     "spots": [
+      {
+       "name": "Professor Portmatt's Lab",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48484,
+        32796
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2503,
+   "part": 2,
+   "name": "The Predator II: The Perfected Rifle",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75173,
+     "name": "Basic Mithril Rifle Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Mithril Rifle to a Master Huntsman.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 72639,
+     "name": "The Art of Forging: Rifle Barrel Edition",
+     "note": "Speak to a Master Huntsman to discover the art of forging.",
+     "acquisition": "Supply the following to a Master Huntsman:\n5 Bronze Rifle Barrels\n5 Iron Rifle Barrels\n5 Steel Rifle Barrels\n5 Darksteel Rifle Barrels\n5 Mithril Rifle Barrels\n5 Orichalcum Rifle Barrels\n1 Deldrimor Steel Rifle Barrel",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 72483,
+     "name": "Weighted Rifle Barrel",
+     "note": "Speak to a Master Huntsman to learn the secret to weighting a barrel.",
+     "acquisition": "de:Gewichteter Gewehrlauf\nes:Cañón de rifle con peso\nfr:Canon de fusil lesté",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73155,
+     "name": "The Art of Woodworking: Rifle Stock Edition",
+     "note": "Speak to a Master Huntsman to discover the art of woodworking.",
+     "acquisition": "Supply the following to a Master Huntsman:\n5 Green Rifle Stocks\n5 Soft Rifle Stocks\n5 Seasoned Rifle Stocks\n5 Hard Rifle Stocks\n5 Elder Rifle Stocks\n5 Ancient Rifle Stocks\n1 Spiritwood Rifle Stock",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 75419,
+     "name": "Balanced Rifle Stock",
+     "note": "Speak to a Master Huntsman to discover the secret to balancing a stock.",
+     "acquisition": "de:Ausbalancierter Gewehrschaft\nes:Culata de rifle equilibrada\nfr:Crosse de fusil équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 71471,
+     "name": "Superior Rifle Forging Tools",
+     "note": "Speak to a Master Huntsman to learn the secrets of superior forging tools.",
+     "acquisition": "de:Überlegene Gewehr-Schmiedewerkzeuge\nes:Herramientas para forjar rifles superiores\nfr:Outil de forge de fusil supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 73547,
+     "name": "Desert Magics: Rifle Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Gewehr-Ausgabe\nes:Magia del desierto: Edición para rifle\nfr:La magie du désert : édition du fusil",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75131,
+     "name": "Jungle Magics: Rifle Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Gewehr-Ausgabe\nes:Magia de la selva: Edición para rifle\nfr:La magie de la jungle : édition du fusil",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 71238,
+     "name": "Old World Magics: Rifle Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Gewehr-Ausgabe\nes:Magia del viejo mundo: Edición para rifle\nfr:La magie du vieux monde : édition du fusil",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 73256,
+     "name": "Ancient Water Magics: Rifle Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Gewehr-Ausgabe\nes:Magia de agua antigua: Edición para rifle\nfr:La magie de l'eau ancienne : édition du fusil",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 71142,
+     "name": "Herbal Magics: Rifle Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Gewehr-Ausgabe\nes:Magia de hierbas: Edición para rifle\nfr:La magie des herbes : édition du fusil",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 70905,
+     "name": "Stabilizing Magics: Rifle Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Gewehr-Ausgabe\nes:Magia estabilizadora: Edición para rifle\nfr:La magie stabilisatrice : édition du fusil",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 71056,
+     "name": "The Predator Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the The Hunter Experiment and training the Magister of Legends mastery.\nde:Das Raubtier, Band 2\nes:El Depredador, volumen 2\nfr:Le Prédateur vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 71078,
+     "name": "The Hunter Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2280,
+   "part": 3,
+   "name": "The Predator III: The Hunter",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 74132,
+     "name": "Ash Legion Stealth Training",
+     "note": "Successfully make it through the stealth gauntlet in Tawny Ridge in Blazeridge Steppes.",
+     "acquisition": "Successfully make it through the stealth gauntlet in Tawny Ridge in Blazeridge Steppes. To do this, speak to Fina Duskmaker, become invisible, then walk all the way to the far north-east end of the heart area. Passing through the archway-like area with a stealthed Ash Legion Seeker will grant the collection item. The stealthed Seeker must not see you, so wait until he despawns, until you attempt to pass his position.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Fina Duskmaker"
+     ],
+     "places": [
+      "Tawny Ridge"
+     ],
+     "spots": [
+      {
+       "name": "Fina Duskmaker",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63703,
+        29369
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 74017,
+     "name": "Obsidian Stealth Training",
+     "note": "Open the treasure chest at the end of the Obsidian Sanctum while in stealth from the stealth fountain.",
+     "acquisition": "Open the Enormous Mistwrought Chest while under the effects of Stealth from the Mystic Fountain.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Obsidian Sanctum"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 8686,
+     "name": "Ash Legion Spy Kit",
+     "note": "Purchase from Kyra Sharptracker near Victor's Presidium in the Plains of Ashford after helping her thin out the ghosts.",
+     "acquisition": "",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [
+      "Kyra Sharptracker"
+     ],
+     "places": [
+      "Victor's Presidium"
+     ],
+     "spots": [
+      {
+       "name": "Kyra Sharptracker",
+       "zone": "Plains of Ashford",
+       "coords": [
+        58390,
+        31340
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 8730,
+     "name": "Spy Kit",
+     "note": "Purchase from Scout Variloo at Mirror's Handle in Malchor's Leap after stopping the risen hylek.",
+     "acquisition": "",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Defeat the undead hylek petmaster and his pet"
+     ],
+     "npcs": [
+      "Scout Variloo"
+     ],
+     "places": [
+      "Mirror's Handle"
+     ],
+     "spots": [
+      {
+       "name": "Scout Variloo",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46019.3,
+        39946.4
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Mirror's Handle",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46019,
+        39894
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the undead hylek petmaster and his pet",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46075,
+        39908
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 72379,
+     "name": "Separatist Disguise",
+     "note": "Disguise yourself as a Separatist and attack the Flame Legion hideout in the Oldgate Clearing of Diessa Plateau.",
+     "acquisition": "de:Separatisten-Verkleidung\nes:Disfraz de separatista\nfr:Déguisement de Séparatiste",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [
+      "Disguise yourself as a Separatist and attack the Flame Legion hideout"
+     ],
+     "npcs": [],
+     "places": [
+      "Oldgate Clearing"
+     ],
+     "spots": [
+      {
+       "name": "Disguise yourself as a Separatist and attack the Flame Legion hideout",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57234,
+        29800
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 74316,
+     "name": "Flame Legion Disguise",
+     "note": "Disguise yourself as a Flame Legion soldier and attack the Separatist camp in the Oldgate Clearing of Diessa Plateau.",
+     "acquisition": "de:Flammen-Legion-Verkleidung\nes:Disfraz de la Legión de la Llama\nfr:Déguisement de la Légion de la Flamme",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [
+      "Disguise yourself as a Flame Legion soldier and attack the Separatist camp"
+     ],
+     "npcs": [],
+     "places": [
+      "Oldgate Clearing"
+     ],
+     "spots": [
+      {
+       "name": "Disguise yourself as a Flame Legion soldier and attack the Separatist camp",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57469,
+        29812
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 75656,
+     "name": "Nightmare Court Disguise",
+     "note": "Win a duel while disguised as a Nightmare Court sylvari in the Briarthorn Den of Caledon Forest.",
+     "acquisition": "Talk to Warden Spy Alarin and select \"I'd like to re-enter Briarthorn\" to get inside provided with the Nightmare Court Disguise.\nOnce disguised inside Briarthorn, talk to a Nightmare Duelist to duel and defeat him.\nde:Albtraumhof-Verkleidung\nes:Disfraz de la Corte de la Pesadilla\nfr:Déguisement de la Cour des Cauchemars",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Warden Spy Alarin",
+      "Nightmare Duelist"
+     ],
+     "places": [
+      "Briarthorn Den"
+     ],
+     "spots": [
+      {
+       "name": "Briarthorn Den",
+       "zone": "Caledon Forest",
+       "coords": [
+        43923,
+        35209
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Warden Spy Alarin",
+       "zone": "Caledon Forest",
+       "coords": [
+        43797,
+        35332
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75485,
+     "name": "Assassinate Taidha Covington",
+     "note": "Kill Taidha Covington of Laughing Gull Island in Bloodtide Coast.",
+     "acquisition": "",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Admiral Taidha Covington"
+     ],
+     "places": [
+      "Laughing Gull Island"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 74349,
+     "name": "Assassinate Chief Otyugh",
+     "note": "Kill Chief Otyugh in Fields of Ruin.",
+     "acquisition": "",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Chief Otyugh"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Chief Otyugh",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63985,
+        35216
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 71105,
+     "name": "Assassinate Stravig the Defender",
+     "note": "Kill Stravig the Defender of Foulbear Kraal in Fields of Ruin.",
+     "acquisition": "",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Stravig the Defender"
+     ],
+     "places": [
+      "Foulbear Kraal"
+     ],
+     "spots": [
+      {
+       "name": "Foulbear Kraal",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63491,
+        34551
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 75647,
+     "name": "Assassinate Drakin Cinderspire",
+     "note": "Kill Drakin Cinderspire in the Scorchlands of Iron Marches.",
+     "acquisition": "",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Drakin Cinderspire"
+     ],
+     "places": [
+      "Scorchlands"
+     ],
+     "spots": [
+      {
+       "name": "Champion Drakin Cinderspire",
+       "zone": "Iron Marches",
+       "coords": [
+        60177,
+        26022
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 73656,
+     "name": "Assassinate Victurus the Shattered",
+     "note": "Kill Victurus the Shattered in the Crystalwept Groves in Iron Marches.",
+     "acquisition": "",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Victurus the Shattered"
+     ],
+     "places": [
+      "Crystalwept Groves"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 72027,
+     "name": "Assassinate Draithor the Drill",
+     "note": "Kill Draithor the Drill in the Blackroot Cut of Kessex Hills.",
+     "acquisition": "The pre-event Free the Black Lion merchants before they reach Draithor's Demesnes occurs in Blackroot Cut on the road from the portal, success or failure leading to either Help Aria Venom slay Draithor the Drill or Slay Draithor before he experiments on captives where Champion Draithor the Drill can be defeated.",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [
+      "Free the Black Lion merchants before they reach Draithor's Demesnes",
+      "Help Aria Venom slay Draithor the Drill",
+      "Slay Draithor before he experiments on captives"
+     ],
+     "npcs": [
+      "Champion Draithor the Drill"
+     ],
+     "places": [
+      "Blackroot Cut"
+     ],
+     "spots": [
+      {
+       "name": "Free the Black Lion merchants before they reach Draithor's Demesnes",
+       "zone": "Kessex Hills",
+       "coords": [
+        45993,
+        30746
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Help Aria Venom slay Draithor the Drill",
+       "zone": "Kessex Hills",
+       "coords": [
+        45937,
+        30896
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Slay Draithor before he experiments on captives",
+       "zone": "Kessex Hills",
+       "coords": [
+        46050,
+        30989
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 72406,
+     "name": "Assassinate Captain Wiley",
+     "note": "Kill Captain Wiley on the Newbeach Bluffs in Gendarran Fields.",
+     "acquisition": "de:Ermordung Kapitän Wileys\nes:Asesina al capitán Wiley\nfr:Contrat rempli : capitaine Wiley",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Captain Wiley"
+     ],
+     "places": [
+      "Newbeach Bluffs"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 73659,
+     "name": "Assassinate Modniir Ulgoth",
+     "note": "Kill Modniir Ulgoth in the Modniir Gorge of Harathi Hinterlands.",
+     "acquisition": "",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Modniir Ulgoth"
+     ],
+     "places": [
+      "Modniir Gorge"
+     ],
+     "spots": [
+      {
+       "name": "Modniir Ulgoth",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48900,
+        26239
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 73355,
+     "name": "Assassinate the Terror-Seven Krewe Leader",
+     "note": "Kill the Terror-Seven Krewe Leader found in the Benthic Kelp Beds of Mount Maelstrom.",
+     "acquisition": "",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Terror-Seven Krewe Leader"
+     ],
+     "places": [
+      "Benthic Kelp Beds"
+     ],
+     "spots": [
+      {
+       "name": "Champion Terror-Seven Krewe Leader",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54035.5,
+        39759.1
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 76803,
+     "name": "Assassinate the Infinity Coil Commander",
+     "note": "Kill the Infinity Coil Commander in Mount Maelstrom.",
+     "acquisition": "",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Infinity Coil Commander"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 71950,
+     "name": "Assassinate the Svanir Shaman Chief",
+     "note": "Kill the Svanir Shaman Chief at the Heart of Corruption in Wayfarer Foothills.",
+     "acquisition": "",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Svanir Shaman Chief"
+     ],
+     "places": [
+      "Heart of Corruption"
+     ],
+     "spots": [
+      {
+       "name": "Champion Svanir Shaman Chief",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56082,
+        29387
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Heart of Corruption",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56139,
+        29381
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 73604,
+     "name": "Assassinate the Dredge Commissar",
+     "note": "Kill the Dredge Commissar of Tribulation Rift in Dredgehaunt Cliffs.",
+     "acquisition": "de:Ermordung des Schaufler-Kommissars\nes:Asesina al comisario draga\nfr:Contrat rempli : Kommissar draguerre",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Dredge Commissar"
+     ],
+     "places": [
+      "Tribulation Rift"
+     ],
+     "spots": [
+      {
+       "name": "Champion Dredge Commissar",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52542,
+        34410
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 72517,
+     "name": "Assassinate Champion Frainn",
+     "note": "Kill Champion Frainn, and put a stop to the Mighty Oouo in Timberline Falls.",
+     "acquisition": "de:Ermordung Champion Frainns\nes:Asesina al campeón Frainn\nfr:Contrat rempli : Frainn",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Frainn"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 75768,
+     "name": "Assassinate Queen Chrii'kkt IV",
+     "note": "Defeat Queen Chrii'kkt IV in Dry Top.",
+     "acquisition": "de:Ermordung Königin Chrii'kkts IV\nes:Asesina a la reina Chrii'kkt IV\nfr:Contrat rempli : reine Chrii'kkt IV",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [
+      "Queen Chrii'kkt IV"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Queen Chrii'kkt IV",
+       "zone": "Dry Top",
+       "coords": [
+        37308,
+        33160
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 71410,
+     "name": "Assassinate the Krait Blood Witch",
+     "note": "Kill the Krait Blood Witch of Viathan Lake in Kessex Hills.",
+     "acquisition": "",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "The Blood Witch"
+     ],
+     "places": [
+      "Viathan Lake"
+     ],
+     "spots": [
+      {
+       "name": "The Blood Witch",
+       "zone": "Kessex Hills",
+       "coords": [
+        43477,
+        31792
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 74099,
+     "name": "The Predator Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Das Raubtier, Band 3\nes:El Depredador, volumen 3\nfr:Le Prédateur vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 73785,
+     "name": "Perfected Rifle",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

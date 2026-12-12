@@ -1,0 +1,1043 @@
+{
+ "weapon": "Frenzy",
+ "generatedAt": "2026-12-12T16:53:35.747Z",
+ "collections": [
+  {
+   "achievementId": 2637,
+   "part": 1,
+   "name": "Frenzy I: The Experimental Harpoon Gun",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76895,
+     "name": "Ancient Barracuda Tooth",
+     "note": "Dropped by the Ancient Barracuda in the Kill the ancient barracuda aggravating the fish of Wyrmblood Lake event in Dredgehaunt Cliffs.",
+     "acquisition": "de:Uralter-Barrakuda-Zahn\nes:Diente de barracuda ancestral\nfr:Dent de barracuda ancestral",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [
+      "Kill the ancient barracuda aggravating the fish of Wyrmblood Lake"
+     ],
+     "npcs": [
+      "Ancient Barracuda"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Ancient Barracuda",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52476,
+        32154
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the ancient barracuda aggravating the fish of Wyrmblood Lake",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52476,
+        32154
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 72321,
+     "name": "Armored Fish Tooth",
+     "note": "Dropped by the Veteran Armored Fish found in the bridge of the sunken ship Harbinger in Malchor's Leap.",
+     "acquisition": "This item is only dropped by the Veteran Armored Fish located in the wreck of the  in Drowned Brine in Malchor's Leap. It is in the bridge of the ship (top part).",
+     "zones": [
+      "Queensdale",
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Armored Fish"
+     ],
+     "places": [
+      "Harbinger (point of interest)"
+     ],
+     "spots": [
+      {
+       "name": "Harbinger (point of interest)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        43475,
+        40606
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 75657,
+     "name": "Electric Fish Tooth",
+     "note": "Dropped by the Veteran Electric Fish found in Sunken Droknah in Mount Maelstrom.",
+     "acquisition": "",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Electric Fish"
+     ],
+     "places": [
+      "Sunken Droknah"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 70776,
+     "name": "Arctic Jellyfish Stinger",
+     "note": "Dropped by a Veteran Giant Arctic Jellyfish in Frostgorge Sound.",
+     "acquisition": "One Giant Jellyfish can be found just west from Watchful Waypoint in Frostgorge Sound. The Veteran Giant Arctic Jellyfish is near the Peloopoo Needle point of interest, near Dimotiki Waypoint and the vista and heart in Dimotiki Waters, almost in the middle close to the surface.\nAnother Giant Jellyfish is found in the south edge of the Alpine Borderlands WvW map, at the end of the eastern branch of the river right on the edge of the map.\nde:Arktische-Quallen-Stachel\nes:Aguijón de medusa ártica\nfr:Dard de méduse arctique",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Giant Arctic Jellyfish"
+     ],
+     "places": [
+      "Peloopoo Needle"
+     ],
+     "spots": [
+      {
+       "name": "Peloopoo Needle",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        53970,
+        25673
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "WvW"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 77158,
+     "name": "Spiketail Spike",
+     "note": "Dropped by the Veteran Spiketail Fish found in the northern portion of Blackblade Lake in Diessa Plateau and Guardian Lake in Harathi Hinterlands.",
+     "acquisition": "",
+     "zones": [
+      "Diessa Plateau",
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Spiketail Fish"
+     ],
+     "places": [
+      "Blackblade Lake",
+      "Guardian Lake"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 75059,
+     "name": "Giant Jellyfish Stinger",
+     "note": "Dropped by the Jellyfish Beast boss in the Aquatic Ruins Fractal.",
+     "acquisition": "de:Riesenquallen-Stachel\nes:Aguijón de medusa gigante\nfr:Dard de méduse géante",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jellyfish Beast"
+     ],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2232,
+   "part": 2,
+   "name": "Frenzy II: The Perfected Harpoon Gun",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75070,
+     "name": "Weighted Harpoon",
+     "note": "Speak to a Master Huntsman to learn the secret to weighting a harpoon.",
+     "acquisition": "de:Gewichtete Harpune\nes:Arpón con peso\nfr:Harpon lesté",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 75863,
+     "name": "Balanced Harpoon Gun Stock",
+     "note": "Speak to a Master Huntsman to discover the secret to balancing a stock.",
+     "acquisition": "de:Ausbalancierter Harpunenschleuder-Schaft\nes:Culata para cañón de arpón equilibrada\nfr:Crosse de fusil-harpon équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 73371,
+     "name": "Desert Magics: Harpoon Gun Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Harpunenschleuder-Ausgabe\nes:Magia del desierto: Edición para cañón de arpón\nfr:La magie du désert : édition du fusil-harpon",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 74405,
+     "name": "Jungle Magics: Harpoon Gun Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Harpunenschleuder-Ausgabe\nes:Magia de la selva: Edición para cañón de arpón\nfr:La magie de la jungle : édition du fusil-harpon",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 74870,
+     "name": "Old World Magics: Harpoon Gun Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Harpunenschleuder-Ausgabe\nes:Magia del viejo mundo: Edición para cañón de arpón\nfr:La magie du vieux monde : édition du fusil-harpon",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 71465,
+     "name": "Frenzy Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Rage Experiment and training the Magister of Legends mastery.\nde:Raserei, Band 2\nes:Frenesí, volumen 2\nfr:Frénésie vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 73087,
+     "name": "Rage Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2409,
+   "part": 3,
+   "name": "Frenzy III: Rage",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71231,
+     "name": "Brooloonu Friendship Bracelet",
+     "note": "Token of friendship given by Ooolpon in Brooloonu in Sparkfly Fen after defeating Tequatl the Sunless.",
+     "acquisition": "Obtained by defeating Tequatl the Sunless and then speaking to Ooolpon of Brooloonu in Sparkfly Fen.\nde:Bruuluunu-Freundschaftsband\nes:Brazalete de la amistad de Bruuluunu\nfr:Bracelet d'amitié de Brooloonu",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [
+      "Defeat Tequatl the Sunless"
+     ],
+     "npcs": [
+      "Ooolpon",
+      "Tequatl the Sunless"
+     ],
+     "places": [
+      "Brooloonu"
+     ],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 71048,
+     "name": "Soggorsort Friendship Bracelet",
+     "note": "Token of friendship purchased from Fisher Leudap in Caledon Forest after helping support the fishers of the area.",
+     "acquisition": "de:Soggorsort-Freundschaftsband\nes:Brazalete de la amistad de Soggorsort\nfr:Bracelet d'amitié de Soggorsort",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Fisher Leudap"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Fisher Leudap",
+       "zone": "Caledon Forest",
+       "coords": [
+        43860,
+        33619
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 74511,
+     "name": "Droknah Friendship Bracelet",
+     "note": "Token of friendship given by the Quaggan Mayor in Sunken Droknah in Mount Maelstrom after defeating Inquest Golem Mark II.",
+     "acquisition": "Obtained from the Quaggan Mayor of Sunken Droknah in Mount Maelstrom after defeating the Inquest Golem Mark II.\nde:Droknah-Freundschaftsband\nes:Brazalete de la amistad de Droknah\nfr:Bracelet d'amitié de Droknah",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Quaggan Mayor",
+      "Inquest Golem Mark II"
+     ],
+     "places": [
+      "Sunken Droknah"
+     ],
+     "spots": [
+      {
+       "name": "Quaggan Mayor",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53488,
+        38964
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Inquest Golem Mark II",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53952,
+        38922.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 75149,
+     "name": "Breekeelee Friendship Bracelet",
+     "note": "Token of friendship given by Drenikroovah in Bloodtide Coast after defeating Taidha Covington.",
+     "acquisition": "Obtained by defeating Taidha Covington and then speaking to Drenikroovah of Breekeelee in Bloodtide Coast.\nThis action must be completed as an immediate follow-up to the Taidha Covington event. Any delay and Breekeelee's dialogue will revert to the default and the bracelet will not be awarded.\nde:Breekeelee-Freundschaftsarmband\nes:Brazalete de la amistad de Brikili\nfr:Bracelet d'amitié de Breekeelee",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Kill Admiral Taidha Covington"
+     ],
+     "npcs": [
+      "Drenikroovah",
+      "Admiral Taidha Covington"
+     ],
+     "places": [
+      "Breekeelee"
+     ],
+     "spots": [
+      {
+       "name": "Drenikroovah",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48347,
+        33670
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill Admiral Taidha Covington",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48871,
+        33547
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Breekeelee",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48394,
+        33649
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 70812,
+     "name": "Vonooroovah Friendship Bracelet",
+     "note": "Token of friendship given by Wuaruakoo in Bloodtide Coast after retrieving the quaggan egg for them from Professor Portmatt's Lab.",
+     "acquisition": "Returning a Quaggan Egg to Wuaruakoo in Vonooroovah.\nIf Wuaruakoo doesen't accept the Egg you need to kill the Champion Shark nearby.\nde:Vonuuruuvah-Freundschaftsband\nes:Brazalete de la amistad de Vonooroovah\nfr:Bracelet d'amitié de Vonooroovah",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Wuaruakoo"
+     ],
+     "places": [
+      "Professor Portmatt's Lab",
+      "Vonooroovah"
+     ],
+     "spots": [
+      {
+       "name": "Professor Portmatt's Lab",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48484,
+        32796
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Vonooroovah",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48575,
+        32638
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 72471,
+     "name": "Morgooroo Friendship Bracelet",
+     "note": "Token of friendship given by Varonos Porook in Bloodtide Coast after helping him activate anenomes or defending against the risen.",
+     "acquisition": "Awarded by Varonos Porook of Morgooroo after defeating risen attackers or defending Varoos Porook.\nde:Muuguuruu-Freundschaftsband\nes:Brazalete de la amistad de Mugurú\nfr:Bracelet d'amitié de Moogooroo",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Defeat the Risen attackers and protect the quaggan guards",
+      "Defend Varonos Porook until anemones have been raised"
+     ],
+     "npcs": [
+      "Varonos Porook"
+     ],
+     "places": [
+      "Morgooroo"
+     ],
+     "spots": [
+      {
+       "name": "Varonos Porook",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48767,
+        34312
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Morgooroo",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48742,
+        34182
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the Risen attackers and protect the quaggan guards",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48752,
+        34210
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend Varonos Porook until anemones have been raised",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48771,
+        34221
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74040,
+     "name": "Moogooloo Friendship Bracelet",
+     "note": "Token of friendship purchased from Doolsileep in Kessex Hills after helping him protect his village.",
+     "acquisition": "de:Muuguuluu-Freundschaftsband\nes:Brazalete de la amistad de Mugulú\nfr:Bracelet d'amitié de Moogooloo",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Doolsileep"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Doolsileep",
+       "zone": "Kessex Hills",
+       "coords": [
+        43263,
+        31269
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 70753,
+     "name": "Oogooth Friendship Bracelet",
+     "note": "Token of friendship given by the quaggan Pastkeeper after defending him at Melaggan Shrine in Gendarran Fields.",
+     "acquisition": "Awarded by speaking to the Quaggan Pastkeeper after completing the event Defend the quaggan pastkeeper from the pirates.\nde:Uuguuth-Freundschaftsband\nes:Brazalete de la amistad de Úguth\nfr:Bracelet d'amitié de Oogooth",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [
+      "Defend the quaggan pastkeeper from the pirates"
+     ],
+     "npcs": [
+      "Pastkeeper"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Pastkeeper",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48259,
+        29632.6
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend the quaggan pastkeeper from the pirates",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48250,
+        29626
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 74579,
+     "name": "Kahloipoi Friendship Bracelet",
+     "note": "Token of friendship given by Varonos Parump in Malchor's Leap after successfully defending Kahloipoi from risen krait.",
+     "acquisition": "Given by Varonos Parump after completing the Drive the Risen krait out of Kahloipoi event.\nde:Kahloipoi-Freundschaftsband\nes:Brazalete de la amistad de Kahloipoi\nfr:Bracelet d'amitié de Kahloipoi",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Drive the Risen krait out of Kahloipoi"
+     ],
+     "npcs": [
+      "Varonos Parump"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Varonos Parump",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44565.1,
+        40228.5
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Drive the Risen krait out of Kahloipoi",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44542,
+        40190
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 74098,
+     "name": "Koolookuu Friendship Bracelet",
+     "note": "Token of friendship given by Captain Suwash in Lornar's Pass after he fulfills his dream to become a pirate captain.",
+     "acquisition": "Awarded by Suwash after completing the events to help him become a pirate captain.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Suwash"
+     ],
+     "places": [
+      "False Lake"
+     ],
+     "spots": [
+      {
+       "name": "Suwash",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51008,
+        33251.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 71634,
+     "name": "Lashoosh Friendship Bracelet",
+     "note": "Token of friendship given by Varonos Marlooga after clearing the poisonous urchins from Lashoosh village in Snowden Drifts.",
+     "acquisition": "Given by Varonos Marlooga after completing the Clear the poisonous urchins from Lashoosh event.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [
+      "Clear the poisonous urchins from Lashoosh"
+     ],
+     "npcs": [
+      "Varonos Marlooga"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Clear the poisonous urchins from Lashoosh",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51923,
+        28047
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 74422,
+     "name": "Moshpoipoi Friendship Bracelet",
+     "note": "Token of friendship given by Varonos Kassplip after defending Moshpoipoi village in Frostgorge Sound.",
+     "acquisition": "Given by Varonos Kassplip after helping the Moshpoipoi village guards defend against icebrood.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [
+      "Help the Moshpoipoi village guards defend against icebrood"
+     ],
+     "npcs": [
+      "Varonos Kassplip"
+     ],
+     "places": [
+      "Moshpoipoi"
+     ],
+     "spots": [
+      {
+       "name": "Moshpoipoi",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        55556,
+        25027
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Help the Moshpoipoi village guards defend against icebrood",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        55506,
+        25013
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 71199,
+     "name": "Orsippus Friendship Bracelet",
+     "note": "Token of friendship purchased from Qualdup in Frostgorge Sound after helping him train the trainees.",
+     "acquisition": "de:Orsippus-Freundschaftsband\nes:Brazalete de la amistad de Orsippus\nfr:Bracelet d'amitié de Orsippus",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Qualdup"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Qualdup",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        53896,
+        25473
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 70520,
+     "name": "Twoloop Friendship Bracelet",
+     "note": "Token of friendship given by Twoloop Varanos Saszglop in Frostgorge Sound after the Quaggan Games are complete.",
+     "acquisition": "Assist Aloogwa with combat training to help Twoloop village win.\nGiven by Twoloop Varanos Saszglop at Twoloop Waypoint after completing the Quaggan Games events, if Twoloop village wins.\nde:Zweischlaufen-Freundschaftsband\nes:Brazalete de la amistad de Doscurvas\nfr:Bracelet d'amitié de Doubleboucle",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [
+      "Assist Aloogwa with combat training"
+     ],
+     "npcs": [
+      "Twoloop Varanos Saszglop"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Assist Aloogwa with combat training",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        54081,
+        25918
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 71727,
+     "name": "Okarinoo Friendship Bracelet",
+     "note": "Token of friendship given by Commander Plipdoolb in Timberline Falls after either training with him, protecting the quaggan from krait, or rescuing captured quaggans from the krait tower.",
+     "acquisition": "Given by Commander Plipdoolb after preventing krait from kidnapping quaggans, rescuing the kidnapped quaggans, or sparring with the quaggan commander.\nde:Okarinuu-Freundschaftsband\nes:Brazalete de la amistad de Okarinoo\nfr:Bracelet d'amitié de Okarinoo",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [
+      "Prevent krait from kidnapping Okarinoo quaggans",
+      "Rescue the kidnapped quaggans before they reach Sipedon Deeps",
+      "Spar with the quaggan commander to help train his troops"
+     ],
+     "npcs": [
+      "Commander Plipdoolb"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Prevent krait from kidnapping Okarinoo quaggans",
+       "zone": "Timberline Falls",
+       "coords": [
+        53337,
+        37410
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Rescue the kidnapped quaggans before they reach Sipedon Deeps",
+       "zone": "Timberline Falls",
+       "coords": [
+        53182,
+        37485
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Spar with the quaggan commander to help train his troops",
+       "zone": "Timberline Falls",
+       "coords": [
+        53392,
+        37545
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 74529,
+     "name": "Urgulp Friendship Bracelet",
+     "note": "Token of friendship purchased from Guard Lugung in Snowden Drifts after helping the quaggan settle into their village.",
+     "acquisition": "de:Urgulp-Freundschaftsband\nes:Brazalete de la amistad de Urgulp\nfr:Bracelet d'amitié d'Urgulp",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Guard Lugung"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Guard Lugung",
+       "zone": "Snowden Drifts",
+       "coords": [
+        52722,
+        29353
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 76647,
+     "name": "Frenzy Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Raserei, Band 3\nes:Frenesí, volumen 3\nfr:Frénésie vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 75949,
+     "name": "Perfected Harpoon Gun",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

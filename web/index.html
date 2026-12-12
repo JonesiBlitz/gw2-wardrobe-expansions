@@ -29,6 +29,7 @@
   <nav class="view-switch" id="viewSwitch" aria-label="View">
     <button class="view-btn active" data-view="browse">Browse</button>
     <button class="view-btn" data-view="guides">Guides</button>
+    <button class="view-btn" data-view="legendary">Legendaries</button>
   </nav>
 
   <div id="browseView">
@@ -78,6 +79,8 @@
     <nav class="tabs festival-tabs guide-tabs" id="guideTabs"></nav>
     <div id="guideBody"></div>
   </section>
+
+  <section id="legendaryView" style="display:none;"></section>
 </div>
 
 <div class="modal-overlay" id="settingsOverlay">
@@ -91,7 +94,8 @@
       Add a Guild Wars 2 API key to sync your unlocked wardrobe and filter skins by
       whether you already have them. Create one at
       <a href="https://account.arena.net/applications" target="_blank" rel="noopener">account.arena.net/applications</a>
-      with only the <strong>unlocks</strong> permission checked &ndash; nothing else is needed.
+      with the <strong>unlocks</strong> permission checked. The Legendaries route also needs
+      <strong>progression</strong> to see which collection steps you have finished.
     </p>
 
     <div class="modal-field">
@@ -128,5 +132,6 @@
 <script src="guides-data.js"></script>
 <script src="guides.js"></script>
 <script src="app.js"></script>
+<script type="module" src="legendary.js"></script>
 </body>
 </html>

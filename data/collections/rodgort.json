@@ -1,0 +1,1567 @@
+{
+ "weapon": "Rodgort",
+ "generatedAt": "2026-12-12T16:54:00.232Z",
+ "collections": [
+  {
+   "achievementId": 2180,
+   "part": 1,
+   "name": "Rodgort I: The Experimental Torch",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75528,
+     "name": "Burn a Heart of a Flame Effigy",
+     "note": "Burn a Heart of a Flame Effigy in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn a Heart of a Flame Effigy in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Das Herz eines Flammen-Abbilds verbrennen\nes:Quema un corazón de una efigie de llamas\nfr:Brûler un cœur d'effigie de flammes",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 77036,
+     "name": "Burn a Heart of an Ember",
+     "note": "Burn a Heart of an Ember in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn a Heart of an Ember in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Das Herz eines Feuer-Elementarlings verbrennen\nes:Quema un corazón de ascua\nfr:Brûler un cœur de braise",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 70919,
+     "name": "Burn a Heart of a Fire Imp",
+     "note": "Burn a Heart of a Fire Imp in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn a Heart of a Fire Imp in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Das Herz eines Feuer-Kobolds verbrennen\nes:Quema un corazón de un diablillo de fuego\nfr:Brûler un cœur de diablotin de feu",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 75082,
+     "name": "Burn a Heart of a Fire Elemental",
+     "note": "Burn a Heart of a Fire Elemental in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn a Heart of a Fire Elemental in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Das Herz eines Feuer-Elementars verbrennen\nes:Quema un corazón de un elemental de fuego\nfr:Brûler un cœur d'élémentaire de feu",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 71743,
+     "name": "Burn the Heart of a Destroyer",
+     "note": "Burn a Destroyer Lodestone in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn a Destroyer Lodestone in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Das Herz eines Zerstörers verbrennen\nes:Quema el corazón de un destructor\nfr:Brûler le cœur d'un destructeur",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 71614,
+     "name": "Burn an Essence of Fire Magic",
+     "note": "Burn an Essence of Fire Magic in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn an Essence of Fire Magic in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Eine Essenz der Feuermagie verbrennen\nes:Quema una esencia de magia de fuego\nfr:Brûler une essence de la magie du feu",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73101,
+     "name": "Burn Tequatl's Eye",
+     "note": "Burn Tequatl's Eye in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn Tequatl's Eye in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Tequatls Auge verbrennen\nes:Quema el ojo de Tequatl\nfr:Brûler un œil de Tequatl",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 74766,
+     "name": "Burn a Claw of Jormag's Scale",
+     "note": "Burn Claw of Jormag's Scale in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn a Claw of Jormag's Scale in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Eine Schuppe der Klaue von Jormag verbrennen\nes:Quema una escama de la garra de Jormag\nfr:Brûler une écaille de la Griffe de Jormag",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 75146,
+     "name": "Burn the Shatterer's Crystal",
+     "note": "Burn the Shatterer's Crystal in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn The Shatterer's Crystal in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Einen Kristall des Zerschmetterers verbrennen\nes:Quema el cristal del Asolador\nfr:Brûler un cristal du Destructeur",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 72588,
+     "name": "Burn the Vinewrath's Petals",
+     "note": "Burn the Vinewrath's Petals in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn the Vinewrath's Petals in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Rankenzorn-Blütenblätter verbrennen\nes:Quema pétalos de furienredadera\nfr:Brûler les pétales du rageliane",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 74706,
+     "name": "Burn a Heart of the Megadestroyer",
+     "note": "Burn a Heart of the Megadestroyer in the cauldron at Division Shrine in Fireheart Rise.",
+     "acquisition": "Burn a Heart of the Megadestroyer in the Division Shrine Cauldron at  in Forge Plains, Fireheart Rise.\nde:Ein Herz des Mega-Zerstörers verbrennen\nes:Quema un corazón del Megadestructor\nfr:Brûler un cœur du Mégadestructeur",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Division Shrine",
+      "Forge Plains"
+     ],
+     "spots": [
+      {
+       "name": "Division Shrine",
+       "zone": "Fireheart Rise",
+       "coords": [
+        58044,
+        26815
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2596,
+   "part": 2,
+   "name": "Rodgort II: The Perfected Torch",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72599,
+     "name": "The Art of Forging: Torch Head Edition",
+     "note": "Speak to a Master Huntsman to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Huntsman:\n5 Bronze Torch Heads\n5 Iron Torch Heads\n5 Steel Torch Heads\n5 Darksteel Torch Heads\n5 Mithril Torch Heads\n5 Orichalcum Torch Heads\n1 Deldrimor Steel Torch Head\nde:Die Kunst des Schmiedens: Fackelkopf-Ausgabe\nes:El arte de la forja: Edición cabeza para antorcha\nfr:L'art de la forge : édition de la tête de torche",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 72620,
+     "name": "Weighted Torch Head",
+     "note": "Speak to a Master Huntsman to learn the secret to weighting a torch head.",
+     "acquisition": "de:Gewichteter Fackelkopf\nes:Cabezal para antorcha con peso\nfr:Tête de torche lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 73144,
+     "name": "The Art of Woodworking: Torch Handle Edition",
+     "note": "Speak to a Master Huntsman to discover the art of woodworking.",
+     "acquisition": "Trade the following items to a Master Huntsman:\n5 Green Torch Handles\n5 Soft Torch Handles\n5 Seasoned Torch Handles\n5 Hard Torch Handles\n5 Elder Torch Handles\n5 Ancient Torch Handles\n1 Spiritwood Torch Handle\nde:Die Kunst des Schnitzens: Fackelgriff-Ausgabe\nes:El arte de la carpintería: Edición para astil de antorcha\nfr:L'art de la menuiserie : édition du manche de torche",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 71126,
+     "name": "Balanced Torch Handle",
+     "note": "Speak to a Master Huntsman to discover the secret to balancing a torch handle.",
+     "acquisition": "de:Ausbalancierter Fackelgriff\nes:Astil para antorcha equilibrado\nfr:Manche de torche équilibré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 73244,
+     "name": "Desert Magics: Torch Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Fackel-Ausgabe\nes:Magia del desierto: Edición para antorcha\nfr:La magie du désert : édition de la torche",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 71141,
+     "name": "Jungle Magics: Torch Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Fackel-Ausgabe\nes:Magia de la selva: Edición para antorcha\nfr:La magie de la jungle : édition de la torche",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 75239,
+     "name": "Old World Magics: Torch Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Fackel-Ausgabe\nes:Magia del viejo mundo: Edición para antorcha\nfr:La magie du vieux monde : édition de la torche",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75475,
+     "name": "Ancient Water Magics: Torch Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Fackel-Ausgabe\nes:Magia de agua antigua: Edición para antorcha\nfr:La magie de l'eau ancienne : édition de la torche",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 70704,
+     "name": "Herbal Magics: Torch Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Fackel-Ausgabe\nes:Magia de hierbas: Edición para antorcha\nfr:La magie des herbes : édition de la torche",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76695,
+     "name": "Stabilizing Magics: Torch Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Fackel-Ausgabe\nes:Magia estabilizadora: Edición para antorcha\nfr:La magie stabilisatrice : édition de la torche",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 77016,
+     "name": "Rodgort Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Rodgort's Flame Experiment and training the Magister of Legends mastery.\nde:Rodgort, Band 2\nes:Rodgort, volumen 2\nfr:Rodgort vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 70566,
+     "name": "Rodgort's Flame Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2388,
+   "part": 3,
+   "name": "Rodgort III: Rodgort's Flame",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75089,
+     "name": "Burn a Frostgorge Pinesoul",
+     "note": "Take a torch from the grawl village near Safewatch Vale in Frostgorge Sound and use it to kill a Veteran Pinesoul.",
+     "acquisition": "Pick up any of the torches on the ground to the east of Safewatch Vale. Several Veteran Pinesouls can be found just west of Safewatch Vale.\nde:Eine Kieferseele des Eisklamm verbrennen\nes:Quema un almapino de Gorjaescarcha\nfr:Brûler un esprit de pin dans le Détroit des gorges glacées",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Pinesoul"
+     ],
+     "places": [
+      "Safewatch Vale"
+     ],
+     "spots": [
+      {
+       "name": "Safewatch Vale",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        56066,
+        27244
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 75511,
+     "name": "Burn a Frostgorge Longhorn",
+     "note": "Take a torch from the grawl village near Safewatch Vale in Frostgorge Sound and use it to kill a Veteran Longhorn Sheep.",
+     "acquisition": "Pick up any of the torches on the ground to the east of Safewatch Vale. A Veteran Longhorn Sheep can be found directly north of Ridgerock Camp Waypoint. You can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Ein Langhorn des Eisklamm verbrennen\nes:Quema un carnero cornilargo del Estrecho de Gorjaescarcha\nfr:Brûler un mouflon à longues cornes dans le Détroit des gorges glacées",
+     "zones": [
+      "Frostgorge Sound",
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Longhorn Sheep"
+     ],
+     "places": [
+      "Safewatch Vale"
+     ],
+     "spots": [
+      {
+       "name": "Safewatch Vale",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        56066,
+        27244
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 71145,
+     "name": "Burn a Frostgorge Eagle Griffon",
+     "note": "Take a torch from the grawl village near Safewatch Vale in Frostgorge Sound and use it to kill a Veteran Eagle Griffon.",
+     "acquisition": "Pick up any of the torches on the ground to the east of Safewatch Vale. A Veteran Eagle Griffon can be found on the mountain northeast of Highpeaks Waypoint. You can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Adler-Greifen des Eisklamm verbrennen\nes:Quema un grifo águila de Gorjaescarcha\nfr:Brûler un griffon aigle dans le Détroit des gorges glacées",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Eagle Griffon"
+     ],
+     "places": [
+      "Safewatch Vale"
+     ],
+     "spots": [
+      {
+       "name": "Safewatch Vale",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        56066,
+        27244
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73448,
+     "name": "Burn a Frostgorge Arctodus",
+     "note": "Take a torch from the grawl village near Safewatch Vale in Frostgorge Sound and use it to kill a Veteran Arctodus.",
+     "acquisition": "Pick up any of the torches on the ground to the east of Safewatch Vale. A Veteran Arctodus can be found south of Yak's Bend Waypoint on a cliff overlooking the camp. You can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Arctodus des Eisklamm verbrennen\nes:Quema un arctodus de Gorjaescarcha\nfr:Brûler un arctodus dans le Détroit des gorges glacées",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Arctodus"
+     ],
+     "places": [
+      "Safewatch Vale"
+     ],
+     "spots": [
+      {
+       "name": "Safewatch Vale",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        56066,
+        27244
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 77002,
+     "name": "Burn a Frostgorge Alpine Stalker",
+     "note": "Take a torch from the grawl village near Safewatch Vale in Frostgorge Sound and use it to kill a Veteran Alpine Stalker.",
+     "acquisition": "Pick up any of the torches on the ground to the east of Safewatch Vale. A Veteran Alpine Stalker can be found in the forest west of Ridgerock Camp Waypoint. You can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Gebirgspirscher des Eisklamm verbrennen\nes:Quema un acechador alpino del Estrecho de Gorjaescarcha\nfr:Brûler un félin alpin dans le Détroit des gorges glacées",
+     "zones": [
+      "Frostgorge Sound",
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Alpine Stalker"
+     ],
+     "places": [
+      "Safewatch Vale"
+     ],
+     "spots": [
+      {
+       "name": "Safewatch Vale",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        56066,
+        27244
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 72356,
+     "name": "Burn a Fireheart Rise Moose",
+     "note": "Take a torch from the grawl villages in Fireheart Rise and use it to kill a Veteran Moose.",
+     "acquisition": "Interact with the campfire in the middle of the Tarstar village southwest of Apostate Waypoint to pick up a torch. A Veteran Moose can be found southwest of Icespear's Waypoint. You can mount up and waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Elch der Feuerherzhügel verbrennen\nes:Quema un alce de la Colina del Corazón de Fuego\nfr:Brûler un élan de la Montée de Flambecœur",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Moose"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 72751,
+     "name": "Burn a Fireheart Rise Oakheart",
+     "note": "Take a torch from the grawl villages in Fireheart Rise and use it to kill a Veteran Oakheart.",
+     "acquisition": "Interact with the campfire in the middle of the Tarstar village southwest of Apostate Waypoint to pick up a torch. Multiple Veteran Oakhearts can be found in the forest north of the waypoint. You can mount up and waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nA Veteran Black Bear for the same collection can be found at the same location.\nde:Ein Eichenherz der Feuerherzhügel verbrennen\nes:Quema un corarroble de la Colina del Corazón de Fuego\nfr:Brûler un cœur-de-chêne de la Montée de Flambecœur",
+     "zones": [
+      "Fireheart Rise",
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Oakheart",
+      "Veteran Black Bear"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 76666,
+     "name": "Burn a Fireheart Rise Black Bear",
+     "note": "Take a torch from the grawl villages in Fireheart Rise and use it to kill a Veteran Black Bear.",
+     "acquisition": "Interact with the campfire in the middle of the Tarstar village southwest of Apostate Waypoint to pick up a torch. A Veteran Black Bear can be found in the forest north of the waypoint.\nA Veteran Oakheart for the same collection can be found at the same location.\nde:Einen Schwarzbären der Feuerherzhügel verbrennen\nes:Quema un oso negro de la Colina del Corazón de Fuego\nfr:Brûler un ours noir de la Montée de Flambecœur",
+     "zones": [
+      "Fireheart Rise",
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Black Bear",
+      "Veteran Oakheart"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 76458,
+     "name": "Burn a Fireheart Rise Marmox",
+     "note": "Take a torch from the grawl villages in Fireheart Rise and use it to kill a Veteran Marmox.",
+     "acquisition": "Interact with the campfire in the middle of the Tarstar village southwest of Apostate Waypoint to pick up a torch. A Veteran Marmox can be found on top of the hill northeast of .\nde:Einen Lahmochsen der Feuerherzhügel verbrennen\nes:Quema un marmox de la Colina del Corazón de Fuego\nfr:Brûler un marmox de la Montée de Flambecœur",
+     "zones": [
+      "Fireheart Rise",
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Marmox"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75664,
+     "name": "Burn a Fireheart Rise Tar Elemental",
+     "note": "Take a torch from the grawl villages in Fireheart Rise and use it to kill a Veteran Tar Elemental.",
+     "acquisition": "Interact with the campfire in the middle of the Tarstar village southwest of Apostate Waypoint to pick up a torch. A Veteran Tar Elemental can be found southwest of Breaktooth's Waypoint. You can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Teer-Elementar der Feuerherzhügel verbrennen\nes:Quema un elemental de alquitrán de la Colina del Corazón de Fuego\nfr:Brûler un élémentaire de goudron de la Montée de Flambecœur",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Tar Elemental"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76090,
+     "name": "Burn a Harathi Hinterlands Eagle Griffon",
+     "note": "Take a torch from the campfire in Blackhold Mine Camp in Harathi Hinterlands and use it to kill a Veteran Eagle Griffon.",
+     "acquisition": "Interact with the campfire or pick up any of the torches on the ground outside of Blackhold Mine Camp. A Veteran Eagle Griffon can be found southwest of Grey Gritta's Waypoint, just south of the hero challenge.\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Adler-Greifen des Harathi-Hinterlands verbrennen\nes:Quema un grifo águila del Interior Harathi\nfr:Brûler un griffon aigle dans les Hinterlands harathis",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Eagle Griffon"
+     ],
+     "places": [
+      "Blackhold Mine Camp"
+     ],
+     "spots": [
+      {
+       "name": "Blackhold Mine Camp",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48530,
+        26844
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 73758,
+     "name": "Burn a Harathi Hinterlands Freshwater Crab",
+     "note": "Take a torch from the campfire in Blackhold Mine Camp in Harathi Hinterlands and use it to kill a Veteran Freshwater Crab.",
+     "acquisition": "Interact with the campfire or pick up any of the torches on the ground outside of Blackhold Mine Camp. A Veteran Freshwater Crab can be found west of the Grey Gritta's Waypoint, near the bridge.\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Süßwasser-Krebs des Harathi-Hinterlands verbrennen\nes:Quema un cangrejo de agua dulce del Interior Harathi\nfr:Brûler un crabe d'eau douce dans les Hinterlands harathis",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Freshwater Crab"
+     ],
+     "places": [
+      "Blackhold Mine Camp"
+     ],
+     "spots": [
+      {
+       "name": "Blackhold Mine Camp",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48530,
+        26844
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74274,
+     "name": "Burn a Harathi Hinterlands Eagle Raptor",
+     "note": "Take a torch from the campfire in Blackhold Mine Camp in Harathi Hinterlands and use it to kill a Veteran Eagle Raptor.",
+     "acquisition": "Interact with the campfire or pick up any of the torches on the ground outside of Blackhold Mine Camp. A Veteran Eagle Raptor can be found to the east of  on a forested hill between the two roads.\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Adler-Raptor des Harathi-Hinterlands verbrennen\nes:Quema un raptor águila del Interior Harathi\nfr:Brûler un raptor aigle dans les Hinterlands harathis",
+     "zones": [
+      "Harathi Hinterlands",
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Eagle Raptor"
+     ],
+     "places": [
+      "Blackhold Mine Camp"
+     ],
+     "spots": [
+      {
+       "name": "Blackhold Mine Camp",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48530,
+        26844
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 76029,
+     "name": "Burn a Harathi Hinterlands Bear",
+     "note": "Take a torch from the campfire in Blackhold Mine Camp in Harathi Hinterlands and use it to kill a Veteran Bear.",
+     "acquisition": "Interact with the campfire or pick up any of the torches on the ground outside of Blackhold Mine Camp. A Veteran Bear can be found a bit west of Barricade Camp Waypoint.\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Bären des Harathi-Hinterlands verbrennen\nes:Quema un oso del Interior Harathi\nfr:Brûler un ours dans les Hinterlands harathis",
+     "zones": [
+      "Harathi Hinterlands",
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Bear"
+     ],
+     "places": [
+      "Blackhold Mine Camp"
+     ],
+     "spots": [
+      {
+       "name": "Blackhold Mine Camp",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48530,
+        26844
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 71557,
+     "name": "Burn a Harathi Hinterlands Longhorn",
+     "note": "Take a torch from the campfire in Blackhold Mine Camp in Harathi Hinterlands and use it to kill a Veteran Longhorn Sheep.",
+     "acquisition": "Interact with the campfire or pick up any of the torches on the ground outside of Blackhold Mine Camp. A Veteran Longhorn Sheep can be found south of Demetra Waypoint, past the ruins and on the south side of the road.\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Ein Langhorn des Harathi-Hinterlands verbrennen\nes:Quema un carnero cuernilargo del Interior Harathi\nfr:Brûler un mouflon à longues cornes dans les Hinterlands harathis",
+     "zones": [
+      "Harathi Hinterlands",
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Longhorn Sheep"
+     ],
+     "places": [
+      "Blackhold Mine Camp"
+     ],
+     "spots": [
+      {
+       "name": "Blackhold Mine Camp",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48530,
+        26844
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 74926,
+     "name": "Burn a Mount Maelstrom Firefly",
+     "note": "Take a torch from the campfire in Sootberme in Mount Maelstrom and use it to kill a Veteran Firefly.",
+     "acquisition": "Interact with the campfire at Firebreak Fort Waypoint. A Veteran Firefly can be found around Murkvale Waypoint.\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Einen Leuchtkäfer vom Mahlstromgipfel verbrennen\nes:Quema una luciérnaga del Monte Vorágine\nfr:Brûler une luciole du Mont Maelström",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Firefly"
+     ],
+     "places": [
+      "Sootberme"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 74983,
+     "name": "Burn a Mount Maelstrom Pink Moa",
+     "note": "Take a torch from the campfire in Sootberme in Mount Maelstrom and use it to kill a Veteran Pink Moa.",
+     "acquisition": "Interact with the campfire at Firebreak Fort Waypoint. A Veteran Pink Moa can be found at the pond west of .\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nIf Keeper of Waves is present at the pond, killing him will count towards the Burn a Mount Maelstrom Hermit Crab part of the same collection.\nde:Einen Rosa Moa vom Mahlstromgipfel verbrennen\nes:Quema un moa rosa del Monte Vorágine\nfr:Brûler un moa rose du Mont Maelström",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Pink Moa",
+      "Keeper of Waves"
+     ],
+     "places": [
+      "Sootberme"
+     ],
+     "spots": [
+      {
+       "name": "Keeper of Waves",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        52909,
+        38602
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 70419,
+     "name": "Burn a Mount Maelstrom Mossheart",
+     "note": "Take a torch from the campfire in Sootberme in Mount Maelstrom and use it to kill a Veteran Mossheart.",
+     "acquisition": "Interact with the campfire at Firebreak Fort Waypoint to pick up a torch. Several Veteran Mosshearts can be found in the forest southwest of Spaecia Illogica Waypoint.\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Ein Moosherz vom Mahlstromgipfel verbrennen\nes:Quema un corazón de musgo del Monte Vorágine\nfr:Brûler un moussecœur du Mont Maelström",
+     "zones": [
+      "Mount Maelstrom",
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Mossheart"
+     ],
+     "places": [
+      "Sootberme"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 77065,
+     "name": "Burn a Mount Maelstrom Hermit Crab",
+     "note": "Take a torch from the campfire in Sootberme in Mount Maelstrom and use it to kill a Veteran Hermit Crab.",
+     "acquisition": "Interact with the campfire at Firebreak Fort Waypoint to pick up a torch. A Veteran Hermit Crab can be found sitting on a tiny rock jutting out of the water by the shores south of .\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nKeeper of Waves (west of ) is also accepted as Veteran Hermit Crab.\nde:Einen Einsiedlerkrebs vom Mahlstromgipfel verbrennen\nes:Quema un cangrejo ermitaño del Monte Vorágine\nfr:Brûler un bernard-l'ermite du Mont Maelström",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Hermit Crab",
+      "Keeper of Waves"
+     ],
+     "places": [
+      "Sootberme"
+     ],
+     "spots": [
+      {
+       "name": "Keeper of Waves",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        52909,
+        38602
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 71318,
+     "name": "Burn a Mount Maelstrom Jungle Spider",
+     "note": "Take a torch from the campfire in Sootberme in Mount Maelstrom and use it to kill a Veteran Jungle Spider.",
+     "acquisition": "Interact with the campfire at Firebreak Fort Waypoint to pick up a torch. A Veteran Jungle Spider can be found in Gauntlet Gulch south of Gauntlet Waypoint.\nYou can mount up or waypoint with the torch, but you will drop it if you enter the water or use a transformation.\nde:Eine Dschungelspinne vom Mahlstromgipfel verbrennen\nes:Quema una araña de la selva del Monte Vorágine\nfr:Brûler une araignée de la jungle du Mont Maelström",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Jungle Spider"
+     ],
+     "places": [
+      "Sootberme",
+      "Gauntlet Gulch"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 72637,
+     "name": "Warmth to Live",
+     "note": "Light the bonfire in the Snowblind Fractal.",
+     "acquisition": "Light the bonfire in the Snowblind Fractal (available on Fractal Level ).",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Snowblind Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 75910,
+     "name": "Drawing the Enemy",
+     "note": "Use the bonfires in Fields of Ruin to draw out the Champion Branded Griffon and kill it.",
+     "acquisition": "Complete the group event Draw out and defeat the giant Branded griffon in Fields of Ruin. This event begins at the Wreckage of Doomspy's Watch. Vanguard Lockwood will stand at the north side of the camp until Sentinel Glasscutter and Sentinel Glassedge spawn and accompany her north to the event site.\nde:Anlocken des Gegners\nes:Atrayendo al enemigo\nfr:Attirer l'ennemi",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [
+      "Draw out and defeat the giant Branded griffon"
+     ],
+     "npcs": [
+      "Champion Branded Griffon",
+      "Vanguard Lockwood",
+      "Sentinel Glasscutter",
+      "Sentinel Glassedge"
+     ],
+     "places": [
+      "Wreckage of Doomspy's Watch"
+     ],
+     "spots": [
+      {
+       "name": "Draw out and defeat the giant Branded griffon",
+       "zone": "Fields of Ruin",
+       "coords": [
+        62221,
+        33418
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Wreckage of Doomspy's Watch",
+       "zone": "Fields of Ruin",
+       "coords": [
+        62257,
+        33811
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Vanguard Lockwood",
+       "zone": "Fields of Ruin",
+       "coords": [
+        62230.1,
+        33754.8
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Sentinel Glasscutter",
+       "zone": "Fields of Ruin",
+       "coords": [
+        62223.1,
+        33757.1
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Sentinel Glassedge",
+       "zone": "Fields of Ruin",
+       "coords": [
+        62225,
+        33748.4
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 77136,
+     "name": "Draw the Pack",
+     "note": "Light the bonfire to draw out the Marmox Pack in Blazeridge Steppes.",
+     "acquisition": "Complete the hero challenge Defeat the Marmox Packleader and His Pack found in the Blazeridge Steppes.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "Defeat the Marmox Packleader and His Pack"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the Marmox Packleader and His Pack",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63858,
+        29875
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 71187,
+     "name": "Cleansing Fire",
+     "note": "Stoke the fire pit at Bloodsaw Mill using 10 elder wood logs.",
+     "acquisition": "Interact with the fire pit at Bloodsaw Mill in Diessa Plateau with at least 10 Elder Wood Logs in your inventory. The fire pit is located right next to the Assist Bloodsaw Mill workers Renown Heart.\nde:Reinigendes Feuer (Trophäe)\nes:Fuego purificador (trofeo)\nfr:Feu purifiant",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Bloodsaw Mill"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "renown heart"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 73556,
+     "name": "Sabotage",
+     "note": "Use a torch to light centaur supplies on fire in Blackhold Mine Camp in Harathi Hinterlands.",
+     "acquisition": "Pick up a torch or interact with a campfire to obtain a torch, and then interact with the Centaur Supplies in Blackhold Mine Camp in Harathi Hinterlands to light them on fire.\nde:Sabotage\nes:Sabotaje (trofeo)\nfr:Sabotage",
+     "zones": [
+      "Harathi Hinterlands",
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Blackhold Mine Camp"
+     ],
+     "spots": [
+      {
+       "name": "Blackhold Mine Camp",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48530,
+        26844
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 70748,
+     "name": "Hylek Protection",
+     "note": "Light the hylek signal fires at Southwatch Post in Sparkfly Fen.",
+     "acquisition": "Interact with any of the Signal Fires at  south of Zintl Holy Grounds Waypoint.\nde:Hylek-Schutz\nes:Protección hylek\nfr:Protection hylek",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Southwatch Post"
+     ],
+     "spots": [
+      {
+       "name": "Southwatch Post",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49209,
+        36770
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Signal Fire",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49041,
+        36854
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 76753,
+     "name": "Burn Away Bad Neighbors",
+     "note": "Light the brambles on fire in Joy's End to deter the Nightmare Court.",
+     "acquisition": "Interact with the Dry Brambles in  south of Watchful Source Waypoint in Brisban Wildlands.\nde:Böse Nachbarn wegbrennen\nes:Quema a los malos vecinos\nfr:Incinération des voisins gênants",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Joy's End"
+     ],
+     "spots": [
+      {
+       "name": "Joy's End",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41938,
+        32967
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 76632,
+     "name": "Light the Signal Fires",
+     "note": "Light the signal fires to call down an air strike in the Silverwastes.",
+     "acquisition": "Take a torch and light the signal fire located on the walls of either Red Rock Bastion, Amber Sandfall, Indigo Cave or Blue Oasis in the Silverwastes.\nde:Die Signalfeuer zünden\nes:Enciende los fuegos señalizadores\nfr:Allumage des feux de signal",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Red Rock Bastion",
+      "Amber Sandfall",
+      "Indigo Cave",
+      "Blue Oasis"
+     ],
+     "spots": [
+      {
+       "name": "Red Rock Bastion",
+       "zone": "The Silverwastes",
+       "coords": [
+        37947,
+        31914
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Amber Sandfall",
+       "zone": "The Silverwastes",
+       "coords": [
+        37188,
+        31809
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Indigo Cave",
+       "zone": "The Silverwastes",
+       "coords": [
+        37696,
+        31519
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Blue Oasis",
+       "zone": "The Silverwastes",
+       "coords": [
+        37319,
+        31093
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 74981,
+     "name": "Corpse Burning",
+     "note": "Burn a Risen Corpse in Caledon Forest.",
+     "acquisition": "Interact with a Risen Corpse in Sleive's Inlet southeast of Sleive's Waypoint.\nde:Leichenverbrennung\nes:Quemacadáveres\nfr:Incinération de cadavre",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sleive's Inlet"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 75221,
+     "name": "Rodgort Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Rodgort, Band 3\nes:Rodgort, volumen 3\nfr:Rodgort vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 30,
+     "itemId": 72245,
+     "name": "Perfected Torch",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

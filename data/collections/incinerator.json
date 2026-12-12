@@ -1,0 +1,1520 @@
+{
+ "weapon": "Incinerator",
+ "generatedAt": "2026-12-12T16:53:42.005Z",
+ "collections": [
+  {
+   "achievementId": 2564,
+   "part": 1,
+   "name": "Incinerator I: The Experimental Dagger",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75498,
+     "name": "Pile of Beryl Dust",
+     "note": "Use the Repurposed Rock Grinder at Dostoev Sky Peak in Dredgehaunt Cliffs to grind 5 Beryl Orbs into dust.",
+     "acquisition": "Interacting with the Repurposed Rock Grinder at Dostoev Sky Peak in Dredgehaunt Cliffs, with 5 Beryl Orbs in the character's inventory.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dostoev Sky Peak"
+     ],
+     "spots": [
+      {
+       "name": "Repurposed Rock Grinder",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53394,
+        33047
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Beryl Orb",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 70537,
+     "name": "Bauxite Ore",
+     "note": "Mined from iron deposits.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 75593,
+     "name": "Jar of Lye",
+     "note": "Purchase the recipe for this from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73961,
+     "name": "Lump of Aluminum",
+     "note": "Purchase the recipe for this from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 70956,
+     "name": "Nickel Ore",
+     "note": "Mined from iron deposits.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 76209,
+     "name": "Zinc Ore",
+     "note": "Mined from copper deposits.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 70879,
+     "name": "Lump of Beryllium Copper",
+     "note": "Purchase the recipe for this from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 70914,
+     "name": "Lump of Aluminum Bronze",
+     "note": "Purchase the recipe for this from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 71527,
+     "name": "Lump of Invar",
+     "note": "Purchase the recipe for this from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 77151,
+     "name": "Lump of Mizin",
+     "note": "Purchase the recipe for this from Grandmaster Craftsman Hobbs.",
+     "acquisition": "de:Mizinklumpen\nes:Trozo de mizin\nfr:Morceau de mizin",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76818,
+     "name": "Dredge Building Materials",
+     "note": "Gather a sample of materials the Dredge used to construct their buildings from the De Molish Post armory in Dredgehaunt Cliffs.",
+     "acquisition": "Go to De Molish Post to the south-eastern Dredge Armory. Interact with the Dredge Armory Gate. Choose \"Take a Sample\" when a dialogue pops up.  You need to walk up very closely to one of the gates and push your character into the left corner before you get the option to interact.\nde:Schaufler-Baumaterialien\nes:Materiales de construcción draga\nfr:Matériaux de construction draguerres",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "De Molish Post"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 72879,
+     "name": "Sector Zuhl Building Materials",
+     "note": "Gather a sample of the original building materials being used to build Sector Zuhl in Timberline Falls from the chest deep within the cave.",
+     "acquisition": "Acquired from the Treasure Chest (Sector Zuhl) by completing Only Zuhl Jumping Puzzle.\nNote that opening this chest requires killing a Giant Destroyer Troll\nde:Sektor-Zuhl-Baumaterialien\nes:Materiales de construcción del Sector Zuhl\nfr:Matériaux de construction du Secteur Zuhl",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Giant Destroyer Troll"
+     ],
+     "places": [
+      "Sector Zuhl",
+      "Only Zuhl"
+     ],
+     "spots": [
+      {
+       "name": "Treasure Chest (Sector Zuhl)",
+       "zone": "Timberline Falls",
+       "coords": [
+        53958.6,
+        34574.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75994,
+     "name": "Dwarven Building Materials",
+     "note": "Gather a sample of the materials the Dwarves used to construct their vats in King Jalis' Refuge Snowden Drifts.",
+     "acquisition": "Found near the chest at the end of King Jalis's Refuge jumping puzzle. Interact with the middle Dwarven Vat in the chest room.\nde:Zwergen-Baumaterialien\nes:Materiales de construcción de los enanos\nfr:Matériaux de construction nains",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "King Jalis's Refuge",
+      "King Jalis's Refuge (jumping puzzle)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 75036,
+     "name": "Asura Lab Materials",
+     "note": "Gather a sample of materials used in the construction of the Thaumanova Reactor from the Thaumanova Reactor Fractal chest.",
+     "acquisition": "Found inside the chest after finishing the Thaumanova Reactor Fractal.\nde:Asura-Labormaterialien\nes:Materiales de laboratorio asura\nfr:Matériaux de laboratoire asura",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 75526,
+     "name": "Pig Iron Sample",
+     "note": "Gather a sample of the metal from the Pig Iron Mine jumping puzzle chest.",
+     "acquisition": "",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pig Iron Mine"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 72911,
+     "name": "Orrian Building Materials",
+     "note": "Gather a sample of the materials used by the ancient Orrians from the altar in the Vizier's Tower in Straits of Devastation.",
+     "acquisition": "Interacting with the Vizier's Alter next to the vista at the top of the Vizier's Tower.\nde:Orrianische Baumaterialien\nes:Materiales de construcción orrianos\nfr:Matériaux de construction orriens",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Vizier's Tower"
+     ],
+     "spots": [
+      {
+       "name": "Vizier's Alter",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49194.9,
+        40692.9
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 75223,
+     "name": "Molten Furnace Materials",
+     "note": "Gather a sample of the materials the Molten Alliance used in constructing their base from the Molten Boss Fractal chest.",
+     "acquisition": "Received from the end chest of the Molten Boss Fractal.\nde:Feuriger-Hochofen-Materialien\nes:Materiales de la Fragua Fundida\nfr:Matériaux de la fournaise de la Fusion",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Molten Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 73388,
+     "name": "Aetherblade Materials",
+     "note": "Gather a sample of the materials being used by the Aetherblades from the Frizz's Laboratory chest in the Aetherblade Fractal.",
+     "acquisition": "Found in the final chest in the Aetherblade Fractal.\nde:Ätherklingen-Materialien\nes:Materiales de los Filoetéreos\nfr:Matériaux étherlames",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aetherblade Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2458,
+   "part": 2,
+   "name": "Incinerator II: The Perfected Dagger",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71774,
+     "name": "Basic Mithril Dagger Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Mithril Daggers to a Master Weaponsmith after unlocking the Incinerator II: The Perfected Dagger collection.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 76872,
+     "name": "The Art of Forging: Dagger Blade Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Weaponsmith after acquiring Mithril Dagger Blade Requisition:\n10 Bronze Dagger Blades\n10 Iron Dagger Blades\n10 Steel Dagger Blades\n10 Darksteel Dagger Blades\n10 Mithril Dagger Blades\n10 Orichalcum Dagger Blades\n5 Deldrimor Steel Dagger Blades",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 74442,
+     "name": "Mithril Dagger Blade Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Mithril Dagger Blades to a Master Weaponsmith after completing the Basic Mithril Dagger Requisition.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 74318,
+     "name": "Weighted Dagger Blade",
+     "note": "Speak to a Master Weaponsmith to learn the secret to weighting a blade.",
+     "acquisition": "Recipe obtained after completion of The Art of Forging: Dagger Blade Edition.\nde:Gewichtete Dolchschneide\nes:Filo para daga con peso\nfr:Lame de dague lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 76243,
+     "name": "The Art of Forging: Dagger Hilt Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Weaponsmith after acquiring Mithril Dagger Hilt Requisition:\n10 Bronze Dagger Hilts\n10 Iron Dagger Hilts\n10 Steel Dagger Hilts\n10 Darksteel Dagger Hilts\n10 Mithril Dagger Hilts\n10 Orichalcum Dagger Hilts\n5 Deldrimor Steel Dagger Hilts",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 75374,
+     "name": "Mithril Dagger Hilt Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Mithril Dagger Hilt to a Master Weaponsmith after completing the Basic Mithril Dagger Requisition.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 71293,
+     "name": "Balanced Dagger Hilt",
+     "note": "Speak to a Master Weaponsmith to learn the secret to weighting a hilt.",
+     "acquisition": "Recipe obtained after completion of The Art of Forging: Dagger Hilt Edition.\nde:Ausbalanciertes Dolchheft\nes:Empuñadura para daga equilibrada\nfr:Garde de dague équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75045,
+     "name": "Superior Dagger Forging Tools",
+     "note": "Speak to a Master Weaponsmith to learn the secrets of superior forging tools.",
+     "acquisition": "de:Überlegene Dolch-Schmiedewerkzeuge\nes:Herramientas para forjar dagas superiores\nfr:Outils de forge de dague supérieurs",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73861,
+     "name": "Desert Magics: Dagger Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Dolch-Ausgabe\nes:Magia del desierto: Edición para daga\nfr:La magie du désert : édition de la dague",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 71337,
+     "name": "Jungle Magics: Dagger Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Dolch-Ausgabe\nes:Magia de la selva: Edición para daga\nfr:La magie de la jungle : édition de la dague",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 73261,
+     "name": "Old World Magics: Dagger Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Dolch-Ausgabe\nes:Magia del viejo mundo: Edición para daga\nfr:La magie du vieux monde : édition de la dague",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 70740,
+     "name": "Ancient Water Magics: Dagger Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Dolch-Ausgabe\nes:Magia de agua antigua: Edición para daga\nfr:La magie de l'eau ancienne : édition de la dague",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75086,
+     "name": "Stabilizing Magics: Dagger Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "Available after making Ancient Water Magics: Dagger Edition\nde:Stabilisierende Magie: Dolch-Ausgabe\nes:Magia estabilizadora: Edición para daga\nfr:La magie stabilisatrice : édition de la dague",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 72600,
+     "name": "Incinerator Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Spark Experiment and training the Magister of Legends mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 72827,
+     "name": "Spark Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2502,
+   "part": 3,
+   "name": "Incinerator III: Spark",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71942,
+     "name": "Icy Core",
+     "note": "Acquire an icy core from the chest after defeating the Svanir Shaman Chief at the Frozen Maw in Wayfarer Foothills.",
+     "acquisition": "",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [
+      "The Frozen Maw"
+     ],
+     "npcs": [
+      "Champion Svanir Shaman Chief"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Champion Svanir Shaman Chief",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56082,
+        29387
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 74151,
+     "name": "Fire Core",
+     "note": "Gather the fiery core of the elemental formed by the cleanup efforts in the ruins of the Thaumanova Reactor in Metrica Province.",
+     "acquisition": "Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core\nObtained from:",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [
+      "Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core"
+     ],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor"
+     ],
+     "spots": [
+      {
+       "name": "Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core",
+       "zone": "Metrica Province",
+       "coords": [
+        40350,
+        33744
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 73039,
+     "name": "Putrid Ichor",
+     "note": "Acquire putrid ichor from the chest after defeating Tequatl the Sunless in Sparkfly Fen.",
+     "acquisition": "",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 71072,
+     "name": "Corrupted Ice Shard",
+     "note": "Acquire a corrupted ice shard from the chest after killing the Claw of Jormag in Frostgorge Sound.",
+     "acquisition": "",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Claw of Jormag"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 70577,
+     "name": "Swamp Gas",
+     "note": "Acquire swamp gas from the Mossman in the Swampland Fractal.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "The Mossman"
+     ],
+     "places": [
+      "Swampland Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 74282,
+     "name": "Inquest Power Core",
+     "note": "Obtain an Inquest Power Core from the chest after defeating the Inquest Golem Mark II in Mount Maelstrom.",
+     "acquisition": "",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Inquest Golem Mark II"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Inquest Golem Mark II",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53952,
+        38922.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 72078,
+     "name": "Ever-Burning Ember",
+     "note": "Acquire an ever-burning ember from Drakin Cinderspire's chest in the Iron Marches.",
+     "acquisition": "",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Drakin Cinderspire"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Champion Drakin Cinderspire",
+       "zone": "Iron Marches",
+       "coords": [
+        60177,
+        26022
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 73454,
+     "name": "Flame Jelly",
+     "note": "Use the frigid energy of the Elemental Source in the Snowblind Fractal to form Flame Jelly out of a Fire Core and 10 Piles of Bloodstone Dust.",
+     "acquisition": "Combining 10 Piles of Bloodstone Dust with a Fire Core at the Frozen Core in the Snowblind Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Snowblind Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Fire Core",
+       "how": null
+      },
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      },
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 75588,
+     "name": "Blasting Powder",
+     "note": "Use the cold environment near the Frost Portal at Drakkar Spurs in Frostgorge Sound to prevent an explosion while mixing an Ever-Burning Ember with 10 Piles of Bloodstone Dust to form Blasting Powder.",
+     "acquisition": "With Ever-Burning Ember and 10 Pile of Bloodstone Dust in inventory, combine them when approaching the  Frost Portal hero challenge in Drakkar Spurs, Frostgorge Sound.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Drakkar Spurs"
+     ],
+     "spots": [
+      {
+       "name": "Frost Portal",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        53846,
+        24828
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Ever-Burning Ember",
+       "how": null
+      },
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 72295,
+     "name": "Cryo Dust",
+     "note": "Use the Boiling-Hot Magma in the Volcanic Fractal to blend 10 Piles of Bloodstone Dust with a Corrupted Ice Shard to form Cryo Dust.",
+     "acquisition": "With a Corrupted Ice Shard (trophy) and 10 Pile of Bloodstone Dust in inventory, interact with the Boiling-Hot Magma at the end of the Volcanic Fractal, after defeating the Legendary Imbued Shaman boss.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Legendary Imbued Shaman"
+     ],
+     "places": [
+      "Volcanic Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74210,
+     "name": "Gelid Paste",
+     "note": "Use the heat from the Heart of the Destroyer in Mount Maelstrom to fuse 10 Piles of Bloodstone Dust with an Icy Core to form Gelid Paste.",
+     "acquisition": "Combining 10 Bloodstone Dust with an Icy Core at the Heart of the Destroyer in Mount Maelstrom.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Heart of the Destroyer (object)",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        51904,
+        39383
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      },
+      {
+       "name": "Icy Core",
+       "how": null
+      },
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 75324,
+     "name": "Explosive Fumes",
+     "note": "Use the pressure found in the depths of the Aquatic Ruins Fractal to combine 10 Piles of Bloodstone Dust with Swamp Gas to form Explosive Fumes.",
+     "acquisition": "Bring 10 Piles of Bloodstone Dust and Swamp Gas to the bottom of the boss room of the Aquatic Ruins Fractal, near the Krait Obelisk Shard. You will receive the following prompt:\nThe weight of the ocean creates a high-pressure environment here.\nCombine Swamp Gas with 10 Piles of Bloodstone Dust. (ends dialogue and gives Explosive Fumes)\nLeave.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      },
+      {
+       "name": "Swamp Gas",
+       "how": null
+      },
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 76222,
+     "name": "Unstable Miasma",
+     "note": "Use the pressure in the depths of the ocean in the Iron Horse Mines of Frostgorge Sound to form an Unstable Miasma from a Mordrem Thrasher Gas Bladder and 10 Piles of Bloodstone Dust. Note that you will need two Pieces of Mordrem Thrasher Gas Bladder to create one bladder.",
+     "acquisition": "With a Mordrem Thrasher Gas Bladder and 10 Pile of Bloodstone Dust in inventory, swim into the underwater  in Grimstone Mol, Frostgorge Sound, and head to the bottom of the Skelknest Borehole inside, under the giant turbine in the center of the mine. You will receive the following prompt:\nThe weight of the ocean creates a high-pressure environment here.\nCombine a Mordrem Thrasher Gas Bladder with 10 Piles of Bloodstone Dust. (ends dialogue and gives Unstable Miasma)\nLeave.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Iron Horse Mines",
+      "Grimstone Mol"
+     ],
+     "spots": [
+      {
+       "name": "Iron Horse Mines",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        54972,
+        25854
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Mordrem Thrasher Gas Bladder",
+       "how": null
+      },
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 73359,
+     "name": "Volatile Compound",
+     "note": "Use the low-pressure environment of Goemm's Lab high above Metrica Province to safely combine 10 Piles of Bloodstone Dust with Putrid Ichor at a Console to form a Volatile Compound.",
+     "acquisition": "Bring 10 Pile of Bloodstone Dust and Putrid Ichor to the end of the  Goemm's Lab jumping puzzle in Metrica Province. You will receive the following prompt:\nThe air is thin and chilly this high in the sky. It would be a good place to perform volatile experiments.\nCombine Putrid Ichor with 10 Piles of Bloodstone Dust. (ends dialogue and gives Volatile Compound)\nLeave.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Goemm's Lab"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      },
+      {
+       "name": "Putrid Ichor",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 71531,
+     "name": "Caustic Paste",
+     "note": "Form caustic paste by combining 10 Piles of Bloodstone Dust with the elements from an Inquest Power Core in the low-pressure environment found at the top of the Uncategorized Fractal.",
+     "acquisition": "Bring 10 Pile of Bloodstone Dust and an Inquest Power Core to the top of the Uncategorized Fractal. You will receive the following prompt:\nThe air is thin and chilly this high in the sky. It would be a good place to perform volatile experiments.\nCombine the Inquest Power Core with 10 Piles of Bloodstone Dust. (ends dialogue and gives Caustic Paste)\nLeave.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Uncategorized Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      },
+      {
+       "name": "Inquest Power Core",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 74622,
+     "name": "Smouldering Concoction",
+     "note": "Use the cold environment found in the Underground Facility Fractal to safely react Flame Jelly with Caustic Paste at the ice pillar to form a Smouldering Concoction.",
+     "acquisition": "Approaching the ice pillar at the center of the final boss arena of the Underground Facility Fractal after defeating the boss, and following the prompt to combine the Flame Jelly with Caustic Paste.\nYou will receive the following prompt:\nA large pillar of ice has grown up under the coolant vent above.\nCombine the flame jelly with the caustic paste. (ends dialogue and gives Smouldering Concoction)\nLeave.\nde:Schwelendes Gebräu\nes:Brebaje ardiente\nfr:Concoction ardente",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Underground Facility Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Flame Jelly",
+       "how": null
+      },
+      {
+       "name": "Caustic Paste",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 73890,
+     "name": "Acrid Jelly",
+     "note": "Use Cryo Dust and the Scalding Fumes from the Molten Boss Fractal to stabilize Unstable Miasma and form an Acrid Jelly.",
+     "acquisition": "With Cryo Dust and Unstable Miasma in inventory, combine them by interacting with the Scalding Fumes at the edge of the final boss platform in the Molten Boss Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Molten Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Cryo Dust",
+       "how": null
+      },
+      {
+       "name": "Unstable Miasma",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 73991,
+     "name": "Corrosive Paste",
+     "note": "Use the materials from the shattered waypoint in Vexa's Lab in Fireheart Rise along with Gelid Paste to congeal the Explosive Fumes into a Corrosive Paste.",
+     "acquisition": "Combining Gelid Paste and Explosive Fumes at the shattered waypoint in Vexa's Lab in Fireheart Rise.\nInteract with the Waypoint Research Material at the final room in Vexa's Lab.\nde:Ätzende Paste\nes:Pasta corrosiva\nfr:Pâte corrosive",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Vexa's Lab"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gelid Paste",
+       "how": null
+      },
+      {
+       "name": "Explosive Fumes",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 73737,
+     "name": "Combustive Substance",
+     "note": "Use the lasers via the console in Spekk's Lab in Caledon Forest to meld Blasting Powder with the Volatile Compound into a Combustive Substance.",
+     "acquisition": "With Blasting Powder and Volatile Compound in inventory, interact with the Console at the end of the  Spekk's Laboratory jumping puzzle in Ventry Bay, northwest of Gleaner's Cove Waypoint in Caledon Forest.",
+     "zones": [
+      "Caledon Forest",
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Spekks's Laboratory",
+      "Ventry Bay"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Blasting Powder",
+       "how": null
+      },
+      {
+       "name": "Volatile Compound",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 73867,
+     "name": "Destructive Substance",
+     "note": "Use power from the generators in the Bauxite Alchemicals Lab in Malchor's Leap to combine Acrid Jelly and Corrosive Paste to form a Destructive Substance.",
+     "acquisition": "With Acrid Jelly and Corrosive Paste in inventory, interact with the Control Panel near the Conduit Towers in the northern room of the  facility on Jinx Isle.\nTo gain access to the generators you must start the Bashing Bauxite Alchemicals meta chain by speaking to Senior Agent Bodd at the chopper crash on the island.\nOnce you have gained access to the center of the facility, the Control Panel is found in the northern room with the dynamic event Keep the power conduits active until power is fully restored; interacting with it will give you the option to combine the items.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Bashing Bauxite Alchemicals",
+      "Keep the power conduits active until power is fully restored"
+     ],
+     "npcs": [
+      "Senior Agent Bodd"
+     ],
+     "places": [
+      "Bauxite Alchemicals",
+      "Jinx Isle"
+     ],
+     "spots": [
+      {
+       "name": "Bauxite Alchemicals",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44114,
+        40096
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Keep the power conduits active until power is fully restored",
+       "zone": "Malchor's Leap",
+       "coords": [
+        43930,
+        39966
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Acrid Jelly",
+       "how": null
+      },
+      {
+       "name": "Corrosive Paste",
+       "how": null
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 75539,
+     "name": "Searing Concoction",
+     "note": "Use the equipment from Frizz's Lab in the Aetherblade Fractal to combine the Smouldering Concoction with the Combustive Substance to form a Searing Concoction.",
+     "acquisition": "With Smouldering Concoction and Combustive Substance in inventory, combine them by interacting with the Laboratory Equipment at the end of the Aetherblade Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aetherblade Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Smouldering Concoction",
+       "how": null
+      },
+      {
+       "name": "Combustive Substance",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 70760,
+     "name": "Ever-Burning Fuel",
+     "note": "Use the laboratory equipment found in the Thaumanova Reactor Fractal to mix a blend of Destructive Substance and your Searing Concoction to form Ever-Burning Fuel.",
+     "acquisition": "Combining Destructive Substance and Searing Concoction using the Lab Equipment found in Subject 6's lab in the Thaumanova Reactor Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Champion Subject 6"
+     ],
+     "places": [
+      "Thaumanova Reactor Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Destructive Substance",
+       "how": null
+      },
+      {
+       "name": "Searing Concoction",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 72019,
+     "name": "Incinerator Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Verbrenner, Band 3\nes:Incineradora, volumen 3\nfr:Incinératrice vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 77156,
+     "name": "Perfected Dagger",
+     "note": "Crafted from a recipe received by completing the Incinerator II: The Perfected Dagger collection.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

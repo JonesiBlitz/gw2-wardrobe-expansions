@@ -1,0 +1,327 @@
+// The Legendaries view: pick weapons, load what is already done, get a route.
+import { byAction, ROMAN } from "./legendary-core.js";
+
+const API = "https://api.guildwars2.com/v2";
+const KEY_STORAGE = "gw2-wardrobe-api-key"; // shared with the Browse view
+const WEAPONS_STORAGE = "gw2-legendary-weapons";
+const TICKS_STORAGE = "gw2-legendary-done";
+const PROGRESS_STORAGE = "gw2-legendary-progress";
+const TRIPS_PER_PAGE = 15;
+
+const view = document.getElementById("legendaryView");
+
+let data = null; // legendary-data.js, loaded the first time the view opens
+let selected = new Set(read(WEAPONS_STORAGE, []));
+let ticks = new Set(read(TICKS_STORAGE, [])); // "achievementId:bit" ticked by hand
+let progress = read(PROGRESS_STORAGE, null); // { at, entries } from the API
+let result = null;
+let shown = TRIPS_PER_PAGE;
+let worker = null;
+let request = 0;
+let parts = {}; // containers inside the view
+
+function read(key, fallback) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) ?? fallback;
+  } catch (e) {
+    return fallback;
+  }
+}
+
+function write(key, value) {
+  try {
+    if (value === null) localStorage.removeItem(key);
+    else localStorage.setItem(key, JSON.stringify(value));
+  } catch (e) {}
+}
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children.filter((c) => c !== null && c !== undefined && c !== false));
+  return node;
+}
+
+const button = (text, onclick, className = "btn") => el("button", { type: "button", className, textContent: text, onclick });
+const wikiLink = (name) => el("a", { href: "https://wiki.guildwars2.com/wiki/" + encodeURIComponent(name.replace(/ /g, "_")), target: "_blank", rel: "noopener", textContent: name });
+const stageName = (x) => `${x.weapon} ${ROMAN[x.part]}`;
+
+// ── What is left to do ───────────────────────────────────────────────────────
+
+const account = () => new Map((progress?.entries ?? []).map((a) => [a.id, a]));
+
+function stepsLeft(collection, byId) {
+  const mine = byId.get(collection.achievementId);
+  if (mine?.done) return [];
+  const done = new Set(mine?.bits ?? []);
+  return collection.steps.filter((s) => !done.has(s.bit) && !ticks.has(`${collection.achievementId}:${s.bit}`));
+}
+
+const weaponLeft = (w, byId) => w.collections.reduce((n, c) => n + stepsLeft(c, byId).length, 0);
+
+/** The planner's input: chosen weapons with finished steps removed. */
+function remaining() {
+  const byId = account();
+  const started = [];
+  const weapons = [];
+  for (const w of data.weapons) {
+    if (!selected.has(w.weapon)) continue;
+    const collections = w.collections.map((c) => {
+      const steps = stepsLeft(c, byId);
+      if (steps.length < c.steps.length || byId.get(c.achievementId)?.unlocked) started.push(c.achievementId);
+      return { ...c, steps: steps.map((s) => ({ ...s })) };
+    });
+    if (collections.some((c) => c.steps.length)) weapons.push({ weapon: w.weapon, collections });
+  }
+  return { weapons, started };
+}
+
+// ── Route ────────────────────────────────────────────────────────────────────
+
+function rebuild() {
+  worker?.terminate();
+  worker = null;
+  result = null;
+  shown = TRIPS_PER_PAGE;
+  parts.stale.style.display = "none";
+
+  const input = remaining();
+  if (!input.weapons.length) {
+    parts.route.replaceChildren(
+      el("div", { className: "g-callout", textContent: selected.size ? "Nothing left to do for the weapons you picked." : "Pick one or more weapons above to get a route." }),
+    );
+    return;
+  }
+  parts.route.replaceChildren(el("div", { className: "g-callout", textContent: "Working out your route… with many weapons this can take several seconds." }));
+
+  const id = ++request;
+  worker = new Worker(new URL("./legendary-worker.js", import.meta.url), { type: "module" });
+  worker.onmessage = ({ data: reply }) => {
+    if (reply.id !== id) return;
+    if (reply.error) return fail(reply.error);
+    result = reply.result;
+    renderRoute();
+  };
+  worker.onerror = (e) => fail(e.message);
+  worker.postMessage({ id, places: data.places, ...input });
+}
+
+const fail = (message) => parts.route.replaceChildren(el("div", { className: "g-callout", textContent: `Couldn't build the route: ${message || "the planner failed to load."}` }));
+
+/** A checkbox that marks steps done; the route is only rebuilt when asked. */
+function tickBox(keys, label, row) {
+  const box = el("input", { type: "checkbox", checked: keys.every((k) => ticks.has(k)), title: "Mark as done" });
+  box.setAttribute("aria-label", `Mark as done: ${label}`);
+  row.classList.toggle("leg-done", box.checked);
+  box.onchange = () => {
+    for (const k of keys) box.checked ? ticks.add(k) : ticks.delete(k);
+    write(TICKS_STORAGE, [...ticks]);
+    row.classList.toggle("leg-done", box.checked);
+    parts.stale.style.display = "";
+    renderWeapons();
+    renderProgress();
+  };
+  return box;
+}
+
+function prepLine(lead, listing) {
+  const row = el("li");
+  const actions = byAction(listing.steps).map(([verb, names]) => `${verb}: ${names}`).join(" · ");
+  row.append(tickBox(listing.steps.map((s) => s.key), `${lead} ${stageName(listing)}`, row), " ", el("strong", { textContent: `${lead} ${stageName(listing)}` }), ` — ${actions}`);
+  return row;
+}
+
+function stopRow(stop) {
+  const row = el("tr");
+  const names = [...new Set(stop.steps.map((s) => s.name))].filter((n) => n !== stop.target);
+  const bring = stop.bring.map((b) => (b.how ? `${b.name} (${b.how})` : b.name)).join(", ");
+  row.append(
+    el("td", {}, tickBox(stop.steps.map((s) => s.key), stop.target, row)),
+    el("td", { className: "leg-way", textContent: stop.waypoint ?? "—" }),
+    el("td", { className: "leg-do" }, wikiLink(stop.target), stop.returnVisit ? " (return visit)" : null, names.length ? el("div", { className: "leg-sub", textContent: names.join(" · ") }) : null),
+    el("td", { className: bring ? "leg-bring" : "leg-bring leg-empty", textContent: bring || "—" }),
+    el("td", { className: "leg-ticks", textContent: stop.serves.map(stageName).join(", ") }),
+  );
+  return row;
+}
+
+function tripCard(trip, index) {
+  const card = el("section", { className: "g-section leg-trip" }, el("h3", { textContent: `Trip ${index + 1} · ${trip.area}` }));
+  if (trip.finish.length || trip.unlock.length || trip.make.length) {
+    const list = el("ul", { className: "leg-before" });
+    list.append(...trip.finish.map((l) => prepLine("Finish", l)));
+    if (trip.unlock.length) list.append(el("li", {}, el("strong", { textContent: "Unlock" }), ` — ${trip.unlock.map(stageName).join(", ")}`));
+    list.append(...trip.make.map((l) => prepLine("Make for", l)));
+    card.append(el("h4", { textContent: "Before you go" }), list);
+  }
+  const head = el("tr", {}, ...["Done", "Waypoint", "Do", "Bring", "Ticks off"].map((t) => el("th", { textContent: t })));
+  card.append(el("div", { className: "g-table-wrap" }, el("table", { className: "g-table leg-stops" }, el("thead", {}, head), el("tbody", {}, ...trip.stops.map(stopRow)))));
+  return card;
+}
+
+function renderRoute() {
+  const { summary, trips, atTheEnd } = result;
+  const n = (value, word) => `${value.toLocaleString()} ${word}${value === 1 ? "" : "s"}`;
+  const alone = summary.weapons > 1 && summary.tripsSeparately > summary.tripsAligned;
+  parts.route.replaceChildren(
+    el(
+      "div",
+      { className: "g-callout" },
+      el("strong", { textContent: `${n(summary.tripsAligned, "map trip")}, ${n(summary.visitsAligned, "stop")}` }),
+      alone ? ` — doing each weapon on its own would take ${n(summary.tripsSeparately, "trip")} and ${n(summary.visitsSeparately, "stop")}.` : ".",
+    ),
+    ...trips.slice(0, shown).map(tripCard),
+  );
+  if (shown < trips.length) {
+    parts.route.append(
+      button(`Show more trips (${trips.length - shown} left)`, () => {
+        shown += TRIPS_PER_PAGE * 2;
+        renderRoute();
+      }),
+    );
+  } else if (atTheEnd.length) {
+    parts.route.append(el("section", { className: "g-section leg-trip" }, el("h3", { textContent: "Finish up" }), el("ul", { className: "leg-before" }, ...atTheEnd.map((l) => prepLine("Finish", l)))));
+  }
+}
+
+// ── Weapons and progress ─────────────────────────────────────────────────────
+
+function choose(names) {
+  selected = new Set(names);
+  write(WEAPONS_STORAGE, [...selected]);
+  renderWeapons();
+  rebuild();
+}
+
+function renderWeapons() {
+  const byId = account();
+  const rows = [1, 2].map((gen) => {
+    const group = data.weapons.filter((w) => w.gen === gen);
+    const pills = group.map((w) => {
+      const left = weaponLeft(w, byId);
+      const pill = button("", () => choose(selected.has(w.weapon) ? [...selected].filter((x) => x !== w.weapon) : [...selected, w.weapon]), "tab" + (selected.has(w.weapon) ? " active" : ""));
+      pill.setAttribute("aria-pressed", String(selected.has(w.weapon)));
+      pill.title = `${left} collection steps left`;
+      pill.append(w.weapon, el("span", { className: "count", textContent: left || "✓" }));
+      return pill;
+    });
+    return el("div", { className: "tabs leg-weapons" }, el("span", { className: "tabs-label", textContent: `Generation ${gen}` }), ...pills);
+  });
+  parts.weapons.replaceChildren(
+    ...rows,
+    el("div", { className: "leg-actions" }, button("Select all", () => choose(data.weapons.map((w) => w.weapon))), button("Clear", () => choose([]))),
+  );
+}
+
+function renderProgress(message) {
+  const loaded = progress ? `Progress loaded ${new Date(progress.at).toLocaleString()}.` : "No progress loaded: every step counts as still to do.";
+  parts.progress.replaceChildren(
+    el(
+      "div",
+      { className: "leg-actions" },
+      button(progress ? "Refresh my progress" : "Load my progress", loadProgress, "btn btn-primary"),
+      progress
+        ? button("Forget progress", () => {
+            progress = null;
+            write(PROGRESS_STORAGE, null);
+            renderAll();
+          })
+        : null,
+      ticks.size
+        ? button(`Clear my ticks (${ticks.size})`, () => {
+            ticks = new Set();
+            write(TICKS_STORAGE, null);
+            renderAll();
+          })
+        : null,
+    ),
+    el("p", { className: "g-fine", textContent: message ?? loaded }),
+  );
+}
+
+async function loadProgress() {
+  let key = "";
+  try {
+    key = localStorage.getItem(KEY_STORAGE) || "";
+  } catch (e) {}
+  if (!key) {
+    document.getElementById("settingsBtn").click();
+    renderProgress("Save an API key with the unlocks and progression permissions in Settings, then press Load again.");
+    return;
+  }
+  renderProgress("Loading your progress…");
+  try {
+    const res = await fetch(`${API}/account/achievements?access_token=${encodeURIComponent(key)}`);
+    if (!res.ok) {
+      const text = (await res.json().catch(() => ({}))).text ?? "";
+      throw new Error(
+        /scope|progression/i.test(text)
+          ? "Your API key doesn't have the progression permission. Make a new key with unlocks and progression, and save it in Settings."
+          : `The API refused the request (${text || res.status}). Check your key in Settings.`,
+      );
+    }
+    const wanted = new Set(data.weapons.flatMap((w) => w.collections.map((c) => c.achievementId)));
+    const entries = (await res.json()).filter((a) => wanted.has(a.id)).map(({ id, done, bits, unlocked }) => ({ id, done, bits, unlocked }));
+    progress = { at: Date.now(), entries };
+    write(PROGRESS_STORAGE, progress);
+    renderAll();
+  } catch (err) {
+    renderProgress(err instanceof TypeError ? "Couldn't reach the Guild Wars 2 API. Try again in a moment." : err.message);
+  }
+}
+
+function renderAll() {
+  renderWeapons();
+  renderProgress();
+  rebuild();
+}
+
+// ── Set up ───────────────────────────────────────────────────────────────────
+
+async function open() {
+  if (data) return;
+  view.replaceChildren(el("div", { className: "g-callout", textContent: "Loading collection data…" }));
+  try {
+    data = (await import("./legendary-data.js")).default;
+  } catch (e) {
+    view.replaceChildren(el("div", { className: "g-callout", textContent: "Couldn't load the collection data. Reload the page to try again." }));
+    return;
+  }
+  parts = {
+    weapons: el("div"),
+    progress: el("div"),
+    stale: el("div", { className: "leg-stale" }, "Steps ticked. ", button("Rebuild route", rebuild, "btn btn-primary")),
+    route: el("div"),
+  };
+  view.replaceChildren(
+    el(
+      "div",
+      { className: "g-content leg-content" },
+      el("h2", { className: "g-title", textContent: "Legendary precursor route" }),
+      el("p", {
+        textContent:
+          "Lines up the Generation 1 and 2 precursor collections so one boss or event counts for as many weapons as possible, and each trip to a map does everything it can there.",
+      }),
+      el("section", { className: "g-section" }, el("h3", { textContent: "1. Pick your weapons" }), parts.weapons),
+      el("section", { className: "g-section" }, el("h3", { textContent: "2. Your progress (optional)" }), parts.progress),
+      el("p", {
+        className: "g-fine",
+        textContent:
+          "Steps and order come from the GW2 Wiki. Boss timers and daily limits aren't considered, and a few ordering rules may be missing, so check a stop's wiki page if it looks out of order. You also need the Legendary Crafting mastery for each collection, unlocked from Grandmaster Craftsman Hobbs in Lion's Arch.",
+      }),
+      parts.route,
+      parts.stale,
+    ),
+  );
+  parts.stale.style.display = "none";
+  renderAll();
+}
+
+// Removing the key in Settings also drops the progress read with it.
+document.getElementById("apiKeyClear")?.addEventListener("click", () => {
+  progress = null;
+  write(PROGRESS_STORAGE, null);
+  if (data) renderAll();
+});
+
+document.addEventListener("gw2:view", (e) => e.detail === "legendary" && open());
+if (view.style.display !== "none") open();

@@ -12,6 +12,7 @@
   const els = {
     browseView: document.getElementById("browseView"),
     guidesView: document.getElementById("guidesView"),
+    legendaryView: document.getElementById("legendaryView"),
     switchBar: document.getElementById("viewSwitch"),
     tabs: document.getElementById("guideTabs"),
     body: document.getElementById("guideBody"),
@@ -35,13 +36,10 @@
   // ── URL: ?view=guides&guide=wintersday (kept alongside the Browse params) ──
   function writeUrl() {
     const p = new URLSearchParams(location.search);
-    if (state.view === "guides") {
-      p.set("view", "guides");
-      p.set("guide", state.guide);
-    } else {
-      p.delete("view");
-      p.delete("guide");
-    }
+    if (state.view === "browse") p.delete("view");
+    else p.set("view", state.view);
+    if (state.view === "guides") p.set("guide", state.guide);
+    else p.delete("guide");
     const qs = p.toString();
     const next = location.pathname + (qs ? `?${qs}` : "") + location.hash;
     if (next === location.pathname + location.search + location.hash) return;
@@ -52,7 +50,7 @@
 
   function readUrl() {
     const p = new URLSearchParams(location.search);
-    if (p.get("view") === "guides") state.view = "guides";
+    if (["guides", "legendary"].includes(p.get("view"))) state.view = p.get("view");
     const g = p.get("guide");
     if (g && G.guides.some((x) => x.key === g)) state.guide = g;
   }
@@ -60,11 +58,14 @@
   // ── view switch ──────────────────────────────────────────────────────
   function applyView() {
     const guides = state.view === "guides";
-    els.browseView.style.display = guides ? "none" : "";
+    els.browseView.style.display = state.view === "browse" ? "" : "none";
     els.guidesView.style.display = guides ? "" : "none";
+    els.legendaryView.style.display = state.view === "legendary" ? "" : "none";
     for (const b of els.switchBar.querySelectorAll(".view-btn")) b.classList.toggle("active", b.dataset.view === state.view);
     if (guides) renderGuide();
     writeUrl();
+    // legendary.js builds its view the first time it is shown.
+    document.dispatchEvent(new CustomEvent("gw2:view", { detail: state.view }));
   }
 
   function renderTabs() {

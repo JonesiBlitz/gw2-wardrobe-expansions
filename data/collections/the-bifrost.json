@@ -1,0 +1,1865 @@
+{
+ "weapon": "The Bifrost",
+ "generatedAt": "2026-12-12T16:54:04.183Z",
+ "collections": [
+  {
+   "achievementId": 2530,
+   "part": 1,
+   "name": "The Bifrost I: The Experimental Staff",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71805,
+     "name": "Tribute to Ancient Haivoissen",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Haivoissen Runestone in the Haivoissen Kenning of Wayfarer Foothills.",
+     "acquisition": "With 100 Pile of Bloodstone Dust in inventory, interact with the Haivoissen Runestone shrine at  in The Osenfold Shear, northwest of Osenfold Waypoint in Wayfarer Foothills.\nde:Tribut für den Antiken Haivoissen\nes:Tributo a la antigua Haivoissen\nfr:Hommage aux anciens d'Haivoissen",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Haivoissen Kenning",
+      "The Osenfold Shear"
+     ],
+     "spots": [
+      {
+       "name": "Haivoissen Runestone",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        54685.7,
+        30258.9
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Haivoissen Kenning",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        54706,
+        30256
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Pile of Bloodstone Dust",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71257,
+     "name": "Tribute to Ancient Kresdor",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Kresdor Altar in the Kresdor Kenning of Wayfarer Foothills.",
+     "acquisition": "Leave a tribute of 100 Bloodstone Dust at the Kresdor Altar in the Kresdor Kenning of Wayfarer Foothills.",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Kresdor Kenning"
+     ],
+     "spots": [
+      {
+       "name": "Kresdor Altar",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56202.6,
+        31048.6
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 73414,
+     "name": "Tribute to Ancient Grogshadow",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Grogshadow Runestone in the Grogshadow Kenning of Lornar's Pass.",
+     "acquisition": "Leave a tribute of 100 Bloodstone Dust at the Grogshadow Runestone in the Grogshadow Kenning of Lornar's Pass.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Grogshadow Kenning"
+     ],
+     "spots": [
+      {
+       "name": "Grogshadow Runestone",
+       "zone": "Lornar's Pass",
+       "coords": [
+        52109.7,
+        33785.1
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Grogshadow Kenning",
+       "zone": "Lornar's Pass",
+       "coords": [
+        52117,
+        33704
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 72647,
+     "name": "Tribute to Ancient Theign",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Jotun Holy Site in the Theign Kenning of Dredgehaunt Cliffs.",
+     "acquisition": "Leave a tribute of 100 Bloodstone Dust at the Jotun Holy Site in the Theign Kenning of Dredgehaunt Cliffs.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Theign Kenning"
+     ],
+     "spots": [
+      {
+       "name": "Jotun Holy Site",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53437,
+        32268
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Theign Kenning",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53506,
+        32287
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 71615,
+     "name": "Tribute to Ancient Hessdallen",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Hessdallen Passage in the Hessdallen Kenning of Dredgehaunt Cliffs.",
+     "acquisition": "Leave a tribute of 100 Bloodstone Dust at the Hessdallen Passage in the Hessdallen Kenning of Dredgehaunt Cliffs.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hessdallen Kenning"
+     ],
+     "spots": [
+      {
+       "name": "Hessdallen Kenning",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53122,
+        32387
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Hessdallen Passage",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53135.5,
+        32380.3
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 76156,
+     "name": "Tribute to Ancient Thistlereed",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Ancient Runestone in the Thistlereed Grove of Timberline Falls.",
+     "acquisition": "Leave a tribute of 100 Bloodstone Dust at the Ancient Runestone in the Thistlereed Grove of Timberline Falls.",
+     "zones": [
+      "Dredgehaunt Cliffs",
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thistlereed Grove"
+     ],
+     "spots": [
+      {
+       "name": "Thistlereed Grove",
+       "zone": "Timberline Falls",
+       "coords": [
+        52080,
+        35508
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73636,
+     "name": "Tribute to Leading Grade",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Ancient Runestone of Leaning Grade of Dredgehaunt Cliffs.",
+     "acquisition": "Leave a tribute of 100 Bloodstone Dust at the Ancient Runestone of Leaning Grade of Dredgehaunt Cliffs.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Leaning Grade"
+     ],
+     "spots": [
+      {
+       "name": "Leaning Grade",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52658,
+        32979
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 71488,
+     "name": "Tribute to Ghost Stones",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Ancient Portal in the Ghost Stones of Dredgehaunt Cliffs.",
+     "acquisition": "Leave a tribute of 100 Bloodstone Dust at the Ancient Portal in the Ghost Stones of Dredgehaunt Cliffs.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ghost Stones"
+     ],
+     "spots": [
+      {
+       "name": "Ghost Stones",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52692,
+        32353
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 77218,
+     "name": "Tribute to Havfrue",
+     "note": "Leave a tribute of 100 Bloodstone Dust at the Havfrue Runestone in the Havfrue Basin of Dredgehaunt Cliffs.",
+     "acquisition": "Leave a tribute of 100 Bloodstone Dust at the Havfrue Runestone in the Havfrue Basin of Dredgehaunt Cliffs.\nHavfrue Basin Waypoint",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Havfrue Basin"
+     ],
+     "spots": [
+      {
+       "name": "Havfrue Basin",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53288,
+        31935
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Havfrue Runestone",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53286.5,
+        31933.2
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 72836,
+     "name": "The Theign Star Fragment",
+     "note": "Pilfered from the Jotun around Theign Kenning of Dredgehaunt Cliffs.",
+     "acquisition": "Dropped by veteran or normal jotun found around Theign Kenning in Dredgehaunt Cliffs.\nde:Das Theign-Sternenfragment\nes:Fragmento de estrella de Theign\nfr:Fragment d'étoile de Theign",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Theign Kenning"
+     ],
+     "spots": [
+      {
+       "name": "Theign Kenning",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53506,
+        32287
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 71218,
+     "name": "The Haivoissen Star Fragment",
+     "note": "Pilfered from the Jotun around Haivoissen Kenning in Wayfarer Foothills.",
+     "acquisition": "Dropped by jotun found around Haivoissen Kenning in Wayfarer Foothills.\nde:Das Haivoissen-Sternenfragment\nes:Fragmento de estrella de Haivoissen\nfr:Fragment d'étoile d'Haivoissen",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Haivoissen Kenning"
+     ],
+     "spots": [
+      {
+       "name": "Haivoissen Kenning",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        54706,
+        30256
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 74771,
+     "name": "The Kresdor Star Fragment",
+     "note": "Pilfered from the Jotun around Kresdor Kenning in Wayfarer Foothills.",
+     "acquisition": "Dropped by jotun around Kresdor Kenning in Wayfarer Foothills.\nde:Das Kresdor-Sternenfragment\nes:Fragmento de estrella de Kresdor\nfr:Fragment d'étoile de Kresdor",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Kresdor Kenning"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 74778,
+     "name": "The Grogshadow Star Fragment",
+     "note": "Pilfered from the Jotun around Grogshadow Kenning in Lornar's Pass.",
+     "acquisition": "Dropped by jotun found around Grogshadow Kenning in Lornar's Pass.\nde:Das Grogschatten-Sternenfragment\nes:Fragmento de estrella de Sombragrog\nfr:Fragment d'étoile de Groguenoir",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Grogshadow Kenning"
+     ],
+     "spots": [
+      {
+       "name": "Grogshadow Kenning",
+       "zone": "Lornar's Pass",
+       "coords": [
+        52117,
+        33704
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 70692,
+     "name": "The Hessdallen Star Fragment",
+     "note": "Pilfered from the Jotun around Hessdallen Kenning in Dredgehaunt Cliffs.",
+     "acquisition": "Dropped by jotun found around Hessdallen Kenning in Dredgehaunt Cliffs.\nde:Das Hessdallen-Sternenfragment\nes:Fragmento de estrella de Hessdallen\nfr:Fragment d'étoile d'Hessdallen",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hessdallen Kenning"
+     ],
+     "spots": [
+      {
+       "name": "Hessdallen Kenning",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53122,
+        32387
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 70635,
+     "name": "The Jotun Star",
+     "note": "Combine the Jotun Star Fragments in the ruins of Leaning Grade in Dredgehaunt Cliffs.",
+     "acquisition": "Gather these five star fragments, and take them to Leaning Grade in Dredgehaunt Cliffs.\nThe Theign Star Fragment\nThe Haivoissen Star Fragment\nThe Kresdor Star Fragment\nThe Grogshadow Star Fragment\nThe Hessdallen Star Fragment\nYou do not need the five star fragments in your inventory to complete this step; simply having unlocked them in the collection is enough.\nCompleting this step does not consume the star fragments. Feel free to sell them to vendors, etc.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Leaning Grade"
+     ],
+     "spots": [
+      {
+       "name": "Leaning Grade",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52658,
+        32979
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 70607,
+     "name": "Laying the Star to Rest",
+     "note": "Bring The Jotun Star to the Ancient Runestone near Heimdahl's Last Stand in Dredgehaunt Cliffs.",
+     "acquisition": "Bring the Jotun Star to the Ancient Runestone near Heimdahl's Last Stand in Dredgehaunt Cliffs. The closest waypoint is Steelbrachen Waypoint.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Heimdahl's Last Stand"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "The Jotun Star",
+       "how": null
+      }
+     ],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2500,
+   "part": 2,
+   "name": "The Bifrost II: The Perfected Staff",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71969,
+     "name": "Basic Elder Staff Requisition",
+     "note": "Speak to a Master Artificer to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Elder Staffs to a Master Artificer with the The Bifrost II: The Perfected Staff collection unlocked.\nCrafting these requires 1,500 Elder Wood Planks which would be 4,500 Elder Wood Logs\nde:Requirierung von Alten Standard-Stäben\nes:Requisa de báculo ancestral básico\nfr:Réquisition de bâton ancestral simple",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 70705,
+     "name": "The Art of Woodworking: Staff Head Edition",
+     "note": "Speak to a Master Artificer to discover the art of magical woodworking.",
+     "acquisition": "Trade the following items to a Master Artificer after acquiring Basic Elder Staff Requisition:\n10 Green Staff Heads\n10 Soft Staff Heads\n10 Seasoned Staff Heads\n10 Hard Staff Heads\n10 Elder Staff Heads\n10 Ancient Staff Heads\n1 Spiritwood Staff Heads\nde:Die Kunst des Schnitzens: Stabkopf-Ausgabe\nes:El arte de la carpintería: Edición para cabezal de báculo\nfr:L'art de la menuiserie : édition de la tête de bâton",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 72545,
+     "name": "Weighted Staff Head",
+     "note": "Speak to a Master Artificer to learn the secret to weighting a staff head.",
+     "acquisition": "de:Gewichteter Stabkopf\nes:Cabezal de báculo con peso\nfr:Tête de bâton lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73170,
+     "name": "The Art of Woodworking: Staff Shaft Edition",
+     "note": "Speak to a Master Artificer to discover the art of magical woodworking.",
+     "acquisition": "Trade the following items to a Master Artificer after acquiring Basic Elder Staff Requisition:\n10 Green Staff Shafts\n10 Soft Staff Shafts\n10 Seasoned Staff Shafts\n10 Hard Staff Shafts\n10 Elder Staff Shafts\n10 Ancient Staff Shafts\n1 Spiritwood Staff Shafts\nde:Die Kunst des Schnitzens: Stabschaft-Ausgabe\nes:El arte de la carpintería: Edición para asta de báculo\nfr:L'art de la menuiserie : édition de la hampe de bâton",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 74993,
+     "name": "Balanced Staff Shaft",
+     "note": "Speak to a Master Artificer to discover the secret to balancing a staff shaft.",
+     "acquisition": "de:Ausbalancierter Stabschaft\nes:Asta de báculo equilibrada\nfr:Hampe de bâton équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 74701,
+     "name": "Superior Staff Woodworking Tools",
+     "note": "Speak to a Master Artificer to learn the secrets of superior woodworking tools.",
+     "acquisition": "de:Überlegene Stab-Schnitzwerkzeuge\nes:Herramientas de carpintería de báculos superiores\nfr:Outils de travail du bois pour bâton supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 72091,
+     "name": "Desert Magics: Staff Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Stab-Ausgabe\nes:Magia del desierto: Edición para báculo\nfr:La magie du désert : édition du bâton",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75362,
+     "name": "Jungle Magics: Staff Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Stab-Ausgabe\nes:Magia de la selva: Edición para báculo\nfr:La magie de la jungle : édition du bâton",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 71555,
+     "name": "Old World Magics: Staff Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Stab-Ausgabe\nes:Magia del viejo mundo: Edición para báculo\nfr:La magie du vieux monde : édition du bâton",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76192,
+     "name": "Ancient Water Magics: Staff Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Stab-Ausgabe\nes:Magia de agua antigua: Edición para báculo\nfr:La magie de l'eau ancienne : édition du bâton",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 73617,
+     "name": "Herbal Magics: Staff Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Stab-Ausgabe\nes:Magia de hierbas: Edición para báculo\nfr:La magie des herbes : édition du bâton",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 73567,
+     "name": "Stabilizing Magics: Staff Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Stab-Ausgabe\nes:Magia estabilizadora: Edición para báculo\nfr:La magie stabilisatrice : édition du bâton",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 71881,
+     "name": "The Bifrost Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Legend Experiment and training the Magister of Legends mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 73431,
+     "name": "The Legend Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2187,
+   "part": 3,
+   "name": "The Bifrost III: The Legend",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73494,
+     "name": "Jar of Red Paint",
+     "note": "The recipe for this paint is sold by Grandmaster Craftsman Hobbs.",
+     "acquisition": "de:Topf mit roter Farbe\nes:Tarro de pintura roja\nfr:Pot de peinture rouge",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 73275,
+     "name": "Jar of Orange Paint",
+     "note": "The recipe for this paint is sold by Grandmaster Craftsman Hobbs.",
+     "acquisition": "de:Topf mit oranger Farbe\nes:Tarro de pintura naranja\nfr:Pot de peinture orange",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 76000,
+     "name": "Jar of Yellow Paint",
+     "note": "The recipe for this paint is sold by Grandmaster Craftsman Hobbs.",
+     "acquisition": "de:Topf mit gelber Farbe\nes:Tarro de pintura amarilla\nfr:Pot de peinture jaune",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 72184,
+     "name": "Jar of Green Paint",
+     "note": "The recipe for this paint is sold by Grandmaster Craftsman Hobbs.",
+     "acquisition": "de:Topf mit grüner Farbe\nes:Tarro de pintura verde\nfr:Pont de peinture verte",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 72447,
+     "name": "Jar of Blue Paint",
+     "note": "The recipe for this paint is sold by Grandmaster Craftsman Hobbs.",
+     "acquisition": "de:Topf mit blauer Farbe\nes:Tarro de pintura azul\nfr:Pot de peinture bleue",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 71474,
+     "name": "Jar of Purple Paint",
+     "note": "The recipe for this paint is sold by Grandmaster Craftsman Hobbs.",
+     "acquisition": "de:Topf mit lila Farbe\nes:Tarro de pintura morada\nfr:Pot de peinture violette",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74152,
+     "name": "Red Color Study",
+     "note": "Take a canvas, paintbrush, and a jar of red paint to the scenic vantage point at the bottom of Mount Maelstrom.",
+     "acquisition": "Take a Canvas, Paint Brush, and a Jar of Red Paint to the Scenic Vantage Point inside , northwest of Maelstrom's Waypoint in Maelstrom's Bile, Mount Maelstrom.\nThe waypoint near the Scenic Vantage Point can often become contested, especially during the Megadestroyer event; if this happens, use Magmatic Waypoint or Avernan Waypoint instead.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Kill the megadestroyer before it blows everyone up"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Kill the megadestroyer before it blows everyone up",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        51937,
+        39388
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Canvas",
+       "how": "craft"
+      },
+      {
+       "name": "Paint Brush",
+       "how": "craft"
+      },
+      {
+       "name": "Jar of Red Paint",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75300,
+     "name": "Orange Color Study",
+     "note": "Take a canvas, paintbrush, and a jar of orange paint to the scenic vantage point on the high rock next to Lamia Mire in Plains of Ashford.",
+     "acquisition": "Taking a Canvas, a Paint Brush, and a Jar of Orange Paint to the scenic vantage point on the high rock next to Lamia Mire in Plains of Ashford.",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Lamia Mire"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Canvas",
+       "how": "craft"
+      },
+      {
+       "name": "Jar of Orange Paint",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 71991,
+     "name": "Yellow Color Study",
+     "note": "Take a canvas, paintbrush, and a jar of yellow paint to the scenic vantage point by Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Taking a Canvas, Paint Brush, and a Jar of Yellow Paint to the scenic vantage point by Pyrite Peninsula in Malchor's Leap.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Canvas",
+       "how": "craft"
+      },
+      {
+       "name": "Jar of Yellow Paint",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 71304,
+     "name": "Green Color Study",
+     "note": "Take a canvas, paintbrush, and a jar of green paint to the scenic vantage point atop the pillar in the Uplands Oasis of Dry Top.",
+     "acquisition": "Taking a Canvas, a Paint Brush, and a Jar of Green Paint to the scenic vantage point atop the pillar in the Uplands Oasis of Dry Top.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Uplands Oasis"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Canvas",
+       "how": "craft"
+      },
+      {
+       "name": "Jar of Green Paint",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 76911,
+     "name": "Blue Color Study",
+     "note": "Take a canvas, paintbrush, and a jar of blue paint to the scenic vantage point at the top of the entry gate into Barrowstead in Frostgorge Sound.",
+     "acquisition": "Taking a Canvas, Paint Brush, and a Jar of Blue Paint to the scenic vantage point at the top of the entry gate into the Barrowstead in Frostgorge Sound.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Barrowstead"
+     ],
+     "spots": [
+      {
+       "name": "The Barrowstead",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        55105,
+        27408
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Canvas",
+       "how": "craft"
+      },
+      {
+       "name": "Jar of Blue Paint",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 72883,
+     "name": "Purple Color Study",
+     "note": "Take a canvas, paintbrush, and a jar of purple paint to the scenic vantage point in Kinar Fort in Blazeridge Steppes.",
+     "acquisition": "Taking a Canvas, Paint Brush, and a Jar of Purple Paint to the scenic vantage point in Kinar Fort in Blazeridge Steppes, just east of Kinar Fort Waypoint.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Kinar Fort"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Canvas",
+       "how": "craft"
+      },
+      {
+       "name": "Jar of Purple Paint",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 77105,
+     "name": "Jade Maw's Eye Lens",
+     "note": "Harvested from the Jade Maw in the Solid Ocean Fractal.",
+     "acquisition": "Dropped by the Jade Maw boss in the Solid Ocean Fractal while the player has the collection The Bifrost III: The Legend active.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jade Maw"
+     ],
+     "places": [
+      "Solid Ocean Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 72856,
+     "name": "Basilisk's Light",
+     "note": "Use the Jade Maw Lens and a Quartz Crystal to channel a Basilisk's beam attack.",
+     "acquisition": "Stand in a Basilisk's beam attack after double-clicking the Jade Maw's Eye Lens with a Quartz Crystal in your inventory. The Quartz Crystal will be consumed.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Basilisk"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      },
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 75639,
+     "name": "Wind Rider's Light",
+     "note": "Use the Jade Maw Lens and a Quartz Crystal to channel a Wind Rider's beam attack.",
+     "acquisition": "Stand in a Wind Rider's beam attack after double-clicking the Jade Maw's Eye Lens with a Quartz Crystal in your inventory. The Quartz Crystal will be consumed.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      },
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 72651,
+     "name": "Vinewrath's Light",
+     "note": "Use the Jade Maw Lens and a Quartz Crystal to channel the Vinewrath's beam in the Silverwastes.",
+     "acquisition": "Stand in the Vinewrath's beam attack after double-clicking the Jade Maw's Eye Lens with a Quartz Crystal in your inventory. The Quartz Crystal will be consumed.\nThis trophy can be obtained right as a Siege Carrier opens the wall and the Vinewrath shoots its laser, during the Protect the siege carrier and its ammunition portion of the Mordrem Vinewrath event chain. It's advised to stand against the vine wall and have the Jade Maw's Eye Lens ready when the Siege Carrier blasts the wall down.",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [
+      "Mordrem Vinewrath"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Mordrem Vinewrath",
+       "zone": "The Silverwastes",
+       "coords": [
+        38114,
+        31184
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      },
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 70793,
+     "name": "Golem's Light",
+     "note": "Use the Jade Maw Lens and a Quartz Crystal to channel a golem's beam attack.",
+     "acquisition": "Stand in the Light-Infused Golem's beam attack after double-clicking the Jade Maw's Eye Lens with a Quartz Crystal in your inventory. The Quartz Crystal will be consumed.\nThe Light-Infused Golem is located in Dry Top during the Defeat the light-infused Inquest golem blocking passage to the ley line hub event.\nThe event starts every hour at XX:05, XX:20 and XX:35.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Defeat the light-infused Inquest golem blocking passage to the ley line hub"
+     ],
+     "npcs": [
+      "Light-Infused Golem"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the light-infused Inquest golem blocking passage to the ley line hub",
+       "zone": "Dry Top",
+       "coords": [
+        37239,
+        33113
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      },
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 73754,
+     "name": "Light of the Chak",
+     "note": "Use the Jade Maw Lens and a Quartz Crystal to channel a chak's beam attack.",
+     "acquisition": "Stand in a Chak Zapper's beam attack after double-clicking the Jade Maw's Eye Lens with a Quartz Crystal in your inventory. The Quartz Crystal will be consumed.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [
+      "Chak Zapper"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      },
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 75282,
+     "name": "Branded Light",
+     "note": "Use the Jade Maw Lens and a Quartz Crystal to channel a branded woman's beam attack.",
+     "acquisition": "Stand in a (female or veteran) Branded Human's beam attack after double-clicking the Jade Maw's Eye Lens with a Quartz Crystal in your inventory. The Quartz Crystal will be consumed.\nA good place to look for Branded Humans is in Blightwater Basin and Hazmagic Aggregate in Blazeridge Steppes.",
+     "zones": [
+      "Fields of Ruin",
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Branded Human"
+     ],
+     "places": [
+      "Blightwater Basin",
+      "Hazmagic Aggregate"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      },
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 73173,
+     "name": "Light of the Ley Line",
+     "note": "Use the Jade Maw Lens and a Quartz Crystal to channel a beam of ley-line energy at the back of the Cavern of the Shining Light in Dry Top.",
+     "acquisition": "Stand in the Ley line in Cavern of the Shining Lights in Dry Top before double-clicking the Jade Maw's Eye Lens with a Quartz Crystal in your inventory. The Quartz Crystal will be consumed.\nDouble click the Jade Maw's Eye Lens while in the hole with the ley lines rising from it. Even with the jade lens buff on, which lasts for 15 minutes, it won't add to your collection by just crossing the correct point. You can click on Jade Maw's Eye while the buff is active. \nThe ley line needed is not the one that runs down the middle of the cavern. The precise location is slightly east of Omadd's Machine, on a ledge. it is halfway between Omadd's Machine and Ley Line Hub on the North part of the Cavern. There are some vertical arcs of Ley energy coming out of a rock and 'pools' of ley energy below them. Stand near the larger ley line. You may need to run around to find the correct spot but do not need to leave the ledge.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cavern of the Shining Lights",
+      "Omadd's Machine"
+     ],
+     "spots": [
+      {
+       "name": "Omadd's Machine",
+       "zone": "Dry Top",
+       "coords": [
+        36798,
+        33348
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      },
+      {
+       "name": "Quartz Crystal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 73598,
+     "name": "Experiencing the Crystal",
+     "note": "Become encased in The Shatterer's Crystal.",
+     "acquisition": "The Shatterer will encase players in crystals from time to time during combat. Formerly, players had to be broken out of these crystals, but as of January 26, 2016, they will explode on their own after a short time.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "The Shatterer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "The Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 74406,
+     "name": "Test Crystal Lodestone Facets",
+     "note": "Test a Crystal Lodestone with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "With the Jade Maw Lens and a Crystal Lodestone in inventory, interact with the  Metal Forest hero challenge at  and hold the crystal to the light orb.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Crystal Lodestone",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 72987,
+     "name": "Test Ruby Crystal Facets",
+     "note": "Test a Ruby Crystal with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Take a Ruby Crystal and the Jade Maw's Eye Lens to the Pyrite Peninsula in Malchor's Leap and interact with the Hero Challenge Metal Forest.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Ruby Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 76437,
+     "name": "Test Opal Crystal Facets",
+     "note": "Test an Opal Crystal with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Take an Opal Crystal and the Jade Maw's Eye Lens to the Pyrite Peninsula in Malchor's Leap and interact with the Hero Challenge Metal Forest.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Opal Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 76958,
+     "name": "Test Beryl Crystal Facets",
+     "note": "Test a Beryl Crystal with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Take a Beryl Crystal and the Jade Maw's Eye Lens to the Pyrite Peninsula in Malchor's Leap and interact with the Hero Challenge Metal Forest.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Beryl Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 77088,
+     "name": "Test Charged Quartz Facets",
+     "note": "Test a Charged Quartz Crystal with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Take a Charged Quartz Crystal and the Jade Maw's Eye Lens to the Pyrite Peninsula in Malchor's Leap and interact with the Hero Challenge Metal Forest.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 77060,
+     "name": "Test Mystic Crystal Facets",
+     "note": "Test a Mystic Crystal with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Take a Mystic Crystal and the Jade Maw's Eye Lens to the Pyrite Peninsula in Malchor's Leap and interact with the Hero Challenge Metal Forest.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Mystic Crystal",
+       "how": "buy"
+      },
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 73391,
+     "name": "Test Emerald Crystal Facets",
+     "note": "Test an Emerald Crystal with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Take an Emerald Crystal and the Jade Maw's Eye Lens to the Pyrite Peninsula in Malchor's Leap and interact with the Hero Challenge Metal Forest.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Emerald Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 74116,
+     "name": "Test Sapphire Crystal Facets",
+     "note": "Test a Sapphire Crystal with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Take a Sapphire Crystal and the Jade Maw's Eye Lens to the Pyrite Peninsula in Malchor's Leap and interact with the Hero Challenge Metal Forest.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Sapphire Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 75544,
+     "name": "Test Potent Master Tuning Crystal Facets",
+     "note": "Test a Potent Master Tuning Crystal with a Jade Maw Lens at the Metal Forest in the Pyrite Peninsula in Malchor's Leap.",
+     "acquisition": "Take a Potent Master Tuning Crystal and the Jade Maw's Eye Lens to the Pyrite Peninsula in Malchor's Leap and interact with the Hero Challenge Metal Forest.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Potent Master Tuning Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Jade Maw's Eye Lens",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 74713,
+     "name": "The Bifrost Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 31,
+     "itemId": 76027,
+     "name": "Perfected Staff",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

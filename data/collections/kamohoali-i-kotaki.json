@@ -1,0 +1,1092 @@
+{
+ "weapon": "Kamohoali'i Kotaki",
+ "generatedAt": "2026-12-12T16:53:42.735Z",
+ "collections": [
+  {
+   "achievementId": 2642,
+   "part": 1,
+   "name": "Kamohoali'i Kotaki I: The Experimental Spear",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71646,
+     "name": "Tropical Shark Tooth",
+     "note": "Hint: Pulled from sharks in Bloodtide Coast, Sparkfly Fen, or Mount Maelstrom.",
+     "acquisition": "Dropped by sharks found in Bloodtide Coast, Sparkfly Fen, Mount Maelstrom, Ember Bay, Drizzlewood Coast (Port Cascadia area), or Seitung Province (Seitung Harbor area) . There are relatively few sharks in Mount Maelstrom.\nTip: Quite a few sharks gather near Ocean's Gullet on Sparkfly Fen.\nde:Tropenhai-Zahn\nes:Diente de tiburón tropical\nfr:Dent de requin tropical",
+     "zones": [
+      "Bloodtide Coast",
+      "Sparkfly Fen",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71660,
+     "name": "Freshwater Shark Tooth",
+     "note": "Hint: Pulled from sharks in Plains of Ashford, Timberline Falls, Kessex Hills, and Gendarran Fields.",
+     "acquisition": "Dropped by sharks found in Plains of Ashford, Timberline Falls, Kessex Hills, and Gendarran Fields. Sharks can be found in large numbers west of Overlake Haven Waypoint in Kessex Hills around the Krait's Larder point of interest.\nCan also be dropped by sharks in Crystal Oasis (near where the Consortium Cargo event occurs by Old Amnoon), by sharks in the southern Elon Riverlands, and by sharks in the Domain of Istan (near the Corsair fleet).\nTip: Quite a few sharks gather around Viathan Lake in Kessex Hills.\nde:Süßwasserhai-Zahn\nes:Diente de tiburón de agua dulce\nfr:Dent de requin d'eau douce",
+     "zones": [
+      "Plains of Ashford",
+      "Timberline Falls",
+      "Kessex Hills",
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Shark (NPC)"
+     ],
+     "places": [
+      "Krait's Larder",
+      "Viathan Lake"
+     ],
+     "spots": [
+      {
+       "name": "Krait's Larder",
+       "zone": "Kessex Hills",
+       "coords": [
+        44383,
+        32026
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 71572,
+     "name": "Sawtooth Shark Tooth",
+     "note": "Hint: Pulled from sharks in Southsun Cove.",
+     "acquisition": "Dropped by Sharks in Sawtooth Bay. Sharks can be found in large numbers around .",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Shark (NPC)"
+     ],
+     "places": [
+      "Sawtooth Bay"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 74269,
+     "name": "Icy Shark Tooth",
+     "note": "Hint: Pulled from ice sharks in Lornar's Pass, Frostgorge Sound, and Fireheart Rise.",
+     "acquisition": "Dropped by Sharks found in Lornar's Pass, Frostgorge Sound, and Fireheart Rise.\nUsing the Shark Bait objects during Qualdup's heart near Dimotiki Waypoint summons Ice Sharks.\nClear the Quaggan Games competition grounds of hostile creatures\nHighland Thaw: Five or six sharks can be found underneath the island in the middle of the lake.\nDropped by the Giant Shark during Kill the giant shark in Sipedon Deeps\nde:Eishai-Zahn\nes:Diente de tiburón helado\nfr:Dent de requin glacé",
+     "zones": [
+      "Lornar's Pass",
+      "Frostgorge Sound",
+      "Fireheart Rise",
+      "Timberline Falls"
+     ],
+     "events": [
+      "Clear the Quaggan Games competition grounds of hostile creatures",
+      "Kill the giant shark in Sipedon Deeps"
+     ],
+     "npcs": [
+      "Qualdup",
+      "Giant Shark"
+     ],
+     "places": [
+      "Highland Thaw"
+     ],
+     "spots": [
+      {
+       "name": "Qualdup",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        53896,
+        25473
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Clear the Quaggan Games competition grounds of hostile creatures",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        54019,
+        25823
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Giant Shark",
+       "zone": "Timberline Falls",
+       "coords": [
+        53222,
+        37120
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the giant shark in Sipedon Deeps",
+       "zone": "Timberline Falls",
+       "coords": [
+        53222,
+        37120
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 76838,
+     "name": "Risen Bull Shark Tooth",
+     "note": "Hint: Pulled from the risen bull sharks in Orr.",
+     "acquisition": "=== Dropped by ===\n=== Contained in ===",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [
+      "Risen Bull Shark"
+     ],
+     "places": [
+      "Ruins of Orr"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 72328,
+     "name": "Enormous Megalodon Tooth",
+     "note": "Hint: Pulled from the Champion Risen Megalodon in Sparkfly Fen, Straits of Devastation, and Cursed Shore.",
+     "acquisition": "=== Contained in ===\nde:Enormer-Megalodon-Zahn\nes:Diente enorme de megalodón\nfr:Dent de mégalodon énorme",
+     "zones": [
+      "Sparkfly Fen",
+      "Straits of Devastation",
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Risen Megalodon"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2306,
+   "part": 2,
+   "name": "Kamohoali'i Kotaki II: The Perfected Spear",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76791,
+     "name": "Weighted Spearhead",
+     "note": "Speak to a Master Weaponsmith to learn the secret to weighting a weapon head.",
+     "acquisition": "de:Gewichtete Speerspitze\nes:Punta para lanza con peso\nfr:Tête de lance lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 73008,
+     "name": "Balanced Spear Haft",
+     "note": "Speak to a Master Weaponsmith to discover the secret to balancing a haft.",
+     "acquisition": "de:Ausbalancierter Speerschaft\nes:Mango para lanza equilibrado\nfr:Manche de lance équilibré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 75609,
+     "name": "Desert Magics: Spear Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Speer-Ausgabe\nes:Magia del desierto: Edición para lanza\nfr:La magie du désert : édition de la lance",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 71600,
+     "name": "Jungle Magics: Spear Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "Available after obtaining Desert Magics: Spear Edition.\nde:Dschungelmagie: Speer-Ausgabe\nes:Magia de la selva: Edición para lanza\nfr:La magie de la jungle : édition de la lance",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 71534,
+     "name": "Old World Magics: Spear Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "Available after obtaining Jungle Magics: Spear Edition.\nde:Altweltmagie: Speer-Ausgabe\nes:Magia del viejo mundo: Edición para lanza\nfr:La magie du vieux monde : édition de la lance",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 74888,
+     "name": "Kamohoali'i Kotaki Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "de:Kamohoali'i Kotaki, Band 2\nes:Kamohoali'i Kotaki, volumen 2\nfr:Kamohoali'i Kotaki vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 72748,
+     "name": "Carcharias Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2535,
+   "part": 3,
+   "name": "Kamohoali'i Kotaki III: Carcharias",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71837,
+     "name": "Bloody Bill's Plunge",
+     "note": "Dive into the water using diving goggles near Bloody Bill's Base in Bloodtide Coast.",
+     "acquisition": "Dive into the water using diving goggles west of Bloody Bill's Base in Bloodtide Coast.\nNorthwest of Remanda Waypoint",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Bloody Bill's Base"
+     ],
+     "spots": [
+      {
+       "name": "Bloody Bill's Base",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        49906,
+        33090
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75670,
+     "name": "Titan's Plunge",
+     "note": "Dive off the bridge using diving goggles in Caledon Forest.",
+     "acquisition": "Dive off the bridge at Titan's Staircase Waypoint using diving goggles in the Titan's Staircase area of Caledon Forest.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 72656,
+     "name": "Mausollus Plunge",
+     "note": "Dive into the ocean using diving goggles near the Buried Archives of Cursed Shore.",
+     "acquisition": "Dive into the ocean using diving goggles near the Buried Archives of Cursed Shore.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Buried Archives"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 76991,
+     "name": "Verdant Plunge",
+     "note": "Dive into the ocean using diving goggles at the Cathedral of Verdance in Cursed Shore.",
+     "acquisition": "Dive into the ocean using diving goggles at the Cathedral of Verdance in Cursed Shore.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Verdance"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 71608,
+     "name": "Malchor's Plunge",
+     "note": "Dive into the ocean using diving goggles at the Sculptor's End in Malchor's Leap.",
+     "acquisition": "Dive into the ocean using diving goggles at the  in Malchor's Leap.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sculptor's End"
+     ],
+     "spots": [
+      {
+       "name": "Sculptor's End",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44577,
+        40392
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 74894,
+     "name": "Trinity Plunge",
+     "note": "Dive off the airship using diving goggles at Fort Trinity in Straits of Devastation.",
+     "acquisition": "Dive off the airship using diving goggles at Fort Trinity in Straits of Devastation.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Fort Trinity"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73462,
+     "name": "Vizier's Plunge",
+     "note": "Dive into the water using diving goggles near the Vizier's Tower in Straits of Devastation.",
+     "acquisition": "Dive into the water using diving goggles near the Vizier's Tower in Straits of Devastation.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Vizier's Tower"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 73156,
+     "name": "Icy Plunge",
+     "note": "Dive into the ocean using diving goggles in the Shattered Ice Ruins of Frostgorge Sound.",
+     "acquisition": "Dive into the ocean using diving goggles in the Shattered Ice Ruins of Frostgorge Sound.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Shattered Ice Ruins"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 71562,
+     "name": "Penzan's Lost Treasure",
+     "note": "Recover the treasure on the sunken ship in Bloodtide Coast.",
+     "acquisition": "Interact with the Lost Treasure on the sunken ship in Bloodtide Coast. The sunken ship is located northwest of Remanda Saltmarsh in Merchantman's Strait (per the map to the right), and does not need Penzan's event to be active. There are three chests inside one of the shipwrecks, one of which can be interacted with.\nnear Remanda Waypoint\nde:Penzans verlorener Schatz\nes:Tesoro perdido de Penzan\nfr:Trésor perdu de Penzan",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Defend Captain Penzan until he recovers his hidden treasure"
+     ],
+     "npcs": [],
+     "places": [
+      "Merchantman's Strait"
+     ],
+     "spots": [
+      {
+       "name": "Defend Captain Penzan until he recovers his hidden treasure",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        50326,
+        33092
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75666,
+     "name": "Lost Weapon Shipment",
+     "note": "Recover one of the sunken weapon crates in the Sanguine Bay of Bloodtide Coast.",
+     "acquisition": "Interact with a Weapon Crate.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sanguine Bay"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 75507,
+     "name": "Ash Horizon Treasure",
+     "note": "Sink the Ash Horizon in Sparkfly Fen and then examine the wreckage.",
+     "acquisition": "Interact with the wreckage of the Ash Horizon after completing the event Sink the Ash Horizon.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [
+      "Sink the Ash Horizon!"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Ash Horizon",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49255,
+        35961
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Sink the Ash Horizon!",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49289,
+        35848
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 77157,
+     "name": "Sunken Pirate Treasure",
+     "note": "Recover the sunken treasure from the Wreck of the Argent Warrior in Sparkfly Fen.",
+     "acquisition": "You acquire this item automatically by swimming close to the . You do not need to transform, or talk to Clarinda, or interact with any objects.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Admiral Clarinda Demard"
+     ],
+     "places": [
+      "Wreck of the Argent Warrior"
+     ],
+     "spots": [
+      {
+       "name": "Wreck of the Argent Warrior",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48514,
+        37315
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Admiral Clarinda Demard",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48285,
+        37055
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 74626,
+     "name": "Lost Wisdom Treasure",
+     "note": "Take a souvenir from the Ancient Coffer at the Plaza of Lost Wisdom in Straits of Devastation.",
+     "acquisition": "Interact with the (unmarked) Ancient Coffer on the floor of the  within Strait of Malediction, almost directly in front of the entrance on the floor.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Plaza of Lost Wisdom",
+      "Strait of Malediction"
+     ],
+     "spots": [
+      {
+       "name": "Plaza of Lost Wisdom",
+       "zone": "Straits of Devastation",
+       "coords": [
+        48297,
+        39104
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 75293,
+     "name": "Sorrowful Treasure",
+     "note": "Looted from the Grand Chest at the bottom of the Ship of Sorrows in Straits of Devastation.",
+     "acquisition": "Found in the Grand Chest at the end of the Ship of Sorrows underwater mini-dungeon, located west of  in the Strait of Malediction, Straits of Devastation. \nde:Gramvoller Schatz\nes:Tesoro doloroso\nfr:Trésor des lamentations",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ship of Sorrows",
+      "Strait of Malediction"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "dungeon",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 72858,
+     "name": "Starfish Souvenir",
+     "note": "Pick up a starfish in the waters of the Strait of Sacrilege in the Straits of Devastation.",
+     "acquisition": "Look for a glittering effect on the sea floor.\nThere are multiple random locations where this can be found in/around the Vesper Bell Waypoint in Straits of Devastation\nA starfish can be found outside the cave entrance where The Long Way Around can be completed, making this the easiest way to find one.\nPicking up starfish in areas near the Strait of Sacrilege, such as Shark's Teeth Archipelago, gives this as well.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Strait of Sacrilege",
+      "The Long Way Around",
+      "Shark's Teeth Archipelago"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 76061,
+     "name": "Sunken Anchor",
+     "note": "Pick up an anchor in the waters of the Shark's Teeth Archipelago in the Straits of Devastation.",
+     "acquisition": "The Anchor is a bundle that can spawn randomly at a number of predetermined locations in Straits of Devastation. If a location does not yield the anchor, pick up the bundle at the location and then drop it again to force a respawn of another bundle 5 to 10 mins later. Some Anchors can be found floating close to the surface, as opposed to being found at the ocean floor. This item does not enter the inventory and instead added directly to the achievement collection.\nDespite the hint's description, the Anchor does not need to be found within Shark's Teeth Archipelago to count towards the achievement. Some locations to try are:\n=== Shark's Teeth Archipelago ===\nSlightly northwest of Broken Spit Waypoint.\nIn the southwest steps at Broken Spit at Broken Spit Waypoint.\nEast of Broken Spit Waypoint on the ground (South of Izz-al-Din Sarayi).\nSouth-south-east of Broken Spit Waypoint, east-south-east of Broken Spit on the ground.\n=== Squall Cusps ===\nSlightly southwest of Thunderhead Waypoint.\n=== Strait of Sacrilege ===\nSouth-southwest of Vesper Bell Waypoint. (Outside of the Shark's Teeth Archipelago area).\nWest of Vesper Bell Waypoint.\nSoutheast of Vesper Bell Waypoint, on the underwater deck of the  Sunken Ship.\nNorthwest of  and west of the Terzetto Bay map label. At the bottom of a trench beneath a giant branching coral with red fronds, occupied with Risen Krait, lying just west of where  Agent Alyxx is being held captive in a Krait Prison Cell.\n=== Strait of Malediction ===\nNorth of Dire Shoal Waypoint on the top deck of the Ship of Sorrows.\nSoutheast of the Royal Forum Waypoint, almost exactly south and east between the nearby Hero Challenges.\nNorth of Royal Forum Waypoint 13,005 units, northeast of .\nEast of Royal Forum Waypoint, just below the group of tiny islands on the map, under the region text.\nNorth of Royal Forum Waypoint 10,455 units, northeast of  and 11,120 units away from \n=== Terzetto Bay ===\nSoutheast of the 'y' in Terzetto Bay on the map. The rocky peninsula to the east points almost directly at the anchor. Southwest from Underbelly Waypoint.\nde:Versunkener Anker\nes:Ancla hundida\nfr:Ancre engloutie",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [
+      "Agent Alyxx"
+     ],
+     "places": [
+      "Shark's Teeth Archipelago",
+      "Broken Spit",
+      "Izz-al-Din Sarayi",
+      "Squall Cusps",
+      "Strait of Sacrilege",
+      "Terzetto Bay",
+      "Strait of Malediction",
+      "Ship of Sorrows"
+     ],
+     "spots": [
+      {
+       "name": "Broken Spit",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49330,
+        41020
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Izz-al-Din Sarayi",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49595,
+        40784
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Sunken Ship",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49378,
+        40315
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 71001,
+     "name": "Fryxx's Souvenir",
+     "note": "Take The Long Way Around to loot this from the Grand Chest near Fryxx in Straits of Devastation.",
+     "acquisition": "Found in the Grand Chest at the end of The Long Way Around puzzle.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Fryxx"
+     ],
+     "places": [
+      "The Long Way Around"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Fryxx",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49657.91,
+        40210.67
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 71233,
+     "name": "Pilfered Inquest Research",
+     "note": "Looted from the Orrian Chest in the Upsilon Test Facility in Malchor's Leap.",
+     "acquisition": "",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Upsilon Test Facility"
+     ],
+     "spots": [
+      {
+       "name": "Upsilon Test Facility",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46873,
+        39988
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 71286,
+     "name": "Gilded Shipwreck Souvenir",
+     "note": "Pried off a sunken shipwreck, deep down in the northern waters of Malchor's Leap.",
+     "acquisition": "Interact with the unnamed shipwreck submerged in northwestern Whisper Bay, at the border of Malchor's Fingers. Head north from Murmur Waypoint until the seabed falls away at the shelf. You can interact with any part of the ship.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Whisper Bay",
+      "Malchor's Fingers"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 74661,
+     "name": "Inquest Data Crystal",
+     "note": "Looted from the Inquest base under Jinx Isle in Malchor's Leap.",
+     "acquisition": "",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Jinx Isle"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 71356,
+     "name": "Captain's Insignia",
+     "note": "Looted from the Champion Captain Cork in Malchor's Leap.",
+     "acquisition": "Dropped by Captain Cork in Drowned Brine.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Captain Cork"
+     ],
+     "places": [
+      "Drowned Brine"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 73115,
+     "name": "Stashed Harbinger Jewel",
+     "note": "Interact with the unnamed sparkling object hidden in the ship's tower of the underwater wreck of the Harbinger — !function(){const t=document.getElementById('gamelink-23');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in Drowned Brine in Malchor's Leap.",
+     "acquisition": "Interact with the unnamed sparkling object found in the underwater wreckage of the  in Drowned Brine.\nEnter the tower at the back of the ship; there should be a Veteran Armored Fish there. East of it is some stairs down. The object is found at the bottom of the stairs.",
+     "zones": [
+      "Malchor's Leap",
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Armored Fish"
+     ],
+     "places": [
+      "Harbinger (point of interest)",
+      "Drowned Brine"
+     ],
+     "spots": [
+      {
+       "name": "Harbinger (point of interest)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        43475,
+        40606
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 72609,
+     "name": "Tainted Quaggan Egg",
+     "note": "Taken from the risen quaggan village in the Drowned Brine of Malchor's Leap.",
+     "acquisition": "Interact with the tainted quaggan egg in the Risen quaggan village found halfway between the Malchor's Anguish point of interest and the Statue of Grenth hero challenge.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Drowned Brine",
+      "Malchor's Anguish"
+     ],
+     "spots": [
+      {
+       "name": "Malchor's Anguish",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44112,
+        40944
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 72992,
+     "name": "Bioluminescent Wreckage Sample",
+     "note": "Scraped from the wreckage in the Mausollus Sea in Cursed Shore.",
+     "acquisition": "Interact with the unnamed underwater formation (a large glowing spire) found in the shipwreck west of Shipwreck Rock Waypoint. For reference, there is a permanent Rich Mithril Vein nearby.\nThe item does not enter inventory and is added directly to the collection.\nde:Biolumineszierende Trümmerprobe\nes:Muestra de restos bioluminiscentes\nfr:Échantillon de débris luminescent",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Mausollus Sea"
+     ],
+     "spots": [
+      {
+       "name": "Unnamed object (Mausollus Sea)",
+       "zone": "Cursed Shore",
+       "coords": [
+        44408,
+        45487
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 74449,
+     "name": "Dwarven Pottery Shard",
+     "note": "Interact with the unnamed sparkling object buried in the mud within the underwater ruins of a dwarven hut in Sunken Droknah in Mount Maelstrom.",
+     "acquisition": "Interact with the unnamed sparkling object buried in mud inside the underwater ruins of a dwarven hut in Sunken Droknah. \nNear Old Sledge Site Waypoint\nYou can enter the hut from the south or the hole in the roof.\nThe hut can be found just south of the underwater Rich Platinum Vein.\nTravel west and slightly south of  for the location (6015 west of).",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sunken Droknah"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 72590,
+     "name": "Luscious Kelp",
+     "note": "Harvested from the large bed of kelp near Judgment Rock in Mount Maelstrom.",
+     "acquisition": "Interact with the kelp bed found in the Benthic Kelp Beds, near Judgment Rock in Mount Maelstrom.\nThe kelp that you can interact with is a more brown than the adjacent greener kelp.\n4850 away from the Judgment Waypoint and 7560 away from the hero point north of waypoint",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Judgment Rock",
+      "Benthic Kelp Beds"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 74521,
+     "name": "Kamohoali'i Kotaki Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Kamohoali'i Kotaki, Band 3\nes:Kamohoali'i Kotaki, volumen 3\nfr:Kamohoali'i Kotaki vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 27,
+     "itemId": 70805,
+     "name": "Perfected Spear",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

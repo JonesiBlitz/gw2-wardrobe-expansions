@@ -1,0 +1,1441 @@
+{
+ "weapon": "Kudzu",
+ "generatedAt": "2026-12-12T16:53:50.422Z",
+ "collections": [
+  {
+   "achievementId": 2193,
+   "part": 1,
+   "name": "Kudzu I: The Experimental Longbow",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72714,
+     "name": "Terebinth Flower",
+     "note": "Hint: Offered for purchase by the Heart of the Terebinth after successfully recovering the Revered Terebinth from the Nightmare Court.",
+     "acquisition": "Purchase from the  Veteran Heart of the Terebinth after completing Recover the Revered Terebinth from the Nightmare Court at  in Nemeton Grove, Brisban Wildlands, north of Watchful Source Waypoint.",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [
+      "Recover the Revered Terebinth from the Nightmare Court"
+     ],
+     "npcs": [
+      "Veteran Heart of the Terebinth"
+     ],
+     "places": [
+      "Nemeton Grove"
+     ],
+     "spots": [
+      {
+       "name": "Veteran Heart of the Terebinth",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41781,
+        32167
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Recover the Revered Terebinth from the Nightmare Court",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41783,
+        32169
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 76469,
+     "name": "Red Iris Flower",
+     "note": "Hint: Found in the Urban Battleground Fractal.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 77091,
+     "name": "Blooming Artichoke",
+     "note": "Hint: Harvested occasionally from Artichokes.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 74504,
+     "name": "Beautiful Black Crocus",
+     "note": "Hint: A perfect specimen picked from black crocus in Orr.",
+     "acquisition": "A decent route is in Malchor's Leap in Ruins of Orr starting at Doric's Waypoint, then heading east out into the Valley of Lyss.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ruins of Orr",
+      "Valley of Lyss"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 76306,
+     "name": "Cactus Flower",
+     "note": "Hint: A perfect specimen picked from flowering cacti in the Maguuma Wastes.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Maguuma Wastes"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 70521,
+     "name": "Delicate Passion Flower",
+     "note": "Hint: A perfect specimen picked from the passiflora bushes of Southsun Cove.",
+     "acquisition": "",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 74942,
+     "name": "Tiny Vinewrath Blossom",
+     "note": "Hint: Occasionally found growing as an offshoot of the Vinewrath in the Silverwastes.",
+     "acquisition": "",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [],
+     "npcs": [
+      "Mordrem Vinewrath (NPC)"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 75759,
+     "name": "Lotus Flower",
+     "note": "Hint: A perfect specimen picked from lotus plants in Orr.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ruins of Orr"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 76639,
+     "name": "Lovely Dandelion",
+     "note": "Hint: This particular variety is only grown by the Mossman in the Swampland Fractal.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "The Mossman"
+     ],
+     "places": [
+      "Swampland Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75771,
+     "name": "Foxglove",
+     "note": "Hint: A very rare flower only found in Kessex Hills, within the Collapsed Observatory treasure room.",
+     "acquisition": "",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Collapsed Observatory"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 70783,
+     "name": "Crimson Sunflower",
+     "note": "Hint: A very rare flower only found in Blazeridge Steppes, deep within Craze's Folly.",
+     "acquisition": "Found near the end of Craze's Folly jumping puzzle in Terra Carorunda, next to the first chest inside the troll cave, before dropping down to the Grand Chest.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Cave Troll"
+     ],
+     "places": [
+      "Craze's Folly",
+      "Terra Carorunda"
+     ],
+     "spots": [
+      {
+       "name": "Craze's Folly",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63542,
+        28727
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 71911,
+     "name": "Itlaocol's Flower",
+     "note": "Hint: Found growing in the Tears of Itlaocol treasure room in Caledon Forest.",
+     "acquisition": "",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tears of Itlaocol"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 23611,
+     "name": "Nrocroc Pressed Prickleberry Friendship Flower",
+     "note": "Hint: Purchased from the Nrocroc Chief after helping the Nrocroc tribe survive so close to Flame lands.",
+     "acquisition": "",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Nrocroc Chief"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Nrocroc Chief",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57101,
+        26711
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2311,
+   "part": 2,
+   "name": "Kudzu II: The Perfected Longbow",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71020,
+     "name": "Basic Elder Longbow Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Elder Longbow to a Master Huntsman.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75262,
+     "name": "The Art of Woodworking: Longbow Stave Edition",
+     "note": "Speak to a Master Huntsman to discover the art of woodworking.",
+     "acquisition": "Trade the following to any Master Huntsman:\n10 Green Longbow Staves\n10 Soft Longbow Staves\n10 Seasoned Longbow Staves\n10 Hard Longbow Staves\n10 Elder Longbow Staves\n10 Ancient Longbow Staves\n1 Spiritwood Longbow Stave\nde:Die Kunst des Schnitzens: Langbogenstab-Ausgabe\nes:El arte de la carpintería: Edición duela para arco largo\nfr:L'art de la menuiserie : édition de la hampe d'arc long",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 73702,
+     "name": "Elder Longbow Stave Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Elder Longbow Staves to a Master Huntsman after getting Basic Elder Longbow Requisition.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 73640,
+     "name": "Balanced Longbow Stave",
+     "note": "Speak to a Master Huntsman to discover the secret to balancing a stave.",
+     "acquisition": "de:Ausbalancierter Langbogenstab\nes:Duela para arco largo equilibrada\nfr:Hampe d'arc long équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 75329,
+     "name": "The Art of Tanning: Longbow String Edition",
+     "note": "Speak to a Master Huntsman to discover the art of tanning.",
+     "acquisition": "Trade the following item to a Master Huntsman after completing the Thick Longbow String Requisition:\n10 Rawhide Strings\n10 Thin Strings\n10 Coarse Strings\n10 Rugged Strings\n10 Thick Strings\n10 Hardened Strings\n1 Elonian String",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 71812,
+     "name": "Thick Longbow String Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Thick String to a Master Huntsman after getting Basic Elder Longbow Requisition.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73089,
+     "name": "Reinforced Longbow String",
+     "note": "Speak to a Master Huntsman to discover the secret to reinforcing strings.",
+     "acquisition": "de:Verstärkte Langbogensehne\nes:Cuerda para arco largo reforzada\nfr:Corde d'arc long renforcé",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 74560,
+     "name": "Superior Longbow Woodworking Tools",
+     "note": "Speak to a Master Huntsman to learn the secrets of superior woodworking tools.",
+     "acquisition": "de:Überlegene Langbogen-Schnitzwerkzeuge\nes:Herramientas de carpintería de arcos largos superiores\nfr:Outil de travail du bois pour arc long supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 76574,
+     "name": "Desert Magics: Longbow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "Available from Scholar Mossi after using Kudzu Vol. 2.\nde:Wüstenmagie: Langbogen-Ausgabe\nes:Magia del desierto: Edición para arco largo\nfr:La magie du désert : édition de l'arc long",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75819,
+     "name": "Jungle Magics: Longbow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "Available after obtaining Desert Magics: Longbow Edition.\nde:Dschungelmagie: Langbogen-Ausgabe\nes:Magia de la selva: Edición para arco largo\nfr:La magie de la jungle : édition de l'arc long",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 71462,
+     "name": "Old World Magics: Longbow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "Available after obtaining Jungle Magics: Longbow Edition.\nde:Altweltmagie: Langbogen-Ausgabe\nes:Magia del viejo mundo: Edición para arco largo\nfr:La magie du vieux monde : édition de l'arc long",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 70841,
+     "name": "Ancient Water Magics: Longbow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "Available after obtaining Old World Magics: Longbow Edition.\nde:Uralte Wassermagie: Langbogen-Ausgabe\nes:Magia de agua antigua: Edición para arco largo\nfr:La magie de l'eau ancienne : édition de l'arc long",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 73701,
+     "name": "Herbal Magics: Longbow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "Available after obtaining Ancient Water Magics: Longbow Edition.\nde:Kräutermagie: Langbogen-Ausgabe\nes:Magia de hierbas: Edición para arco largo\nfr:La magie des herbes : édition de l'arc long",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 73235,
+     "name": "Stabilizing Magics: Longbow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "Available after obtaining Herbal Magics: Longbow Edition.\nde:Stabilisierende Magie: Langbogen-Ausgabe\nes:Magia estabilizadora: Edición para arco largo\nfr:La magie stabilisatrice : édition de l'arc long",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 73025,
+     "name": "Kudzu Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting Kudzu Experiment and training the Magister of Legends mastery.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 73382,
+     "name": "Kudzu Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2383,
+   "part": 3,
+   "name": "Kudzu III: Leaf of Kudzu",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75595,
+     "name": "Germinate Carrots",
+     "note": "Hint: Plant carrot seeds in your hidden garden in Mount Maelstrom. Carrot seeds can be found while harvesting carrots.",
+     "acquisition": "Carrot Seeds are randomly harvested when gathering carrots, found in level 1-25 areas.\nThis includes the carrot nodes in Lion's Arch at the end of the Troll's Revenge jump puzzle.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Karotten auskeimen lassen\nes:Germina zanahorias\nfr:Faire germer des carottes",
+     "zones": [
+      "Mount Maelstrom",
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden",
+      "Troll's Revenge"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 74257,
+     "name": "Germinate Chili Peppers",
+     "note": "Hint: Plant chili-pepper seeds in your hidden garden in Mount Maelstrom. Chili-pepper seeds can be found while harvesting chili peppers.",
+     "acquisition": "Chili Peppers are randomly harvested from herb nodes in Ascalon, such as Young Herbs or Herb Sprouts.\nChili Pepper Seeds can be obtained from any node from which a Chili Pepper can be harvested regardless of whether a Chili Pepper is gathered from it.\nde:Chilischoten auskeimen lassen\nes:Germina chiles\nfr:Faire germer des piments rouges",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden",
+      "Ascalon"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 73489,
+     "name": "Germinate Spinach",
+     "note": "Hint: Plant spinach seeds in your hidden garden in Mount Maelstrom. Spinach seeds can be found while harvesting spinach.",
+     "acquisition": "Spinach Seeds are randomly harvested when gathering spinach, found in level 15-35 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Spinat auskeimen lassen\nes:Germina espinacas\nfr:Faire germer des épinards",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 72928,
+     "name": "Germinate Strawberry",
+     "note": "Hint: Plant strawberry seeds in your hidden garden in Mount Maelstrom. Strawberry seeds can be found while harvesting strawberries.",
+     "acquisition": "Strawberry Seeds are randomly harvested when gathering strawberries from a Strawberry Patch, found in level 17-20 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Erdbeeren auskeimen lassen\nes:Germina fresas\nfr:Faire germer des fraises",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 73490,
+     "name": "Germinate Cabbage",
+     "note": "Hint: Plant cabbage seeds in your hidden garden in Mount Maelstrom. Cabbage seeds can be found while harvesting cabbage.",
+     "acquisition": "Cabbage Seeds are randomly harvested when gathering cabbages, found in level 38-49 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Kohl auskeimen lassen\nes:Germina coles\nfr:Faire germer un chou",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 70904,
+     "name": "Germinate Zucchini",
+     "note": "Hint: Plant zucchini seeds in your hidden garden in Mount Maelstrom. Zucchini seeds can be found while harvesting zucchini.",
+     "acquisition": "Zucchini Seeds are randomly harvested when gathering zucchinis, found in level 30-50 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Zucchini auskeimen lassen\nes:Germina calabacines\nfr:Faire germer des courgettes",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 70894,
+     "name": "Germinate Pumpkins",
+     "note": "Hint: Plant pumpkin seeds in your hidden garden in Mount Maelstrom. Pumpkin seeds can be found while harvesting pumpkins.",
+     "acquisition": "Pumpkin Seeds are randomly harvested when gathering pumpkins, found in level 51-61 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Kürbisse auskeimen lassen\nes:Germina calabazas\nfr:Faire germer des citrouilles",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 75502,
+     "name": "Germinate Butternut Squash",
+     "note": "Hint: Plant butternut squash seeds in your hidden garden in Mount Maelstrom. Butternut-squash seeds can be found while harvesting butternut squash.",
+     "acquisition": "Butternut Squash Seeds are randomly harvested when gathering Butternut Squashs, found in level 68-72 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Butternusskürbis auskeimen lassen\nes:Germina calabazas moscadas\nfr:Faire germer une courge musquée",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 75472,
+     "name": "Germinate Raspberries",
+     "note": "Hint: Plant raspberry seeds in your hidden garden in Mount Maelstrom. Raspberry seeds can be found while harvesting raspberries.",
+     "acquisition": "Raspberry Seeds are randomly harvested when gathering raspberries, found in level 60-80 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Himbeeren auskeimen lassen\nes:Germina frambuesas\nfr:Faire germer des framboises",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden (landmark)",
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 73696,
+     "name": "Germinate Blackberries",
+     "note": "Hint: Plant blackberry seeds in your hidden garden in Mount Maelstrom. Blackberry seeds can be found while harvesting blackberries.",
+     "acquisition": "Blackberry Seeds are randomly harvested when gathering blackberries, found in level 50-65 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Brombeeren auskeimen lassen\nes:Germina moras\nfr:Faire germer des mûres",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 72630,
+     "name": "Germinate Ghost Pepper",
+     "note": "Hint: Plant ghost-pepper seeds in your hidden garden in Mount Maelstrom. Ghost-pepper seeds can be found while harvesting ghost peppers.",
+     "acquisition": "Ghost Pepper Seeds are randomly harvested when gathering Ghost Peppers, found in level 75-80 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Geisterchili auskeimen lassen\nes:Germina chiles fantasma\nfr:Faire germer des piments Bhut Jolokia",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 76999,
+     "name": "Germinate Omnomberries",
+     "note": "Hint: Plant omnomberry seeds in your hidden garden in Mount Maelstrom. Omnomberry seeds can be found while harvesting omnomberries.",
+     "acquisition": "Omnomberry Seeds are randomly harvested when gathering Omnomberries, found in level 75-80 areas.\nOnce you have the seeds in your inventory, you can plant them in your hidden garden farm in Mount Maelstrom.\nde:Omnombeeren auskeimen lassen\nes:Germina bayas omnom\nfr:Faire germer des baies d'Omnom",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 71707,
+     "name": "Unbreakable Garden Trowel",
+     "note": "Find an unbreakable garden trowel from an enemy guarding a garden.",
+     "acquisition": "Dropped by the following:\nGrawl patrolling the Butternut Squash node at Safewatch Vale in Frostgorge Sound near Arundon Waypoint.\nJotun guarding the Cabbage nodes at The Wide Expanse in Dredgehaunt Cliffs near Wide Expanse Waypoint.\nBandits guarding the Cabbage nodes at Wynchona Woods in Harathi Hinterlands west of Wynchona Rally Point Waypoint.\nJungle Trolls guarding the Sugar Pumpkin nodes at Risewild Hills in Bloodtide Coast near Remanda Waypoint.\nCave Trolls guarding the Spinach nodes at Karston Chambers in Brisban Wildlands near Watchful Source Waypoint.\nVeteran Ettin guarding the Spinach nodes above at Provernic Crypt in Gendarran Fields near Provern Shore Waypoint.\nPirate Vintners guarding the Grape nodes at Greybeard's Landing in Lornar's Pass near Demon's Maw Waypoint.\nOgre Brutes guarding the Grape nodes at Wildlin Narrows in Fields of Ruin south of Ogre Road Waypoint.\nde:Unzerbrechliche Gartenschaufel\nes:Desplantador de jardín irrompible\nfr:Truelle de jardin incassable",
+     "zones": [
+      "Frostgorge Sound",
+      "Wayfarer Foothills",
+      "Dredgehaunt Cliffs",
+      "Harathi Hinterlands",
+      "Tangled Depths",
+      "Bloodtide Coast",
+      "Brisban Wildlands",
+      "Gendarran Fields",
+      "Lornar's Pass",
+      "Plains of Ashford",
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Jotun (NPC)",
+      "Jungle Troll",
+      "Cave Troll",
+      "Veteran Ettin",
+      "Pirate Vintner",
+      "Ogre Brute"
+     ],
+     "places": [
+      "Safewatch Vale",
+      "The Wide Expanse",
+      "Wynchona Woods",
+      "Risewild Hills",
+      "Karston Chambers",
+      "Provernic Crypt",
+      "Greybeard's Landing",
+      "Wildlin Narrows"
+     ],
+     "spots": [
+      {
+       "name": "Safewatch Vale",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        56066,
+        27244
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Pirate Vintner",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50554.5,
+        33743.5
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Greybeard's Landing",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50659,
+        33739
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 72652,
+     "name": "Fertilized with Bat Guano",
+     "note": "Gather guano from bats and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "Guano is a trophy that randomly drops from any bat enemy.\nde:Mit Fledermaus-Guano gedüngt\nes:Fertilizado con guano de murciélago\nfr:À fertiliser avec du guano de chauve-souris",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 72148,
+     "name": "Fertilized with a Fish Carcass",
+     "note": "Gather a partially digested fish carcass from a shark and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "See the page Fish Carcass on how to obtain it. It seems to only drop in certain areas in Central Tyria that feature schools of sharks.\nde:Mit einem Fischkadaver gedüngt\nes:Fertilizado con carcasa de pez\nfr:À fertiliser avec une carcasse de poisson",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Fish Carcass",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 76347,
+     "name": "Fertilized with Cow Pies",
+     "note": "Find a cow pie in Queensdale or Diessa Plateau and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "Acquired by using the cow pie received by picking up a Cow Pie bundle while the player is in the process of completing the Kudzu III: Leaf of Kudzu collection.\nde:Mit Kuhfladen gedüngt\nes:Fertilizado con boñiga de vaca\nfr:À fertiliser avec de la bouse de vache",
+     "zones": [
+      "Queensdale",
+      "Diessa Plateau",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 75883,
+     "name": "Fertilized with Compost",
+     "note": "Find compost in an noxious seed pouch and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "Compost is a trophy randomly found in heirloom seed pouches or Noxious Seed Pouches.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Compost",
+       "how": null
+      },
+      {
+       "name": "Noxious Seed Pouch",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 76496,
+     "name": "Fertilized with Tequatl's Bone Meal",
+     "note": "Gather bone meal from Tequatl the Sunless, and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "Kill Tequatl the Sunless in the meta event.\nde:Mit Tequatls Knochenmehl gedüngt\nes:Fertilizado con picadillo de Tequatl\nfr:À fertiliser avec de la poudre d'os de Tequatl",
+     "zones": [
+      "Sparkfly Fen",
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Defeat Tequatl the Sunless"
+     ],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 70621,
+     "name": "Fertilized with Megalodon Bone Meal",
+     "note": "Gather bone meal from a Champion Risen Megalodon in Orr, and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "Fertilizing the Hidden Garden with Megalodon Bone Meal.\nde:Mit Megalodon-Knochenmehl gedüngt\nes:Fertilizado con picadillo de megalodón\nfr:À fertiliser avec de la poudre d'os de mégalodon",
+     "zones": [
+      "Sparkfly Fen",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Risen Megalodon"
+     ],
+     "places": [
+      "Ruins of Orr",
+      "Hidden Garden (landmark)",
+      "Hidden Garden"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Megalodon Bone Meal",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 71552,
+     "name": "Fertilized with the High Wizard's Bone Meal",
+     "note": "Gather bone meal from the Risen High Wizard at the Gates of Arah in Cursed Shore, and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "Dropped by the Risen High Wizard during the event at the Gates of Arah in Cursed Shore.",
+     "zones": [
+      "Cursed Shore",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Risen High Wizard"
+     ],
+     "places": [
+      "Gates of Arah (point of interest)",
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [
+      {
+       "name": "Gates of Arah (point of interest)",
+       "zone": "Cursed Shore",
+       "coords": [
+        44693,
+        44112
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 71290,
+     "name": "Fertilized with Royal Bone Meal",
+     "note": "Gather bone meal from the Risen King in the Royal Tombs of Cursed Shore, and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "The Champion Risen King spawns as part of the Azabe Qabar, the Royal Tombs event chain. This event is started by talking to Explorer Loana who spawns immediately outside the Reliquary Vault on a 30 to 60 minute timer. This group event fails if Explorer Loana dies and requires several players to complete.\nde:Mit Königlichem Knochenmehl gedüngt\nes:Fertilizado con picadillo real\nfr:À fertiliser avec de la poudre d'os du Roi",
+     "zones": [
+      "Cursed Shore",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Risen King",
+      "Explorer Loana"
+     ],
+     "places": [
+      "Azabe Qabar, the Royal Tombs",
+      "Hidden Garden (landmark)",
+      "Reliquary Vault"
+     ],
+     "spots": [
+      {
+       "name": "Explorer Loana",
+       "zone": "Cursed Shore",
+       "coords": [
+        44026.8,
+        43822.5
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Reliquary Vault",
+       "zone": "Cursed Shore",
+       "coords": [
+        44343,
+        43753
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 70654,
+     "name": "Fertilized with Giant Bone Meal",
+     "note": "Gather bone meal from a Risen Giant and use it to fertilize your hidden garden in Mount Maelstrom.",
+     "acquisition": "Drops from Veteran Risen Giant in Cursed Shore.",
+     "zones": [
+      "Cursed Shore",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Risen Giant"
+     ],
+     "places": [
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 73545,
+     "name": "Watered with Oasis Water",
+     "note": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the Uplands Oasis in Dry Top. Then use it to water your hidden garden.",
+     "acquisition": "From the Vine Bridge Waypoint, head north to Uplands Oasis. You will fill the bucket at the waterfall near the garden at the northwestern corner of the map.\nde:Mit Oasenwasser gegossen\nes:Regado con agua de oasis\nfr:À arroser avec de l'eau d'oasis",
+     "zones": [
+      "Gendarran Fields",
+      "Dry Top",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Milton Book"
+     ],
+     "places": [
+      "Uplands Oasis",
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [
+      {
+       "name": "Milton Book",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48549,
+        30135
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 74413,
+     "name": "Watered with Pure Grove Water",
+     "note": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the secret grotto in the Garden of Dawn in The Grove. Then use it to water your hidden garden.",
+     "acquisition": "Using a Water Bucket at the pure grove water, found west of the The House of Aife. Starting at Ronan's Waypoint, head north and go into a small pond with an underwater tunnel that will lead you further north to a big stone fountain that you can interact with.\nde:Mit Reinem Hainwasser gegossen\nes:Regado con agua pura de la Arboleda\nfr:À arroser avec l'eau pure du Bosquet",
+     "zones": [
+      "Gendarran Fields",
+      "The Grove",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Milton Book"
+     ],
+     "places": [
+      "Garden of Dawn",
+      "Hidden Garden (landmark)",
+      "The House of Aife"
+     ],
+     "spots": [
+      {
+       "name": "Milton Book",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48549,
+        30135
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "The House of Aife",
+       "zone": "The Grove",
+       "coords": [
+        43170,
+        37247
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 71306,
+     "name": "Watered with the Cluster of Waves",
+     "note": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the Cluster of Waves in Dierdre's Steps in Mount Maelstrom. Then use it to water your hidden garden.",
+     "acquisition": "Using a Water Bucket at the Cluster of Waves, located in the southeast of Dierdre's Steps. There is a waterfall at the entrance to a cave. Once you've made your way through the cave, the cluster will be located at the top.\nde:Mit dem Wellenkonzentrat gegossen\nes:Regado con el Cúmulo de olas\nfr:À arroser avec l'eau de la Pépite de Vagues",
+     "zones": [
+      "Gendarran Fields",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Milton Book"
+     ],
+     "places": [
+      "Dierdre's Steps",
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [
+      {
+       "name": "Milton Book",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48549,
+        30135
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 76472,
+     "name": "Watered with Ancient Waters of Hope",
+     "note": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the Hope Falls in Malchor's Leap. Then use it to water your hidden garden.",
+     "acquisition": "Per the hint, buy a bucket from Milton Book for  and go to Hope Falls. You will be prompted to fill the bucket when swimming under the falling water.\nde:Mit Uraltem Wasser der Hoffnung gegossen\nes:Regado con aguas antiguas de la esperanza\nfr:À arroser avec de l'eau des anciennes Chutes de l'Espoir",
+     "zones": [
+      "Gendarran Fields",
+      "Malchor's Leap",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Milton Book"
+     ],
+     "places": [
+      "Hope Falls",
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [
+      {
+       "name": "Milton Book",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48549,
+        30135
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Hope Falls",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46328,
+        41430
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 73632,
+     "name": "Watered with Mineral Water",
+     "note": "Use a bucket purchased from Milton Book in Gendarran Fields and fill it with water from the mineral pools in Southsun Cove. Then use it to water your hidden garden.",
+     "acquisition": "Bring the Water Bucket to cliffs north of Driftglass Springs, south of the Lion Point Waypoint.\nthumb|Location.\nde:Mit Mineralwasser gegossen\nes:Regado con agua mineral\nfr:À arroser avec de l'eau minérale",
+     "zones": [
+      "Gendarran Fields",
+      "Southsun Cove",
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Milton Book"
+     ],
+     "places": [
+      "Driftglass Springs",
+      "Hidden Garden (landmark)"
+     ],
+     "spots": [
+      {
+       "name": "Milton Book",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48549,
+        30135
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 27,
+     "itemId": 71100,
+     "name": "Kudzu Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Perfected Longbow and training the Historian of the Armaments mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 70814,
+     "name": "Perfected Longbow",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

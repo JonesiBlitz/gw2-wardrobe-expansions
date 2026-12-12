@@ -1,0 +1,1619 @@
+{
+ "weapon": "The Minstrel",
+ "generatedAt": "2026-12-12T16:54:14.177Z",
+ "collections": [
+  {
+   "achievementId": 2313,
+   "part": 1,
+   "name": "The Minstrel I: The Experimental Focus",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71508,
+     "name": "Egg on Your Face",
+     "note": "Hint: Get hit by a Risen Chicken's egg.",
+     "acquisition": "Get hit by an egg shot during combat with a Veteran Risen Chicken or Veteran Giant Risen Chicken.\nde:Ei in Eurem Gesicht\nes:Huevo en la cara\nfr:De l'œuf sur la joue",
+     "zones": [
+      "Malchor's Leap",
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Risen Chicken",
+      "Veteran Risen Chicken",
+      "Veteran Giant Risen Chicken"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 74216,
+     "name": "Chickenado",
+     "note": "Hint: Save the chickens trapped in the dust-mite twister in Dry Top.",
+     "acquisition": "",
+     "zones": [
+      "Verdant Brink",
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [
+      "Dust Mite Twister"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 71678,
+     "name": "Chicken Scrambler",
+     "note": "Hint: Get turned into a chicken by the Skritt Burgler[sic].",
+     "acquisition": "The Skritt Burglar will turn players into a chicken while in Kryta and the Silverwastes.\nAlternatively, the item is received if the player has completed the Chicken Scramble achievement.\nde:Hühnerflattern\nes:Machacapollos\nfr:Vision aviaire",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [],
+     "npcs": [
+      "Skritt Burglar"
+     ],
+     "places": [
+      "Kryta"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 77191,
+     "name": "Out of Cluck",
+     "note": "Hint: Complete the Out of Cluck achievement: While inside the Urban Battleground Fractal, kill all of the chickens in the city.",
+     "acquisition": "Killing every single chicken in the Urban Battleground Fractal.\nAlternatively, the item is received if the player has completed the Out of Cluck achievement.\nde:Vom Glück verlassen\nes:Sin cacareos (objeto)\nfr:Picoti picocouac",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Chicken"
+     ],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 73559,
+     "name": "Not Cage-Free",
+     "note": "Hint: Put a chicken back in its cage in Degun Shun in Blazeridge Steppes.",
+     "acquisition": "Pick up any of the wandering Chickens and return it to a Chicken Cage. Part of Help the peaceful ogres of Degun Shun for Shelp's Renown Heart.\nde:Nicht aus Freilandhaltung\nes:Enjaulado\nfr:Pas en plein air",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "Chicken",
+      "Shelp"
+     ],
+     "places": [
+      "Degun Shun"
+     ],
+     "spots": [
+      {
+       "name": "Shelp",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63508,
+        30209
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "renown heart"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 73047,
+     "name": "Rotten Eggs",
+     "note": "Hint: Throw a karka egg at the Karka Queen in Southsun Cove.",
+     "acquisition": "",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 76200,
+     "name": "Raven Eggs",
+     "note": "Hint: Return a raven egg to a nest in Wayfarer Foothills.",
+     "acquisition": "Kill an Alpine Skelk and place the egg into a Raven Roost.\nde:Raben-Eier\nes:Huevos de cuervo\nfr:Œufs de corbeau",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Alpine Skelk"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 22935,
+     "name": "Mini-moa Egg",
+     "note": "Hint: Watch the moa dance! Purchased from Moa Trainer Kappa in Beetletun, Queensdale after escorting her and her pygmy moas.",
+     "acquisition": "de:Miniatur-Moas-Ei\nes:Huevo de minimoa\nfr:Œuf de mini-moa",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Moa Trainer Kappa"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Moa Trainer Kappa",
+       "zone": "Queensdale",
+       "coords": [
+        45025,
+        28948
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 8614,
+     "name": "Moa Egg Omelet",
+     "note": "Hint: Purchase this common egg dish from Ainne in the Grove, Bryndora in Hoelbrak, Caeva in the Black Citadel, or Elnor in Lion's Arch.",
+     "acquisition": "de:Moa-Ei-Omelette\nes:Tortilla de huevo de moa\nfr:Omelette d'œufs de moa",
+     "zones": [
+      "The Grove",
+      "Hoelbrak",
+      "Black Citadel",
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Ainne",
+      "Bryndora",
+      "Caeva",
+      "Elnor"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Bryndora",
+       "zone": "Hoelbrak",
+       "coords": [
+        53508,
+        30759
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Caeva",
+       "zone": "Black Citadel",
+       "coords": [
+        57157,
+        30907
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 12352,
+     "name": "Griffon Egg Omelet",
+     "note": "Hint: Purchase the recipe for this egg dish from Pochtecatl, near the Jelako Cliffrise of Bloodtide Coast, after defending him while he gathers griffon eggs.",
+     "acquisition": "",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Defend Pochtecatl as he travels to gather griffon eggs"
+     ],
+     "npcs": [
+      "Pochtecatl"
+     ],
+     "places": [
+      "Jelako Cliffrise"
+     ],
+     "spots": [
+      {
+       "name": "Pochtecatl",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48259,
+        34875
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 8587,
+     "name": "Drottot's Poached Egg",
+     "note": "Hint: Purchase the recipe for this egg dish from Drottot Lashtail near the Devourer's Mouth in Plains of Ashford.",
+     "acquisition": "",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [
+      "Drottot Lashtail"
+     ],
+     "places": [
+      "Devourer's Mouth"
+     ],
+     "spots": [
+      {
+       "name": "Drottot Lashtail",
+       "zone": "Plains of Ashford",
+       "coords": [
+        58274.1,
+        30101.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 12192,
+     "name": "Eggs Beetletun",
+     "note": "Hint: Purchase the recipe for this egg dish from Assistant Chef Victor on the Scaver Plateau in Queensdale after collecting skale eggs for him.",
+     "acquisition": "",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Collect skale eggs for Assistant Chef Victor"
+     ],
+     "npcs": [
+      "Assistant Chef Victor"
+     ],
+     "places": [
+      "Scaver Plateau"
+     ],
+     "spots": [
+      {
+       "name": "Assistant Chef Victor",
+       "zone": "Queensdale",
+       "coords": [
+        44271,
+        29354
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Collect skale eggs for Assistant Chef Victor",
+       "zone": "Queensdale",
+       "coords": [
+        44288,
+        29452
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75053,
+     "name": "Swiftly Scrambled Eggs",
+     "note": "Hint: Purchase the recipe for this egg dish from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 76944,
+     "name": "Quiche of Darkness",
+     "note": "Hint: Purchase the recipe for this egg dish from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 76388,
+     "name": "Egg in a Cloud",
+     "note": "Hint: Purchase the recipe for this egg dish from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2213,
+   "part": 2,
+   "name": "The Minstrel II: The Perfected Focus",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71882,
+     "name": "Basic Elder Focus Requisition",
+     "note": "Speak to a Master Artificer to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Elder Focus to a Master Artificer.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 72033,
+     "name": "The Art of Woodworking: Focus Core Edition",
+     "note": "Speak to a Master Artificer to discover the art of magical woodworking.",
+     "acquisition": "Trade the following items to a Master Artificer after acquiring The Art of Woodworking: Focus Core Edition:\nGreen Focus Core (5)\nSoft Focus Core (5)\nSeasoned Focus Core (5)\nHard Focus Core (5)\nElder Focus Core (5)\nAncient Focus Core (5)\nSpiritwood Focus Core (1)",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 73418,
+     "name": "Polished Focus Core",
+     "note": "Speak to a Master Artificer to discover the secret to polishing a focus core.",
+     "acquisition": "de:Polierter Fokuskern\nes:Núcleo para foco pulido\nfr:Noyau de focus poli",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 74462,
+     "name": "The Art of Woodworking: Focus Casing Edition",
+     "note": "Speak to a Master Artificer to discover the art of magical woodworking.",
+     "acquisition": "Trade the following items to a Master Artificer after acquiring The Art of Woodworking: Focus Casing Edition:\nGreen Focus Casing (5)\nSoft Focus Casing (5)\nSeasoned Focus Casing (5)\nHard Focus Casing (5)\nElder Focus Casing (5)\nAncient Focus Casing (5)\nSpiritwood Focus Casing (1)",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 70560,
+     "name": "Balanced Focus Casing",
+     "note": "Speak to a Master Artificer to discover the secret to balancing a focus casing.",
+     "acquisition": "de:Ausbalanciertes Fokusgehäuse\nes:Cubierta para foco equilibrada\nfr:Coffrage de focus équilibré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 77142,
+     "name": "Desert Magics: Focus Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Fokus-Ausgabe\nes:Magia del desierto: Edición para foco\nfr:La magie du désert : édition du focus",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 73384,
+     "name": "Jungle Magics: Focus Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Fokus-Ausgabe\nes:Magia de la selva: Edición para foco\nfr:La magie de la jungle : édition du focus",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 74502,
+     "name": "Old World Magics: Focus Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Fokus-Ausgabe\nes:Magia del viejo mundo: Edición para foco\nfr:La magie du vieux monde : édition du focus",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 71804,
+     "name": "Ancient Water Magics: Focus Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Fokus-Ausgabe\nes:Magia de agua antigua: Edición para foco\nfr:La magie de l'eau ancienne : édition du focus",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 77070,
+     "name": "Stabilizing Magics: Focus Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Fokus-Ausgabe\nes:Magia estabilizadora: Edición para foco\nfr:La magie stabilisatrice : édition du focus",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 72668,
+     "name": "The Minstrel Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the The Bard Experiment and training the Magister of Legends mastery.\nde:Der Minnesänger, Band 2\nes:El Juglar, volumen 2\nfr:Le Ménestrel vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 72167,
+     "name": "The Bard Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2242,
+   "part": 3,
+   "name": "The Minstrel III: The Bard",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71821,
+     "name": "Quaggan's Pearl",
+     "note": "Play the Quaggan Pipe Organ of Soggorsort in the Caledon Forest perfectly, and collect this pearl from the clamshell chest.",
+     "acquisition": "Play the following sequence of notes on the Pipe Organ of Soggorsort in Caledon Forest:\nPipe Organ Song: 2 3 4 5 4 3 2 2 3 1 1 2 8 6",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Soggorsort"
+     ],
+     "spots": [
+      {
+       "name": "Soggorsort",
+       "zone": "Caledon Forest",
+       "coords": [
+        43736,
+        33569
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 71133,
+     "name": "Sky Performance",
+     "note": "Perform a Flip-Spin-Double-Flip using the Cantle of Sky diving goggles in Mount Maelstrom.",
+     "acquisition": "Use the diving goggles near the Cantle of Sky found in the Diedre's Steps area of Mount Maelstrom.\nTo perform the trick, use the skills in the following order: 2 - 1 - 2 - 2. It is necessary to let your character complete the animation before using the next skill, but it is not needed to finish the channeling part.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dierdre's Steps"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Cantle of Sky",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 72695,
+     "name": "Sun Performance",
+     "note": "Perform a Double Flip, Spin, Flip using the Cantle of Sun diving goggles in Mount Maelstrom.",
+     "acquisition": "Use the diving goggles near the Cantle of Sun found in the Diedre's Steps area of Mount Maelstrom.\nTo perform the trick, use the skills in the following order: 2 - 2 - 1 - 2. It is necessary to let your character complete the animation before using the next skill, but it is not needed to finish the channeling part.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dierdre's Steps"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Cantle of Sun",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 71151,
+     "name": "Mausollus Performance",
+     "note": "Perform a Spin-Flip using the Mausollus Sea diving goggles in Cursed Shore.",
+     "acquisition": "The goggles can be found east of Buried Archives. Players can reach them by starting from Shipwreck Rock Waypoint. Head west and climb up the cliff to end up at the vista. Follow the cliff line to the north until you spot the diving goggles on the ground.\nWhile the area the goggles are in is actually The Shipyard and not the Mausollus Sea, jumping off from where they are will award the item.\nTo perform the trick, use the skills in the following order: 1 - 2. It is necessary to let your character complete the animation before using the next skill, but it is not needed to finish the channeling part.\nde:Mausollus-Darbietung\nes:Interpretación de Mausolo\nfr:Performance de Mausollus",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Mausollus Sea",
+      "Buried Archives",
+      "The Shipyard"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 74819,
+     "name": "Verdance Performance",
+     "note": "Perform a Flip using the Cathedral of Verdance diving goggles in Cursed Shore.",
+     "acquisition": "Use the Diving Goggles near the Temple of Melandru found in the Cathedral of Verdance area of Cursed Shore.\nTo perform the trick, use the skill 2.\nde:Darbietung Kathedrale des frischen Grüns\nes:Interpretación verdosa\nfr:Performance de Verdance",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Temple of Melandru"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Verdance"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 70832,
+     "name": "Zephyrs Performance",
+     "note": "Perform a Flip-Spin-Triple-Flip using the Cathedral of Zephyrs diving goggles in Malchor's Leap.",
+     "acquisition": "Use the Diving Goggles north-west of  the Tempest Waypoint at Sculptor's End found in the Temple of Dwayna area of Malchor's Leap.\nTo perform the trick, use the skills in the following order: 2 - 1 - 2 - 2 - 2. It is necessary to let your character complete the animation before using the next skill, but it is not needed to finish the channeling part.\nde:Zephyr-Darbietung\nes:Interpretación de los céfiros\nfr:Performance du zéphyr",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs",
+      "Sculptor's End"
+     ],
+     "spots": [
+      {
+       "name": "Sculptor's End",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44577,
+        40392
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 75105,
+     "name": "Vizier's Performance",
+     "note": "Perform a Flip using the Vizier's Tower diving goggles in Straits of Devastation.",
+     "acquisition": "Use the Diving Goggles south-east of  the Lone Post Waypoint found in the Shark's Teeth Archipelago area of Straits of Devastation.\nTo perform the trick, use the skills in the following order: 2.\nde:Wesirs Darbietung\nes:Interpretación del visir\nfr:Performance du vizir",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Vizier's Tower",
+      "Shark's Teeth Archipelago"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 76069,
+     "name": "Shattered Performance",
+     "note": "Perform a Spin-Flip using the Shattered Ice Ruins diving goggles in Frostgorge Sound.",
+     "acquisition": "Use the Diving Goggles near the Shattered Ice Ruins found in the Shattered Ice Floe area of Frostgorge Sound.\nTo perform the trick, use the skills in the following order: 1 - 2.  It is necessary to let your character complete the animation before using the next skill, but it is not needed to finish the channeling part.\nde:Zerschmetterte Darbietung\nes:Interpretación destrozada\nfr:Performance brisée",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Shattered Ice Ruins",
+      "Shattered Ice Floe"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 75101,
+     "name": "Sipedon Performance",
+     "note": "Perform a Flip-Spin-Flip using the Sipedon Deeps diving goggles in Timberline Falls.",
+     "acquisition": "Use the Diving Goggles near the Sipedon Deeps found in the Nonmoa Lake area of Timberline Falls.\nTo perform the trick, use the skills in the following order: 2 - 1 - 2.  It is necessary to let your character complete the animation before using the next skill, but it is not needed to finish the channeling part.\nde:Schlangentiefen-Darbietung\nes:Interpretación de Sipedon\nfr:Performance de Sipedon",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sipedon Deeps",
+      "Nonmoa Lake"
+     ],
+     "spots": [
+      {
+       "name": "Sipedon Deeps",
+       "zone": "Timberline Falls",
+       "coords": [
+        53331,
+        37057
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 72231,
+     "name": "Learn the Minstrel's Song",
+     "note": "Learn the Minstrel's Song from Maklain the Minstrel in Cursed Shore.",
+     "acquisition": "Speak to Maklain the Minstrel and choose the \"I have been inspired by you and would like to learn to play your song\" dialogue option.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Maklain the Minstrel"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Maklain the Minstrel",
+       "zone": "Cursed Shore",
+       "coords": [
+        43823.2,
+        43791.2
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 74199,
+     "name": "Ode to Mai Trin",
+     "note": "Perform the Minstrel's Song after defeating Mai Trin in her boss Fractal.",
+     "acquisition": "After defeating Captain Mai Trin in the Captain Mai Trin Boss Fractal you need to play The Minstrel's Song in front of her on a musical instrument which has 3 octaves (Marriner's Horn, Musical Harp, Musical Lute, Musical Verdarach, or Unbreakable Choir Bell).\nYou must have unlocked The Minstrel's Song (the item does not need to be in your inventory) and stand close to Mai Trin.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Mai Trin"
+     ],
+     "places": [
+      "Fractals of the Mists",
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "The Minstrel's Song",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 73347,
+     "name": "Ode to the High Wizard",
+     "note": "Perform the Minstrel's Song after defeating the Risen High Wizard in The Narthex in Cursed Shore.",
+     "acquisition": "Complete the Defeat the Risen High Wizard and secure the Promenade of the Gods event. After you receive the event completion medal, perform The Minstrel's Song.",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Defeat the Risen High Wizard and secure the Promenade of the Gods"
+     ],
+     "npcs": [
+      "Risen High Wizard"
+     ],
+     "places": [
+      "The Narthex"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the Risen High Wizard and secure the Promenade of the Gods",
+       "zone": "Cursed Shore",
+       "coords": [
+        44575,
+        44173
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75297,
+     "name": "Ode to Ascalon",
+     "note": "Perform the Minstrel's Song in the chest room of Human's Lament in the Plains of Ashford.",
+     "acquisition": "You need to play The Minstrel's Song on a musical instrument which has 3 octaves (Marriner's Horn, Musical Harp, Musical Lute, Musical Verdarach, or Unbreakable Choir Bell.)\nStarting from the vista at Human's Lament, enter the cave and immediately turn left right into a room with a chest.\nde:Ode an Ascalon\nes:Oda a Ascalon\nfr:Ode à Ascalon",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Human's Lament"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 73844,
+     "name": "Ode to the Shiny",
+     "note": "Perform the Minstrel's Song after breaking the Sacred Skritt Shiny, deep in the Ruins of the Unseen in Caledon Forest.",
+     "acquisition": "Break the Sacred Skritt Shiny, which is part of the Don't Touch the Shiny achievement in the Ruins of the Unseen in Caledon Forest, and perform The Minstrel's Song from anywhere in Caledon Forest.\nYou need to play the minstrel's song on a musical instrument which has 3 octaves (Marriner's Horn, Musical Harp, Musical Lute, Musical Verdarach, or Unbreakable Choir Bell).",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ruins of the Unseen",
+      "Don't Touch the Shiny"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 73346,
+     "name": "Ode to Morgan",
+     "note": "Perform the Minstrel's Song on the landing at the top of Morgan's Spiral in Caledon Forest.",
+     "acquisition": "Play The Minstrel's Song on the platform with the Splendid Chest at the end of the jumping puzzle.\nYou must play this song on an instrument with three octaves (Marriner's Horn, Musical Harp, Musical Lute, Musical Verdarach, or Unbreakable Choir Bell).\nde:Ode an Morgan\nes:Oda a Morgan\nfr:Ode à Morgan",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Morgan's Spiral"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "The Minstrel's Song",
+       "how": null
+      },
+      {
+       "name": "Marriner's Horn",
+       "how": "buy"
+      },
+      {
+       "name": "Musical Harp",
+       "how": "buy"
+      },
+      {
+       "name": "Musical Lute",
+       "how": "buy"
+      },
+      {
+       "name": "Musical Verdarach",
+       "how": "buy"
+      },
+      {
+       "name": "Unbreakable Choir Bell",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 76643,
+     "name": "Ode to Ironhammer",
+     "note": "Perform the Minstrel's Song in the treasure room of King Jalis' Refuge in Snowden Drifts.",
+     "acquisition": "Play The Minstrel's Song on the platform with the chest at the end of the King Jalis's Refuge jumping puzzle.\nYou must play this song on an instrument with three octaves (Marriner's Horn, Musical Harp, Musical Lute, Musical Verdarach, or Unbreakable Choir Bell.)\nde:Ode an Eisenhammer\nes:Oda a Martillo de Hierro\nfr:Ode à Martelfer",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "King Jalis's Refuge"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "The Minstrel's Song",
+       "how": null
+      },
+      {
+       "name": "Marriner's Horn",
+       "how": "buy"
+      },
+      {
+       "name": "Musical Harp",
+       "how": "buy"
+      },
+      {
+       "name": "Musical Lute",
+       "how": "buy"
+      },
+      {
+       "name": "Musical Verdarach",
+       "how": "buy"
+      },
+      {
+       "name": "Unbreakable Choir Bell",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 73986,
+     "name": "Uzolan's Song",
+     "note": "Talk to Serra Birdsong about Uzolan's Mechanical Orchestra in Divinity's Reach.",
+     "acquisition": "Speak to Serra Birdsong and choose the \"How many songs can this invention play?\" dialogue option.\nde:Uzolans Lied\nes:Canción de Uzolan\nfr:Chanson d'Uzolan",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [
+      "Serra Birdsong"
+     ],
+     "places": [
+      "Uzolan's Mechanical Orchestra"
+     ],
+     "spots": [
+      {
+       "name": "Serra Birdsong",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44459.2,
+        27656.2
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Uzolan's Mechanical Orchestra",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44464,
+        27636
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 75357,
+     "name": "Covington's Sea Song",
+     "note": "Collect the sheet music for Covington's Sea Song from her treasure chest in Bloodtide Coast.",
+     "acquisition": "de:Covingtons Meereslied\nes:Canción del mar de Covington\nfr:Chant de marin de Covington",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 73208,
+     "name": "Jackdaw's Shanty",
+     "note": "Collect the sheet music for Jackdaw's Song from Jackdaw Pirates.",
+     "acquisition": "Dropped from Jackdaw Pirates at Brigantine Isles of Lake Gendarr while the player has the collection The Minstrel III: The Bard active.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Jackdaw Pirate"
+     ],
+     "places": [
+      "Brigantine Isles",
+      "Lake Gendarr"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 72592,
+     "name": "Wiley's Work Song",
+     "note": "Collect the sheet music for Wiley's Work Song from Wiley Pirates.",
+     "acquisition": "Dropped from Wiley Pirates at Newbeach Bluffs or Fawcett's Ghostly Crew at Arca Lake while the player has the collection The Minstrel III: The Bard active.",
+     "zones": [
+      "Gendarran Fields",
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Wiley Pirate",
+      "Fawcett's Ghostly Crew (NPC)"
+     ],
+     "places": [
+      "Newbeach Bluffs",
+      "Arca Lake"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 72365,
+     "name": "Captain Penzan's Song",
+     "note": "Listen to Captain Penzan perform his song after defending him while he recovers his hidden treasure in Bloodtide Coast.",
+     "acquisition": "After defending Captain Penzan, follow Captain Penzan to a pirate base where he will start singing. Listen to the very end.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Defend Captain Penzan until he recovers his hidden treasure"
+     ],
+     "npcs": [
+      "Captain Penzan"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Captain Penzan",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        50340,
+        33075
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend Captain Penzan until he recovers his hidden treasure",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        50326,
+        33092
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 76808,
+     "name": "Coddler's Song",
+     "note": "Collect the sheet music for the Coddler's Song from the Coddler's Cove chest in Timberline Falls.",
+     "acquisition": "Found in the Grand Chest at the end of the Coddler's Cove jumping puzzle.",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Coddler's Cove"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 71297,
+     "name": "Anya's Song",
+     "note": "Collect the sheet music for Anya's Song by talking to the charr cub hiding in the junkyard at the Town of Nolan in Diessa Plateau.",
+     "acquisition": "Contrary to what the hint states, this item is obtained by talking to Anya Fairmind in her strawberry patch at the end of the jumping puzzle which begins near the vista. Two cubs on a gear near the vista wonder where Anya is, and they attribute her singing from her hidden area to a ghost. They stand near the entrance to the jumping puzzle.\nde:Anyas Lied\nes:Canción de Anya\nfr:Chanson d'Anya",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [
+      "Anya Fairmind"
+     ],
+     "places": [
+      "Town of Nolan"
+     ],
+     "spots": [
+      {
+       "name": "Anya Fairmind",
+       "zone": "Diessa Plateau",
+       "coords": [
+        56404,
+        29821
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 75916,
+     "name": "Peneloopee's Song",
+     "note": "Collect the sheet music for Peneloopee's Song by talking to her in Lion's Arch.",
+     "acquisition": "Speak to Peneloopee at Moorookoo Village in Lion's Arch. \nYou can find her in the big building with the tadpoles.\nOccasionally she does not give the option for the music sheet when the tadpoles are in front of her, just wait a while until she finishes singing and the option will be there.\nde:Peneluupees Lied\nes:Canción de Luupita\nfr:Chanson de Peneloopee",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Peneloopee"
+     ],
+     "places": [
+      "Moorookoo Village"
+     ],
+     "spots": [
+      {
+       "name": "Peneloopee",
+       "zone": "Lion's Arch",
+       "coords": [
+        49154,
+        31686
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Moorookoo Village",
+       "zone": "Lion's Arch",
+       "coords": [
+        49156,
+        31654
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 76276,
+     "name": "Song of the Moletariate",
+     "note": "Collect the sheet music for the Song of the Moletariate from the Underground Facility Fractal chest.",
+     "acquisition": "Defeat either the Legendary Dredge Powersuit or the Legendary Rampaging Ice Elemental and loot the chest at the end of the Underground Facility Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Legendary Dredge Power Suit",
+      "Legendary Rampaging Ice Elemental"
+     ],
+     "places": [
+      "Underground Facility Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 74875,
+     "name": "The Evening Song",
+     "note": "Read the book in the Durmand Priory basement.",
+     "acquisition": "Talk to Ogden Stonehealer in the office within the Durmand Priory's archives to gain access to its Special Collections. This will give you access to a non-story version of the Hidden Arcana story instance, so that you can acquire the trophy by reading The Evening Song; located above the couch in the back part of the first alcove on the right as you come down the stairs from the Statue of Abaddon at the start of the area.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Ogden Stonehealer"
+     ],
+     "places": [
+      "Durmand Priory (location)",
+      "The Durmand Priory (instance)",
+      "Special Collections"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 74313,
+     "name": "Weather the Storm",
+     "note": "Complete the History Buff achievement to receive the Sea of Sorrows book.",
+     "acquisition": "Complete the History Buff achievement to receive the Sea of Sorrows' book.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 74370,
+     "name": "Burrisson's Ditty",
+     "note": "Collect the sheet music for Burrisson's Ditty by talking to him at the Zelechor Hot Springs in Wayfarer Foothills.",
+     "acquisition": "Talk to Burrisson the Blue west of the Zelechor Hot Springs Waypoint at the Zelechor Hot Springs in Wayfarer Foothills.",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Burrisson the Blue"
+     ],
+     "places": [
+      "Zelechor Hot Springs"
+     ],
+     "spots": [
+      {
+       "name": "Burrisson the Blue",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        54779,
+        29728
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 71687,
+     "name": "Song of the Zephyrites",
+     "note": "Find a Zephyrites Music Box in a Buried Locked Chest in Dry Top and listen to some of the Song of the Zephyrites.",
+     "acquisition": "Found in Buried Locked Chests in Dry Top, if the player has The Minstrel III: The Bard collection active.\nde:Lied der Zephyriten\nes:Canción de los Cefiritas\nfr:Chanson des Zéphyrites",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 76320,
+     "name": "Song of the Pale Tree",
+     "note": "Kneel in front of the Avatar of the Pale Tree and listen to her song.",
+     "acquisition": "Kneel in front of the Avatar of the Tree in the Omphalos Chamber and listen to her song.\nDespite the description, no song is heard after kneeling.\nde:Lied des Blassen Baumes\nes:Canción del Árbol Pálido\nfr:Chanson de l'Arbre clair",
+     "zones": [
+      "The Grove"
+     ],
+     "events": [],
+     "npcs": [
+      "Avatar of the Tree"
+     ],
+     "places": [
+      "Omphalos Chamber"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 74463,
+     "name": "The Alluring Song of Meat",
+     "note": "Collect the sheet music for the Alluring Song of Meat by defeating Roj the Rowdy Butcher on the Blasted Moors of the Diessa Plateau.",
+     "acquisition": "Speak with Roj the Rowdy Butcher after defeating him. He can be found east of the Moorwatch Tower.\nde:Das verlockende Lied des Fleisches\nes:La cautivadora canción de la carne\nfr:La séduisante chanson de la viande",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [
+      "Roj the Rowdy Butcher"
+     ],
+     "places": [
+      "Moorwatch Tower"
+     ],
+     "spots": [
+      {
+       "name": "Roj the Rowdy Butcher",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57873,
+        28935
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Moorwatch Tower",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57795,
+        28925
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 31,
+     "itemId": 72160,
+     "name": "The Minstrel Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Der Minnesänger, Band 3\nes:El Juglar, volumen 3\nfr:Le Ménestrel vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 32,
+     "itemId": 70417,
+     "name": "Perfected Focus",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

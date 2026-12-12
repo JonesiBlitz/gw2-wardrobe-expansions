@@ -1,0 +1,1093 @@
+{
+ "weapon": "Kraitkin",
+ "generatedAt": "2026-12-12T16:53:47.400Z",
+ "collections": [
+  {
+   "achievementId": 2483,
+   "part": 1,
+   "name": "Kraitkin I: The Experimental Trident",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72906,
+     "name": "Reef Rider Tentacle",
+     "note": "Harvested from the Reef Riders of Southsun Cove.",
+     "acquisition": "de:Riffreiter-Tentakel\nes:Tentáculo de jinete de arrecife\nfr:Tentacule de chevaucheur des récifs",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Reef Rider"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71682,
+     "name": "Breeze Rider Tentacle",
+     "note": "Harvested from the Breeze Riders of Maguuma Jungle and Ascalon.",
+     "acquisition": "de:Brisenreiter-Tentakel\nes:Tentáculo de jinete de la brisa\nfr:Tentacule de chevaucheur de brise",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Breeze Rider"
+     ],
+     "places": [
+      "Maguuma Jungle",
+      "Ascalon"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 77224,
+     "name": "Dune Soarer Tentacle",
+     "note": "Harvested from the Dune Soarer in Dry Top.",
+     "acquisition": "de:Dünenspringer-Tentakel\nes:Tentáculo de planeador de las dunas\nfr:Tentacule de voltigeur des dunes",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [
+      "Dune Soarer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Dune Soarer",
+       "zone": "Dry Top",
+       "coords": [
+        37800,
+        32850
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 75121,
+     "name": "Wind Rider Tentacle",
+     "note": "Harvested from the Wind Riders of the Maguuma Wastes and Ascalon.",
+     "acquisition": "de:Windreiter-Tentakel\nes:Tentáculo de jinete del viento\nfr:Tentacule de chevaucheur de vent",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Maguuma Wastes",
+      "Ascalon"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 71476,
+     "name": "Irukandji Tentacle",
+     "note": "Harvested from the Irukandji of the Solid Ocean Fractal.",
+     "acquisition": "de:Irukandji-Tentakel\nes:Tentáculo de Irukandji\nfr:Tentacule d'irukandji",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Solid Ocean Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 73066,
+     "name": "Jellyfish Tentacle",
+     "note": "Harvested from the common Jellyfish of Central Tyria.",
+     "acquisition": "de:Quallen-Tentakel\nes:Tentáculo de medusa\nfr:Tentacule de méduse",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jellyfish (NPC)"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 75150,
+     "name": "Arctic Jellyfish Tentacle",
+     "note": "Harvested from the Arctic Jellyfish of Frostgorge Sound, Snowden Drifts, and Lornar's Pass.",
+     "acquisition": "de:Arktische-Quallen-Tentakel\nes:Tentáculo de medusa ártica\nfr:Tentacule de méduse arctique",
+     "zones": [
+      "Frostgorge Sound",
+      "Snowden Drifts",
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Arctic Jellyfish"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2522,
+   "part": 2,
+   "name": "Kraitkin II: The Perfected Trident",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71111,
+     "name": "Weighted Trident Head",
+     "note": "Speak to a Master Artificer to learn the secret to weighting a trident head.",
+     "acquisition": "de:Gewichteter Dreizackkopf\nes:Cabezal para tridente con peso\nfr:Tête de trident lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 71883,
+     "name": "Balanced Trident Shaft",
+     "note": "Speak to a Master Artificer to learn the secret to balancing a trident shaft.",
+     "acquisition": "de:Ausbalancierter Dreizackschaft\nes:Asta para tridente equilibrada\nfr:Hampe de trident équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 76462,
+     "name": "Desert Magics: Trident Edition",
+     "note": "Hint: Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics.Requires 1000 Bandit Crests.",
+     "acquisition": "de:Wüstenmagie: Dreizack-Ausgabe\nes:Magia del desierto: Edición para tridente\nfr:La magie du désert : édition du trident",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 70885,
+     "name": "Jungle Magics: Trident Edition",
+     "note": "Hint: Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics.Requires 400 Geodes.",
+     "acquisition": "de:Dschungelmagie: Dreizack-Ausgabe\nes:Magia de la selva: Edición para tridente\nfr:La magie de la jungle : édition du trident",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 76616,
+     "name": "Old World Magics: Trident Edition",
+     "note": "Hint: Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics.Requires 100 Obsidian Shards.",
+     "acquisition": "de:Altweltmagie: Dreizack-Ausgabe\nes:Magia del viejo mundo: Edición para tridente\nfr:La magie du vieux monde : édition du trident",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 70455,
+     "name": "Ancient Water Magics: Trident Edition",
+     "note": "Hint: Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics.Requires 100 Karka Shells.",
+     "acquisition": "de:Uralte Wassermagie: Dreizack-Ausgabe\nes:Magia de agua antigua: Edición para tridente\nfr:La magie de l'eau ancienne : édition du trident",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74727,
+     "name": "Stabilizing Magics: Trident Edition",
+     "note": "Hint: Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics.Requires 25 Stabilizing Matrices.",
+     "acquisition": "de:Stabilisierende Magie: Dreizack-Ausgabe\nes:Magia estabilizadora: Edición para tridente\nfr:La magie stabilisatrice : édition du trident",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 71373,
+     "name": "Kraitkin Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Venom Experiment and training the Magister of Legends mastery.\nde:Kraitkin, Band 2\nes:Kraitkin, volumen 2\nfr:Sandekrait vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72629,
+     "name": "Venom Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2296,
+   "part": 3,
+   "name": "Kraitkin III: Venom",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72825,
+     "name": "Humming Krait Crystal",
+     "note": "Dropped by Krait Hypnoss.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Krait Hypnoss"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 73316,
+     "name": "Krait Focusing Crystal",
+     "note": "Hint: Recipe purchased from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 72508,
+     "name": "Stygian Deeps Animus",
+     "note": "Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard at Stygian Deeps in Straits of Devastation .",
+     "acquisition": "Commune with the Krait Obelisk Shard at the  in Straits of Devastation while a Krait Focusing Crystal is in your inventory.\nde:Stygischer Tiefen-Animus\nes:Ánimo de los Abismos Estigios\nfr:Animus des Profondeurs des ténèbres",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Stygian Deeps"
+     ],
+     "spots": [
+      {
+       "name": "Stygian Deeps",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49178,
+        39895
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 75484,
+     "name": "Krait Larder Animus",
+     "note": "Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard at Krait's Larder in Kessex Hills.",
+     "acquisition": "Commune with the Krait Obelisk Shard at the  in Kessex Hills while a Krait Focusing Crystal is in your inventory.\nde:Krait-Speisekammer-Animus\nes:Ánimo de la Despensa Krait\nfr:Animus du Cellier du Krait",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Krait's Larder"
+     ],
+     "spots": [
+      {
+       "name": "Krait's Larder",
+       "zone": "Kessex Hills",
+       "coords": [
+        44383,
+        32026
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 73618,
+     "name": "Restless Deeps Animus",
+     "note": "Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard at Restless Deeps in Mount Maelstrom.",
+     "acquisition": "Commune with the Krait Obelisk Shard at the  in Mount Maelstrom while a Krait Focusing Crystal is in your inventory.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Restless Deeps"
+     ],
+     "spots": [
+      {
+       "name": "Restless Deeps",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53220,
+        39212
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 71712,
+     "name": "Sipedon Deeps Animus",
+     "note": "Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard at Sipedon Deeps in Timberline Falls.",
+     "acquisition": "Commune with the Krait Obelisk Shard at the  in Timberline Falls while a Krait Focusing Crystal is in your inventory.",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sipedon Deeps"
+     ],
+     "spots": [
+      {
+       "name": "Sipedon Deeps",
+       "zone": "Timberline Falls",
+       "coords": [
+        53331,
+        37057
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 70449,
+     "name": "Slaver's Deeps Animus",
+     "note": "Hint: Use a Krait Focusing Crystal to commune with the Krait Altar in Caledon Forest.",
+     "acquisition": "With a Krait Focusing Crystal in inventory, commune with the underwater  Krait Altar hero challenge beneath  in northern Quetzal Bay, east of Kraitbane Haven Waypoint in Caledon Forest.\nde:Sklavenhändlertiefen-Animus\nes:Ánimo de los Abismos del Esclavista\nfr:Animus des Profondeurs de l'esclavagiste",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Quetzal Bay"
+     ],
+     "spots": [
+      {
+       "name": "Krait Altar",
+       "zone": "Caledon Forest",
+       "coords": [
+        43798,
+        32934
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 72930,
+     "name": "Stormwreck Deeps Animus",
+     "note": "Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard at Stormwreck Deeps in Caledon Forest.",
+     "acquisition": "Commune with the Krait Obelisk Shard at the  in Caledon Forest while a Krait Focusing Crystal is in your inventory.\nde:Sturmtrümmertiefen-Animus\nes:Ánimo de los Abismos de Rompetormenta\nfr:Animus des Profondeurs d'Épavetempête",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Stormwreck Deeps"
+     ],
+     "spots": [
+      {
+       "name": "Stormwreck Deeps",
+       "zone": "Caledon Forest",
+       "coords": [
+        43632,
+        34558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 76912,
+     "name": "Arcadian Deeps Animus",
+     "note": "Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard at Arcadian Deeps in Malchor's Leap.",
+     "acquisition": "Commune with the Krait Obelisk Shard at the  in Malchor's Leap while a Krait Focusing Crystal is in your inventory.\nde:Arcadischer Tiefen-Animus\nes:Ánimo de los Abismos de Arcadia\nfr:Animus des Profondeurs arcadiennes",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Arcadian Deeps"
+     ],
+     "spots": [
+      {
+       "name": "Arcadian Deeps",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44264,
+        40474
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 75890,
+     "name": "Wrathwave Deeps Animus",
+     "note": "Hint: Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard in Sparkfly Fen.",
+     "acquisition": "With a Krait Focusing Crystal in inventory, commune with the Krait Obelisk Shard located underwater beneath  in the Splintered Coast, southwest of Brooloonu Waypoint in Sparkfly Fen.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Splintered Coast"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 71127,
+     "name": "Fisher's Beach Bend Animus",
+     "note": "Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard at Fisher's Beach Bend in Metrica Province.",
+     "acquisition": "Commune with the Krait Obelisk Shard at the northern part of Fisher's Beach Bend in Metrica Province while a Krait Focusing Crystal is in your inventory. Start from Michotl Grounds Waypoint and head west.\nde:Fischerstrandbeuge-Animus\nes:Ánimo del Recodo de la Playa del Pescador\nfr:Animus du Coude de la Plage des pêcheurs",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Fisher's Beach Bend"
+     ],
+     "spots": [
+      {
+       "name": "Fisher's Beach Bend",
+       "zone": "Metrica Province",
+       "coords": [
+        40357,
+        35007.8
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 71783,
+     "name": "Flooded Castavall Animus",
+     "note": "Use a Krait Focusing Crystal to commune with the Krait Place of Power at Flooded Castavall in Bloodtide Coast.",
+     "acquisition": "Commune with the hero point at the Castavall Waypoint in Bloodtide Coast while a Krait Focusing Crystal is in your inventory.\nde:Gefluteter Castavall-Animus\nes:Ánimo de Castavall Inundado\nfr:Animus de Castavall inondée",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Flooded Castavall"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 76815,
+     "name": "Aquatic Ruins Animus",
+     "note": "Hint: Use a Krait Focusing Crystal to commune with the Krait Obelisk Shard in the Aquatic Ruins Fractal.",
+     "acquisition": "With a Krait Focusing Crystal in inventory, commune with the Krait Obelisk Shard at the bottom of the final boss area with the Jellyfish Beast in the Aquatic Ruins Fractal.\nde:Unterwasserruinen-Animus\nes:Ánimo de las Ruinas Acuáticas\nfr:Animus des ruines aquatiques",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jellyfish Beast"
+     ],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Krait Focusing Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 73829,
+     "name": "Ventry Bay Talisman",
+     "note": "Hint: Kill the Veteran Krait Witch in Caledon Forest.During Locate and kill the transformed krait witch (10) at Zopatl Grounds — !function(){const t=document.getElementById('gamelink-1');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in Ventry Bay, north of Sperrins Waypoint — !function(){const t=document.getElementById('gamelink-2');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "de:Ventry-Bucht-Talisman\nes:Talismán de la Bahía Ventry\nfr:Talisman de la Baie de Ventry",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [
+      "Locate and kill the transformed krait witch"
+     ],
+     "npcs": [
+      "Veteran Krait Witch"
+     ],
+     "places": [
+      "Zopatl Grounds",
+      "Ventry Bay",
+      "Glencarn Sperrins"
+     ],
+     "spots": [
+      {
+       "name": "Veteran Krait Witch",
+       "zone": "Caledon Forest",
+       "coords": [
+        43720,
+        34801
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Locate and kill the transformed krait witch",
+       "zone": "Caledon Forest",
+       "coords": [
+        43720,
+        34801
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Zopatl Grounds",
+       "zone": "Caledon Forest",
+       "coords": [
+        43775,
+        34802
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 76278,
+     "name": "Nonmoa Lake Talisman",
+     "note": "Hint: Kill the Champion Krait Witch in Timberline Falls.During [Group Event] Kill the krait witch (60) atop Sipedon Deeps — !function(){const t=document.getElementById('gamelink-3');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in Nonmoa Lake, west of Coil Waypoint — !function(){const t=document.getElementById('gamelink-4');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "de:Nonmoa-See-Talisman\nes:Talismán del Lago Sinmoa\nfr:Talisman du Lac Nonmoa",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [
+      "Kill the krait witch"
+     ],
+     "npcs": [
+      "Champion Krait Witch"
+     ],
+     "places": [
+      "Sipedon Deeps",
+      "Nonmoa Lake"
+     ],
+     "spots": [
+      {
+       "name": "Champion Krait Witch",
+       "zone": "Timberline Falls",
+       "coords": [
+        53380,
+        37083
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the krait witch",
+       "zone": "Timberline Falls",
+       "coords": [
+        53346,
+        37051
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Sipedon Deeps",
+       "zone": "Timberline Falls",
+       "coords": [
+        53331,
+        37057
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 77228,
+     "name": "Viathan Lake Talisman",
+     "note": "Hint: Kill the Krait Blood Witch in Kessex Hills.During [Group Event] Stop the krait blood witch (23) in the Lair of the Seawitch — !function(){const t=document.getElementById('gamelink-5');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length under Viathan Lake.",
+     "acquisition": "de:Viathan-See-Talisman\nes:Talismán del Lago Viathano\nfr:Talisman du Lac de Viathan",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [
+      "Stop the krait blood witch"
+     ],
+     "npcs": [
+      "The Blood Witch"
+     ],
+     "places": [
+      "Lair of the Seawitch",
+      "Viathan Lake"
+     ],
+     "spots": [
+      {
+       "name": "Stop the krait blood witch",
+       "zone": "Kessex Hills",
+       "coords": [
+        43444,
+        31754
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "The Blood Witch",
+       "zone": "Kessex Hills",
+       "coords": [
+        43477,
+        31792
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Lair of the Seawitch",
+       "zone": "Kessex Hills",
+       "coords": [
+        43460,
+        31785
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 72141,
+     "name": "Mire Sea Talisman",
+     "note": "Hint: Kill the Champion Krait Hypnoss in Mount Maelstrom.During [Group Event] Defeat the champion (68) atop Restless Deeps — !function(){const t=document.getElementById('gamelink-6');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in The Mire Sea.",
+     "acquisition": "de:Morastmeer-Talisman\nes:Talismán del Mar de Fango\nfr:Talisman de la Mer de fange",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Defeat the champion (Champion Krait Hypnoss, Mount Maelstrom)"
+     ],
+     "npcs": [],
+     "places": [
+      "Restless Deeps",
+      "The Mire Sea"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the champion (Champion Krait Hypnoss, Mount Maelstrom)",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53369,
+        39421
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Restless Deeps",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53220,
+        39212
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 73250,
+     "name": "Risen Krait Talisman",
+     "note": "Hint: Kill a Veteran or Champion Risen Krait Hypnoss.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 71244,
+     "name": "Wrathwave Deeps Talisman",
+     "note": "Hint: Kill the Champion Krait Hypnoss in Sparkfly Fen.During [Group Event] Defeat the champion (64) atop Wrathwave Deeps — !function(){const t=document.getElementById('gamelink-7');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in the Splintered Coast, southwest of Brooloonu Waypoint — !function(){const t=document.getElementById('gamelink-8');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Dropped by the Champion Krait Hypnoss during Defeat the champion (Champion Krait Hypnoss, Sparkfly Fen) that occurs atop  in the Splintered Coast, southwest of Brooloonu Waypoint in Sparkfly Fen.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [
+      "Defeat the champion (Champion Krait Hypnoss, Sparkfly Fen)"
+     ],
+     "npcs": [
+      "Champion Krait Hypnoss"
+     ],
+     "places": [
+      "Wrathwave Deeps",
+      "Splintered Coast"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the champion (Champion Krait Hypnoss, Sparkfly Fen)",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48197,
+        38005
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Wrathwave Deeps",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48161,
+        38009
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 73164,
+     "name": "Kraitkin Vol. 3",
+     "note": "Hint: Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Kraitkin, Band 3\nes:Kraitkin, volumen 3\nfr:Sandekrait vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 74468,
+     "name": "Perfected Trident",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1970 @@
+{
+ "weapon": "Howler",
+ "generatedAt": "2026-12-12T16:53:41.293Z",
+ "collections": [
+  {
+   "achievementId": 2270,
+   "part": 1,
+   "name": "Howler I: The Experimental Warhorn",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72495,
+     "name": "Wolf Totem",
+     "note": "Recipe purchased from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 76341,
+     "name": "Armadillo Pelt",
+     "note": "Killing an armadillo while transformed by the Wolf Totem.Armadillos can be found east of Apostate Waypoint — !function(){const t=document.getElementById('gamelink-1');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing an armadillo while transformed by the Wolf Totem.\nde:Gürteltierbalg\nes:Piel de armadillo\nfr:Peau de tatou",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Armadillo"
+     ],
+     "places": [
+      "Apostate Wastes"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 74533,
+     "name": "Bull Pelt",
+     "note": "Killing a bull while transformed by the Wolf Totem.One bull can be found next to Veska Bladesinger.",
+     "acquisition": "Killing a bull while transformed by the Wolf Totem.",
+     "zones": [
+      "Brisban Wildlands",
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [
+      "Bull (ambient creature)",
+      "Veska Bladesinger"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Veska Bladesinger",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57369,
+        29232
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 70539,
+     "name": "Chicken Pelt",
+     "note": "Killing a chicken while transformed by the Wolf Totem.A lot of chickens can be found south of Vale Waypoint — !function(){const t=document.getElementById('gamelink-2');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a chicken while transformed by the Wolf Totem.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Chicken (ambient creature)"
+     ],
+     "places": [
+      "Altar Brook Vale"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 71052,
+     "name": "Crab Legs",
+     "note": "Killing a crab while transformed by the Wolf Totem.A lot of crabs can be found at Nightguard Waypoint — !function(){const t=document.getElementById('gamelink-3');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a crab while transformed by the Wolf Totem.",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Crab"
+     ],
+     "places": [
+      "Nightguard Beach"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 75319,
+     "name": "Crow Feather",
+     "note": "Killing a crow while transformed by the Wolf Totem.A lot of crows can be found around Dolyak's Rest.",
+     "acquisition": "Killing a crow while transformed by the Wolf Totem.",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Crow"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Dolyak's Rest",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        49181,
+        28222
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74517,
+     "name": "Deer Pelt",
+     "note": "Killing a deer while transformed by the Wolf Totem.Some deers can be found right on Afgar's Waypoint — !function(){const t=document.getElementById('gamelink-4');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a deer or sickly deer while transformed by the Wolf Totem.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Deer",
+      "Sickly Deer (ambient creature)"
+     ],
+     "places": [
+      "Refuge Peak"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 73338,
+     "name": "Eagle Tail Feather",
+     "note": "Killing an eagle while transformed by the Wolf Totem.Some eagles can be found around Vanjir's Stead Waypoint — !function(){const t=document.getElementById('gamelink-5');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing an eagle while transformed by the Wolf Totem.\nde:Adler-Schwanzfeder\nes:Pluma de cola de águila\nfr:Plume de queue d'aigle",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Eagle"
+     ],
+     "places": [
+      "Venison Pass"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72410,
+     "name": "Frog Legs",
+     "note": "Killing a frog while transformed by the Wolf Totem.A lot of frogs can be found around Deathroot Shack — !function(){const t=document.getElementById('gamelink-6');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a frog while transformed by the Wolf Totem.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Frog"
+     ],
+     "places": [
+      "Deathroot Shack"
+     ],
+     "spots": [
+      {
+       "name": "Deathroot Shack",
+       "zone": "Queensdale",
+       "coords": [
+        44911,
+        29856
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 74395,
+     "name": "Hawk Feather",
+     "note": "Killing a hawk while transformed by the Wolf Totem.Randomly found in arid areas throughout Ascalon.",
+     "acquisition": "Killing a hawk while transformed by the Wolf Totem.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Hawk (ambient creature)"
+     ],
+     "places": [
+      "Ascalon"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76099,
+     "name": "Lightning Bug Legs",
+     "note": "Killing a lightning bug while transformed by the Wolf Totem.A lot of lightning bugs can be found around Anthill Waypoint — !function(){const t=document.getElementById('gamelink-7');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a lightning bug while transformed by the Wolf Totem.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Lightning Bug"
+     ],
+     "places": [
+      "The Anthill"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 74228,
+     "name": "Mosquito Wings",
+     "note": "Killing a mosquito while transformed by the Wolf Totem.Some mosquitoes can be found around Jeztar Falls Waypoint — !function(){const t=document.getElementById('gamelink-8');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a mosquito while transformed by the Wolf Totem.\nde:Moskitoflügel\nes:Alas de mosquito\nfr:Ailes de moustique",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Mosquito (ambient creature)"
+     ],
+     "places": [
+      "Jeztar Falls"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74641,
+     "name": "Osprey Feather",
+     "note": "Killing an osprey while transformed by the Wolf Totem.A lot of ospreys can be found north of Artergon Waypoint — !function(){const t=document.getElementById('gamelink-9');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing an osprey while transformed by the Wolf Totem.\nde:Fischadlerfeder\nes:Pluma de águila pescadora\nfr:Plume de balbuzard",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Osprey"
+     ],
+     "places": [
+      "Artergon Woods"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 74514,
+     "name": "Pig Hide",
+     "note": "Killing a pig while transformed by the Wolf Totem.A lot of pigs can be found east of Triskell Quay — !function(){const t=document.getElementById('gamelink-10');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a pig while transformed by the Wolf Totem",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Pig (ambient creature)"
+     ],
+     "places": [
+      "Triskell Quay"
+     ],
+     "spots": [
+      {
+       "name": "Triskell Quay",
+       "zone": "Kessex Hills",
+       "coords": [
+        44379,
+        31716
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 74454,
+     "name": "Rabbit Pelt",
+     "note": "Killing a rabbit while transformed by the Wolf Totem.Rabbits can be found everywhere.",
+     "acquisition": "Killing a rabbit while transformed by the Wolf Totem.\nde:Kaninchenfell\nes:Piel de conejo\nfr:Peau de lapin",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Rabbit"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 73426,
+     "name": "Raccoon Pelt",
+     "note": "Killing a racoon while transformed by the Wolf Totem.A lot of raccoons can be found above the Provernic Crypt area.",
+     "acquisition": "Killing a raccoon while transformed by the Wolf Totem.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Raccoon"
+     ],
+     "places": [
+      "Provernic Crypt"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 74149,
+     "name": "Rat Tail",
+     "note": "Killing a rat while transformed by the Wolf Totem.A lot of rats can be found at Grey Gritta's Waypoint — !function(){const t=document.getElementById('gamelink-11');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a rat while transformed by the Wolf Totem.",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Rat"
+     ],
+     "places": [
+      "Wildspine Hills"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 77154,
+     "name": "Raven Feather",
+     "note": "Killing a raven while transformed by the Wolf Totem.A lot of ravens can be found around Deathroot Shack — !function(){const t=document.getElementById('gamelink-12');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a duck or raven while transformed by the Wolf Totem.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Raven (ambient creature)",
+      "Duck (ambient creature)"
+     ],
+     "places": [
+      "Deathroot Shack"
+     ],
+     "spots": [
+      {
+       "name": "Deathroot Shack",
+       "zone": "Queensdale",
+       "coords": [
+        44911,
+        29856
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 74613,
+     "name": "Snowy Owl Feather",
+     "note": "Killing a snow owl while transformed by the Wolf Totem.Some snow owls can be found north of Darkriven Waypoint — !function(){const t=document.getElementById('gamelink-13');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a snow owl while transformed by the Wolf Totem.",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Snow Owl"
+     ],
+     "places": [
+      "Darkriven Bluffs"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 72621,
+     "name": "Sparkfly Wings",
+     "note": "Killing a sparkfly while transformed by the Wolf Totem.A lot of sparkflies can be found around Deathroot Shack — !function(){const t=document.getElementById('gamelink-14');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a dragonfly or sparkfly while transformed by the Wolf Totem.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Sparkfly",
+      "Dragonfly (ambient creature)"
+     ],
+     "places": [
+      "Deathroot Shack"
+     ],
+     "spots": [
+      {
+       "name": "Deathroot Shack",
+       "zone": "Queensdale",
+       "coords": [
+        44911,
+        29856
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 76851,
+     "name": "Spider Legs",
+     "note": "Killing a spider while transformed by the Wolf Totem.A lot of spiders can be found inside the north cave in the Altar's Windings area.",
+     "acquisition": "Killing a spider while transformed by the Wolf Totem.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Spider (ambient creature)"
+     ],
+     "places": [
+      "Altar's Windings"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 76154,
+     "name": "Tropical Feather",
+     "note": "Killing a tropical bird while transformed by the Wolf Totem.Some tropical birds can be found around Pearl Islet Waypoint — !function(){const t=document.getElementById('gamelink-15');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Killing a tropical bird while transformed by the Wolf Totem.\nde:Tropenvogelfeder\nes:Pluma tropical\nfr:Plume tropicale",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Tropical Bird"
+     ],
+     "places": [
+      "Pearl Islet"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2588,
+   "part": 2,
+   "name": "Howler II: The Perfected Warhorn",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73358,
+     "name": "Basic Elder Wood Warhorn Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Elder Wood Warhorn to a Master Huntsman after unlocking the Howler II: The Perfected Warhorn collection.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75715,
+     "name": "The Art of Woodworking: Horn Edition",
+     "note": "Speak to a Master Huntsman to discover the art of woodworking.",
+     "acquisition": "Trade the following to a Master Huntsman after completing the Basic Elder Wood Warhorn Requisition:\n5 Bronze Horns\n5 Iron Horns\n5 Steel Horns\n5 Darksteel Horns\n5 Mithril Horns\n5 Orichalcum Horns\n1 Deldrimor Steel Horn\nde:Die Kunst des Schnitzens: Horn-Ausgabe\nes:El arte de la carpintería: Edición para cuerno\nfr:L'art de la menuiserie : édition du cor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 72623,
+     "name": "Balanced Horn",
+     "note": "Speak to a Master Huntsman to discover the secret to balancing a horn.",
+     "acquisition": "de:Ausbalanciertes Horn\nes:Cuerno equilibrado\nfr:Cor de guerre équilibré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73342,
+     "name": "The Art of Forging: Warhorn Mouthpiece Edition",
+     "note": "Speak to a Master Huntsman to discover the art of forging.",
+     "acquisition": "Trade the following to a Master Huntsman after completing the Basic Elder Wood Warhorn Requisition:\n5 Bronze Warhorn Mouthpieces\n5 Iron Warhorn Mouthpieces\n5 Steel Warhorn Mouthpieces\n5 Darksteel Warhorn Mouthpieces\n5 Mithril Warhorn Mouthpieces\n5 Orichalcum Warhorn Mouthpieces\n1 Deldrimor Steel Warhorn Mouthpiece\nde:Die Kunst des Schmiedens: Kriegshornmundstück-Ausgabe\nes:El arte de la forja: Edición para boquilla de cuerno de guerra\nfr:Travail du métal : édition de l'embouchoir de cor de guerre",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 74428,
+     "name": "Weighted Warhorn Mouthpiece",
+     "note": "Speak to a Master Huntsman to discover the secret to weighting a warhorn mouthpiece.",
+     "acquisition": "de:Gewichtetes Kriegshornmundstück\nes:Boquilla de cuerno de guerra con peso\nfr:Embouchoir de cor de guerre lesté",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 75700,
+     "name": "Superior Warhorn Forging Tools",
+     "note": "Speak to a Master Huntsman to learn the secrets of superior forging tools.",
+     "acquisition": "de:Überlegene Kriegshorn-Schmiedewerkzeuge\nes:Herramientas para forjar cuernos de guerra superiores\nfr:Outil de forge de cor de guerre supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 71588,
+     "name": "Desert Magics: Warhorn Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "Acquired from from Scholar Mossi only after crafting the Howl Experiment.\nde:Wüstenmagie: Kriegshorn-Ausgabe\nes:Magia del desierto: Edición para cuerno de guerra\nfr:La magie du désert : édition du cor de guerre",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 74739,
+     "name": "Jungle Magics: Warhorn Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "Available after crafting the Howl Experiment.\nde:Dschungelmagie: Kriegshorn-Ausgabe\nes:Magia de la selva: Edición para cuerno de guerra\nfr:La magie de la jungle : édition du cor de guerre",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73400,
+     "name": "Old World Magics: Warhorn Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "Available only after crafting the Howl Experiment.\nde:Altweltmagie: Kriegshorn-Ausgabe\nes:Magia del viejo mundo: Edición para cuerno de guerra\nfr:La magie du vieux monde : édition du cor de guerre",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 73376,
+     "name": "Ancient Water Magics: Warhorn Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "Available after crafting the Howl Experiment.\nde:Uralte Wassermagie: Kriegshorn-Ausgabe\nes:Magia de agua antigua: Edición para cuerno de guerra\nfr:La magie de l'eau ancienne : édition du cor de guerre",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76902,
+     "name": "Stabilizing Magics: Warhorn Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "Available after crafting the Howl Experiment.\nde:Stabilisierende Magie: Kriegshorn-Ausgabe\nes:Magia estabilizadora: Edición para cuerno de guerra\nfr:La magie stabilisatrice : édition du cor de guerre",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 75209,
+     "name": "Howler Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Howl Experiment and training the Magister of Legends mastery.\nde:Heuler, Band 2\nes:Aullador, volumen 2\nfr:Brame vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 71345,
+     "name": "Howl Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2260,
+   "part": 3,
+   "name": "Howler III: Howl",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73053,
+     "name": "Raven's Wisdom",
+     "note": "Hint: Kneel before the Ravenbeak Shrine in Lornar's Pass.",
+     "acquisition": "Awarded automatically when characters kneel in front of the Ravenbeak Shrine in Lornar's Pass\nde:Weisheit des Raben\nes:Sabiduría del Cuervo\nfr:Sagesse du Corbeau",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ravenbeak Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Ravenbeak Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50825,
+        30574
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 72340,
+     "name": "Snow Leopard's Grace",
+     "note": "Hint: Kneel before the Leopardshadow Shrine in Lornar's Pass.",
+     "acquisition": "This item is awarded automatically when players kneel in front of Leopardshadow Shrine in Lornar's Pass.\nde:Anmut der Schneeleopardin\nes:Gracia de la Pantera de las Nieves\nfr:Grâce de la panthère des neiges",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Leopardshadow Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Leopardshadow Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51278,
+        30155
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 72669,
+     "name": "Lost Spirit's Memory",
+     "note": "Hint: Kneel before the monuments in the Lost Spirits' Hallow in Hoelbrak.",
+     "acquisition": "This item is awarded automatically when players kneel in front of Lost Spirits' Hallow in Hoelbrak.\nde:Erinnerung des Verirrten Geists\nes:Memoria del Espíritu Perdido\nfr:Mémoire des Esprits perdus",
+     "zones": [
+      "Hoelbrak"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Lost Spirits' Hallow"
+     ],
+     "spots": [
+      {
+       "name": "Lost Spirits' Hallow",
+       "zone": "Hoelbrak",
+       "coords": [
+        54352,
+        30685
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 75948,
+     "name": "Wolf's Ferocity",
+     "note": "Hint: Kneel before the Wolfpaw Shrine in Lornar's Pass",
+     "acquisition": "This item is awarded automatically when players kneel in front of Wolfpaw Shrine in Lornar's Pass.\nde:Wildheit des Wolfs\nes:Ferocidad del Lobo\nfr:Férocité du loup",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wolfpaw Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Wolfpaw Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51492,
+        34329
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 76337,
+     "name": "Owl's Respect",
+     "note": "Hint: Find the lost spirit of the owl high atop the Owl's Abattoir in Snowden Drifts.",
+     "acquisition": "Walking up to the Owl Spirit found on top of the Owl Lodge in Snowden Drifts. When viewed on the world map, the owl is at the bottom of the lowercase \"a\" in \"Abattoir\".",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Owl's Abattoir",
+      "Owl Lodge"
+     ],
+     "spots": [
+      {
+       "name": "Owl Lodge",
+       "zone": "Snowden Drifts",
+       "coords": [
+        54219,
+        29393
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 74469,
+     "name": "Bear's Strength",
+     "note": "Hint: Prove your strength by defeating the Spirit of Bear at Bear's Jaws Shrine in Dredgehaunt Cliffs.",
+     "acquisition": "de:Stärke der Bärin\nes:Fuerza del Oso\nfr:Force de l'Ourse",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Bear Spirit"
+     ],
+     "places": [
+      "Bear's Jaws Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Veteran Bear Spirit",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52524.9,
+        32637.7
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Bear's Jaws Shrine",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52534,
+        32623
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 71834,
+     "name": "Spirit's Tenacity",
+     "note": "Hint: Found in the treasure chest of Shaman's Rookery in Wayfarer Foothills.",
+     "acquisition": "de:Beharrlichkeit des Geists\nes:Tenacidad del espíritu\nfr:Ténacité de l'esprit",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Shaman's Rookery"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75805,
+     "name": "Bria's Menace",
+     "note": "Hint: Defeat Bria to rescue the captured charr cubs in the Hellion Forest of Iron Marches.",
+     "acquisition": "",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [
+      "Defeat Bria to rescue the captured cubs"
+     ],
+     "npcs": [],
+     "places": [
+      "Hellion Forest"
+     ],
+     "spots": [
+      {
+       "name": "Defeat Bria to rescue the captured cubs",
+       "zone": "Iron Marches",
+       "coords": [
+        61749,
+        29033
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 74779,
+     "name": "Underworld Shadow",
+     "note": "Hint: Found in the treasure chest after defeating the Shadow Behemoth in Queensdale.",
+     "acquisition": "de:Unterwelt-Schatten\nes:Sombra del Inframundo\nfr:Ténèbres de l'Outre-monde",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Defeat the shadow behemoth"
+     ],
+     "npcs": [
+      "Shadow Behemoth"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the shadow behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Shadow Behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 72817,
+     "name": "Weyandt's Greed",
+     "note": "Hint: Found among Weyandt's treasure in Lion's Arch.",
+     "acquisition": "de:Weyandts Gier\nes:Avaricia de Weydant\nfr:Avidité de Weyandt",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Captain Weyandt"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Captain Weyandt",
+       "zone": "Lion's Arch",
+       "coords": [
+        50104.6,
+        32158.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 71288,
+     "name": "Lost Spirit's Bafflement",
+     "note": "Hint: Confuse one of the Lost Spirits in the Valley of Gwaun in Mount Maelstrom while disguised as an animal.",
+     "acquisition": "Talk to Drysdan while the event Disguise yourself and gather special roots for Drysdan's medicine is up to transform into an animal. Once the disguise is active, talk to a Lost Spirit to acquire the trophy.\nde:Verblüffung des Verirrten Geists\nes:Desconcierto del Espíritu Perdido\nfr:Confusion des Esprits perdus",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Disguise yourself and gather special roots for Drysdan's medicine"
+     ],
+     "npcs": [
+      "Lost Spirit",
+      "Drysdan"
+     ],
+     "places": [
+      "Valley of Gwaun"
+     ],
+     "spots": [
+      {
+       "name": "Valley of Gwaun",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        52043,
+        38152
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Drysdan",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        52193.2,
+        38109.7
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Disguise yourself and gather special roots for Drysdan's medicine",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        52103,
+        38185
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 71869,
+     "name": "Ghostly Pirate Token",
+     "note": "Hint: Found on Veteran Captain Ferrine in the Fort Cadence ruins in Sparkfly Fen.",
+     "acquisition": "",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Captain Ferrine"
+     ],
+     "places": [
+      "Fort Cadence"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 75563,
+     "name": "Spirit's Lamentation",
+     "note": "Hint: Found in the treasure chest of Human's Lament in the Plains of Ashford.",
+     "acquisition": "Found in the chest of Human's Lament in the Plains of Ashford.\nThe chest is in the caves northeast of the vista.\nde:Klage des Geists\nes:Lamento del espíritu\nfr:Lamentation de l'esprit",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Human's Lament"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 73833,
+     "name": "Ghostly Spite",
+     "note": "Hint: Found in the treasure chest in the Old Oola Lab in Metrica Province.",
+     "acquisition": "Found inside a chest at the end of the Old Oola Lab mini-dungeon. The start of the dungeon is found north of Akk Wilds Waypoint, towards the hero challenge.\nThere is a Matrix Imprint Lock which can be opened with an Energy Crystal after speaking to Researcher Orl about it. You can buy the Energy Crystal off the Trading Post, or kill random foes in the area in order to obtain in and gain access to the lab.\nIf you have the springer mount, it's possible to get to the chest (northeast of the Akk Wilds Waypoint) without going through the mini-dungeon.\nde:Geisterhafte Tücke\nes:Rencor fantasmal\nfr:Rancune du fantôme",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Old Oola Lab"
+     ],
+     "spots": [
+      {
+       "name": "Old Oola Lab",
+       "zone": "Metrica Province",
+       "coords": [
+        42046,
+        35525
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Energy Crystal",
+       "how": null
+      }
+     ],
+     "methods": [
+      "dungeon",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 72453,
+     "name": "Spirit's Sorrow",
+     "note": "Hint: Found on the Lady in White in the Shaemoor graveyard in Queensdale.",
+     "acquisition": "de:Kummer des Geists\nes:Pesar del espíritu\nfr:Chagrin de l'esprit",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Lady in White"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Lady in White",
+       "zone": "Queensdale",
+       "coords": [
+        44209,
+        28407
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 72608,
+     "name": "Ghostly Outlook",
+     "note": "Hint: Become ghostly from consuming a Strawberry Ghost.",
+     "acquisition": "Consume a Strawberry Ghost. You may need to consume multiple since it only has a chance to apply the ghost effect.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 76440,
+     "name": "Jotun's Remembrance",
+     "note": "Hint: Found on the Veteran Jotun Spirit at Theign Kenning in Dredgehaunt Cliffs.",
+     "acquisition": "Dropped by the Veteran Jotun Spirit found near the Jotun Holy Site at the Theign Spiritwalk area in Dredgehaunt Cliffs.\nde:Jotuns Andenken\nes:Recuerdo de los jotun\nfr:Souvenir de Jotun",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Jotun Spirit"
+     ],
+     "places": [
+      "Theign Kenning",
+      "Theign Spiritwalk"
+     ],
+     "spots": [
+      {
+       "name": "Veteran Jotun Spirit",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53442.4,
+        32269.6
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Theign Kenning",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53506,
+        32287
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Jotun Holy Site",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53437,
+        32268
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 71054,
+     "name": "Phantom Restraint",
+     "note": "Hint: Found on the Veteran Fleshreaver that comes through the underworld portal in the Ghost Stones of Dredgehaunt Cliffs.",
+     "acquisition": "Defeat the Veteran Fleshreaver that spawns near the end of the event Protect Scholar Dane while she closes the portal.\nde:Phantomhafte Zurückhaltung\nes:Limitación de fantasma\nfr:Contrainte fantomatique",
+     "zones": [
+      "Queensdale",
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [
+      "Protect Scholar Dane while she closes the portal"
+     ],
+     "npcs": [
+      "Veteran Fleshreaver"
+     ],
+     "places": [
+      "Ghost Stones"
+     ],
+     "spots": [
+      {
+       "name": "Ghost Stones",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52692,
+        32353
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect Scholar Dane while she closes the portal",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52825,
+        32270
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 72168,
+     "name": "Spirit Essence",
+     "note": "Hint: Dropped by the ghosts and shades around the Temple of the Ages in Queensdale.",
+     "acquisition": "de:Geister-Essenz\nes:Esencia espiritual\nfr:Essence spirituelle",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Temple of the Ages"
+     ],
+     "spots": [
+      {
+       "name": "Temple of the Ages",
+       "zone": "Queensdale",
+       "coords": [
+        45151,
+        29776
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 74688,
+     "name": "Underworld Essence",
+     "note": "Hint: Commune with the Grenth's Door place of power in Lornar's Pass.",
+     "acquisition": "Obtained from the Grenth's Door hero challenge.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grenth's Door (object)",
+       "zone": "Lornar's Pass",
+       "coords": [
+        52087,
+        32229
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 76747,
+     "name": "Longbow's Vengeance",
+     "note": "Hint: Found on the Champion Demagogue in the Aurora Glade ruins of Brisban Wildlands.",
+     "acquisition": "",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Demagogue"
+     ],
+     "places": [
+      "Aurora's Remains"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 76357,
+     "name": "Greywind's Restlessness",
+     "note": "Hint: Witness the ghost of Captain Greywind appear at Ascalon Settlement graveyard in Gendarran Fields.",
+     "acquisition": "Stand near Captain Greywind's Gravestone in the graveyard on the southern end of Ascalon Settlement when his ghost appears. His ghost will appear throughout nighttime, shortly after Gravedigger Ukon sits under the nearby tree.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Captain Greywind",
+      "Gravedigger Ukon"
+     ],
+     "places": [
+      "Ascalon Settlement"
+     ],
+     "spots": [
+      {
+       "name": "Captain Greywind",
+       "zone": "Gendarran Fields",
+       "coords": [
+        47457.5,
+        29893.2
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Gravestone (Ascalon Settlement)",
+       "zone": "Gendarran Fields",
+       "coords": [
+        47457.5,
+        29893.2
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Gravedigger Ukon",
+       "zone": "Gendarran Fields",
+       "coords": [
+        47457.3,
+        29899.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 73505,
+     "name": "Cicely's Concern",
+     "note": "Hint: Talk to the ghost of Cicely Otterly in the Shaemoor farms of Queensdale when she appears at night.",
+     "acquisition": "The trophy is given to you after talking to Cicely Otterly during the night. She can be found near her gravestone west of Mepi's Moa Ranch in Queensdale.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Cicely Otterly"
+     ],
+     "places": [
+      "Village of Shaemoor",
+      "Mepi's Moa Ranch"
+     ],
+     "spots": [
+      {
+       "name": "Cicely Otterly",
+       "zone": "Queensdale",
+       "coords": [
+        42684,
+        28695
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Mepi's Moa Ranch",
+       "zone": "Queensdale",
+       "coords": [
+        42846,
+        28729
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 75063,
+     "name": "Aliyana's Peace",
+     "note": "Hint: Loot Aliyana's Locket from risen[sic] around Murkvale in Mount Maelstrom, and return it to Crusader Aliyana.",
+     "acquisition": "This item is awarded automatically when players return Aliyana's Locket to Crusader Aliyana.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Crusader Aliyana"
+     ],
+     "places": [
+      "Murkvale"
+     ],
+     "spots": [
+      {
+       "name": "Crusader Aliyana",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        50875,
+        39703
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 73021,
+     "name": "Dwayna's Purity",
+     "note": "Hint: Found on Tenad the Faithful in the Ruins of Holy Demetra in Harathi Hinterlands.",
+     "acquisition": "de:Dwaynas Reinheit\nes:Pureza de Dwayna\nfr:Pureté de Dwayna",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Tenad the Faithful"
+     ],
+     "places": [
+      "Ruins of Holy Demetra"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 71319,
+     "name": "Terebinth's Calm",
+     "note": "Hint: Purchased from the Heart of the Terebinth when not controlled by Nightmare Court.",
+     "acquisition": "Purchase from the  Veteran Heart of the Terebinth after completing Recover the Revered Terebinth from the Nightmare Court at  in Nemeton Grove, Brisban Wildlands, north of Watchful Source Waypoint.",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [
+      "Recover the Revered Terebinth from the Nightmare Court"
+     ],
+     "npcs": [
+      "Veteran Heart of the Terebinth"
+     ],
+     "places": [
+      "Nemeton Grove"
+     ],
+     "spots": [
+      {
+       "name": "Veteran Heart of the Terebinth",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41781,
+        32167
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Recover the Revered Terebinth from the Nightmare Court",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41783,
+        32169
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 72011,
+     "name": "Anton's Dedication",
+     "note": "Hint: Talk to the ghost of Anton in Snowblind Peaks in Gendarran Fields.",
+     "acquisition": "This item is awarded automatically when players finish talking to the ghost of Anton.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Anton"
+     ],
+     "places": [
+      "Snowblind Peaks"
+     ],
+     "spots": [
+      {
+       "name": "Anton",
+       "zone": "Gendarran Fields",
+       "coords": [
+        49794,
+        29099
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 71033,
+     "name": "Melandru's Touch",
+     "note": "Hint: Return the arboreal spirit to its husk, and drive away the hylek near Fort Koga in Brisban Wildlands.",
+     "acquisition": "",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [
+      "Return the arboreal spirit to its husk, and drive away the hylek"
+     ],
+     "npcs": [],
+     "places": [
+      "Koga Ruins"
+     ],
+     "spots": [
+      {
+       "name": "Return the arboreal spirit to its husk, and drive away the hylek",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        40048,
+        33005
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 73730,
+     "name": "Dolyak's Mourning",
+     "note": "Hint: Defeat the ghost of Veteran \"Slick\" Ricki to purify the Dolyak's Rest holy grounds in Harathi Hinterlands.",
+     "acquisition": "",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran \"Slick\" Ricki"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Veteran \"Slick\" Ricki",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        49355.91,
+        28293.42
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Dolyak's Rest",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        49181,
+        28222
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 71988,
+     "name": "Ghostly Perspective",
+     "note": "Hint: Become ghostly from consuming an omnomberry ghost.",
+     "acquisition": "Consume an Omnomberry Ghost and have it apply its ghost effect. You may need to consume multiple because it only has a chance to apply the ghost effect.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 72944,
+     "name": "Fawcett's Excess",
+     "note": "Hint: Found among the treasure of Fawcett's Bounty in Harathi Hinterlands.",
+     "acquisition": "Found in the Magnificent Chest at the end of Fawcett's Bounty jumping puzzle.\nde:Fawcetts Übermaß\nes:Exceso de Fawcett\nfr:Excès de Fawcett",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Fawcett's Bounty"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 31,
+     "itemId": 76400,
+     "name": "Malchor's Devotion",
+     "note": "Hint: Found after cleansing the Cathedral of Zephyrs.",
+     "acquisition": "Dropped by the Statue of Dwayna during the Defeat the possessed statue of Dwayna event.\nIt can also be acquired by protecting the temple from either the Risen Priestess of Dwayna or the Risen Lieutenant.\nde:Malchors Hingabe\nes:Devoción de Malchor\nfr:Dévotion de Malchor",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Defeat the possessed statue of Dwayna",
+      "Protect the Cathedral of Zephyrs (Risen Priestess of Dwayna)",
+      "Protect the Cathedral of Zephyrs (Risen Lieutenant)"
+     ],
+     "npcs": [
+      "Statue of Dwayna (NPC)"
+     ],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the possessed statue of Dwayna",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44778,
+        40631
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the Cathedral of Zephyrs (Risen Priestess of Dwayna)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44825,
+        40925
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the Cathedral of Zephyrs (Risen Lieutenant)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44825,
+        40925
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 32,
+     "itemId": 71401,
+     "name": "Wolf's Loyalty",
+     "note": "Hint: Purchased from Shaman Vigmarr after honoring the Spirit of Wolf.",
+     "acquisition": "de:Treue des Wolfs\nes:Lealtad del Lobo\nfr:Loyauté du Loup",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Shaman Vigmarr"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Shaman Vigmarr",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55515,
+        31766
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 33,
+     "itemId": 71310,
+     "name": "Howler Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Heuler, Band 3\nes:Aullador, volumen 3\nfr:Brame vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 34,
+     "itemId": 74010,
+     "name": "Perfected Warhorn",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

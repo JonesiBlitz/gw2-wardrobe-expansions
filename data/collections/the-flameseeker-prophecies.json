@@ -1,0 +1,1910 @@
+{
+ "weapon": "The Flameseeker Prophecies",
+ "generatedAt": "2026-12-12T16:54:05.258Z",
+ "collections": [
+  {
+   "achievementId": 2479,
+   "part": 1,
+   "name": "The Flameseeker Prophecies I: The Experimental Shield",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 74973,
+     "name": "Anthology of Villains",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 76441,
+     "name": "Molten Alliance",
+     "note": "Bring an Anthology of Villains to the defeat of the leaders of the Molten Alliance in the Molten Boss Fractal.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of the leaders of the Molten Alliance in the Molten Boss Fractal.\nes:Alianza Fundida (trofeo)",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Molten Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 75031,
+     "name": "Mai Trin",
+     "note": "Bring an Anthology of Villains to the defeat of Mai Trin in her boss fractal.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of Mai Trin in her boss fractal.\nes:Mai Trin (trofeo)",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Mai Trin"
+     ],
+     "places": [
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73082,
+     "name": "The Flameseeker",
+     "note": "Bring an Anthology of Villains to examine the Broken Mursaat Statue at the top of the Vizier's Tower in the Straits of Devastation.",
+     "acquisition": "Bring an Anthology of Villains to examine the Broken Mursaat Statue at the top of the Vizier's Tower in the Straits of Devastation.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Vizier's Tower"
+     ],
+     "spots": [
+      {
+       "name": "Broken Mursaat Statue",
+       "zone": "Straits of Devastation",
+       "coords": [
+        49187,
+        40678
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 72207,
+     "name": "Taidha Covington",
+     "note": "Bring an Anthology of Villains to the defeat of Taidha Covington on Laughing Gull Island in Bloodtide Coast.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of Taidha Covington on Laughing Gull Island in Bloodtide Coast.\nes:Taidha Covington (trofeo)",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Admiral Taidha Covington"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 72775,
+     "name": "Drakin Cinderspire",
+     "note": "Bring an Anthology of Villains to the defeat of Drakin Cinderspire in the Scorchlands of Iron Marches.",
+     "acquisition": "With the Anthology of Villains in inventory, defeat Champion Drakin Cinderspire during Defeat the fire shaman and his minions in the Scorchlands of Iron Marches.\nes:Drakin Agujaceniza (trofeo)",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [
+      "Defeat the fire shaman and his minions"
+     ],
+     "npcs": [
+      "Champion Drakin Cinderspire"
+     ],
+     "places": [
+      "Scorchlands"
+     ],
+     "spots": [
+      {
+       "name": "Champion Drakin Cinderspire",
+       "zone": "Iron Marches",
+       "coords": [
+        60177,
+        26022
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the fire shaman and his minions",
+       "zone": "Iron Marches",
+       "coords": [
+        60177,
+        26022
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 71958,
+     "name": "The Breachmaker",
+     "note": "Bring an Anthology of Villains to examine the remains of Scarlet's ultimate machine in Lion's Arch.",
+     "acquisition": "Bring an Anthology of Villains to examine the Polarized Mega Drill Bit of The Breachmaker in Lion's Arch.\nes:El Agrietador (trofeo)",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Breachmaker"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 73725,
+     "name": "Draithor the Drill",
+     "note": "Bring an Anthology of Villains to the defeat of Draithor the Drill in the Blackroot Cut of Kessex Hills.",
+     "acquisition": "With the Anthology of Villains in inventory, defeat Champion Draithor the Drill in his cave in Kessex Hills, during Help Aria Venom slay Draithor the Drill or Slay Draithor before he experiments on captives.\nThe pre-event Free the Black Lion merchants before they reach Draithor's Demesnes will lead to either and occurs in Blackroot Cut on the road from the portal.",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [
+      "Help Aria Venom slay Draithor the Drill",
+      "Slay Draithor before he experiments on captives",
+      "Free the Black Lion merchants before they reach Draithor's Demesnes"
+     ],
+     "npcs": [
+      "Champion Draithor the Drill"
+     ],
+     "places": [
+      "Draithor's Demesnes",
+      "Blackroot Cut"
+     ],
+     "spots": [
+      {
+       "name": "Help Aria Venom slay Draithor the Drill",
+       "zone": "Kessex Hills",
+       "coords": [
+        45937,
+        30896
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Slay Draithor before he experiments on captives",
+       "zone": "Kessex Hills",
+       "coords": [
+        46050,
+        30989
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Free the Black Lion merchants before they reach Draithor's Demesnes",
+       "zone": "Kessex Hills",
+       "coords": [
+        45993,
+        30746
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 75682,
+     "name": "Krait Blood Witch",
+     "note": "Bring an Anthology of Villains to the defeat of the Krait Blood Witch in Viathan Lake, Kessex Hills.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of the Krait Blood Witch in Viathan Lake, Kessex Hills.\nes:Bruja de sangre krait (trofeo)",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "The Blood Witch"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "The Blood Witch",
+       "zone": "Kessex Hills",
+       "coords": [
+        43477,
+        31792
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 73437,
+     "name": "Demagogue",
+     "note": "Bring an Anthology of Villains to the defeat of the spirit of the Demagogue in Aurora's Remains in Brisban Wildlands.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of the spirit of the Demagogue in Aurora's Remains in Brisban Wildlands.\nes:Demagogo (trofeo)",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Demagogue"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 72565,
+     "name": "Terror-Seven Krewe Leader",
+     "note": "Bring an Anthology of Villains to the defeat of the Terror-Seven Krewe Leader and her pet Fluffy in Mount Maelstrom.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of the Terror-Seven Krewe Leader's pet Fluffy in Mount Maelstrom.\nDespite the description, you only need to defeat Fluffy. You don't need to be present for the Krewe Leader's defeat.\nes:Líder de la sociedad Séptimo Terror (trofeo)",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Terror-Seven Krewe Leader",
+      "Champion Fluffy"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Champion Terror-Seven Krewe Leader",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54035.5,
+        39759.1
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 73611,
+     "name": "Infinity Coil Commander",
+     "note": "Bring an Anthology of Villains to the defeat of the Infinity Coil Commander in Mount Maelstrom.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of the Infinity Coil Commander in Mount Maelstrom.\nes:Comandante de Espiral del Infinito (trofeo)",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Infinity Coil Commander"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 76538,
+     "name": "Svanir Shaman Chief",
+     "note": "Bring an Anthology of Villains to the defeat of the Svanir Shaman Chief at the Heart of Corruption in Wayfarer Foothills.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of the Champion Svanir Shaman Chief at the Heart of Corruption in Wayfarer Foothills.\nde:Schamanenoberhaupt der Svanir\nes:Jefe chamán Svanir (trofeo)\nfr:Chef chamane de Svanir",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Svanir Shaman Chief"
+     ],
+     "places": [
+      "Heart of Corruption"
+     ],
+     "spots": [
+      {
+       "name": "Champion Svanir Shaman Chief",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56082,
+        29387
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Heart of Corruption",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56139,
+        29381
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 74204,
+     "name": "Frainn",
+     "note": "Bring an Anthology of Villains to the defeat of Champion Frainn in the Great Oouo of Timberline Falls.",
+     "acquisition": "Bring an Anthology of Villains to the defeat of Champion Frainn in the Great Oouo of Timberline Falls.\nes:Frainn (trofeo)",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Frainn"
+     ],
+     "places": [
+      "The Great Oouo"
+     ],
+     "spots": [
+      {
+       "name": "The Great Oouo",
+       "zone": "Timberline Falls",
+       "coords": [
+        53819,
+        35920
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Villains",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2390,
+   "part": 2,
+   "name": "The Flameseeker Prophecies II: The Perfected Shield",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72081,
+     "name": "The Art of Forging: Shield Boss Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Weaponsmith:\nBronze Shield Boss (10)\nIron Shield Boss (10)\nSteel Shield Boss (10)\nDarksteel Shield Boss (10)\nMithril Shield Boss (10)\nOrichalcum Shield Boss (10)\nDeldrimor Steel Shield Boss (1)\nde:Die Kunst des Schmiedens: Schildbuckel-Ausgabe\nes:El arte de la forja: Edición para umbo de escudo\nfr:L'art de la forge : édition de l'ombon",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75674,
+     "name": "Weighted Shield Boss",
+     "note": "Speak to a Master Weaponsmith to learn the secret to weighting a shield boss.",
+     "acquisition": "de:Gewichteter Schildbuckel\nes:Umbo de escudo con peso\nfr:Ombon lesté",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 71855,
+     "name": "The Art of Forging: Shield Backing Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Weaponsmith:\nBronze Shield Backings (10)\nIron Shield Backings (10)\nSteel Shield Backings (10)\nDarksteel Shield Backings (10)\nMithril Shield Backings (10)\nOrichalcum Shield Backings (10)\nDeldrimor Steel Shield Backing (1)\nde:Die Kunst des Schmiedens: Schildstütze-Ausgabe\nes:El arte de la forja: Edición para embrazadura de escudo\nfr:L'art de la forge : édition du renfort de bouclier",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 76554,
+     "name": "Balanced Shield Backing",
+     "note": "Speak to a Master Weaponsmith to discover the secret to balancing a shield backing.",
+     "acquisition": "de:Ausbalancierte Schildstütze\nes:Embrazadura de escudo equilibrada\nfr:Renfort de bouclier équilibré",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 75168,
+     "name": "Superior Shield Forging Tools",
+     "note": "Speak to a Master Weaponsmith to learn the secrets of superior forging tools.",
+     "acquisition": "de:Überlegene Schild-Schmiedewerkzeuge\nes:Herramientas para forjar escudos superiores\nfr:Outil de forge de bouclier supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 70708,
+     "name": "Desert Magics: Shield Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Schild-Ausgabe\nes:Magia del desierto: Edición para escudo\nfr:La magie du désert : édition du bouclier",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 75400,
+     "name": "Jungle Magics: Shield Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Schild-Ausgabe\nes:Magia de la selva: Edición para escudo\nfr:La magie de la jungle : édition du bouclier",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 76916,
+     "name": "Old World Magics: Shield Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Schild-Ausgabe\nes:Magia del viejo mundo: Edición para escudo\nfr:La magie du vieux monde : édition du bouclier",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73531,
+     "name": "Ancient Water Magics: Shield Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Schild-Ausgabe\nes:Magia de agua antigua: Edición para escudo\nfr:La magie de l'eau ancienne : édition du bouclier",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 71313,
+     "name": "Herbal Magics: Shield Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Schild-Ausgabe\nes:Magia de hierbas: Edición para escudo\nfr:La magie des herbes : édition du bouclier",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 72288,
+     "name": "Stabilizing Magics: Shield Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Schild-Ausgabe\nes:Magia estabilizadora: Edición para escudo\nfr:La magie stabilisatrice : édition du bouclier",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 72329,
+     "name": "The Flameseeker Prophecies Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting The Chosen Experiment and training the Magister of Legends mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74275,
+     "name": "The Chosen Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2536,
+   "part": 3,
+   "name": "The Flameseeker Prophecies III: The Chosen",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75691,
+     "name": "The Hero Gwen's Story",
+     "note": "Bring an Anthology of Heroes to Gwen's Grave in Ebonhawke.",
+     "acquisition": "Interact with Gwen's Grave in Stronghold of Ebonhawke while you have an Anthology of Heroes in your inventory.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Stronghold of Ebonhawke"
+     ],
+     "spots": [
+      {
+       "name": "Gwen's Grave",
+       "zone": "Fields of Ruin",
+       "coords": [
+        62345,
+        35602
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Heroes",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 77081,
+     "name": "The Hero Kilroy's Story",
+     "note": "Bring an Anthology of Heroes to Kilroy Stonekin's grave in the ruins of the Granite Citadel in Dredgehaunt Cliffs.",
+     "acquisition": "Interact with the Kilroy Stonekin Memorial Headstone in the Granite Citadel while you have an Anthology of Heroes in your inventory.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Granite Citadel"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Heroes",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 74307,
+     "name": "The Sad End of Ascalon's Heroes",
+     "note": "Bring an Anthology of Heroes to the defeat of Ivor Trueshot, Armsman Pitney, Farrah Cappo, and Horace on the Old Duke's Estate in Plains of Ashford.",
+     "acquisition": "Defeat the Ascalonian soldier, Horace",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [
+      "Battle in the Vault",
+      "Defeat the Ascalonian soldier, Horace"
+     ],
+     "npcs": [],
+     "places": [
+      "Old Duke's Estate"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the Ascalonian soldier, Horace",
+       "zone": "Plains of Ashford",
+       "coords": [
+        58991,
+        30877
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 76919,
+     "name": "The Sad End of Siegemaster Lormar",
+     "note": "Bring an Anthology of Heroes to the defeat of Siegemaster Lormar in the Ascalon City Ruins in Plains of Ashford.",
+     "acquisition": "Kill Siegemaster Lormar",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [
+      "Kill Siegemaster Lormar"
+     ],
+     "npcs": [],
+     "places": [
+      "Ascalon City Ruins"
+     ],
+     "spots": [
+      {
+       "name": "Kill Siegemaster Lormar",
+       "zone": "Plains of Ashford",
+       "coords": [
+        61341,
+        30103
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 71295,
+     "name": "The Hero Ogden's Story",
+     "note": "Bring an Anthology of Heroes to Ogden Stonehealer in the Durmand Priory.",
+     "acquisition": "Talk to Ogden Stonehealer in the Durmand Priory while you have an Anthology of Heroes in your inventory.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Ogden Stonehealer"
+     ],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Heroes",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 74050,
+     "name": "The Hero Rashenna's Story",
+     "note": "Bring an Anthology of Heroes to Rashenna's grave near the Wreckage of Serenity Temple in Blazeridge Steppes.",
+     "acquisition": "Interact with Rashenna's Grave near Refuge Sanctum Waypoint in Blazeridge Steppes.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Rashenna's Grave",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62702,
+        30640
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Serenity Temple",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62585,
+        30664
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73623,
+     "name": "History Not to Be Repeated",
+     "note": "Bring an Anthology of Heroes to the Searing Cauldron in Iron Marches and defeat the Flame Legion before they perform their ritual.",
+     "acquisition": "Kill the Flame Legion before they complete their ritual",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [
+      "Kill the Flame Legion before they complete their ritual"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Searing Cauldron",
+       "zone": "Iron Marches",
+       "coords": [
+        60936,
+        29599
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the Flame Legion before they complete their ritual",
+       "zone": "Iron Marches",
+       "coords": [
+        60922,
+        29541
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 73820,
+     "name": "The Hero Kilnn's Story",
+     "note": "Bring an Anthology of Heroes to Kilnn's Rest in the Hellion Forest of Iron Marches, and speak to his descendant.",
+     "acquisition": "Talk with Scholar Aimee Testibrie, found near Kilnn's Rest in the Hellion Forest of Iron Marches, while you have an Anthology of Heroes in your inventory.",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Aimee Testibrie"
+     ],
+     "places": [
+      "Kilnn's Rest",
+      "Hellion Forest"
+     ],
+     "spots": [
+      {
+       "name": "Kilnn's Rest",
+       "zone": "Iron Marches",
+       "coords": [
+        61454,
+        28730
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Scholar Aimee Testibrie",
+       "zone": "Iron Marches",
+       "coords": [
+        61503.2,
+        28748.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Heroes",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 71282,
+     "name": "The Sad End of Kendrick Redstaff",
+     "note": "Bring an Anthology of Heroes to the defeat of Kendrick Redstaff near the Wreckage of Serenity Temple in Blazeridge Steppes.",
+     "acquisition": "Defeat the angry spirit of Kendrick Redstaff",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "Defeat the angry spirit of Kendrick Redstaff"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the angry spirit of Kendrick Redstaff",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62574,
+        30667
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Serenity Temple",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62585,
+        30664
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 73765,
+     "name": "The Battle of Ascalon City",
+     "note": "Bring an Anthology of Heroes to the defeat of Captain Ashym in the Urban Battleground Fractal.",
+     "acquisition": "Complete the Urban Battleground Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Ashym"
+     ],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 73405,
+     "name": "Rescuing the Colossus",
+     "note": "Bring an Anthology of Heroes to the rescuing of the Colossus in Cliffside Fractal.",
+     "acquisition": "Complete the Cliffside Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Colossus (Cliffside Fractal)"
+     ],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 70986,
+     "name": "Rescuing the Sacrifices",
+     "note": "Bring an Anthology of Heroes to the defeat of the Grawl Shaman in the Volcanic Fractal.",
+     "acquisition": "Defeat the Champion Grawl Shaman in the Volcanic Fractal with an Anthology of Heroes in your inventory.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Grawl Shaman",
+      "Champion Grawl Shaman"
+     ],
+     "places": [
+      "Volcanic Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Anthology of Heroes",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 76234,
+     "name": "The Fall of the Tower of Nightmares",
+     "note": "Bring an Anthology of Heroes to the Tower of Nightmares in Kessex Hills.",
+     "acquisition": "Bring an Anthology of Heroes to the Tower of Nightmares point of interest within the open world. A dialogue box will appear once you have swum there, letting you get the item.",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tower of Nightmares (point of interest)"
+     ],
+     "spots": [
+      {
+       "name": "Tower of Nightmares (point of interest)",
+       "zone": "Kessex Hills",
+       "coords": [
+        43396,
+        31596
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Heroes",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 71481,
+     "name": "The Ruins of Fort Salma",
+     "note": "Bring an Anthology of Heroes to the ruins of Fort Salma in Kessex Hills.",
+     "acquisition": "When approaching Fort Salma with an Anthology of Heroes, you are given the following dialogue:\nDespite a heroic defense, Fort Salma was destroyed by an attack from Mordremoth.\nMake a record of the events in my Anthology of Heroes. (Ends dialogue and gives The Ruins of Fort Salma.)\nLeave.",
+     "zones": [
+      "Kessex Hills",
+      "Dragon's Stand"
+     ],
+     "events": [],
+     "npcs": [
+      "Mordremoth"
+     ],
+     "places": [
+      "Fort Salma"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 73133,
+     "name": "The Mystery of Saul",
+     "note": "Bring an Anthology of Heroes to Saul D'Alessio's Tomb in the Ruins of Demetra in Harathi Hinterlands.",
+     "acquisition": "Interact with the Ancient Tomb in Ruins of Holy Demetra in Harathi Hinterlands.",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Martyr's Tomb",
+      "Ruins of Holy Demetra"
+     ],
+     "spots": [
+      {
+       "name": "Martyr's Tomb",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        46300,
+        27516
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Ancient Tomb",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        46263,
+        27479
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 76714,
+     "name": "Stay Warm",
+     "note": "Bring an Anthology of Heroes to the defeat of the Claw of Jormag in Frostgorge Sound.",
+     "acquisition": "Defeat the Claw of Jormag",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [
+      "Defeat the Claw of Jormag"
+     ],
+     "npcs": [
+      "Claw of Jormag"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Defeat the Claw of Jormag",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        55877,
+        25415
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 73840,
+     "name": "Tequatl's Demise",
+     "note": "Bring an Anthology of Heroes to the defeat of Tequatl the Sunless in Sparkfly Fen.",
+     "acquisition": "Defeat Tequatl the Sunless",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [
+      "Defeat Tequatl the Sunless"
+     ],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 76086,
+     "name": "Extinguishing the Fires",
+     "note": "Bring an Anthology of Heroes to the defeat of the Fire Elemental in Metrica Province or Iron Marches.",
+     "acquisition": "Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core\nDefeat the fire shaman and his minions",
+     "zones": [
+      "Metrica Province",
+      "Iron Marches"
+     ],
+     "events": [
+      "Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core",
+      "Defeat the fire shaman and his minions"
+     ],
+     "npcs": [
+      "Fire Elemental"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Destroy the fire elemental created from chaotic energy fusing with the C.L.E.A.N. 5000's energy core",
+       "zone": "Metrica Province",
+       "coords": [
+        40350,
+        33744
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the fire shaman and his minions",
+       "zone": "Iron Marches",
+       "coords": [
+        60177,
+        26022
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 76593,
+     "name": "Quelling the Destroyer",
+     "note": "Bring an Anthology of Heroes to the defeat of the Megadestroyer in Mount Maelstrom.",
+     "acquisition": "Kill the megadestroyer before it blows everyone up",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Kill the megadestroyer before it blows everyone up"
+     ],
+     "npcs": [
+      "Megadestroyer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Kill the megadestroyer before it blows everyone up",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        51937,
+        39388
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 73362,
+     "name": "Terrors of the Deep",
+     "note": "Bring an Anthology of Heroes to the defeat of the Karka Queen in Southsun Cove.",
+     "acquisition": "Defeat the Karka Queen threatening the settlements",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [
+      "Defeat the Karka Queen threatening the settlements"
+     ],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 77215,
+     "name": "Containing the Underworld",
+     "note": "Bring an Anthology of Heroes to the defeat of the Shadow Behemoth in Queensdale.",
+     "acquisition": "With an Anthology of Heroes in inventory, Defeat the shadow behemoth.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Defeat the shadow behemoth"
+     ],
+     "npcs": [
+      "Shadow Behemoth"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Shadow Behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the shadow behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 71404,
+     "name": "From beyond the Crystal",
+     "note": "Bring an Anthology of Heroes to the defeat of the Shatterer in Blazeridge Steppes.",
+     "acquisition": "Slay the Shatterer",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "Slay the Shatterer"
+     ],
+     "npcs": [
+      "The Shatterer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "The Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Slay the Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 74308,
+     "name": "Blinding the Eye",
+     "note": "Bring an Anthology of Heroes to the defeat of the Eye of Zhaitan in Orr.",
+     "acquisition": "Complete either event while you have an Anthology of Heroes in your inventory:\nDestroy the Eye of Zhaitan\nKill the Eye of Zhaitan patrolling the King's Passage",
+     "zones": [
+      "Straits of Devastation",
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Destroy the Eye of Zhaitan",
+      "Kill the Eye of Zhaitan patrolling the King's Passage"
+     ],
+     "npcs": [
+      "Eye of Zhaitan (legendary)"
+     ],
+     "places": [
+      "Ruins of Orr"
+     ],
+     "spots": [
+      {
+       "name": "Destroy the Eye of Zhaitan",
+       "zone": "Straits of Devastation",
+       "coords": [
+        47885,
+        41359
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the Eye of Zhaitan patrolling the King's Passage",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44572,
+        41105
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Heroes",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 75901,
+     "name": "The Retaking of Orr",
+     "note": "Bring an Anthology of Heroes to the securing of the Promenade of the Gods in Cursed Shore.",
+     "acquisition": "Complete any one of the following event while you have an Anthology of Heroes in your inventory:\nHelp the Pact seize the steps of the Promenade of the Gods\nHelp the Pact capture the hall of the Promenade of the Gods\nEnsure that the Pact holds the Gates of Arah",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Help the Pact seize the steps of the Promenade of the Gods",
+      "Help the Pact capture the hall of the Promenade of the Gods",
+      "Ensure that the Pact holds the Gates of Arah"
+     ],
+     "npcs": [],
+     "places": [
+      "Promenade of the Gods"
+     ],
+     "spots": [
+      {
+       "name": "Help the Pact seize the steps of the Promenade of the Gods",
+       "zone": "Cursed Shore",
+       "coords": [
+        44110,
+        44294
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Help the Pact capture the hall of the Promenade of the Gods",
+       "zone": "Cursed Shore",
+       "coords": [
+        44414,
+        44228
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Ensure that the Pact holds the Gates of Arah",
+       "zone": "Cursed Shore",
+       "coords": [
+        44649,
+        44133
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Anthology of Heroes",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 74709,
+     "name": "Felling the Giant",
+     "note": "Bring an Anthology of Heroes to the defeat of the Legendary Sand Giant in Dry Top.",
+     "acquisition": "Defeat the legendary giant before the sandstorm dissipates",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [
+      "Defeat the legendary giant before the sandstorm dissipates"
+     ],
+     "npcs": [
+      "Legendary Sand Giant"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Legendary Sand Giant",
+       "zone": "Dry Top",
+       "coords": [
+        37283,
+        32911
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the legendary giant before the sandstorm dissipates",
+       "zone": "Dry Top",
+       "coords": [
+        37283,
+        32911
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 74672,
+     "name": "The Sting of Gargantula",
+     "note": "Bring an Anthology of Heroes to the defeat of Gargantula in the Wynchona Woods of Harathi Hinterlands.",
+     "acquisition": "Kill Gargantula, the spider broodmother",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [
+      "Kill Gargantula, the spider broodmother"
+     ],
+     "npcs": [
+      "Gargantula"
+     ],
+     "places": [
+      "Wynchona Woods"
+     ],
+     "spots": [
+      {
+       "name": "Kill Gargantula, the spider broodmother",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        47148,
+        27801
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 70578,
+     "name": "Frostmaw's End",
+     "note": "Bring an Anthology of Heroes to the defeat of Frostmaw in the Bouldermouth Vale of Lornar's Pass.",
+     "acquisition": "Defeat the champion (Frostmaw)",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [
+      "Defeat the champion (Frostmaw)"
+     ],
+     "npcs": [
+      "Frostmaw"
+     ],
+     "places": [
+      "Bouldermouth Vale"
+     ],
+     "spots": [
+      {
+       "name": "Frostmaw",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50690.9,
+        32126.4
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the champion (Frostmaw)",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50690,
+        32127
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 27,
+     "itemId": 71790,
+     "name": "Beasts of War",
+     "note": "Bring an Anthology of Heroes to the defeat of Champion War Beast at the Ascalon Settlement in Gendarran Fields.",
+     "acquisition": "Slay the centaur war beast\nKilling the Champion War Beast found in The Beastpool, north of Ascalon Settlement.\nThis monster doesn't have an associated event.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [
+      "Slay the centaur war beast"
+     ],
+     "npcs": [
+      "Champion War Beast"
+     ],
+     "places": [
+      "Ascalon Settlement",
+      "The Beastpool"
+     ],
+     "spots": [
+      {
+       "name": "Slay the centaur war beast",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48017,
+        29061
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "The Beastpool",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48009,
+        29066
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 76516,
+     "name": "Blobby",
+     "note": "Bring an Anthology of Heroes to the defeat of the Ooze King at Craven Blight in Cursed Shore.",
+     "acquisition": "Defeat the ooze king",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Defeat the ooze king"
+     ],
+     "npcs": [],
+     "places": [
+      "Craven Blight"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the ooze king",
+       "zone": "Cursed Shore",
+       "coords": [
+        43715,
+        43648
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 74799,
+     "name": "War Machine",
+     "note": "Bring an Anthology of Heroes to the defeat of the Champion Flame Legion Effigy in Plains of Ashford.",
+     "acquisition": "Destroy the effigy before it reaches the Victory Cenotaph",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [
+      "Destroy the effigy before it reaches the Victory Cenotaph"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Destroy the effigy before it reaches the Victory Cenotaph",
+       "zone": "Plains of Ashford",
+       "coords": [
+        59082,
+        31625
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 30,
+     "itemId": 72257,
+     "name": "The Flameseeker Prophecies Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Perfected Shield and training the Historian of the Armaments mastery.\nde:Die Flammensucher-Prophezeiungen, Band 3\nes:Las Profecías del Buscador de la Llama, volumen 3\nfr:Les Prophéties du Chercheur de la Flamme vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 31,
+     "itemId": 71847,
+     "name": "Perfected Shield",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

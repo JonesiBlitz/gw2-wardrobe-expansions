@@ -1,0 +1,1895 @@
+{
+ "weapon": "Twilight",
+ "generatedAt": "2026-12-12T16:54:25.828Z",
+ "collections": [
+  {
+   "achievementId": 2420,
+   "part": 1,
+   "name": "Twilight I: The Experimental Nightsword",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76644,
+     "name": "Final Sorrow",
+     "note": "Hint: A gift from the ghost of Elise after helping Fen visit her grave in the Bonerattler Caverns of Harathi Hinterlands.",
+     "acquisition": "Talk to the ghost of Elise during the event Protect Fen as he makes his way into the Bonerattler Caverns.",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [
+      "Protect Fen as he makes his way into the Bonerattler Caverns"
+     ],
+     "npcs": [
+      "Elise"
+     ],
+     "places": [
+      "Bonerattler Caverns"
+     ],
+     "spots": [
+      {
+       "name": "Elise",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        46359,
+        28374
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect Fen as he makes his way into the Bonerattler Caverns",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        46522,
+        27972
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 71212,
+     "name": "Malchor's Demise",
+     "note": "Hint: Cleanse the Cathedral of Zephyrs in Malchor's Leap and loot this from the chest.",
+     "acquisition": "Found in the Glorious Chest after defeating the possessed statue of Dwayna at the Cathedral of Zephyrs in Malchor's Leap.\nCan also be found as a reward from either of the two temple defense events while the Pact control the temple:\nProtect the Cathedral of Zephyrs (Risen Lieutenant).\nProtect the Cathedral of Zephyrs (Risen Priestess of Dwayna).\nde:Malchors Untergang\nes:Fallecimiento de Malchor\nfr:Trépas de Malchor",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Defeat the possessed statue of Dwayna",
+      "Protect the Cathedral of Zephyrs (Risen Lieutenant)",
+      "Protect the Cathedral of Zephyrs (Risen Priestess of Dwayna)"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the possessed statue of Dwayna",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44778,
+        40631
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the Cathedral of Zephyrs (Risen Lieutenant)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44825,
+        40925
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the Cathedral of Zephyrs (Risen Priestess of Dwayna)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44825,
+        40925
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 72972,
+     "name": "Orr's Fall",
+     "note": "Hint: Visit the Vizier's Tower, where the fall of Orr originated, and loot this from the chest there.",
+     "acquisition": "de:Orrs Untergang\nes:Caída de Orr\nfr:Chute d'Orr",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Vizier's Tower"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 72431,
+     "name": "Ascalon's Searing",
+     "note": "Hint: Read about the end of the Ascalonian human civilization at the Shards of War in the Plains of Ashford.",
+     "acquisition": "Interact with the Plaque that tells the story about the end of the Ascalonian human civilization at the Shards of War in the Plains of Ashford.\nde:Ascalons Großes Feuer\nes:La Devastación de Ascalon\nfr:Fournaise d'Ascalon",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Shards of War"
+     ],
+     "spots": [
+      {
+       "name": "Shards of War",
+       "zone": "Plains of Ashford",
+       "coords": [
+        60023,
+        30433
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 75711,
+     "name": "Scarlet's Demise",
+     "note": "Hint: Examine the wreckage of the Breachmaker in Lion's Arch.",
+     "acquisition": "Examine the very bottom of the Wreckage of the Breachmaker in Lion's Arch.\nde:Scarlets Niedergang\nes:Fallecimiento de Scarlet\nfr:Trépas de Scarlet",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wreckage of the Breachmaker"
+     ],
+     "spots": [
+      {
+       "name": "Wreckage of the Breachmaker",
+       "zone": "Lion's Arch",
+       "coords": [
+        48715,
+        31753
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 70908,
+     "name": "Marionette's Defeat",
+     "note": "Hint: Examine the wreckage of the clockwork marionette in Lornar's Pass.",
+     "acquisition": "Interacting with the Clockwork Marionette in Marionette's Landing in Lornar's Pass.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Marionette's Landing"
+     ],
+     "spots": [
+      {
+       "name": "Marionette's Landing",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51891,
+        32669
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 77184,
+     "name": "Reactor Meltdown",
+     "note": "Hint: Experience the meltdown of the Thaumanova Reactor in the Fractals of the Mists, and loot this from the chest.",
+     "acquisition": "Found in the chest after completing the Thaumanova Reactor Fractal.\nde:Kernschmelze\nes:Fusión del reactor\nfr:Fonte du réacteur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 73742,
+     "name": "Aetherblade's Downfall",
+     "note": "Hint: Experience the end of the Mai Trin in the Fractals of the Mists, and loot this from her chest.",
+     "acquisition": "Found in the chest after completing the Captain Mai Trin Boss Fractal.\nde:Ätherklinges Untergang\nes:Perdición de los Filoetéreos\nfr:Chute des Étherlames",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72876,
+     "name": "Molten Collapse",
+     "note": "Hint: Experience the end of the Molten Alliance Leaders in the Fractals of the Mists, and loot this from their chest.",
+     "acquisition": "de:Feuriger Einsturz\nes:Derrumbe fundido\nfr:Effondrement de la Fusion",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Molten Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76260,
+     "name": "Nightmare's Legacy",
+     "note": "Hint: Defeat the Toxic Alchemist in Kessex Hills and loot this from her corpse.",
+     "acquisition": "Dropped by the Champion Toxic Alchemist in Kessex Hills.\nDropped by the Veteran Toxic Alchemist in Kessex Hills.\nde:Albtraums Vermächtnis\nes:Legado de la Pesadilla\nfr:Héritage des Cauchemars",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Toxic Alchemist",
+      "Veteran Toxic Alchemist"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76591,
+     "name": "Return to the Depths",
+     "note": "Hint: Sink the Ash Horizon in Sparkfly Fen.",
+     "acquisition": "Complete the event Sink the Ash Horizon in Sparkfly Fen.\nde:Rückkehr in die Tiefen\nes:Vuelta a las profundidades\nfr:Retour dans les profondeurs",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [
+      "Sink the Ash Horizon!"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Sink the Ash Horizon!",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49289,
+        35848
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 73401,
+     "name": "Research Destruction",
+     "note": "Hint: Destroy the Inquest research facility at Bauxite Alchemicals in Malchor's Leap, and loot this from the chest there.",
+     "acquisition": "Completing the Bashing Bauxite Alchemicals meta-event chain at Bauxite Alchemicals in Malchor's Leap.\n=== Gathered from ===",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Bashing Bauxite Alchemicals"
+     ],
+     "npcs": [],
+     "places": [
+      "Bauxite Alchemicals"
+     ],
+     "spots": [
+      {
+       "name": "Bauxite Alchemicals",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44114,
+        40096
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 77094,
+     "name": "Ocean Supremacy",
+     "note": "Hint: Defeat Taidha Covington in Bloodtide Coast and loot this from her chest.",
+     "acquisition": "Found in the chest after killing Admiral Taidha Covington at Laughing Gull Island in the Bloodtide Coast.\nde:Überlegenheit des Meeres\nes:Supremacía del océano\nfr:Suprématie océanique",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [
+      "Kill Admiral Taidha Covington"
+     ],
+     "npcs": [
+      "Admiral Taidha Covington"
+     ],
+     "places": [
+      "Laughing Gull Island"
+     ],
+     "spots": [
+      {
+       "name": "Kill Admiral Taidha Covington",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48871,
+        33547
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 74649,
+     "name": "Overlord's Defeat",
+     "note": "Hint: Defeat the Harathi Overlord in Kessex Hills and loot this from his corpse.",
+     "acquisition": "de:Des Oberherrn Niederlage\nes:Derrota de Jefe Supremo\nfr:Défaite du seigneur",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Harathi Overlord"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 72104,
+     "name": "Modniir's Ruin",
+     "note": "Hint: Defeat the Modniir Ulgoth in Harathi Hinterlands and loot this from his chest.",
+     "acquisition": "",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Modniir Ulgoth"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Modniir Ulgoth",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48900,
+        26239
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2184,
+   "part": 2,
+   "name": "Twilight II: The Perfected Nightsword",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75908,
+     "name": "Basic Mithril Nightsword Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Mithril Greatswords to a Master Weaponsmith after acquiring Twilight Vol. 2.\nde:Requirierung von Standard-Mithril-Nachtschwertern\nes:Requisa de espada de noche de mithril básica\nfr:Réquisition d'épée nocturne en mithril simple",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75341,
+     "name": "The Art of Forging: Nightsword Blade Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Weaponsmith after acquiring Basic Mithril Nightsword Requisition:\n10 Bronze Greatsword Blades\n10 Iron Greatsword Blades\n10 Steel Greatsword Blades\n10 Darksteel Greatsword Blades\n10 Mithril Greatsword Blades\n10 Orichalcum Greatsword Blades\n5 Deldrimor Steel Greatsword Blades\nde:Die Kunst des Schmiedens: Nachtschwertschneiden-Ausgabe\nes:El arte de la forja: Edición para filo de espada de noche\nfr:L'art de la forge : édition de la lame d'épée nocturne",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 74306,
+     "name": "Mithril Nightsword Blade Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Mithril Greatsword Blade to a Master Weaponsmith after acquiring Basic Mithril Nightsword Requisition.\nde:Requirierung von Mithril-Nachtschwertschneiden\nes:Requisa de filo de espada de noche de mithril\nfr:Réquisition de lame d'épée nocturne en mithril",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 76869,
+     "name": "Weighted Nightsword Blade",
+     "note": "Speak to a Master Weaponsmith to learn the secret to weighting a blade.",
+     "acquisition": "de:Gewichtete Tagschwertklinge\nes:Filo de espada de día con peso\nfr:Lame d'épée diurne lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 70991,
+     "name": "The Art of Forging: Nightsword Hilt Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Weaponsmith after acquiring Basic Mithril Nightsword Requisition:\n10 Bronze Greatsword Hilts\n10 Iron Greatsword Hilts\n10 Steel Greatsword Hilts\n10 Darksteel Greatsword Hilts\n10 Mithril Greatsword Hilts\n10 Orichalcum Greatsword Hilts\n5 Deldrimor Steel Greatsword Hilts\nde:Die Kunst des Schmiedens: Nachtschwertheft-Ausgabe\nes:El arte de la forja: Edición para empuñadura de espada de noche\nfr:L'art de la forge : édition de la garde d'épée nocturne",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 75676,
+     "name": "Mithril Nightsword Hilt Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Mithril Greatsword Hilt to a Master Weaponsmith after acquiring Basic Mithril Nightsword Requisition.\nde:Requirierung von Mithril-Nachtschwertheften\nes:Requisa de empuñadura de espada de noche de mithril\nfr:Réquisition de garde d'épée nocturne en mithril",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 73252,
+     "name": "Balanced Nightsword Hilt",
+     "note": "Speak to a Master Weaponsmith to learn the secret to balancing a hilt.",
+     "acquisition": "de:Ausbalanciertes Tagschwertheft\nes:Empuñadura de espada de día equilibrada\nfr:Garde d'épée diurne équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 76464,
+     "name": "Superior Nightsword Forging Tools",
+     "note": "Speak to a Master Weaponsmith to learn the secrets of superior forging tools.",
+     "acquisition": "de:Überlegene Nachtschwert-Schmiedewerkzeuge\nes:Herramientas para forjar espadas de noche superiores\nfr:Outil de forge d'épée nocturne supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72571,
+     "name": "Desert Magics: Nightsword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Nachtschwert-Ausgabe\nes:Magia del desierto: Edición para espada nocturna\nfr:La magie du désert : édition de l'épée nocturne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76727,
+     "name": "Jungle Magics: Nightsword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Nachtschwert-Ausgabe\nes:Magia de la selva: Edición para espada nocturna\nfr:La magie de la jungle : édition de l'épée nocturne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 72156,
+     "name": "Old World Magics: Nightsword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Nachtschwert-Ausgabe\nes:Magia del viejo mundo: Edición para espada nocturna\nfr:La magie du vieux monde : édition de l'épée nocturne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 76481,
+     "name": "Ancient Water Magics: Nightsword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Nachtschwert-Ausgabe\nes:Magia de agua antigua: Edición para espada nocturna\nfr:La magie de l'eau ancienne : édition de l'épée nocturne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74642,
+     "name": "Herbal Magics: Nightsword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Nachtschwert-Ausgabe\nes:Magia de hierbas: Edición para espada nocturna\nfr:La magie des herbes : édition de l'épée nocturne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 77250,
+     "name": "Stabilizing Magics: Nightsword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Nachtschwert-Ausgabe\nes:Magia estabilizadora: Edición para espada nocturna\nfr:La magie stabilisatrice : édition de l'épée nocturne",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 75568,
+     "name": "Twilight Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Dusk Experiment and training the Magister of Legends mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 75592,
+     "name": "Dusk Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2183,
+   "part": 3,
+   "name": "Twilight III: Dusk",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 75632,
+     "name": "Gloominator",
+     "note": "Hint: Recipe purchased from Grandmaster Craftsman Hobbs. Purchase Recipe: Gloominator for 5,005 from Grandmaster Craftsman Hobbs in Trader's Forum.",
+     "acquisition": "de:Verdüsterer\nes:Penumbrizador\nfr:Assombrisseur",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 72003,
+     "name": "Aquatic Murk",
+     "note": "Hint: Use the Gloominator to capture the murk in the dark deeps of the Aquatic Ruins Fractal. Requires the Luminous Plants path.",
+     "acquisition": "Use your Gloominator in the dark tunnel of the Aquatic Ruins Fractal where the Luminous Plants are.\nCan be easily done solo. All you need to do is start the fractal and clear two packs of Kraits in order to free the prisoners and open the gate. Check the Aquatic Ruins Fractal for day and time schedule to ensure that you will get the correct version of the fractal and not the Dolphins path.\nde:Unterwasser-Trübheit\nes:Lobreguez acuática\nfr:Obscurité aquatique",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 70544,
+     "name": "Swampy Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom in Bloomhunger's room in the Swampland Fractal. Does not require defeating Bloomhunger.",
+     "acquisition": "Use your Gloominator in Bloomhunger's boss room at the end of the Swampland Fractal.\nde:Sumpfige Düsterkeit\nes:Penumbra cenagosa\nfr:Mélancolie du marais",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Bloomhunger"
+     ],
+     "places": [
+      "Swampland Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 74590,
+     "name": "Frozen Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness in the Snowblind Fractal. Use inside the dark forest after defeating the Elemental Source.",
+     "acquisition": "Use your Gloominator in the forest between the Elemental Source and final boss room of the Snowblind Fractal.\nde:Gefrorene Dunkelheit\nes:Oscuridad congelada\nfr:Ténèbres gelées",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Snowblind Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 70530,
+     "name": "Jade Night",
+     "note": "Hint: Use the Gloominator to capture the night after killing the Jade Maw in the Solid Ocean Fractal.",
+     "acquisition": "Use your Gloominator on the final boss platform of the Solid Ocean Fractal after defeating the Jade Maw.\nde:Jadenacht\nes:Noche de jade\nfr:Nuit de jade",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jade Maw"
+     ],
+     "places": [
+      "Solid Ocean Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 71832,
+     "name": "Cavernous Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom in the treasure room of the Behem Gauntlet jumping puzzle in Blazeridge Steppes. Entrance to Behem Gauntlet is a cave in eastern Behem Gauntlet. Requires reaching the chest at the end.",
+     "acquisition": "Use your Gloominator in the Behem Gauntlet (jumping puzzle) on top of the spire where the chest is located.\nde:Höhlenartige Düsterkeit\nes:Penumbra tenebrosa\nfr:Mélancolie caverneuse",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Behem Gauntlet (jumping puzzle)",
+      "Behem Gauntlet"
+     ],
+     "spots": [
+      {
+       "name": "Behem Gauntlet (jumping puzzle)",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63915,
+        31443
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 75487,
+     "name": "Pirates Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness of the dark room in the Weyandt's Revenge jumping puzzle in Lion's Arch. Entrance to Weyandt's Revenge is in Farshore Ward behind Tokk's Mill — !function(){const t=document.getElementById('gamelink-8');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length. The dark room cannot be accessed by the skip to the end of the puzzle.",
+     "acquisition": "Use your Gloominator anywhere in the dark room section (cavern that lights up every few seconds) of the  Weyandt's Revenge jumping puzzle, south of Farshore Waypoint in Sharkmaw Caverns, Lion's Arch.\nde:Piraten-Dunkelheit\nes:Oscuridad de piratas\nfr:Ténèbres des pirates",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sharkmaw Caverns",
+      "Weyandt's Revenge",
+      "Farshore Ward",
+      "Tokk's Mill"
+     ],
+     "spots": [
+      {
+       "name": "Tokk's Mill",
+       "zone": "Lion's Arch",
+       "coords": [
+        49974,
+        31842
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 77037,
+     "name": "Forsaken Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom after killing the Fleshgrazer at the end of the Forsaken Fortune mini dungeon in Dredgehaunt Cliffs. Entrance to Forsaken Fortune is the Sealed Dwarven Door (may already be open) in Wyrmblood Lake. After interacting with the door, talk to Gerrvid inside Travelen's Steading — !function(){const t=document.getElementById('gamelink-10');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length who will open the door after Escort Gerrvid to the dwarven ruins (43).",
+     "acquisition": "Use the Gloominator anywhere in the hall after defeating the Veteran Fleshgrazer boss in Help Gerrvid search the ruins for treasure, the final event of the  Forsaken Fortune mini-dungeon in Forsaken Halls, Dredgehaunt Cliffs.\nRequires event participation or the collection will not trigger and you will have to complete the whole dungeon again.\nde:Verlassene Düsterkeit\nes:Penumbra abandonada\nfr:Mélancolie oubliée",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [
+      "Help Gerrvid search the ruins for treasure",
+      "Escort Gerrvid to the dwarven ruins"
+     ],
+     "npcs": [
+      "Veteran Fleshgrazer",
+      "Gerrvid"
+     ],
+     "places": [
+      "Forsaken Fortune",
+      "Wyrmblood Lake",
+      "Travelen's Steading",
+      "Forsaken Halls"
+     ],
+     "spots": [
+      {
+       "name": "Help Gerrvid search the ruins for treasure",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        54357,
+        31457
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Travelen's Steading",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52804,
+        31777
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Escort Gerrvid to the dwarven ruins",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52809,
+        31786
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "dungeon",
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 71983,
+     "name": "Obsidian Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness of the dark room in the Obsidian Sanctum jumping puzzle in The Mists. The dark room of Obsidian Sanctum is halfway through the jumping puzzle, entered after reaching a stone platform on the eastern edge of the map.",
+     "acquisition": "Use your Gloominator inside the dark room of the Obsidian Sanctum jumping puzzle. The dark room is located approximately halfway through the JP. When you reach it you don't have to go in very far; in fact, you can capture before you even get to the bottom of the first set of stairs.\nde:Obsidian-Dunkelheit\nes:Oscuridad de obsidiana\nfr:Ténèbres d'obsidienne",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Obsidian Sanctum"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 73931,
+     "name": "Spelunker's Dim",
+     "note": "Hint: Use the Gloominator to capture the dim near the treasure room of the Spelunker's Delve jumping puzzle in Caledon Forest. Entrance to Spelunker's Delve is in The Verdence. End of the puzzle is in south Sleive's Inlet and can be skipped to with a Springer mount by a High Vault to the ledge with the end Splendid Chest.",
+     "acquisition": "Using the Gloominator at the back of the Spelunker's Delve cavern, right before the final chest.\nde:Höhlenforschers Dämmerung\nes:Lo sombrío del espeleólogo\nfr:Pénombre du spéléologue",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Spelunker's Delve",
+      "The Verdence",
+      "Sleive's Inlet"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 73050,
+     "name": "Itlaocol's Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom of the treasure room in the Tears of Itlaocol mini dungeon in Caledon Forest. Entrance to Tears of Itlaocol is in Wychmire Swamp, a gate guarded by the hylek village in Dengatl Grounds — !function(){const t=document.getElementById('gamelink-14');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Use the Gloominator in the treasure room of the  Tears of Itlaocol mini-dungeon, where the Grand Chest is located. The entrance is south of Falias Thorp Waypoint in Wychmire Swamp, guarded by the hylek in .\nTears of Itlaocol Treasure Room.jpg|The treasure room.\nTears of Itlaocol map.jpg|Path south from the waypoint.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tears of Itlaocol",
+      "Wychmire Swamp",
+      "Dengatl Grounds"
+     ],
+     "spots": [
+      {
+       "name": "Dengatl Grounds",
+       "zone": "Caledon Forest",
+       "coords": [
+        42317,
+        33712
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "dungeon",
+      "chest"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 74297,
+     "name": "Grenth's Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness at a portal to Grenth's domain in the battle for the Cathedral of Silence in Cursed Shore. The portals are small brown whirlpools on the ground that apply (unnamed effect), and appear in the Temple of Grenth in Cathedral of Silence. If the statues are corrupted, they will only spawn during the meta event [Group Event] Use portals to fight shades, slay the Risen Priest of Grenth, and protect Keeper Jonez Deadrun (80). If the Pact has control of the temple, there will be a portal in the south section, near the Statue of Grenth.",
+     "acquisition": "Using the Gloominator while under the effect of Grenth's Domain.\nTo obtain the effect, you need to stand in the whirlpool that spawns on the south side of the room in the Temple of Grenth. It is on the left as you enter the room.\nOriginally, two whirlpools were only available during attack on the Temple of Grenth, but since the June 28, 2016 game update, one portal/whirlpool is also present while the Temple of Grenth is under the Pact's control.\nde:Grenths Dunkelheit\nes:Oscuridad de Grenth\nfr:Ténèbres de Grenth",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Temple of Grenth",
+      "Use portals to fight shades, slay the Risen Priest of Grenth, and protect Keeper Jonez Deadrun"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Silence"
+     ],
+     "spots": [
+      {
+       "name": "Use portals to fight shades, slay the Risen Priest of Grenth, and protect Keeper Jonez Deadrun",
+       "zone": "Cursed Shore",
+       "coords": [
+        43176,
+        45053
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Statue of Grenth (Cathedral of Silence)",
+       "zone": "Cursed Shore",
+       "coords": [
+        43140,
+        45060
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 76487,
+     "name": "Inky Blackness",
+     "note": "Hint: Use the Gloominator to capture the blackness of a dark cloud in the tar lake north[sic] of Sloven Pitch in Fireheart Rise.",
+     "acquisition": "Use the Gloominator in the waters surrounded with Tar Elementals and Red Oozes around  in Sloven Pitch, Fireheart Rise.\nde:Tintenschwärze\nes:Negrura profunda\nfr:Noirceur d'encre",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Tar Elemental",
+      "Red Ooze"
+     ],
+     "places": [
+      "Sloven Pitch"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 72402,
+     "name": "Tequatl's Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom while in Tequatl's watery grave. Requires [Group Event] Defeat Tequatl the Sunless (65) in Splintered Coast.",
+     "acquisition": "Use the Gloominator while submerged within Tequatl the Sunless's Watery Grave during or after the world boss event Defeat Tequatl the Sunless.\nDuring the fight, Tequatl creates multiple AoE whirlpools that suck players into the Watery Grave, usually situated within melee range, around when he loses a quarter of his total health (i.e. at 75% Health, at 50%, and at 25%).\nIt is often rare for Tequatl to actually use this attack, as a large player army will keep him stunned throughout the phases where he would use it. Watery Grave is still placed at the 75% health transition, so watch for it carefully and be ready to enter it.\nPlayers can also access the Watery Grave after the fight is over. An underwater entrance is available for 15 minutes after Tequatl's defeat, directly west of the chest, against the underwater drop-off beside a Krewe Researcher NPC.  There is a delay of a few minutes after Tequatl's defeat before the NPC and the access point are enabled.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [
+      "Defeat Tequatl the Sunless"
+     ],
+     "npcs": [
+      "Tequatl the Sunless",
+      "Krewe Researcher"
+     ],
+     "places": [
+      "Splintered Coast"
+     ],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Watery Grave",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48287,
+        38597
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 75026,
+     "name": "Coil's Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom while in the Lair of the Coil in Timberline Falls.",
+     "acquisition": "Use your Gloominator in Lair of the Coil while floating in the small opening in the water above the school of barracudas, above a large skeleton.\nCan be reached from Okarinoo underwater.\nde:Düsterkeit der Windung\nes:Penumbra de espiral\nfr:Mélancolie de la bobine",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Barracuda"
+     ],
+     "places": [
+      "Lair of the Coil",
+      "Okarinoo"
+     ],
+     "spots": [
+      {
+       "name": "Okarinoo",
+       "zone": "Timberline Falls",
+       "coords": [
+        53371,
+        37550
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 76874,
+     "name": "Tangled Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness in the center of the Tangled Labyrinth in the Silverwastes. Entrance to Tangled Labyrinth is in Sharp Valley. Only accessible during the Time Out phase after a successful Mordrem Vinewrath meta event.",
+     "acquisition": "Use your Gloominator in the central chamber of Tangled Labyrinth in the Silverwastes, where the Greater Nightmare Pod is located.\nThe Tangled Labyrinth can only be accessed for a short time after completing the The Breach meta event.\nde:Verworrene Dunkelheit\nes:Oscuridad enredada\nfr:Ténèbres de ronces",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [
+      "Time Out (meta event)",
+      "Mordrem Vinewrath",
+      "The Breach"
+     ],
+     "npcs": [],
+     "places": [
+      "Tangled Labyrinth",
+      "Sharp Valley"
+     ],
+     "spots": [
+      {
+       "name": "Time Out (meta event)",
+       "zone": "The Silverwastes",
+       "coords": [
+        38114,
+        31184
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Mordrem Vinewrath",
+       "zone": "The Silverwastes",
+       "coords": [
+        38114,
+        31184
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 72989,
+     "name": "Crypt's Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom in the treasure room of Provernic Crypt in Gendarran Fields. Entrance to Provernic Crypt is near Hermit Guilland.",
+     "acquisition": "Double-click the Gloominator next to the chest at the end of the Provernic Crypt in Gendarran Fields.\nde:Düsterkeit der Gruft\nes:Penumbra de cripta\nfr:Mélancolie de la crypte",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Hermit Guilland"
+     ],
+     "places": [
+      "Provernic Crypt"
+     ],
+     "spots": [
+      {
+       "name": "Hermit Guilland",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48214.2,
+        28914.9
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 74076,
+     "name": "Rhendak's Murk",
+     "note": "Hint: Use the Gloominator to capture the murk in the treasure room of the Flame Temple Tombs mini dungeon in Diessa Plateau. Does not require defeating Rhendak the Crazed. The entrance to the Font of Rhand in Flame Temple Tombs is only accessible via a portal in Incendio Templum. Requires a successful Flame Legion Battles meta event to Capture Incendio Templum from the Flame Legion before reinforcements arrive (25) in Sanctum Way and Incendio Templum.",
+     "acquisition": "Use your Gloominator at the end of the  Font of Rhand mini-dungeon in Flame Temple Tombs, in the final underwater room with Rhendak's Chest. Does not require defeating Rhendak the Crazed.\nThe entrance to the mini dungeon is only accessible via a portal in Incendio Templum. Requires a successful Flame Legion Battles meta event to Capture Incendio Templum from the Flame Legion before reinforcements arrive in Sanctum Way and Incendio Templum.\nde:Rhendaks Trübheit\nes:Lobreguez de Rhendak\nfr:Obscurité de Rhendak",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [
+      "Flame Legion Battles",
+      "Capture Incendio Templum from the Flame Legion before reinforcements arrive"
+     ],
+     "npcs": [
+      "Rhendak the Crazed"
+     ],
+     "places": [
+      "Flame Temple Tombs",
+      "Font of Rhand",
+      "Incendio Templum",
+      "Sanctum Way"
+     ],
+     "spots": [
+      {
+       "name": "Flame Legion Battles",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57728,
+        27971
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Capture Incendio Templum from the Flame Legion before reinforcements arrive",
+       "zone": "Diessa Plateau",
+       "coords": [
+        59548,
+        28012
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "dungeon",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 76119,
+     "name": "Mine's Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness in the Prosperity Mines in Dry Top. Entrance to the Prosperity Mine — !function(){const t=document.getElementById('gamelink-23');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length is in northeast Prospect Valley, east of the Town of Prosperity — !function(){const t=document.getElementById('gamelink-24');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Use your Gloominator inside the Prosperity Mine located in the north-east of Prospect Valley (Dry Top).\nde:Dunkelheit der Mine\nes:Oscuridad de la mina\nfr:Ténèbres de la mine",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Prosperity Mine",
+      "Prospect Valley",
+      "Town of Prosperity"
+     ],
+     "spots": [
+      {
+       "name": "Prosperity Mine",
+       "zone": "Dry Top",
+       "coords": [
+        38255,
+        32416
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Town of Prosperity",
+       "zone": "Dry Top",
+       "coords": [
+        38123,
+        32610
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 72020,
+     "name": "Breach's Copper Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom near the corpse of the Copper Husk inside the Breach beneath Red Rock Bastion in the Silverwastes. Accessed during The Breach meta event underneath Red Rock Bastion — !function(){const t=document.getElementById('gamelink-26');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in Southeastern Silverwastes. Does not require defeating the Champion Mordrem Husk Copper.",
+     "acquisition": "Use your Gloominator in the cavern underneath Red Rock Bastion during or shortly after the The Breach meta event.\nde:Kupferdüsterkeit der Bresche\nes:Penumbra de cobre de La Brecha\nfr:Mélancolie de cuivre de la Brèche",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [
+      "The Breach"
+     ],
+     "npcs": [
+      "Champion Mordrem Husk Copper"
+     ],
+     "places": [
+      "Red Rock Bastion",
+      "Southeastern Silverwastes"
+     ],
+     "spots": [
+      {
+       "name": "Red Rock Bastion",
+       "zone": "The Silverwastes",
+       "coords": [
+        37947,
+        31914
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 76020,
+     "name": "Cereboth's Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness inside the cave under Cereboth Canyon in Kessex Hills. Entrance is under the waterfall and leads into the cavern full of Cave Trolls.",
+     "acquisition": "Drop down the waterfall with the vista north of Cereboth Waypoint to the very bottom. Turn and face the waterfall. To the right, there is a small cave with River Drake in the entrance. Follow this cave inside up to the platform with the Veteran Cave Troll and use the Gloominator there.\nde:Cereboths Dunkelheit\nes:Oscuridad de Cereboth\nfr:Ténèbres de Cereboth",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Cave Troll",
+      "River Drake",
+      "Veteran Cave Troll"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 74259,
+     "name": "Underworld Murk",
+     "note": "Hint: Use the Gloominator to capture the murk near the Shadow Behemoth in Queensdale. Requires the Secrets in the Swamp meta event to [Group Event] Defeat the shadow behemoth (15) world boss in Godslost Swamp.",
+     "acquisition": "Double-click the Gloominator while standing in the dark shadowy pool beneath the Shadow Behemoth once it has spawned. Requires Defeat the Shadow Behemoth.\nde:Unterwelt-Trübheit\nes:Lobreguez del Inframundo\nfr:Obscurité de l'Outre-monde",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Secrets in the Swamp",
+      "Defeat the shadow behemoth"
+     ],
+     "npcs": [
+      "Shadow Behemoth"
+     ],
+     "places": [
+      "Godslost Swamp"
+     ],
+     "spots": [
+      {
+       "name": "Shadow Behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the shadow behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 71386,
+     "name": "Captive Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness in one of the test subject chambers in Vexa's Lab in Fireheart Rise. Entrance to Vexa's Lab is in southwest Sloven Pitch, within a cave spewing lava near Sloven Pitch Vista — !function(){const t=document.getElementById('gamelink-30');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length.",
+     "acquisition": "Use your Gloominator inside the middle one of the three chambers that spawn enemies in the first room of the Vexa's Lab puzzle.\nAccess into the test subject chambers is only possible during Destroy Vexa's corrupted test subjects. If the event has been completed, you will need to wait for Vexa to be defeated at the end of the puzzle, wait 10 minutes, and return to the puzzle once everybody has been kicked out. At this point the event will occur again.\nHowever, if the player has a Raptor mount, it can be used, with good timing, to rush into a chamber and attempt to capture the gloom through this method.\nde:Gefesselte Dunkelheit\nes:Oscuridad cautiva\nfr:Ténèbres captives",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [
+      "Destroy Vexa's corrupted test subjects"
+     ],
+     "npcs": [],
+     "places": [
+      "Vexa's Lab",
+      "Sloven Pitch"
+     ],
+     "spots": [
+      {
+       "name": "Destroy Vexa's corrupted test subjects",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57803,
+        27390
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 72953,
+     "name": "Breach's Iron Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom near the corpse of the Iron Troll inside the Breach beneath Amber Sandfall in the Silverwastes. Accessed during The Breach meta event underneath Amber Sandfall — !function(){const t=document.getElementById('gamelink-32');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in Southwestern Silverwastes. Does not require defeating the Champion Mordrem Troll Iron.",
+     "acquisition": "Use your Gloominator in the cavern underneath Amber Sandfall during or shortly after the The Breach meta event.\nde:Eisendüsterkeit der Bresche\nes:Penumbra de hierro de La Brecha\nfr:Mélancolie de fer de la Brèche",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [
+      "The Breach"
+     ],
+     "npcs": [
+      "Champion Mordrem Troll Iron"
+     ],
+     "places": [
+      "Amber Sandfall",
+      "Southwestern Silverwastes"
+     ],
+     "spots": [
+      {
+       "name": "Amber Sandfall",
+       "zone": "The Silverwastes",
+       "coords": [
+        37188,
+        31809
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 72031,
+     "name": "Breach's Silver Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom near the corpse of the Silver Teragriff inside the Breach beneath Indigo Cave in the Silverwastes. Accessed during The Breach meta event underneath Indigo Cave — !function(){const t=document.getElementById('gamelink-34');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in Central Silverwastes. Does not require defeating the Champion Mordrem Teragriff Silver.",
+     "acquisition": "Use your Gloominator in the cavern underneath Indigo Cave during or shortly after the The Breach meta event.\nde:Silberdüsterkeit der Bresche\nes:Penumbra de plata de La Brecha\nfr:Mélancolie d'argent de la Brèche",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [
+      "The Breach"
+     ],
+     "npcs": [
+      "Champion Mordrem Teragriff Silver"
+     ],
+     "places": [
+      "Indigo Cave",
+      "Central Silverwastes"
+     ],
+     "spots": [
+      {
+       "name": "Indigo Cave",
+       "zone": "The Silverwastes",
+       "coords": [
+        37696,
+        31519
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 76282,
+     "name": "Breach's Platinum Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom near the corpse of the Platinum Thrasher inside the Breach beneath Blue Oasis in the Silverwastes. Accessed during The Breach meta event underneath Blue Oasis — !function(){const t=document.getElementById('gamelink-36');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length in Northwestern Silverwastes. Does not require defeating the Champion Mordrem Thrasher Platinum.",
+     "acquisition": "Use your Gloominator in the cavern underneath Blue Oasis during or shortly after the The Breach meta event.\nde:Platindüsterkeit der Bresche\nes:Penumbra de platino de La Brecha\nfr:Mélancolie de platine de la Brèche",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [
+      "The Breach"
+     ],
+     "npcs": [
+      "Champion Mordrem Thrasher Platinum"
+     ],
+     "places": [
+      "Blue Oasis",
+      "Northwestern Silverwastes"
+     ],
+     "spots": [
+      {
+       "name": "Blue Oasis",
+       "zone": "The Silverwastes",
+       "coords": [
+        37319,
+        31093
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 75617,
+     "name": "Tribulation's Gloom",
+     "note": "Hint: Use the Gloominator to capture the gloom in the icy cavern of Tribulation Caverns in Dredgehaunt Cliffs. Entrance to Tribulation Caverns is in Tribulation Rift, above the Tomb of Morlog — !function(){const t=document.getElementById('gamelink-38');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length, on the ledge with the Splendid Chest at the end of the Tribulation Rift Scaffolding jumping puzzle. It can be skipped to with a mount that can ascend the structures on the mountainside southeast of Tribulation Rift Vista — !function(){const t=document.getElementById('gamelink-39');if(!t)return;const e=function(t,e){if(!t)return\"invalid type (blank)\";const n={item:2,text:3,map:4,skill:6,trait:7,recipe:9,skin:10,outfit:11}[t.trim().toLowerCase()]||0;if(!n)return\"invalid type\";let i=+e;const l=[];for(;i>0;)l.push(255&i),i>>=8;for(;l.length. Gloom can be collected anywhere in the bottom of the first ice cavern where the Tribulation Caverns jumping puzzle starts.",
+     "acquisition": "Use the Gloominator inside Tribulation Caverns at the bottom of the first large ice cavern.\nWhen you first enter the cavern after completing  Tribulation Rift Scaffolding, you start going down a long slope, and would normally turn right and start hopping on the icy pillars to continue the puzzle. To get the gloom, keep going down to the lower part of the cave towards the water.\nde:Trübsals Düsterkeit\nes:Penumbra de la aflicción\nfr:Mélancolie des tribulations",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tribulation Caverns",
+      "Tribulation Rift",
+      "Tomb of Morlog",
+      "Tribulation Rift Scaffolding"
+     ],
+     "spots": [
+      {
+       "name": "Tomb of Morlog",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        52471,
+        34404
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 27,
+     "itemId": 74538,
+     "name": "Underground Darkness",
+     "note": "Hint: Use the Gloominator to capture the darkness in Rabsovich's room in the Underground Facility Fractal.",
+     "acquisition": "Use the Gloominator in the room of the Underground Facility Fractal where Champion Rabsovich spawns out of the personnel carrier.\nde:Unterirdische Dunkelheit\nes:Oscuridad subterránea\nfr:Ténèbres souterraines",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Champion Rabsovich"
+     ],
+     "places": [
+      "Underground Facility Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Gloominator",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 71672,
+     "name": "Twilight Vol. 3",
+     "note": "This item only has value as part of a collection. Purchase for 5 + 10,003 from Grandmaster Craftsman Hobbs in Trader's Forum. Requires Historian of the Armaments in the Legendary Crafting mastery track.",
+     "acquisition": "Purchasable after crafting the Perfected Nightsword and training the Historian of the Armaments mastery.\nde:Düsternis, Band 3\nes:Crepúsculo, volumen 3\nfr:Crépuscule vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 75618,
+     "name": "Perfected Nightsword",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

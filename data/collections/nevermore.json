@@ -1,0 +1,4008 @@
+{
+ "weapon": "Nevermore",
+ "generatedAt": "2026-12-12T16:53:53.956Z",
+ "collections": [
+  {
+   "achievementId": 2528,
+   "part": 1,
+   "name": "Nevermore I: Ravenswood Branch",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71206,
+     "name": "Dierdre's Garden",
+     "note": "Hint: Unite the four cantles of the elements and use them to unlock the Sylvan Chest within Dierdre's Steps in Mount Maelstrom.",
+     "acquisition": "Found in the Sylvan Chest at the end of the Hidden Garden jumping puzzle at Dierdre's Steps in Mount Maelstrom.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Dierdre's Steps",
+      "Hidden Garden"
+     ],
+     "spots": [
+      {
+       "name": "Sylvan Chest",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54212,
+        38205
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 72197,
+     "name": "Protector of the Swamplands",
+     "note": "Hint: Found within the Swampland Fractal chest.",
+     "acquisition": "Found inside the chest after completing the Swampland Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Swampland Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 76989,
+     "name": "Terebinth Protector",
+     "note": "Hint: Offered for purchase by the Heart of the Terebinth after successfully recovering the Revered Terebinth from the Nightmare Court.",
+     "acquisition": "Purchase from the  Veteran Heart of the Terebinth after completing Recover the Revered Terebinth from the Nightmare Court at  in Nemeton Grove, Brisban Wildlands, north of Watchful Source Waypoint.",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [
+      "Recover the Revered Terebinth from the Nightmare Court"
+     ],
+     "npcs": [
+      "Veteran Heart of the Terebinth"
+     ],
+     "places": [
+      "Revered Terebinth",
+      "Nemeton Grove"
+     ],
+     "spots": [
+      {
+       "name": "Veteran Heart of the Terebinth",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41781,
+        32167
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Recover the Revered Terebinth from the Nightmare Court",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41783,
+        32169
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Revered Terebinth",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        41792,
+        32176
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 72996,
+     "name": "Natural Protector",
+     "note": "Hint: Stop Mordrem from spreading corrupted tendrils in the Iron Marches.",
+     "acquisition": "Rewarded upon completion of the Stop Mordrem from spreading corrupted tendrils in the Iron Marches event.\nWaypoint\nVillage of Scalecatch Waypoint",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [
+      "Stop Mordrem from spreading corrupted tendrils in the Iron Marches"
+     ],
+     "npcs": [],
+     "places": [],
+     "spots": [
+      {
+       "name": "Stop Mordrem from spreading corrupted tendrils in the Iron Marches",
+       "zone": "Iron Marches",
+       "coords": [
+        60573,
+        29610
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 75398,
+     "name": "Thaumanova Containment",
+     "note": "Hint: Found within the Thaumanova Reactor chest after defeating the Fire Elemental in Metrica Province.",
+     "acquisition": "Found in the Thaumanova Reactor chest after defeating the Fire Elemental in Metrica Province.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Fire Elemental"
+     ],
+     "places": [
+      "Thaumanova Reactor"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 76448,
+     "name": "Protector of the Fen",
+     "note": "Hint: Found within the Dragon Chest after defeating Tequatl the Sunless.",
+     "acquisition": "Found in the Dragon Chest after defeating Tequatl the Sunless.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 71876,
+     "name": "Protector of the Weald",
+     "note": "Hint: Defeat the Corrupted Veteran Oakheart in the Greatheart Weald of Queensdale.",
+     "acquisition": "Awarded upon defeating the Corrupted Veteran Oakheart in the Greatheart Weald of Queensdale northwest of Phinney Waypoint.\nde:Beschützer des Tieflands\nes:Protector del claro\nfr:Protecteur de Weald",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Defeat the corrupted veteran oakheart"
+     ],
+     "npcs": [],
+     "places": [
+      "Greatheart Weald"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the corrupted veteran oakheart",
+       "zone": "Queensdale",
+       "coords": [
+        44293,
+        29612
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Greatheart Weald",
+       "zone": "Queensdale",
+       "coords": [
+        44258,
+        29701
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 71887,
+     "name": "Garden Protector",
+     "note": "Hint: Purchased from Arias after assisting him in maintaining his garden.",
+     "acquisition": "Purchased from Arias after completing his renown heart Assist Arias in maintaining his garden. He is located by his garden southwest of Caer Astorea Waypoint in Ogham Wilds.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Arias"
+     ],
+     "places": [
+      "Arias's Garden"
+     ],
+     "spots": [
+      {
+       "name": "Arias",
+       "zone": "Caledon Forest",
+       "coords": [
+        42261,
+        36020
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "renown heart"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 76705,
+     "name": "Oasis Protector",
+     "note": "Hint: Offered for purchase by Cesseilia after helping her defend and research the oasis in the Whisperwill Bogs of Bloodtide Coast.",
+     "acquisition": "Offered for purchase by Cesseilia after helping her defend and research the oasis in the Whisperwill Bogs of Bloodtide Coast. Found south of the Bogside Camp Waypoint at Rhiann's Respite point of interest.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Cesseilia"
+     ],
+     "places": [
+      "Whisperwill Bogs",
+      "Rhiann's Respite"
+     ],
+     "spots": [
+      {
+       "name": "Cesseilia",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        50172,
+        35219
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Rhiann's Respite",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        50210,
+        35248
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 73703,
+     "name": "Swamp Protector",
+     "note": "Hint: Found in the chest after killing the Jungle Wurm terrorizing the Wychmire Swamp in Caledon Forest.",
+     "acquisition": "de:Sumpf-Beschützer\nes:Protector del pantano\nfr:Protecteur du marais",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [
+      "Defeat the great jungle wurm"
+     ],
+     "npcs": [],
+     "places": [
+      "Wychmire Swamp"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the great jungle wurm",
+       "zone": "Caledon Forest",
+       "coords": [
+        42367,
+        33177
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 72760,
+     "name": "Protector of the Great Tree",
+     "note": "Hint: Successfully drive the Mordrem from The Great Tree in Tangled Depths.",
+     "acquisition": "Drive the Mordrem from The Great Tree by completing Join the ogres in defeating the Mordrem, the last event of the Outpost: Ogre Camp meta event chain in Ogre Camp.\nde:Beschützer des Großen Baums\nes:Protector del Gran Árbol\nfr:Protecteur du Grand arbre",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [
+      "Join the ogres in defeating the Mordrem",
+      "Outpost: Ogre Camp"
+     ],
+     "npcs": [],
+     "places": [
+      "The Great Tree",
+      "Ogre Camp"
+     ],
+     "spots": [
+      {
+       "name": "Join the ogres in defeating the Mordrem",
+       "zone": "Tangled Depths",
+       "coords": [
+        36408,
+        35056
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Outpost: Ogre Camp",
+       "zone": "Tangled Depths",
+       "coords": [
+        36752,
+        35289
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 77234,
+     "name": "Protector of the Exalted",
+     "note": "Hint: Defeat the Vinetooth Prime in Auric Basin",
+     "acquisition": "Defeat the Legendary Vinetooth Prime in Auric Basin.\nWaypoint\nEastwatch Waypoint",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Vinetooth Prime"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Legendary Vinetooth Prime",
+       "zone": "Auric Basin",
+       "coords": [
+        35213,
+        33374
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74755,
+     "name": "Protector of Verdance",
+     "note": "Hint: Destroy the blighting tree in the Corpse Grove of Verdant Brink.",
+     "acquisition": "Awarded upon destroying the blighting tree in the Corpse Grove of Verdant Brink.\nWaypoint\nMellaggan's Valor Waypoint",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [
+      "Plant bombs to destroy the Blighting Tree"
+     ],
+     "npcs": [],
+     "places": [
+      "The Corpse Grove"
+     ],
+     "spots": [
+      {
+       "name": "Plant bombs to destroy the Blighting Tree",
+       "zone": "Verdant Brink",
+       "coords": [
+        34586,
+        31086
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "The Corpse Grove",
+       "zone": "Verdant Brink",
+       "coords": [
+        34606,
+        31227
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 76751,
+     "name": "Protector of All",
+     "note": "Hint: Destroy one of the blighting towers in Dragon's Stand to take the fight to Mordremoth.",
+     "acquisition": "Acquired upon completion of the event step Open the gates to the Dragon's Domain during the Advancing on the Blighting Towers meta event in Dragon's Stand.\nde:Beschützer von allem\nes:Protector de todos\nfr:Protecteur de tous",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [
+      "Advancing on the Blighting Towers"
+     ],
+     "npcs": [
+      "Mordremoth"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2288,
+   "part": 2,
+   "name": "Nevermore II: Ravenswood Staff",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 72706,
+     "name": "Basic Staff Requisition",
+     "note": "Speak to a Master Artificer to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Elder Staffs to a Master Artificer.\nde:Requirierung von Standard-Stäben\nes:Requisa de báculo básico\nfr:Réquisition de bâton basique",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71839,
+     "name": "The Art of Woodworking: Staff Head Edition Vol. 2",
+     "note": "Speak to a Master Artificer to discover the art of magical woodworking.",
+     "acquisition": "Trade the following to a Master Artificer after acquiring Basic Staff Requisition:\n10 Green Staff Heads\n10 Soft Staff Heads\n10 Seasoned Staff Heads\n10 Hard Staff Heads\n10 Elder Staff Heads\n10 Ancient Staff Heads\n1 Spiritwood Staff Head",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76068,
+     "name": "Imbued Staff Head",
+     "note": "Speak to a Master Artificer to learn the secret to an imbued staff head.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 70736,
+     "name": "The Art of Woodworking: Staff Shaft Edition Vol. 2",
+     "note": "Speak to a Master Artificer to discover the art of magical woodworking.",
+     "acquisition": "Trade the following items to a Master Artificer after acquiring Basic Staff Requisition:\n10 Green Staff Shafts\n10 Soft Staff Shafts\n10 Seasoned Staff Shafts\n10 Hard Staff Shafts\n10 Elder Staff Shafts\n10 Ancient Staff Shafts\n1 Spiritwood Staff Shaft",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 76019,
+     "name": "Runed Staff Shaft",
+     "note": "Speak to a Master Artificer to discover the secret to a runed staff shaft.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 76122,
+     "name": "Precise Staff Woodworking Tools",
+     "note": "Speak to a Master Artificer to learn the secrets of precision woodworking tools.",
+     "acquisition": "de:Präzise Stab-Schnitzwerkzeuge\nes:Herramientas de carpintería de báculos de precisión\nfr:Outils de travail du bois pour bâton précis",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74373,
+     "name": "Desert Magics: Staff Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Stab-Ausgabe, Band 2\nes:Magia del desierto: Edición para báculo, volumen 2\nfr:La magie du désert : édition du bâton, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 71605,
+     "name": "Jungle Magics: Staff Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Stab-Ausgabe, Band 2\nes:Magia de la selva: Edición para báculo, volumen 2\nfr:La magie de la jungle : édition du bâton, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 77009,
+     "name": "Old World Magics: Staff Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Stab-Ausgabe, Band 2\nes:Magia del viejo mundo: Edición para báculo, volumen 2\nfr:La magie du vieux monde : édition du bâton, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75906,
+     "name": "Ancient Water Magics: Staff Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Stab-Ausgabe, Band 2\nes:Magia de agua antigua: Edición para báculo, volumen 2\nfr:La magie de l'eau ancienne : édition du bâton, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 72736,
+     "name": "Herbal Magics: Staff Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Stab-Ausgabe, Band 2\nes:Magia de hierbas: Edición para báculo, volumen 2\nfr:La magie des herbes : édition du bâton, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 74859,
+     "name": "Stabilizing Magics: Staff Edition Vol. 2",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Stab-Ausgabe, Band 2\nes:Magia estabilizadora: Edición para báculo, volumen 2\nfr:La magie stabilisatrice : édition du bâton, Vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 71108,
+     "name": "Nevermore Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Ravenswood Branch and training the Magister of Legends mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 75467,
+     "name": "Ravenswood Branch",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2336,
+   "part": 3,
+   "name": "Nevermore III: The Raven Staff",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73921,
+     "name": "Subtle Spyglass",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 74180,
+     "name": "Spirit Containment Unit",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "de:Geister-Verbannungsbehälter\nes:Unidad de contención de espíritus\nfr:Unité de confinement d'esprit",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 70639,
+     "name": "Chase the Spirit through the Rookery",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven near the treasure chest deep within the Shaman's Rookery in Wayfarer Foothills.",
+     "acquisition": "Complete the Shaman's Rookery jumping puzzle, then double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing near the raven, which is near the chest at the end of the puzzle.\nde:Jagt den Geist durch die Kolonie.\nes:Persigue al espíritu a través de la colonia\nfr:Chasser l'esprit dans le Perchoir",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Raven (NPC)"
+     ],
+     "places": [
+      "Shaman's Rookery"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 73299,
+     "name": "Chase the Spirit beyond the Tears",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven near the treasure chest deep within the Tears of Itlaocol in Caledon Forest.",
+     "acquisition": "Complete the Tears of Itlaocol puzzle, then double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory near the raven, which is by the chest at the end of the puzzle.\nde:Jagt den Geist hinter den Tränen.\nes:Persigue al espíritu al otro lado de las Lágrimas\nfr:Chasser l'esprit au-delà des larmes",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tears of Itlaocol"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 72631,
+     "name": "Chase the Spirit beyond Seclusion",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven near the splendid chest of Rebel's Seclusion in Fireheart Rise.",
+     "acquisition": "Go to the chest for the Rebel's Seclusion achievement in Fireheart Rise. Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory near the raven, which is by the chest.\nde:Jagt den Geist jenseits des Unterschlupfs.\nes:Persigue al espíritu al otro lado del aislamiento\nfr:Chasser l'esprit au-delà de la retraite",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Rebel's Seclusion",
+      "Rebel's Seclusion (mini-dungeon)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "dungeon",
+      "chest"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 72044,
+     "name": "Chase the Spirit in the Abbey",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven deep within the ruins of Ashford Abbey in Plains of Ashford.",
+     "acquisition": "Go down into the Abbey Ruins in Plains of Ashford, near Alfa. Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing near the raven.\nde:Jagt den Geist in der Abtei.\nes:Persigue al espíritu de la abadía\nfr:Chasser l'esprit dans l'abbaye",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [
+      "Alfa"
+     ],
+     "places": [
+      "Abbey Ruins"
+     ],
+     "spots": [
+      {
+       "name": "Alfa",
+       "zone": "Plains of Ashford",
+       "coords": [
+        59820.1,
+        30963.2
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 74067,
+     "name": "Chase the Spirit from Bria",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of of one of the ravens that appears outside Bria's house in Iron Marches after defeating her.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing near the raven, located at Bria's Manor near the well in her front yard after defeating Bria.\nde:Jagt den Geist von Bria.\nes:Persigue al espíritu de Bria\nfr:Chasser l'esprit de Bria",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [
+      "Bria"
+     ],
+     "places": [
+      "Bria's Manor"
+     ],
+     "spots": [
+      {
+       "name": "Bria's Manor",
+       "zone": "Iron Marches",
+       "coords": [
+        61772,
+        29039
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 74757,
+     "name": "Chase the Spirit from Ascalon Past",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven within the chamber at the end of the Urban Battlegrounds Fractal.",
+     "acquisition": "Complete any level Urban Battleground Fractal, and double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory near the raven, located in the middle of the chamber (the one where Captain Ashym spawned from) at the end of the fractal after defeating the last boss.\nde:Jagt den Geist aus der Vergangenheit Ascalons.\nes:Persigue al espíritu del pasado de Ascalon\nfr:Chasser l'esprit du passé d'Ascalon",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Ashym"
+     ],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 74190,
+     "name": "Chase the Spirit from the Cliffside",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven at the end of the Cliffside Fractal.",
+     "acquisition": "Complete any level Cliffside Fractal. Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory near the raven, found at the end of the fractal after defeating the final boss, standing just off to the side of where the chest spawns.\nde:Jagt den Geist in der Felswand.\nes:Persigue al espíritu del despeñadero\nfr:Chasser l'esprit du Flanc de falaise",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76976,
+     "name": "Chase the Spirit in Jade",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven near the Jade Maw in the Solid Ocean Fractal.",
+     "acquisition": "Reach the end of any level Solid Ocean Fractal. Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing near the raven, located in the final platform, off to the far-east.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jade Maw"
+     ],
+     "places": [
+      "Solid Ocean Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74842,
+     "name": "Chase the Spirit from Grenth",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven at Grenth's Door in Lornar's Pass.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while near the raven located at Grenth's Door in Lornar's Pass.\nde:Jagt den Geist von Grenth.\nes:Persigue al espíritu de Grenth\nfr:Chasser l'esprit de Grenth",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Grenth's Door"
+     ],
+     "spots": [
+      {
+       "name": "Grenth's Door",
+       "zone": "Lornar's Pass",
+       "coords": [
+        52112,
+        32227
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 72540,
+     "name": "Chase the Spirit the Settlement",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven in the Ascalon Settlement cemetery in Gendarran Fields at night.",
+     "acquisition": "Go to the cemetery in the Ascalon Settlement in Gendarran Fields. While near the raven, double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory. The raven only appears at night.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ascalon Settlement"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 73926,
+     "name": "Chase the Spirit from Gwaun",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven in the Valley of Gwaun in Mount Maelstrom.",
+     "acquisition": "Double-click the Subtle Spyglass once you stand next to the raven perched on top of the waterfall in the Valley of Gwaun, while having the Spirit Containment Unit in your inventory.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Valley of Gwaun"
+     ],
+     "spots": [
+      {
+       "name": "Valley of Gwaun",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        52043,
+        38152
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 74723,
+     "name": "Chase the Spirit through the Ages",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven that appears in the ruins of the Temple of the Ages after defeating the Shadow Behemoth.",
+     "acquisition": "After completing Defeat the shadow behemoth in Queensdale, go to the . While standing near the Raven, double-click the Subtle Spyglass with the Spirit Containment Unit in inventory.\nde:Jagt den Geist durch die Zeitalter.\nes:Persigue al espíritu a través de las Edades\nfr:Chasser l'esprit à travers les âges",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Defeat the shadow behemoth"
+     ],
+     "npcs": [
+      "Shadow Behemoth",
+      "Raven (NPC)"
+     ],
+     "places": [
+      "Temple of the Ages"
+     ],
+     "spots": [
+      {
+       "name": "Temple of the Ages",
+       "zone": "Queensdale",
+       "coords": [
+        45151,
+        29776
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Shadow Behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the shadow behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 76779,
+     "name": "Chase the Spirit through the Reactor",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven that appears in the Thaumanova Reactor of Metrica Province after defeating the Fire Elemental.",
+     "acquisition": "After defeating the Fire Elemental in Metrica Province, double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory near the raven on the east side of the room.\nde:Jagt den Geist durch den Reaktor.\nes:Persigue al espíritu a través del reactor\nfr:Chasser l'esprit dans le Réacteur",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Fire Elemental"
+     ],
+     "places": [
+      "Thaumanova Reactor"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 74350,
+     "name": "Chase the Spirit through the Abbey",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven in Old Holtimm Abbey in Diessa Plateau.",
+     "acquisition": "Go to Old Holtimm Abbey in Diessa Plateau. While standing near the raven in the middle of the ruins, double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory.\nde:Jagt den Geist durch die Abtei.\nes:Persigue al espíritu a través de la abadía\nfr:Chasser l'esprit à travers l'abbaye",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Old Holtimm Abbey"
+     ],
+     "spots": [
+      {
+       "name": "Old Holtimm Abbey",
+       "zone": "Diessa Plateau",
+       "coords": [
+        59265,
+        28444
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 73031,
+     "name": "Chase the Spirit from the Stones",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven deep within the Decimus Stones of Plains of Ashford.",
+     "acquisition": "Run to the end of the Decimus Stones area in Plains of Ashford. Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing near the raven, which is near the chest at the end.\nde:Jagt den Geist an den Steinen.\nes:Persigue al espíritu de Piedras\nfr:Chasser l'esprit des pierres",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Decimus Stones"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 74334,
+     "name": "Chase the Spirit from the Heart",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven near the Foefire's Heart in Plains of Ashford.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing near the raven located at Foefire's Heart in Plains of Ashford.\nde:Jagt den Geist im Herzen.\nes:Persigue al espíritu del Corazón\nfr:Chasser l'esprit du cœur",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Foefire's Heart (point of interest)"
+     ],
+     "spots": [
+      {
+       "name": "Foefire's Heart (point of interest)",
+       "zone": "Plains of Ashford",
+       "coords": [
+        61233,
+        30126
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 71138,
+     "name": "Chase the Spirit through Lament",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven deep within the cave at Human's Lament in Plains of Ashford.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory near the raven, located at Human's Lament behind the chest in the cave with the vista.\nde:Jagt den Geist durch Wehklagen.\nes:Persigue al espíritu a través de Lamento\nfr:Chasser l'esprit à travers les lamentations",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Human's Lament"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 73814,
+     "name": "Chase the Spirit from the Wall",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven at the top of the Remains of the Northern Wall in Diessa Plateau.",
+     "acquisition": "Complete The Breached Wall jumping puzzle in Diessa Plateau. While near the raven beside the hero point, double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory.\nde:Jagt den Geist an der Mauer.\nes:Persigue al espíritu del muro\nfr:Chasser l'esprit du mur",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Breached Wall"
+     ],
+     "spots": [
+      {
+       "name": "Remains of the Northern Wall",
+       "zone": "Diessa Plateau",
+       "coords": [
+        58714,
+        29732
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 74245,
+     "name": "Chase the Spirit from the Ruins",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven in the Grendich Ruins of Diessa Plateau.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing by the raven located at Grendich Ruins in Diessa Plateau.\nde:Jagt den Geist in den Ruinen.\nes:Persigue al espíritu de las ruinas\nfr:Chasser l'esprit des Ruines",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Grendich Ruins"
+     ],
+     "spots": [
+      {
+       "name": "Grendich Ruins",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57689,
+        28424
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 71526,
+     "name": "Chase the Spirit from the Aqueduct",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven hidden down in the Old Grendich Aqueduct of Diessa Plateau.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing by the raven, which is located in the Old Grendich Aqueduct in Diessa Plateau. When down in the aqueduct, find the room along the south/southwest walls and climb the stairs to the raven.\nde:Jagt den Geist im Aquädukt.\nes:Persigue al espíritu del acueducto\nfr:Chasser l'esprit de l'Aqueduc",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Old Grendich Aqueduct"
+     ],
+     "spots": [
+      {
+       "name": "Old Grendich Aqueduct",
+       "zone": "Diessa Plateau",
+       "coords": [
+        57865,
+        28671
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 70808,
+     "name": "Chase the Spirit from Serenity",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven near the Wreckage of Serenity in Blazeridge Steppes.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory by the raven, which is located at the Wreckage of Serenity in Blazeridge Steppes near the Statue of Melandru.\nthumb\nthumb\nde:Jagt den Geist der Gelassenheit.\nes:Persigue al espíritu de Serenidad\nfr:Chasser l'esprit de sérénité",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wreckage of Serenity"
+     ],
+     "spots": [
+      {
+       "name": "Wreckage of Serenity",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62559,
+        30643
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 76922,
+     "name": "Chase the Spirit from the Lodge",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven behind the Owl Lodge in Snowden Drifts.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while standing by the raven, which is located inside the Owl Lodge in Snowden Drifts at the back of the room.\nthumb\nthumb\nde:Jagt den Geist in der Hütte.\nes:Persigue al espíritu del albergue\nfr:Chasser l'esprit du pavillon",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Owl Lodge"
+     ],
+     "spots": [
+      {
+       "name": "Owl Lodge",
+       "zone": "Snowden Drifts",
+       "coords": [
+        54219,
+        29393
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 75112,
+     "name": "Chase the Spirit from the Memorial",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven at the Field of the Fallen memorial in Lion's Arch.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while near the raven, located at the Field of the Fallen memorial in Lion's Arch in the middle of the room.\nthumb\nthumb\nde:Jagt den Geist an der Gedenkstätte.\nes:Persigue al espíritu del monumento\nfr:Chasser l'esprit du mémorial",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Field of the Fallen"
+     ],
+     "spots": [
+      {
+       "name": "Field of the Fallen",
+       "zone": "Lion's Arch",
+       "coords": [
+        48221,
+        31266
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 72658,
+     "name": "Chase the Spirit through the Rest",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven at Balthazar's Rest in Auric Basin.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while near the raven. The raven will appear after the Champion Avatar of Balthazar is dead at Balthazar's Rest in Auric Basin.\nde:Jagt den Geist durch die Rast.\nes:Persigue al espíritu a través del descanso\nfr:Chasser l'esprit dans le refuge",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Avatar of Balthazar"
+     ],
+     "places": [
+      "Balthazar's Rest"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 71936,
+     "name": "Chase the Spirit among the Ley Lines",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven on the high ledge in the Ley Line Confluence of Tangled Depths.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while near the raven. The raven can be found on a ledge on the east side of the Ley-Line Confluence in Tangled Depths, and will require Ley Line Gliding to reach.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ley-Line Confluence"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 75420,
+     "name": "Chase the Spirit beyond the Masks",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven within the Masks of the Fallen memorial in Auric Basin.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while near the raven, which can be found within the Masks of the Fallen area in Auric Basin. This requires the Exalted Acceptance mastery. The raven is directly above your head at the bottom of the stairs from where you enter the area. You will need to use Bouncing Mushrooms to reach a ledge three levels up with a Speed Boost Mushroom and the raven.\nde:Jagt den Geist hinter den Masken.\nes:Persigue al espíritu al otro lado de las Máscaras\nfr:Chasser l'esprit au-delà des Masques",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Masks of the Fallen"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 71830,
+     "name": "Chase the Spirit from the Trees",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven at the Blighted Trees in Morwood Wilds in Auric Basin.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while near the raven. The raven can be found in three locations near the Blighted Trees in Morwood Wilds in Auric Basin.",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Morwood Wilds"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 70648,
+     "name": "Chase the Spirit from the Crevasse",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven down the Creeping Crevasse ruins of Verdant Brink.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while by the raven, which can be found at the very bottom of the Creeping Crevasse near the Nightthistle Blossom hero point.\nYou may need to do the Hero point if the Raven is not there. \nde:Jagt den Geist im Spalt.\nes:Persigue al espíritu de la grieta\nfr:Chasser l'esprit de la Crevasse",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Creeping Crevasse"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 74191,
+     "name": "Chase the Spirit from the Labyrinth",
+     "note": "Use the Subtle Spyglass with the Spirit Containment Unit in your inventory to see the true nature of the raven at the center of the Labyrinth in the Silverwastes.",
+     "acquisition": "Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while near the raven, which is behind the chest at the center of the Tangled Labyrinth (The Labyrinth) in the Silverwastes after defeating the Vinewrath.\nde:Jagt den Geist im Labyrinth.\nes:Persigue al espíritu del laberinto\nfr:Chasser l'esprit du labyrinthe",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [
+      "Mordrem Vinewrath"
+     ],
+     "npcs": [],
+     "places": [
+      "The Labyrinth",
+      "Tangled Labyrinth"
+     ],
+     "spots": [
+      {
+       "name": "The Labyrinth",
+       "zone": "The Silverwastes",
+       "coords": [
+        37239,
+        31917
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Mordrem Vinewrath",
+       "zone": "The Silverwastes",
+       "coords": [
+        38114,
+        31184
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 31,
+     "itemId": 73309,
+     "name": "Contain the Spirit",
+     "note": "After chasing the raven spirit around Tyria and beyond, find it at its final location, the Ravenbeak Shrine in Lornar's Pass, and use the Subtle Spyglass to capture it in your Spirit Containment Unit.",
+     "acquisition": "After collecting the spirits of the 29 other ravens, the last raven can be found at Ravenbeak Shrine in Lornar's Pass. Double-click the Subtle Spyglass with the Spirit Containment Unit in your inventory while near the raven.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ravenbeak Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Ravenbeak Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50825,
+        30574
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Subtle Spyglass",
+       "how": "craft"
+      },
+      {
+       "name": "Spirit Containment Unit",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 32,
+     "itemId": 74530,
+     "name": "Nevermore Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Ravenswood Staff and training the Historian of the Armaments mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 33,
+     "itemId": 76582,
+     "name": "Ravenswood Staff",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2550,
+   "part": 4,
+   "name": "Nevermore IV: The Raven Spirit",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71912,
+     "name": "Guide to Raising a Raven",
+     "note": "Offered for purchase from Shaman Sigrytha after honoring the Spirit of Raven in Wayfarer Foothills.",
+     "acquisition": "",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Shaman Sigrytha"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Shaman Sigrytha",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55443,
+        31045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 24220,
+     "name": "Raven Egg",
+     "note": "Raven eggs have been known to fall out of their nests around the Heart of the Raven in Wayfarer Foothills.",
+     "acquisition": "=== Dropped by ===\n=== Gathered from ===",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Heart of the Raven"
+     ],
+     "spots": [
+      {
+       "name": "Heart of the Raven",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55359,
+        30960
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76189,
+     "name": "Blessed by Raven",
+     "note": "Take your Raven Egg to the Ravenbeak Shrine in Lornar's Pass to gain the blessings of Raven.",
+     "acquisition": "Bring your Raven Egg to Ravenbeak Shrine in Lornar's Pass.\nde:Vom Raben gesegnet\nes:Bendecido por el Cuervo\nfr:Béni par le Corbeau",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ravenbeak Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Ravenbeak Shrine",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50825,
+        30574
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Egg",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 70819,
+     "name": "Consecrated by Raven",
+     "note": "Take your Raven Egg to the Raven's Wing Shrine in Dredgehaunt Cliffs to consecrate it for melding with the wild raven spirit.",
+     "acquisition": "Take your Raven Egg to the Raven's Wing Shrine in Dredgehaunt Cliffs.\nde:Vom Raben geweiht\nes:Consagrado por el Cuervo\nfr:Consacré par le Corbeau",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Raven's Wing Shrine"
+     ],
+     "spots": [
+      {
+       "name": "Raven's Wing Shrine",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        54346,
+        32890
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Egg",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 72479,
+     "name": "Chaos Treatment",
+     "note": "Stand in the Shadow Behemoth's Chaos Rift in Queensdale with your Raven Egg to prepare it for the chaos of the Mists.",
+     "acquisition": "With a Raven Egg in inventory, stand in the dark shadowy pool where the Shadow Behemoth's body meets the ground in Godslost Swamp, Queensdale. Requires Defeat the shadow behemoth.\nde:Chaos-Behandlung\nes:Tratamiento del caos\nfr:Traitement chaotique",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Defeat the shadow behemoth"
+     ],
+     "npcs": [
+      "Shadow Behemoth"
+     ],
+     "places": [
+      "Godslost Swamp"
+     ],
+     "spots": [
+      {
+       "name": "Shadow Behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the shadow behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 77194,
+     "name": "Artesian Treatment",
+     "note": "Bring your Raven Egg to the entrance of The Artesian Waters in Cursed Shore to bathe it in the water from the source.",
+     "acquisition": "Bring your Raven Egg to the entrance of the Artesian Waters in Cursed Shore, which is reached by completing the Forgotten Stream mini-dungeon.\nde:Artesische Behandlung\nes:Tratamiento artesiano\nfr:Traitement artésien",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Artesian Waters",
+      "Forgotten Stream"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Raven Egg",
+       "how": null
+      }
+     ],
+     "methods": [
+      "dungeon"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74540,
+     "name": "Ley-Line Treatment",
+     "note": "Bathe your Raven Egg in the ley-infused waterfalls of the Tranquil Refuge of Deeproot Sink in the Tangled Depths.",
+     "acquisition": "Bring your Raven Egg to the bottom of the waterfalls at Tranquil Refuge of Deeproot Sink in the Tangled Depths.\nde:Ley-Linien-Behandlung\nes:Tratamiento de líneas ley\nfr:Traitement des lignes de force",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tranquil Refuge",
+      "Deeproot Sink"
+     ],
+     "spots": [
+      {
+       "name": "Tranquil Refuge",
+       "zone": "Tangled Depths",
+       "coords": [
+        36194,
+        35449
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Egg",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 74761,
+     "name": "Forgotten Treatment",
+     "note": "Fly to the top of the forgotten pillar near the Broken Altar of Dragon's Stand to bathe your Raven Egg in the falling waters.",
+     "acquisition": "Bring your Raven Egg to the top of the forgotten pillar near the Broken Altar of Dragon's Stand, which is reached by:\nWith Itzel Poison Lore: From the Northern Forward Camp Waypoint, head directly north a short distance and then north-west into a small cave (to the lower left of a big cave entrance) to two Bouncing Mushrooms. At the top, jump up a small ledge just behind the hole you bounced out of, and go north through some vegetation. Glide to the top of a pillar with a waterfall on it.\nWithout Itzel Poison Lore: From the Northern Forward Camp Waypoint, head north a short distance then west up a hill. Make your way north until you find the top of the hole (with the two Bouncing Mushrooms), then continue as above.\nde:Vergessene Behandlung\nes:Tratamiento de los Olvidados\nfr:Traitement oublié",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Broken Altar"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Raven Egg",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 73646,
+     "name": "Mineral Treatment",
+     "note": "Bathe your Raven Egg in the mineral waters of Southsun Cove, North-West of Steampipe Steading.",
+     "acquisition": "Bring your Raven Egg to the Driftglass Springs in Southsun Cove. This is easiest to do when the Karka Queen is about ready to spawn as the Camp Karka Waypoint should be useable for a quick run to the area needed to get the trophy. If not, the closest waypoint will be from the one in Pearl Islet.\nde:Mineral-Behandlung\nes:Tratamiento mineral\nfr:Traitement minéral",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [
+      "Steampipe Steading",
+      "Driftglass Springs",
+      "Pearl Islet"
+     ],
+     "spots": [
+      {
+       "name": "Steampipe Steading",
+       "zone": "Southsun Cove",
+       "coords": [
+        45878,
+        36202
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Egg",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 72926,
+     "name": "Incubation Box",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76175,
+     "name": "Spider Silk Insulation",
+     "note": "Harvested from the Veteran Spider Queen hiding in the cave behind the houses of Darkwound Defile in Kessex Hills.",
+     "acquisition": "Dropped by the Veteran Spider Queen, found in the cave behind the houses of Darkwound Defile in Kessex Hills.",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Spider Queen"
+     ],
+     "places": [
+      "Darkwound Defile"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 76219,
+     "name": "Warming Stone",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 71540,
+     "name": "The Hatching",
+     "note": "After acquiring Raven's blessing, consecrating and treating your Raven Egg, building the incubation box, gathering the silk insulation, and fashioning the warming stone, take your Raven Egg into the caldera of Mount Maelstrom to give it the last blast of heat needed to hatch it.",
+     "acquisition": "Bring your Raven Egg, Incubation Box, Spider Silk Insulation, and Warming Stone to the lava in Mount Maelstrom. From Maelstrom's Waypoint, jump into the lava that the Megadestroyer spawns in, and be rewarded with a Raven Chick.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Megadestroyer"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Incubation Box",
+       "how": "craft"
+      },
+      {
+       "name": "Spider Silk Insulation",
+       "how": null
+      },
+      {
+       "name": "Warming Stone",
+       "how": "craft"
+      },
+      {
+       "name": "Raven Egg",
+       "how": null
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 76672,
+     "name": "Feed Herring to Your Raven Chick",
+     "note": "Purchase a herring from Fisher Travis in Queensdale after helping him maintain the river, and then feed it to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it a herring, purchased from Fisher Travis in Queensdale.\nde:Füttert Euer Rabenküken mit Heringen.\nes:Dale un arenque a tu polluelo de cuervo\nfr:Donner du hareng à manger à votre petit corbeau",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Fisher Travis"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Fisher Travis",
+       "zone": "Queensdale",
+       "coords": [
+        43236,
+        28382
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Herring",
+       "how": "buy"
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 75318,
+     "name": "Feed Clams to Your Raven Chick",
+     "note": "Feed a clam to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it a clam, harvested from clam nodes or purchased from the Trading Post.\nde:Füttert Euer Rabenküken mit Muscheln.\nes:Dale almejas a tu polluelo de cuervo\nfr:Donner des palourdes à manger à votre petit corbeau",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Clam",
+       "how": null
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 74080,
+     "name": "Feed Wurms to Your Raven Chick",
+     "note": "Harvest the meat of a plains wurm and feed it to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it Plains Wurm Meat, a random drop from Plains Wurms or Plains Wurm Hatchlings.\nde:Füttert Euer Rabenküken mit Würmern.\nes:Dale sierpes a tu polluelo de cuervo\nfr:Donner de la viande de guivre à manger à votre petit corbeau",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Plains Wurm",
+      "Plains Wurm Hatchling"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Plains Wurm Meat",
+       "how": null
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 76467,
+     "name": "Feed Grubs to Your Raven Chick",
+     "note": "Harvest the meat of a luminescent grub and feed it to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it Luminescent Grub Meat, a random drop from Luminescent Grubs found inside Altar's Windings in Queensdale.\nde:Füttert Euer Rabenküken mit Raupen.\nes:Dale orugas a tu polluelo de cuervo\nfr:Donner des vers à manger à votre petit corbeau",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Luminescent Grub"
+     ],
+     "places": [
+      "Altar's Windings"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Luminescent Grub Meat",
+       "how": null
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 73883,
+     "name": "Feed Prickly Pear to Your Raven Chick",
+     "note": "Feed a prickly pear to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it a Prickly Pear, harvested from Cactus or purchased from the Trading Post.\nde:Füttert Euer Rabenküken mit Kaktusfeigen.\nes:Dale una chumbera a tu polluelo de cuervo\nfr:Donner une figue de barbarie à manger à votre petit corbeau",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Prickly Pear",
+       "how": null
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 71729,
+     "name": "Bird House",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 77113,
+     "name": "Nesting Materials",
+     "note": "Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 77092,
+     "name": "Flight Lessons: Riding the Ley Lines",
+     "note": "Show your raven your flying skills while completing the Highest Gear behind the Falls in Auric Basin.",
+     "acquisition": "With the Raven Chick in your inventory, complete the Highest Gear jumping puzzle in Auric Basin, located near the Ancient Golem Part hero point in Lastgear Standing.",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Highest Gear",
+      "Lastgear Standing"
+     ],
+     "spots": [
+      {
+       "name": "Ancient Golem Part",
+       "zone": "Auric Basin",
+       "coords": [
+        33373,
+        34433
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 72889,
+     "name": "Flight Lessons: High Altitude",
+     "note": "Show your raven your flying skills by jumping off of the Precarious Perch in Verdant Brink and flying due west to the flaming airship wreckage.",
+     "acquisition": "With the Raven Chick in your inventory, fly into the updraft west of Precarious Perch in Verdant Brink towards the burning wreckage.\nDuring nighttime: Take a chopper to the Precarious Perch from any of the pact-controlled rally points around Outpost: Pale Reaver Rally.\nDuring daytime: Go west from Shrouded Ruins Waypoint to the Dust Dancer Plateau. Take the bouncing mushroom onto a ledge, them climb the big vine all the way up to a platform where Juvenile Fire Wyverns reside. Take the bouncing mushroom on the north-west part of their island, which will leave you at the start of the Verdant Brink jumping puzzle. Using bouncing mushrooms and updrafts, get to the Matriarch's Perch. Then head east, using further updrafts to get to the Precarious Perch. You will not be able to reach the top of the platform, as the updrafts don't take you high enough, but you can use the updraft to the west of the platform that will take you east towards the highest tunnel within the Precarious Perch and west towards the burning wreckage.",
+     "zones": [
+      "Verdant Brink"
+     ],
+     "events": [
+      "Outpost: Pale Reaver Rally"
+     ],
+     "npcs": [],
+     "places": [
+      "Precarious Perch",
+      "Dust Dancer Plateau",
+      "Matriarch's Perch"
+     ],
+     "spots": [
+      {
+       "name": "Outpost: Pale Reaver Rally",
+       "zone": "Verdant Brink",
+       "coords": [
+        34692,
+        33385
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Dust Dancer Plateau",
+       "zone": "Verdant Brink",
+       "coords": [
+        35266,
+        32307
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 73253,
+     "name": "Flight Lessons: Out of the Tree",
+     "note": "Show your raven your flying skills by jumping off of the Arboreal Overlook in Tangled Depths and flying to the mushroom ledge across the way.",
+     "acquisition": "With the Raven Chick in your inventory, jump off the Arboreal Overlook in Tangled Descent and glide towards the tree covered in mushrooms that contains the strongbox from the \"Shard of Brilliance\" in Tangled Depths.\nYou need to glide all the way with one glide. Do not stop gliding to get lower. If you have Lean Techniques you can lean back to get lower easily.\nThe trophy can also be acquired by flying from the Arboreal Overlook to the tree with a Skyscale.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Arboreal Overlook",
+      "Tangled Descent"
+     ],
+     "spots": [
+      {
+       "name": "Arboreal Overlook",
+       "zone": "Tangled Depths",
+       "coords": [
+        36180,
+        35041
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 71535,
+     "name": "Flight Lessons: Air Combat",
+     "note": "Show your raven your flying skills while fighting and beating Mordremoth in Dragon's Stand.",
+     "acquisition": "With the Raven Chick in your inventory, defeat the Mouth of Mordremoth in Dragon's Stand.",
+     "zones": [
+      "Dragon's Stand"
+     ],
+     "events": [],
+     "npcs": [
+      "Mordremoth",
+      "Mouth of Mordremoth"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 75815,
+     "name": "Feed Fish Steak to Your Raven Chick",
+     "note": "Feed a fish steak to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it a Fish Steak, purchased from various vendors around Tyria.\nde:Füttert Euer Rabenküken mit Fischfilets.\nes:Dale un filete de pescado a tu polluelo de cuervo\nfr:Donner une darne de poisson à manger à votre petit corbeau",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Fish Steak",
+       "how": "buy"
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 75047,
+     "name": "Feed Roe to Your Raven Chick",
+     "note": "Purchase salmon roe from Fisherman Will in Queensdale after helping the fishermen of Beetletun, and then feed it to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it Salmon Roe, purchased from  Fisherman Will in the Shire of Beetletun after completing his renown heart Assist Fisherman Will and the fishermen of Beetletun.\nde:Füttert Euer Rabenküken mit Rogen.\nes:Dale huevas a tu polluelo de cuervo\nfr:Donner des œufs de poisson à manger à votre petit corbeau",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Fisherman Will"
+     ],
+     "places": [
+      "Shire of Beetletun"
+     ],
+     "spots": [
+      {
+       "name": "Fisherman Will",
+       "zone": "Queensdale",
+       "coords": [
+        45599,
+        28219
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Salmon Roe",
+       "how": "buy"
+      }
+     ],
+     "methods": [
+      "vendor",
+      "renown heart"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 75153,
+     "name": "Feed Mushroom Caps to Your Raven Chick",
+     "note": "Harvest a protein-rich mushroom cap from the mushrooms of the jungle and feed it to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it a Mushroom Cap, a random drop from fungi type enemies found throughout the Heart of Maguuma.\nde:Füttert Euer Rabenküken mit Pilzkappen.\nes:Dale sombreros de champiñón a tu polluelo de cuervo\nfr:Donner des têtes de champignon à manger à votre petit corbeau",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Heart of Maguuma"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Mushroom Cap",
+       "how": null
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 76784,
+     "name": "Feed Passion to Your Raven Chick",
+     "note": "Feed a passion fruit to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it a Passion Fruit, bought from the trading post or harvested from Passiflora in Southsun Cove\nde:Füttert Euer Rabenküken mit Maracujablüten.\nes:Dale maracuyá a tu polluelo de cuervo\nfr:Donner un fruit de la passion à manger à votre petit corbeau",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Passion Fruit",
+       "how": null
+      },
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 75692,
+     "name": "Feed Larva to Your Raven Chick",
+     "note": "Harvest a termite larvae and feed it to your raven chick.",
+     "acquisition": "Double-click your Raven Chick to feed it a Termite Larva, a random drop from Termite Larva found in Rime's Garden in Caledon Forest.\nde:Füttert Euer Rabenküken mit Larven.\nes:Dale larvas a tu polluelo de cuervo\nfr:Donner des larves à manger à votre petit corbeau",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Termite Larva"
+     ],
+     "places": [
+      "Rime's Garden"
+     ],
+     "spots": [
+      {
+       "name": "Rime's Garden",
+       "zone": "Caledon Forest",
+       "coords": [
+        42611,
+        36133
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 29,
+     "itemId": 74054,
+     "name": "Prepare Raven",
+     "note": "After feeding, housing, and teaching your raven to fly, speak to Moda the Quick in the Raven Lodge in Hoelbrak.",
+     "acquisition": "Prepare your Raven Chick by speaking with Moda the Quick in the Raven Lodge in Hoelbrak.",
+     "zones": [
+      "Hoelbrak"
+     ],
+     "events": [],
+     "npcs": [
+      "Moda the Quick"
+     ],
+     "places": [
+      "Raven Lodge"
+     ],
+     "spots": [
+      {
+       "name": "Moda the Quick",
+       "zone": "Hoelbrak",
+       "coords": [
+        53770,
+        30088
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 30,
+     "itemId": 71566,
+     "name": "Primed Raven",
+     "note": "Take your raven to Dredgehaunt Cliffs and traverse the Tribulation Caverns to prime your raven for melding with a tamed spirit.",
+     "acquisition": "Completing the Tribulation Caverns jumping puzzle in Dredgehaunt Cliffs with the Raven Chick in your inventory will transform your raven into a Primed Raven.\nYou must have all the parts before this done to create the Primed Raven.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tribulation Caverns"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Raven Chick",
+       "how": null
+      }
+     ],
+     "methods": [
+      "jumping puzzle",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 31,
+     "itemId": 75938,
+     "name": "Combine Raven and Spirit",
+     "note": "Requires most of the next collection steps to be done. Take your Primed Raven and a Vision Crystal to the Raven Shaman's Power Source hidden within Darkhoof Heights in Snowden Drifts and use it to meld your Raven with the tamed spirit you have cultivated.",
+     "acquisition": "Bring ALL THREE - the Primed Raven, the Vision Crystal and the Tamed Spirit - to the Raven Shaman's Power Source in Darkhoof Heights in Snowden Drifts, and interact with the hero point there.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Darkhoof Heights"
+     ],
+     "spots": [
+      {
+       "name": "Raven Shaman's Power Source",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51003,
+        27843
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Vision Crystal",
+       "how": "craft"
+      },
+      {
+       "name": "Tamed Spirit",
+       "how": null
+      },
+      {
+       "name": "Primed Raven",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 32,
+     "itemId": 74675,
+     "name": "Raven's Power",
+     "note": "Slay the evil Raven Shaman, Vilnia Shadowsong to gain access to the Raven Shaman's Power Source hidden within Darkhoof Heights in Snowden Drifts.",
+     "acquisition": "Defeat Vilnia Shadowsong within Darkhoof Heights in Snowden Drifts.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Vilnia Shadowsong"
+     ],
+     "places": [
+      "Darkhoof Heights"
+     ],
+     "spots": [
+      {
+       "name": "Vilnia Shadowsong",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51047.3,
+        27897
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Raven Shaman's Power Source",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51003,
+        27843
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 33,
+     "itemId": 70476,
+     "name": "Tamed Spirit",
+     "note": "Upon completing the spirit's tests of power, friendship, and putting mists items to rest, visit the Heart of the Raven to ponder Raven as you prepare to meld this tamed spirit with a primed raven.",
+     "acquisition": "As noted below, this step is out of order in the achievement schedule. The player will need to skip this step, complete through the Bow to Raven and then come back to this.  \nAfter having completed the \"Show your Power\", \"Friend of ...\", \"Bring ... to Rest\", and \"Bow to Raven\" items in the Nevermore IV: The Raven Spirit collection, use the /ponder emote in front of the shrine at Heart of the Raven in Snowlord's Gate in Wayfarer Foothills.",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Heart of the Raven",
+      "Snowlord's Gate"
+     ],
+     "spots": [
+      {
+       "name": "Heart of the Raven",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55359,
+        30960
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Primed Raven",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 34,
+     "itemId": 75421,
+     "name": "Bring the Red Iris Flower to Rest",
+     "note": "Collect a Red Iris Flower from the Urban Battleground fractal and bring it to rest at the Viewing Hill plaque in Plains of Ashford.",
+     "acquisition": "Bring a Red Iris Flower, found at the end of the Urban Battleground Fractal, to The Viewing Hill plaque, and read through the dialogue on the plaque to lay the flower to rest. The plaque is on the south side of the hill and easy to miss.\nde:Bettet die Rote Irisblüte zur Ruhe.\nes:Pon fin a la flor de iris rojo\nfr:Inhumer l'iris rouge",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Urban Battleground Fractal",
+      "The Viewing Hill"
+     ],
+     "spots": [
+      {
+       "name": "The Viewing Hill",
+       "zone": "Plains of Ashford",
+       "coords": [
+        60721,
+        30279
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Red Iris Flower",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 35,
+     "itemId": 71892,
+     "name": "Bring the Ancient Svanir Relic to Rest",
+     "note": "Bring the Ancient Svanir Relic to rest at the foot of Jora's statue in Wayfarer Foothills.",
+     "acquisition": "Bring the Ancient Svanir Relic to the Shrine to Jora (Jora's Statue) at Wurmhowl Spikes in Wayfarer Foothills, just south of Crossroads Haven Waypoint, and interact with the statue.\nde:Bettet das Uralte Svanir-Relikt zur Ruhe.\nes:Pon fin a la reliquia Svanir antigua\nfr:Inhumer l'ancienne relique de Svanir",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wurmhowl Spikes"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ancient Svanir Relic",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 36,
+     "itemId": 76210,
+     "name": "Ancient Svanir Relic",
+     "note": "Found in the chest in the Snowblind Fractal.",
+     "acquisition": "Found in the chest at the end of the Snowblind Fractal.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Snowblind Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 37,
+     "itemId": 74912,
+     "name": "Bring the Ancient Grawl Relic to Rest",
+     "note": "Bring the Ancient Grawl Relic to rest in the sacred waters of the God's Hand in Fireheart Rise.",
+     "acquisition": "Bring the Ancient Grawl Relic to the sacred waters at God's Hand within the Apostate Wastes. The sacred waters are located in a small pool at the base of the ruined statue, east and a little bit north of the point of interest.",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "God's Hand",
+      "Apostate Wastes"
+     ],
+     "spots": [
+      {
+       "name": "God's Hand",
+       "zone": "Fireheart Rise",
+       "coords": [
+        56828,
+        27080
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Ancient Grawl Relic",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 38,
+     "itemId": 72505,
+     "name": "Ancient Grawl Relic",
+     "note": "Found in the chest in the Volcanic Fractal.",
+     "acquisition": "Found in the chest at the end of the Volcanic Fractal.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Volcanic Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 39,
+     "itemId": 75576,
+     "name": "Bring the Ancient Dwarven Texts to Rest",
+     "note": "Take the Ancient Dwarven Texts from the mists to Ogden so that he may put them to rest.",
+     "acquisition": "Bring the Ancient Dwarven Texts to Ogden Stonehealer, found within The Durmand Priory of Lornar's Pass.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Ogden Stonehealer"
+     ],
+     "places": [
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Ancient Dwarven Texts",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 40,
+     "itemId": 76513,
+     "name": "Ancient Dwarven Texts",
+     "note": "Found in the Underground Facility Fractal chest.",
+     "acquisition": "Found in the chest at the end of the Underground Facility Fractal.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Underground Facility Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 41,
+     "itemId": 76155,
+     "name": "Bring the Ancient Cultists Texts to Rest",
+     "note": "Take the Ancient Cultists Texts to Sage Salim in Tarir, the Forgotten City of Auric Basin, so that he might put it to rest.",
+     "acquisition": "Bring the Ancient Cultists Texts to Sage Salim, found in the Luminate's Throne in Auric Basin.",
+     "zones": [
+      "Auric Basin"
+     ],
+     "events": [],
+     "npcs": [
+      "Sage Salim"
+     ],
+     "places": [
+      "Tarir, the Forgotten City",
+      "Luminate's Throne"
+     ],
+     "spots": [
+      {
+       "name": "Luminate's Throne",
+       "zone": "Auric Basin",
+       "coords": [
+        34046,
+        33929
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Ancient Cultists Texts",
+       "how": "buy"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 42,
+     "itemId": 73394,
+     "name": "Ancient Cultists Texts",
+     "note": "Found in the Cliffside Fractal Chest.",
+     "acquisition": "Found in the chest at the end of the Cliffside Fractal.\n=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "vendor",
+      "chest"
+     ]
+    },
+    {
+     "bit": 43,
+     "itemId": 74729,
+     "name": "Bring the Phantom Residue to Rest",
+     "note": "Lay the phantom residue to rest at the foot of the Statue of Grenth in Lornar's Pass.",
+     "acquisition": "Bring the Phantom Residue to Grenth's Door at Reaper's Gate in Lornar's Pass, and interact with the hero point to lay the residue to rest.\nIf you have the Option to fuse Quartz Crystals you don't get the option for the Collection. Fuse the Quartz Crystals first.\nde:Bettet den Phantom-Rest zur Ruhe.\nes:Pon fin al residuo fantasmal\nfr:Inhumer les restes de fantôme",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Grenth's Door",
+      "Reaper's Gate"
+     ],
+     "spots": [
+      {
+       "name": "Grenth's Door",
+       "zone": "Lornar's Pass",
+       "coords": [
+        52112,
+        32227
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Phantom Residue",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 44,
+     "itemId": 73182,
+     "name": "Phantom Residue",
+     "note": "Found in the treasure chest after defeating the Shadow Behemoth in Queensdale.",
+     "acquisition": "",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Shadow Behemoth"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Shadow Behemoth",
+       "zone": "Queensdale",
+       "coords": [
+        44826,
+        30045
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 45,
+     "itemId": 74053,
+     "name": "Friend of the Lake",
+     "note": "Purchase from Blopp at Loch Jezt in Metrica Province after helping him stop the Inquest from using hylek poison to drive lake creatures crazy.",
+     "acquisition": "Purchased from Blopp after you've stopped the Inquest from using Hylek poison to drive lake creatures crazy.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Blopp"
+     ],
+     "places": [
+      "Loch Jezt"
+     ],
+     "spots": [
+      {
+       "name": "Blopp",
+       "zone": "Metrica Province",
+       "coords": [
+        41224,
+        36275
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 46,
+     "itemId": 75434,
+     "name": "Friend of the Hounds",
+     "note": "Use repellant to protect the sylvan hounds from spiders in the Verdence of Caledon Forest.",
+     "acquisition": "Complete the event Use repellant to protect the sylvan hounds from spiders at Danador's Kennel in The Verdence of Caledon Forest.\nde:Freund der Hunde\nes:Amigo de los sabuesos\nfr:Ami des molosses",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [
+      "Use repellant to protect the sylvan hounds from spiders"
+     ],
+     "npcs": [],
+     "places": [
+      "The Verdence",
+      "Danador's Kennel"
+     ],
+     "spots": [
+      {
+       "name": "Use repellant to protect the sylvan hounds from spiders",
+       "zone": "Caledon Forest",
+       "coords": [
+        43255,
+        36032
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Danador's Kennel",
+       "zone": "Caledon Forest",
+       "coords": [
+        43271,
+        36029
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 47,
+     "itemId": 74624,
+     "name": "Friend of the Pups",
+     "note": "Purchase from Danador after helping to manage his kennel in the Verdence of Caledon Forest.",
+     "acquisition": "Bought from Danador after helping Danador manage his kennel.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Packmaster Danador"
+     ],
+     "places": [
+      "The Verdence"
+     ],
+     "spots": [
+      {
+       "name": "Packmaster Danador",
+       "zone": "Caledon Forest",
+       "coords": [
+        43212,
+        36020
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 48,
+     "itemId": 70903,
+     "name": "Friend of Rabbits",
+     "note": "Purchased from Dena after Shoo rabbits back into their pen at Shaemoor.1",
+     "acquisition": "=== Sold by ===\nDena does not have the merchant icon, but the item can be purchased at any time from her if the collection is active.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Shoo rabbits back into their pen"
+     ],
+     "npcs": [
+      "Dena"
+     ],
+     "places": [
+      "Village of Shaemoor"
+     ],
+     "spots": [
+      {
+       "name": "Dena",
+       "zone": "Queensdale",
+       "coords": [
+        43723,
+        28637
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Shoo rabbits back into their pen",
+       "zone": "Queensdale",
+       "coords": [
+        43783,
+        28631
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 49,
+     "itemId": 71637,
+     "name": "Friend of the Moa Ranch",
+     "note": "Purchase from Cassie after helping her around Mepi's Moa Ranch in Queensdale.",
+     "acquisition": "Purchased from Cassie after helping her around the ranch.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Cassie"
+     ],
+     "places": [
+      "Mepi's Moa Ranch"
+     ],
+     "spots": [
+      {
+       "name": "Cassie",
+       "zone": "Queensdale",
+       "coords": [
+        42817,
+        28775
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Mepi's Moa Ranch",
+       "zone": "Queensdale",
+       "coords": [
+        42846,
+        28729
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 50,
+     "itemId": 72580,
+     "name": "Friend of Raven",
+     "note": "Answer riddles posed by Raven's statues around the Heart of the Raven in Wayfarer Foothills.",
+     "acquisition": "Complete the event Answer riddles posed by Raven's statues at the Heart of the Raven in Wayfarer Foothills.\nde:Freund des Raben\nes:Amigo del Cuervo\nfr:Ami des corbeaux",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [
+      "Answer riddles posed by Raven's statues"
+     ],
+     "npcs": [],
+     "places": [
+      "Heart of the Raven"
+     ],
+     "spots": [
+      {
+       "name": "Answer riddles posed by Raven's statues",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55406,
+        31044
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Heart of the Raven",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55359,
+        30960
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 51,
+     "itemId": 74958,
+     "name": "Friend of the Owls",
+     "note": "Protect the owl spirits from Jormag's minions at Owl's Abattoir in Snowden Drifts.",
+     "acquisition": "Awarded for completing the event Protect the owl spirits from Jormag's minions at Owl's Abattoir in Snowden Drifts. Talk to Lahri to see if any events are up.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [
+      "Protect the owl spirits from Jormag's minions"
+     ],
+     "npcs": [
+      "Lahri"
+     ],
+     "places": [
+      "Owl's Abattoir"
+     ],
+     "spots": [
+      {
+       "name": "Protect the owl spirits from Jormag's minions",
+       "zone": "Snowden Drifts",
+       "coords": [
+        54179,
+        29302
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Lahri",
+       "zone": "Snowden Drifts",
+       "coords": [
+        54061,
+        29497
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 52,
+     "itemId": 74381,
+     "name": "Friend of the Owl Spirit",
+     "note": "Defeat the Svanir hunters before they kill all the owls around Owl's Abattoir in Snowden Drifts. 2 3",
+     "acquisition": "Complete the event Defeat the Svanir hunters before they kill all the owls around Owl's Abattoir in Snowden Drifts.",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [
+      "Defeat the Svanir hunters before they kill all the owls",
+      "Protect the owl spirits from Jormag's minions",
+      "Protect the Owl shaman while she banishes the Dragon totem"
+     ],
+     "npcs": [],
+     "places": [
+      "Owl's Abattoir"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the Svanir hunters before they kill all the owls",
+       "zone": "Snowden Drifts",
+       "coords": [
+        54131,
+        29281
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the owl spirits from Jormag's minions",
+       "zone": "Snowden Drifts",
+       "coords": [
+        54179,
+        29302
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect the Owl shaman while she banishes the Dragon totem",
+       "zone": "Snowden Drifts",
+       "coords": [
+        54207,
+        29371
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 53,
+     "itemId": 76028,
+     "name": "Friend of the Drakes",
+     "note": "Stop the grawl from stealing drake eggs in the Outcast's Cleft of Wayfarer Foothills.",
+     "acquisition": "Complete the event Stop the grawl from stealing drake eggs in the Outcast's Cleft of Wayfarer Foothills.",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [
+      "Stop the grawl from stealing drake eggs"
+     ],
+     "npcs": [],
+     "places": [
+      "Outcast's Cleft"
+     ],
+     "spots": [
+      {
+       "name": "Stop the grawl from stealing drake eggs",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55716,
+        31685
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 54,
+     "itemId": 76860,
+     "name": "Friend of Bear",
+     "note": "Defend the Bear Shrine from the Sons of Svanir at the Heart of the Bear in Wayfarer Foothills.",
+     "acquisition": "Complete the event Defend the Bear Shrine from the Sons of Svanir at the Heart of the Bear in Wayfarer Foothills.\nde:Freund der Bärin\nes:Amigo de la Osa\nfr:Ami des ours",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [
+      "Defend the Bear shrine from the Sons of Svanir"
+     ],
+     "npcs": [],
+     "places": [
+      "Heart of the Bear"
+     ],
+     "spots": [
+      {
+       "name": "Defend the Bear shrine from the Sons of Svanir",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55787,
+        31156
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Heart of the Bear",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55739,
+        31099
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 55,
+     "itemId": 74954,
+     "name": "Friend of the Moas",
+     "note": "Help Moa Trainer Kappa herd the pygmy moas into the pen in the Queen's Forest of Queensdale.",
+     "acquisition": "Complete the event Herd the pygmy moas into the pen at Kappa's Corral of Queensdale.\nde:Freund der Moas\nes:Amigo de los moa\nfr:Ami des moas",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [
+      "Herd the pygmy moas into the pen"
+     ],
+     "npcs": [
+      "Moa Trainer Kappa"
+     ],
+     "places": [
+      "Queen's Forest",
+      "Kappa's Corral"
+     ],
+     "spots": [
+      {
+       "name": "Moa Trainer Kappa",
+       "zone": "Queensdale",
+       "coords": [
+        45025,
+        28948
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Herd the pygmy moas into the pen",
+       "zone": "Queensdale",
+       "coords": [
+        44961,
+        28959
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kappa's Corral",
+       "zone": "Queensdale",
+       "coords": [
+        45041,
+        28957
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 56,
+     "itemId": 75328,
+     "name": "Power over the Siegemaster",
+     "note": "Show your power of the spirits by killing Siegemaster Lormar in the ruins of Ascalon City in the Plains of Ashford.",
+     "acquisition": "Complete the event Kill Siegemaster Lormar in the Ascalon City Ruins in the Plains of Ashford, the final event in the chain of The Battle for Ascalon City meta-event.\nde:Macht über den Belagerungsmeister\nes:Control sobre el maestro de asedio\nfr:Puissance sur le maître de siège",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [
+      "Kill Siegemaster Lormar",
+      "The Battle for Ascalon City"
+     ],
+     "npcs": [
+      "Siegemaster Lormar"
+     ],
+     "places": [
+      "Ascalon City Ruins"
+     ],
+     "spots": [
+      {
+       "name": "Siegemaster Lormar",
+       "zone": "Plains of Ashford",
+       "coords": [
+        61225.2,
+        30140.3
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill Siegemaster Lormar",
+       "zone": "Plains of Ashford",
+       "coords": [
+        61341,
+        30103
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 57,
+     "itemId": 72006,
+     "name": "Power over Barradin",
+     "note": "Show your power over spirits by defeating the Ascalonian soldiers of Duke Barradin's army in the Battle in the Vault under the Old Duke's Estate in Plains of Ashford.",
+     "acquisition": "Complete the event Defeat the Ascalonian soldier, Horace, the final event in the Battle in the Vault meta-event under the Old Duke's Estate in Plains of Ashford.",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [
+      "Battle in the Vault",
+      "Defeat the Ascalonian soldier, Horace"
+     ],
+     "npcs": [
+      "Duke Barradin"
+     ],
+     "places": [
+      "Old Duke's Estate"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the Ascalonian soldier, Horace",
+       "zone": "Plains of Ashford",
+       "coords": [
+        58991,
+        30877
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 58,
+     "itemId": 77240,
+     "name": "Power over the Demagogue",
+     "note": "Show your power over spirits by drawing out and destroying the Demagogue's spirit at Aurora's Remains in Brisban Wildlands.",
+     "acquisition": "Complete the event Draw out and destroy the Demagogue's spirit at Aurora's Remains in Brisban Wildlands.\nde:Macht über den Demagogen\nes:Control sobre el Demagogo\nfr:Puissance sur le Démagogue",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [
+      "Draw out and destroy the Demagogue's spirit"
+     ],
+     "npcs": [],
+     "places": [
+      "Aurora's Remains"
+     ],
+     "spots": [
+      {
+       "name": "Draw out and destroy the Demagogue's spirit",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        38753,
+        32614
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 59,
+     "itemId": 77242,
+     "name": "Embody Ley-Line Energy",
+     "note": "Show your power by embodying energy and achieving a rank of silver or better in The Ley-Line Run adventure of Tangled Depths.",
+     "acquisition": "Complete The Ley-Line Run adventure in Tangled Depths with silver or better.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 60,
+     "itemId": 73432,
+     "name": "Bow to Raven",
+     "note": "Begin taming the captured wild spirit by visiting the shrine to Raven in the Raven Lodge of Hoelbrak to bow and pay your respects.",
+     "acquisition": "Use the /bow emote in front of the Raven Hearth in Raven Lodge in Hoelbrak.\nde:Vor dem Raben verneigen\nes:Inclínate ante el Cuervo\nfr:Vénération du Corbeau",
+     "zones": [
+      "Hoelbrak"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Raven Lodge",
+      "Raven Hearth"
+     ],
+     "spots": [
+      {
+       "name": "Raven Hearth",
+       "zone": "Hoelbrak",
+       "coords": [
+        53824,
+        30016
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 61,
+     "itemId": 74515,
+     "name": "Nevermore Vol. 4",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Scholar of Secrets ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting The Raven Staff and training the Scholar of Secrets mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 62,
+     "itemId": 74068,
+     "name": "The Raven Staff",
+     "note": "Created from recipes gained upon completion of Nevermore III: The Raven Staff.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

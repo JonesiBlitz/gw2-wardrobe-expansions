@@ -1,0 +1,1851 @@
+{
+ "weapon": "Bolt",
+ "generatedAt": "2026-12-12T16:53:30.887Z",
+ "collections": [
+  {
+   "achievementId": 2355,
+   "part": 1,
+   "name": "Bolt I: The Experimental Sword",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76585,
+     "name": "Eir's Advice",
+     "note": "Find Eir's notes on sculpting inside her home at Stonewright's Steading in Hoelbrak.",
+     "acquisition": "Interact with a Scroll Case within Stonewright's Steading, south of the Eastern Watchpost Waypoint.\nEnter the instance, then enter Eir's home and interact with the first Scroll Case inside on the left.",
+     "zones": [
+      "Hoelbrak"
+     ],
+     "events": [],
+     "npcs": [
+      "Eir Stegalkin"
+     ],
+     "places": [
+      "Stonewright's Steading"
+     ],
+     "spots": [
+      {
+       "name": "Stonewright's Steading",
+       "zone": "Hoelbrak",
+       "coords": [
+        54016,
+        31160
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 71160,
+     "name": "Malchor's Notes",
+     "note": "Find Malchor's ancient notes on sculpting the gods at the Cathedral of Zephyrs.",
+     "acquisition": "This item can be acquired in two different ways, depending on the availability of the Cathedral of Zephyrs:\nIf the Cathedral has not been cleansed, it can be found in the Glorious Chest at the end of the Cathedral of Zephyrs meta event chain.\nIf the Cathedral has been cleansed, it will be dropped by the Champion Risen Lieutenant in the Protect the Cathedral of Zephyrs defense event.\nde:Malchors Aufzeichnungen\nes:Notas de Malchor\nfr:Notes de Malchor",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Cathedral of Zephyrs (meta event)",
+      "Protect the Cathedral of Zephyrs (Risen Lieutenant)"
+     ],
+     "npcs": [
+      "Champion Risen Lieutenant"
+     ],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [
+      {
+       "name": "Protect the Cathedral of Zephyrs (Risen Lieutenant)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44825,
+        40925
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 71328,
+     "name": "Tirzie's Perspective",
+     "note": "Speak to Tirzie in the Orlaf Escarpments in Queensdale about painting.",
+     "acquisition": "Talk to Tirzie the Painter, located east of the Godslost Waypoint, sitting up on a rise next to Schala.\nOnce next to her, ask her for advice on painting.",
+     "zones": [
+      "Queensdale"
+     ],
+     "events": [],
+     "npcs": [
+      "Tirzie the Painter",
+      "Schala"
+     ],
+     "places": [
+      "Orlaf Escarpments"
+     ],
+     "spots": [
+      {
+       "name": "Tirzie the Painter",
+       "zone": "Queensdale",
+       "coords": [
+        45418,
+        29659
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Schala",
+       "zone": "Queensdale",
+       "coords": [
+        45418,
+        29659
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 76494,
+     "name": "Proteus' Tips",
+     "note": "Speak to Proteus Formshaper in the Canton Factorium in the Black Citadel.",
+     "acquisition": "Talk to Proteus Formshaper, located southeast of the Diessa Gate Waypoint, near the Tailoring Station.\nOnce next to him, ask him for advice on metalworking abilities.",
+     "zones": [
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [
+      "Proteus Formshaper"
+     ],
+     "places": [
+      "Canton Factorium"
+     ],
+     "spots": [
+      {
+       "name": "Proteus Formshaper",
+       "zone": "Black Citadel",
+       "coords": [
+        57179,
+        30201
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 74450,
+     "name": "Pixx's Insight",
+     "note": "Speak to Synergetics Expert Pixx in Rata Sum about melding metal and energy.",
+     "acquisition": "Talk with Synergetics Expert Pixx, located in the College of Synergetics, southwest from the Metrical Court Waypoint.\nOnce next to her, ask her for insight about safely melding metal and energy.",
+     "zones": [
+      "Rata Sum"
+     ],
+     "events": [],
+     "npcs": [
+      "Synergetics Expert Pixx"
+     ],
+     "places": [
+      "College of Synergetics"
+     ],
+     "spots": [
+      {
+       "name": "Synergetics Expert Pixx",
+       "zone": "Rata Sum",
+       "coords": [
+        38746,
+        37271
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 71639,
+     "name": "Kandien's Thoughts",
+     "note": "Speak to Kandien in the Grove about sylvari artwork.",
+     "acquisition": "Talk to Kandien, located near the Upper Commons Waypoint in The Grove.\nOnce next to him, ask him for advice on improving your skill in art.",
+     "zones": [
+      "The Grove"
+     ],
+     "events": [],
+     "npcs": [
+      "Kandien"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 76965,
+     "name": "Hylek Artistic Perspective",
+     "note": "Find a refugee in Zintl Holy Grounds in Sparkfly Fen who can tell you about hylek artwork.",
+     "acquisition": "Speak to a green-skinned hylek Refugee, located south of the Zintl Holy Grounds Waypoint in the Zintl Holy Grounds.\nOnce next to him, ask him for advice on working with colors.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Refugee (hylek)"
+     ],
+     "places": [
+      "Zintl Holy Grounds"
+     ],
+     "spots": [
+      {
+       "name": "Refugee (hylek)",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49415,
+        36337.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 75714,
+     "name": "Quaggan Sculpture Teachings",
+     "note": "Find a quaggan who can tell you about quaggan sculpture at Orsippus in Frostgorge Sound.",
+     "acquisition": "Speak to a quaggan Villager, located underwater, in a large building with Assistant Quigsaa, west of the Dimotiki Waypoint.\nOnce next to him, ask him for sculpting advice.",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Villager (Dimotiki Waters)",
+      "Assistant Quigsaa"
+     ],
+     "places": [
+      "Orsippus"
+     ],
+     "spots": [
+      {
+       "name": "Orsippus",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        53794,
+        25478
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Assistant Quigsaa",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        53750.6,
+        25434.3
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 72525,
+     "name": "Sylvari Plant Sculpting Techniques",
+     "note": "Talk to Yhrinnage in the Burnt Hollow in Fireheart Rise about plant sculpting.",
+     "acquisition": "Talk to with Yhrinnage, located north of the Havoc Waypoint in the Burnt Hollow, inside a tent with some members of the Vigil and Order of Whispers.\nOnce next to her, ask her for advice on plant sculpting.",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Yhrinnage"
+     ],
+     "places": [
+      "Burnt Hollow"
+     ],
+     "spots": [
+      {
+       "name": "Yhrinnage",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57743.8,
+        26535.1
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 75519,
+     "name": "Dierdre's Perspective",
+     "note": "Talk to Dierdre in the Hidden Garden jumping puzzle upon its completion.",
+     "acquisition": "Speak to Dierdre in the Hidden Garden, located near the Sylvan Chest at the top.\nOnce next to her, ask her for insight about artistry.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Dierdre"
+     ],
+     "places": [
+      "Hidden Garden"
+     ],
+     "spots": [
+      {
+       "name": "Sylvan Chest",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        54212,
+        38205
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74277,
+     "name": "Intricately Carved Orrian Relic",
+     "note": "Artistic expression purchased from Explorer Loana in Cursed Shore after protecting her from the Risen King.",
+     "acquisition": "Purchased from Explorer Loana, found east of the Meddler's Waypoint, inside the Reliquary Vault",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Protect Explorer Loana and defeat the Risen King"
+     ],
+     "npcs": [
+      "Explorer Loana"
+     ],
+     "places": [
+      "Reliquary Vault"
+     ],
+     "spots": [
+      {
+       "name": "Explorer Loana",
+       "zone": "Cursed Shore",
+       "coords": [
+        44026.8,
+        43822.5
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect Explorer Loana and defeat the Risen King",
+       "zone": "Cursed Shore",
+       "coords": [
+        44372,
+        43759
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Reliquary Vault",
+       "zone": "Cursed Shore",
+       "coords": [
+        44343,
+        43753
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 71696,
+     "name": "Archdiviner's Talisman",
+     "note": "Looted from the chest after defeating the Legendary Archdiviner in the Cliffside Fractal.",
+     "acquisition": "Found inside the chest after defeating the Legendary Archdiviner in the Cliffside Fractal.\nde:Erzwahrsager-Talisman\nes:Talismán de archiadivino\nfr:Talisman de l'archidevin",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Legendary Archdiviner"
+     ],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75722,
+     "name": "Ancient Figurine",
+     "note": "A figurine carried by krait in the Aquatic Ruins Fractal.",
+     "acquisition": "Dropped by krait in the Aquatic Ruins Fractal.\nde:Uraltes Figürchen\nes:Figurilla antigua\nfr:Ancienne figurine",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 23417,
+     "name": "Painted Mokooki Hunter's Pottery",
+     "note": "Artistic expression purchased from Mokooki in Dredgehaunt Cliffs after helping the grawl stave off Svanir attacks.",
+     "acquisition": "",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [
+      "Mokooki"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Mokooki",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        53612,
+        32066
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 23320,
+     "name": "Little Norn Figurine",
+     "note": "Artistic expression purchased from Shengra in Snowden Drifts after impressing the Mennerheim steadholders.",
+     "acquisition": "=== Sold by ===\n=== Contained in ===",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "Shengra the Stalker"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Shengra the Stalker",
+       "zone": "Snowden Drifts",
+       "coords": [
+        51537,
+        29402
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 23330,
+     "name": "Fiendish Grawl Artwork",
+     "note": "Artistic expression purchased from Skaald Fearin in Wayfarer Foothills after disrupting the grawl worship.",
+     "acquisition": "de:Teuflische Grawlkunst\nes:Ilustración de grawl enemigo\nfr:Illustration grawl démoniaque",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [],
+     "npcs": [
+      "Skaald Fearin"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Skaald Fearin",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55989,
+        31319
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 23454,
+     "name": "Mini Mighty Oouo",
+     "note": "Artistic expression purchased from Sizza in Timberline Falls after scattering the unusually aggressive grawl.",
+     "acquisition": "",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [
+      "Sizza"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Sizza",
+       "zone": "Timberline Falls",
+       "coords": [
+        53557,
+        35727
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 23591,
+     "name": "Flame Legion Carving",
+     "note": "Artistic expression purchased from Corva Sharpclaw in Fireheart Rise after stopping the Flame Legion from summoning Embers.",
+     "acquisition": "",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Corva Sharpclaw"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Corva Sharpclaw",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57966,
+        26934
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 23608,
+     "name": "Wupwup God Icon",
+     "note": "Artistic expression purchased from the Wupwup Chief in Fireheart Rise after helping the Wupwup tribe survive so close to flame lands.",
+     "acquisition": "",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [],
+     "npcs": [
+      "Wupwup Chief"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Wupwup Chief",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57080,
+        27331
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 19,
+     "itemId": 23706,
+     "name": "Ancient Orrian Urn",
+     "note": "Artistic expression purchased from Scholar Nabbi in Straits of Devastation after helping to clear out the risen from the graveyard outside of Zaishen Antheneum.",
+     "acquisition": "Purchased from Scholar Nabbi, found southeast of the Antheneum Waypoint, in Straits of Devastation.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [
+      "Help the Pact team and clear the graveyard of the Risen"
+     ],
+     "npcs": [
+      "Scholar Nabbi"
+     ],
+     "places": [
+      "Zaishen Antheneum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Nabbi",
+       "zone": "Straits of Devastation",
+       "coords": [
+        47700.2,
+        40311.5
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Help the Pact team and clear the graveyard of the Risen",
+       "zone": "Straits of Devastation",
+       "coords": [
+        47660,
+        40279
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Zaishen Antheneum",
+       "zone": "Straits of Devastation",
+       "coords": [
+        47644,
+        40287
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 20,
+     "itemId": 71147,
+     "name": "Old Ascalonian Relic",
+     "note": "A relic carried by Ascalonians in the Urban Battleground Fractal.",
+     "acquisition": "Dropped by Ascalonian enemies in the Urban Battleground Fractal.\n=== Contained in ===",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Urban Battleground Fractal",
+      "Ascalon"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2356,
+   "part": 2,
+   "name": "Bolt II: The Perfected Sword",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 74503,
+     "name": "Basic Mithril Sword Requisition",
+     "note": "Speak to a Master Weaponsmith to learn his needs for the war effort.",
+     "acquisition": "Give 250 Basic Mithril Swords (1500 Mithril Ingots) to a Master Weaponsmith after unlocking the Bolt II: The Perfected Sword collection.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 76021,
+     "name": "The Art of Forging: Sword Blade Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Give the following items to a Master Weaponsmith after acquiring the Basic Mithril Sword Requisition:\nBronze Sword Blade (10)\nIron Sword Blade (10)\nSteel Sword Blade (10)\nDarksteel Sword Blade (10)\nMithril Sword Blade (10)\nOrichalcum Sword Blade (10)\nDeldrimor Steel Sword Blade (5)\nde:Die Kunst des Schmiedens: Schwertschneiden-Ausgabe\nes:El arte de la forja: Edición filo para espada\nfr:L'art de la forge : édition de la lame d'épée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 74368,
+     "name": "Weighted Sword Blade",
+     "note": "Speak to a Master Weaponsmith to learn the secret of weighting a blade.",
+     "acquisition": "de:Gewichtete Schwertschneide\nes:Filo para espada con peso\nfr:Lame d'épée lestée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 75361,
+     "name": "The Art of Forging: Sword Hilt Edition",
+     "note": "Speak to a Master Weaponsmith to discover the art of forging.",
+     "acquisition": "Give the following items to a Master Weaponsmith after acquiring the Basic Mithril Sword Requisition:\nBronze Sword Hilt (10)\nIron Sword Hilt (10)\nSteel Sword Hilt (10)\nDarksteel Sword Hilt (10)\nMithril Sword Hilt (10)\nOrichalcum Sword Hilt (10)\nDeldrimor Steel Sword Hilt (5)\nde:Die Kunst des Schmiedens: Schwertheft-Ausgabe\nes:El arte de la forja: Edición empuñadura para espada\nfr:L'art de la forge : édition de la garde d'épée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 75547,
+     "name": "Balanced Sword Hilt",
+     "note": "Speak to a Master Weaponsmith to learn the secret of balancing a hilt.",
+     "acquisition": "de:Ausbalanciertes Schwertheft\nes:Empuñadura de espada equilibrada\nfr:Garde d'épée équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 74690,
+     "name": "Superior Sword Forging Tools",
+     "note": "Speak to a Master Weaponsmith to learn the secrets of superior forging tools.",
+     "acquisition": "de:Überlegene Schwertschmiedewerkzeuge\nes:Herramientas para forjar espadas superiores\nfr:Outil de forge d'épée supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74036,
+     "name": "Desert Magics: Sword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Schwert-Ausgabe\nes:Magia del desierto: Edición para espada\nfr:La magie du désert : édition de l'épée",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75790,
+     "name": "Jungle Magics: Sword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Schwert-Ausgabe\nes:Magia de la selva: Edición para espada\nfr:La magie de la jungle : édition de l'épée",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73033,
+     "name": "Old World Magics: Sword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Schwert-Ausgabe\nes:Magia del viejo mundo: Edición para espada\nfr:La magie du vieux monde : édition de l'épée",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75271,
+     "name": "Ancient Water Magics: Sword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Schwert-Ausgabe\nes:Magia de agua antigua: Edición para espada\nfr:La magie de l'eau ancienne : édition de l'épée",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 75803,
+     "name": "Stabilizing Magics: Sword Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Schwert-Ausgabe\nes:Magia estabilizadora: Edición para espada\nfr:La magie stabilisatrice : édition de l'épée",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 75836,
+     "name": "Bolt Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting Zap Experiment and training the Magister of Legends mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 74093,
+     "name": "Zap Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2480,
+   "part": 3,
+   "name": "Bolt III: Zap",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71974,
+     "name": "Capacitive Bottle",
+     "note": "Hint: Purchase this recipe from Grandmaster Craftsman Hobbs in Lion's Arch.",
+     "acquisition": "=== Sold by ===\nIf this item was lost for whatever reason, it can be purchased again from the following vendor\n=== Recipe ===",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 75310,
+     "name": "Bottle of Reactor Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from the cooling chamber in the Thaumanova Reactor Fractal.Bugged; see notes below.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Simply enter the cooling chamber in the Thaumanova Reactor Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 2,
+     "itemId": 71636,
+     "name": "Bottle of Sectoid Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a chak energy attack.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Approach any chak that uses energy attacks, such as Chak Zappers, and get hit by their energy attack.",
+     "zones": [
+      "Tangled Depths"
+     ],
+     "events": [],
+     "npcs": [
+      "Chak Zapper"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 73647,
+     "name": "Bottle of Shatterer Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a branded projectile from the Shatterer in Blazeridge Steppes.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Once the Shatterer has appeared, run into, dodge, or attack called Crystal Fire. Fire like shout causing small Aoe attacks which can spawn more enemies.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [
+      "The Shatterer"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "The Shatterer",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        62521,
+        29061
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 74571,
+     "name": "Bottle of Inquest Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from an Inquest Technician using Shocking Stab.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Approach an Inquest Technician that uses air skills and get hit by their Shocking Stab skill.\nTechnicians that use air skills have \"Stuns\" listed under their abilities.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Inquest Technician"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 70563,
+     "name": "Bottle of Elemental Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a Veteran Air Elemental by killing it within melee range.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Approach a Veteran Air Elemental and kill it within melee range.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Veteran Air Elemental"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74058,
+     "name": "Bottle of Zephyrite Lightning",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from an aspect lightning crystal in Dry Top.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Approach any aspect lightning crystal in Dry Top.\nAn aspect lightning crystal may be found on top of a small pillar directly west of the Dry Top Entry Waypoint.",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 72183,
+     "name": "Bottle of Conductosphere Essence",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a spark at Opticalium's lab in Metrica Province.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Kill any Spark at The Opticalium in Metrica Province.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [
+      "Spark (elemental)"
+     ],
+     "places": [
+      "The Opticalium"
+     ],
+     "spots": [
+      {
+       "name": "The Opticalium",
+       "zone": "Metrica Province",
+       "coords": [
+        41068,
+        36685
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72634,
+     "name": "Bottle of Vexa's Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from the central turret in Vexa's Laboratory in Fireheart Rise.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Once in the final room of Vexa's Lab, get hit by one of the turrets that spawn during the Defeat Vexa and her golem event.\nYou can also get hit by the energy attack of the large turret in the center of the room after defeating KiLL-BOT900.\nOnly the energy attack counts towards the achievement, the knock back doesn't.",
+     "zones": [
+      "Fireheart Rise"
+     ],
+     "events": [
+      "Defeat Vexa and her golem"
+     ],
+     "npcs": [
+      "KiLL-BOT900"
+     ],
+     "places": [
+      "Vexa's Lab"
+     ],
+     "spots": [
+      {
+       "name": "Defeat Vexa and her golem",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57789,
+        27552
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "KiLL-BOT900",
+       "zone": "Fireheart Rise",
+       "coords": [
+        57792.1,
+        27546
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 76777,
+     "name": "Bottle of Frizz's Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a rotating wall while fighting Frizz in the Aetherblade Fractal.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Once at the final fight in the Aetherblade Fractal, touch a rotating lightning wall.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Frizz"
+     ],
+     "places": [
+      "Aetherblade Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 74726,
+     "name": "Bottle of Goemm's Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a lightning strike at Goemm's Lab in Metrica Province.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Once at the stormy station of Goemm's Lab, stand on one of the spots where lighting strikes, and then get hit by them.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Goemm's Lab"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 75970,
+     "name": "Bottle of Inquest Golem Mark II Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a lightning field in the Inquest Golem Mark II battle in Mount Maelstrom.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Approach the Inquest Golem Mark II's pulsing lightning fields and get hit by them.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [
+      "Inquest Golem Mark II"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Inquest Golem Mark II",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53952,
+        38922.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 70620,
+     "name": "Bottle of Aetherblade Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from an Aetherblade Striker's channeled lightning attack.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Approach an Aetherblade Striker and get hit by their Arc Lightning attack.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [
+      "Aetherblade Striker"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 75281,
+     "name": "Bottle of Uncategorized Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from the turrets guarding the ramp in the Uncategorized Fractal.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Once you've defeated the four bosses at the start, run into the lightning attacks shot by the turrets before the fight with Old Tom in the Uncategorized Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Old Tom"
+     ],
+     "places": [
+      "Uncategorized Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal",
+      "event"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 71611,
+     "name": "Bottle of Thaumanova Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a lightning turret in the Thaumanova Reactor Fractal.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Enter the turret room in the Thaumanova Reactor Fractal, and get hit by one of the turrets' lightning attacks.",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Thaumanova Reactor Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 70690,
+     "name": "Bottle of Jade Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from the Jade Maw's beam attack in the Solid Ocean Fractal.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Once targeted by the Jade Maw in the Solid Ocean Fractal, grab a Reflecting Crystal to capture the energy.\nIf you're under the effect of Rigorous Certainty, you don't need to be carrying a reflective crystal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jade Maw"
+     ],
+     "places": [
+      "Solid Ocean Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 73103,
+     "name": "Bottle of Aetherblade Cannon Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from First Mate Horrik's lightning attack in the Mai Trin Fractal.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Once at the fight in the Captain Mai Trin Boss Fractal, walk into Champion First Mate Horrik's Electric Blast attack.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Champion First Mate Horrik"
+     ],
+     "places": [
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 75875,
+     "name": "Bottle of Oola Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from a turret inside Oola's Lab after it closes.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Complete the related event inside the Old Oola Lab, and once the lab closes, get hit by one of the turrets' Necrotic Energy attacks.\nAlternatively, use a Springer or Skyscale and simply hop up to the small ledge south of Oola's Lab from the outside (there is a small Chest sitting on the ledge) and stroll inside to get hit by one of the turrets.\nThe OOL-141m can also hit you with Necrotic Energy while doing the events.\nAn alternate place you can get hit by the turrets is in the Infinity Coil Reactor while fighting the Champion Mark II Golem during the Defeat the champion (Champion Mark II Golem) event.",
+     "zones": [
+      "Metrica Province",
+      "Mount Maelstrom"
+     ],
+     "events": [
+      "Defeat the champion (Champion Mark II Golem)"
+     ],
+     "npcs": [
+      "OOL-141m",
+      "Champion Mark II Golem"
+     ],
+     "places": [
+      "Old Oola Lab",
+      "Infinite Coil Reactor"
+     ],
+     "spots": [
+      {
+       "name": "Old Oola Lab",
+       "zone": "Metrica Province",
+       "coords": [
+        42046,
+        35525
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defeat the champion (Champion Mark II Golem)",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        53601,
+        38081
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 75514,
+     "name": "Bottle of Spekk's Energy",
+     "note": "Hint: Use a Capacitive Bottle to capture energy from energy projectiles flying from the central reactor of Spekk's Lab in Caledon Forest.",
+     "acquisition": "Use the Capacitive Bottle, applying the Primed Bottle effect. Once inside Spekks's Laboratory, get hit by one of the energy projectiles shot by the cannons in the center of the laboratory.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Spekks's Laboratory"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Capacitive Bottle",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 71274,
+     "name": "Illuminated Overcharged Quartz",
+     "note": "Hint: Use the Luminates Plant in Metrica Province to add illumination to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Luminates Plant hero challenge, found at the Luminates Plant in Metrica Province.",
+     "zones": [
+      "Metrica Province"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Luminates Plant"
+     ],
+     "spots": [
+      {
+       "name": "Luminates Plant (object)",
+       "zone": "Metrica Province",
+       "coords": [
+        41792,
+        34532
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 76973,
+     "name": "Ley-Line Overcharged Quartz",
+     "note": "Hint: Use the wreckage of the Breachmaker in Lion's Arch to add ley-line energy to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Polarized Mega Drill Bit, found at the Wreckage of the Breachmaker in Lion's Arch.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wreckage of the Breachmaker"
+     ],
+     "spots": [
+      {
+       "name": "Wreckage of the Breachmaker",
+       "zone": "Lion's Arch",
+       "coords": [
+        48715,
+        31753
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 75073,
+     "name": "Thaumacore Overcharged Quartz",
+     "note": "Hint: Use the Thaumacore Energy Source in Brisban Wildlands to add some unpredictable energy to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Thaumacore Energy Source, found at the Duskstruck Moors in Brisban Wildlands.",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Duskstruck Moors"
+     ],
+     "spots": [
+      {
+       "name": "Thaumacore Energy Source",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        39218,
+        32769
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 72235,
+     "name": "Ancient Overcharged Quartz",
+     "note": "Hint: Using the Ancient Energy Source in Sparkfly Fen to add more energy to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Ancient Energy Source, found in Saltflood Mire  in Sparkfly Fen.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Saltflood Mire"
+     ],
+     "spots": [
+      {
+       "name": "Ancient Energy Source",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        49937,
+        36288
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 75118,
+     "name": "Strangely Overcharged Quartz",
+     "note": "Hint: Use the Strange Energy Source in Timberline Falls to add some strange energy to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Strange Energy Source, found at Guilty Tears  in Timberline Falls.",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Guilty Tears"
+     ],
+     "spots": [
+      {
+       "name": "Strange Energy Source",
+       "zone": "Timberline Falls",
+       "coords": [
+        53788,
+        35912
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 73212,
+     "name": "Secretly Overcharged Quartz",
+     "note": "Hint: Use the energy beams at the top of the Second Aetherblade Site in Gendarran Fields to add secrecy to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Energy Conflux, found within the Not So Secret jumping puzzle in Gendarran Fields.\nTake the route toward the diving goggles. Two platforms below the goggles, interact with the Conflux that looks like a mini hero challenge at the edge of the platform to obtain the item.",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Second Aetherblade Site",
+      "Not So Secret"
+     ],
+     "spots": [
+      {
+       "name": "Second Aetherblade Site",
+       "zone": "Gendarran Fields",
+       "coords": [
+        48071,
+        30686
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "jumping puzzle"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 76852,
+     "name": "Metallically Overcharged Quartz",
+     "note": "Hint: Use the Metal Forest in Malchor's Leap to add pyrite to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Metal Forest, found at the Pyrite Peninsula  in Malchor's Leap.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Pyrite Peninsula"
+     ],
+     "spots": [
+      {
+       "name": "Metal Forest",
+       "zone": "Malchor's Leap",
+       "coords": [
+        46733,
+        40180
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 71626,
+     "name": "Fiery Overcharged Quartz",
+     "note": "Hint: Use the Heart of the Volcano in Mount Maelstrom to add fire to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Heart of the Volcano, found in Maelstrom's Bile  in Mount Maelstrom.",
+     "zones": [
+      "Mount Maelstrom"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Maelstrom's Bile"
+     ],
+     "spots": [
+      {
+       "name": "Heart of the Volcano (object)",
+       "zone": "Mount Maelstrom",
+       "coords": [
+        51767,
+        39307
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 70667,
+     "name": "Solar Overcharged Quartz",
+     "note": "Hint: Use the sunbeam in the Forsaken Halls in Dredgehaunt Cliffs to add solar energy to a piece of charged quartz.",
+     "acquisition": "With a Charged Quartz Crystal in your inventory, interact with the Ray of Light, found in the Forsaken Halls in Dredgehaunt Cliffs.\nThe Ray of Light is found in the second room of the mini-dungeon.",
+     "zones": [
+      "Dredgehaunt Cliffs"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Forsaken Halls"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Charged Quartz Crystal",
+       "how": "craft"
+      }
+     ],
+     "methods": [
+      "dungeon"
+     ]
+    },
+    {
+     "bit": 28,
+     "itemId": 77145,
+     "name": "Bolt Vol. 3",
+     "note": "Hint: Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Perfected Sword and training the Historian of the Armaments mastery.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 77118,
+     "name": "Perfected Sword",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

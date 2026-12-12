@@ -57,6 +57,25 @@ view (`?view=guides&guide=wintersday`) alongside the Browse params.
 - Guide facts (limits, costs, achievement lists) were checked against the API and wiki on the
   date noted in the guide's source file; re-check them each year.
 
+### Legendaries view
+
+The **Legendaries** switch plans the Generation 1 and 2 precursor collections (24 weapons:
+all of Generation 1, plus Astralaria, H.O.P.E., Nevermore, and Chuka and Champawat; the other
+Generation 2 precursors have no collections). Pick weapons and it lists single-map trips,
+saying what to craft, buy or salvage before each one and what to carry.
+
+- Overlap is ranked: the same boss or event (held until every weapon that needs it is on
+  that stage), then the same waypoint, then the same map. It assumes one kill counts for every
+  open collection that needs it. Boss timers and daily limits aren't considered.
+- With an API key that has `progression`, finished steps drop out; steps can also be ticked
+  by hand. The route is recomputed in the browser (`web/legendary-core.js`, in a worker).
+- Data comes from `npm run fetch:collections` (GW2 API for the steps, wiki for where and what
+  each needs; written to `data/collections/`) then `npm run build:legendary` (targets and
+  waypoints, `web/legendary-data.js` and the full report `data/collections/plan.md`). Set
+  `WIKI_CACHE=<file>` to reuse wiki pages between fetches.
+- Order comes from the wiki naming the item a step needs. Order the wiki only describes in
+  prose is listed by hand in `PROSE_ORDER` in `web/legendary-core.js`.
+
 ### Filtering by your own unlocked skins
 
 Click **Settings** to add a GW2 API key (create one at

@@ -1,0 +1,1711 @@
+{
+ "weapon": "Quip",
+ "generatedAt": "2026-12-12T16:53:59.387Z",
+ "collections": [
+  {
+   "achievementId": 2389,
+   "part": 1,
+   "name": "Quip I: The Experimental Pistol",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 8711,
+     "name": "Jar of Harpy Pheromones",
+     "note": "Purchase from Wark near Terra Combusta in Blazeridge Steppes after rescuing him from the infatuated harpy matriarch.",
+     "acquisition": "The event chain starts with collecting harpy glands for Wark, using a rifle found nearby. You then go back to his camp where an infatuated harpy comes and grabs him. You then have to kill the infatuated harpy and follow him back to camp, where he turns into a vendor. Make sure you buy extra just in case you miss the first time.",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "Rescue Wark from the infatuated harpy matriarch"
+     ],
+     "npcs": [
+      "Wark"
+     ],
+     "places": [
+      "Terra Combusta"
+     ],
+     "spots": [
+      {
+       "name": "Wark",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63039.6,
+        29289
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Rescue Wark from the infatuated harpy matriarch",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63026,
+        29487
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor",
+      "event"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 75716,
+     "name": "Birding with the Modniir Ulgoth",
+     "note": "Throw a Jar of Harpy Pheromones at the Modniir Ulgoth in Harathi Hinterlands.",
+     "acquisition": "Throw a Jar of Harpy Pheromones at the Modniir Ulgoth in Harathi Hinterlands.",
+     "zones": [
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Modniir Ulgoth"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Modniir Ulgoth",
+       "zone": "Harathi Hinterlands",
+       "coords": [
+        48900,
+        26239
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 72824,
+     "name": "Birding with Taidha Covington",
+     "note": "Throw a Jar of Harpy Pheromones at Taidha Covington in Bloodtide Coast.",
+     "acquisition": "Throw a Jar of Harpy Pheromones at Taidha Covington at Laughing Gull Island in the Bloodtide Coast.\nde:Vogelbeobachtung mit Taidha Covington\nes:Ornitología con Taidha Covington\nfr:Ornithologie avec Taidha Covington",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Admiral Taidha Covington"
+     ],
+     "places": [
+      "Laughing Gull Island"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 77090,
+     "name": "Birding with Mai Trin",
+     "note": "Throw a Jar of Harpy Pheromones at Mai Trin in her boss fractal.",
+     "acquisition": "Throw a Jar of Harpy Pheromones at Captain Mai Trin in the Captain Mai Trin Boss Fractal.\nde:Vogelbeobachtung mit Mai Trin\nes:Ornitología con Mai Trin\nfr:Ornithologie avec Mai Trin",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Captain Mai Trin"
+     ],
+     "places": [
+      "Captain Mai Trin Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 72649,
+     "name": "Birding with the Molten Firestorm",
+     "note": "Throw a Jar of Harpy Pheromones at the Molten Firestorm in the Molten Boss Fractal.",
+     "acquisition": "Throw a Jar of Harpy Pheromones at the Molten Firestorm in the Molten Boss Fractal.\nde:Vogelbeobachtung mit dem Feurigen Feuersturm\nes:Ornitología con la tormenta de fuego fundida\nfr:Ornithologie avec la tempête de flammes de la Fusion",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Molten Firestorm"
+     ],
+     "places": [
+      "Molten Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 76203,
+     "name": "Birding with the Molten Berserker",
+     "note": "Throw a Jar of Harpy Pheromones at the Molten Berserker in the Molten Boss Fractal.",
+     "acquisition": "Throw a Jar of Harpy Pheromones at the Molten Berserker in the Molten Boss Fractal.\nde:Vogelbeobachtung mit dem Feurigen Berserker\nes:Ornitología con el berserker fundido\nfr:Ornithologie avec le berserker de la Fusion",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Molten Berserker"
+     ],
+     "places": [
+      "Molten Boss Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 75345,
+     "name": "Birding with the Grawl Shaman",
+     "note": "Throw a Jar of Harpy Pheromones at the Champion Grawl Shaman in the Volcanic Fractal.",
+     "acquisition": "Throw a Jar of Harpy Pheromones at the Champion Grawl Shaman in the Volcanic Fractal.\nde:Vogelbeobachtung mit dem Grawl-Schamanen\nes:Ornitología con el chamán grawl\nfr:Ornithologie avec le chamane grawl",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Champion Grawl Shaman"
+     ],
+     "places": [
+      "Volcanic Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 75828,
+     "name": "Minstrel's Misfortune",
+     "note": "Laugh at Marcello DiGiacomo in Lion's Arch.",
+     "acquisition": "Laugh at Marcello DiGiacomo who is located south-east of the Order of Whispers point of interest in Lion's Arch.\nde:Missgeschick des Minnesängers\nes:Infortunio de juglar\nfr:Infortune du ménestrel",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Marcello DiGiacomo"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Marcello DiGiacomo",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        31078
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 76349,
+     "name": "Pick On Ogres",
+     "note": "Laugh at the weak ogres of Degun Shun in Blazeridge Steppes when they ask for help taming pets.",
+     "acquisition": "Laugh at any Ogre in Degun Shun while the collection Quip I: The Experimental Pistol is active. This can be done even when the event Help the weak ogres of Degun Shun tame new pets is not active.\nde:Oger schikanieren\nes:Métete con los ogros\nfr:S'attaquer aux ogres",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "Help the weak ogres of Degun Shun tame new pets"
+     ],
+     "npcs": [],
+     "places": [
+      "Degun Shun"
+     ],
+     "spots": [
+      {
+       "name": "Help the weak ogres of Degun Shun tame new pets",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63417,
+        30069
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 73732,
+     "name": "Pick On Gort",
+     "note": "Point and laugh at Gort when he has been kicked out of his home in Kessex Hills.",
+     "acquisition": "When the event Clear ettins from Gort's Pit for Gort starts go to the exit of Gort's home. /laugh at him when he leaves.\nde:Gort schikanieren\nes:Métete con Gort\nfr:S'en prendre à Gort",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [
+      "Clear ettins from Gort's Pit for Gort"
+     ],
+     "npcs": [
+      "Gort"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Gort",
+       "zone": "Kessex Hills",
+       "coords": [
+        45740,
+        31426
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Clear ettins from Gort's Pit for Gort",
+       "zone": "Kessex Hills",
+       "coords": [
+        45766,
+        31516
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 77031,
+     "name": "Mystic Soup",
+     "note": "Consume too much candy corn and be sick in the Mystic Forge of Lion's Arch.",
+     "acquisition": "Eat at least five candy corn so that you throw up in the Mystic Forge of Lion's Arch.\nde:Mystische Suppe\nes:Sopa mística\nfr:Soupe mystique",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 76739,
+     "name": "No Respect for You",
+     "note": "In response to the Colossus bowing to you, eat too much candy corn and be sick in the Cliffside Fractal.",
+     "acquisition": "Eat at least five Pieces of Candy Corn so that you throw up when the Colossus bows to you at the end of the Cliffside Fractal.\nde:Kein Respekt für Euch\nes:No te respetan\nfr:Pas de respect pour vous",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Colossus (Cliffside Fractal)"
+     ],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 72935,
+     "name": "Soil the Cleansed",
+     "note": "Eat too much candy corn and be sick on a newly cleansed Temple of Dwayna in Malchor's Leap.",
+     "acquisition": "Eat at least five candy corn so that you throw up at a newly cleansed Temple of Dwayna in Malchor's Leap.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 72086,
+     "name": "Clear the Temple",
+     "note": "Go to the top of the Astrozintli temple in Sparkfly Fen to eat too much candy corn and be sick.",
+     "acquisition": "Go to Zintl Holy Grounds Waypoint and climb the temple building's interior ramp. Then, eat at least five candy corn so that you throw up.",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Astrozintli Forelands"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 14,
+     "itemId": 71469,
+     "name": "Clear the Stage",
+     "note": "Eat too much candy corn and be sick on the stage of the Crow's Nest Tavern in Lion's Arch.",
+     "acquisition": "Eat at least five candy corn so that you throw up on the stage of the Crow's Nest Tavern in Lion's Arch.\nde:Die Bühne säubern\nes:Despeja el escenario\nfr:Nettoyer la scène",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Crow's Nest Tavern (Captain's Council)"
+     ],
+     "spots": [
+      {
+       "name": "Crow's Nest Tavern (Captain's Council)",
+       "zone": "Lion's Arch",
+       "coords": [
+        48677,
+        31165
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 71047,
+     "name": "Clear the Chamber",
+     "note": "Eat too much candy corn in the Chamber of Ministers in Divinity's Reach and be sick on the world map.",
+     "acquisition": "Eat at least five candy corn so that you throw up on the world map in the Chamber of Ministers in Divinity's Reach.\nde:Die Kammer säubern\nes:Despeja la cámara\nfr:Nettoyer la chambre",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Chamber of Ministers"
+     ],
+     "spots": [
+      {
+       "name": "Chamber of Ministers",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44015,
+        27503
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2498,
+   "part": 2,
+   "name": "Quip II: The Perfected Pistol",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73698,
+     "name": "Basic Mithril Pistol Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Mithril Pistols to a Master Huntsman after unlocking the Quip II: The Perfected Pistol collection.\nThe item unlocks in the achievement panel and does not actually enter your inventory.\nde:Requirierung von Standard-Mithril-Pistolen\nes:Requisa de pistola de mithril básica\nfr:Réquisition de pistolet en mithril simple",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 70415,
+     "name": "The Art of Woodworking: Pistol Frame Edition",
+     "note": "Speak to a Master Huntsman to discover the art of woodworking.",
+     "acquisition": "Trade the following items to a Master Huntsman after acquiring Basic Pistol Requisition:\n5 Green Pistol Frames\n5 Soft Pistol Frames\n5 Seasoned Pistol Frames\n5 Hard Pistol Frames\n5 Elder Pistol Frames\n5 Ancient Pistol Frames\n1 Spiritwood Pistol Frame",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 76720,
+     "name": "Balanced Pistol Frame",
+     "note": "Speak to a Master Huntsman to learn the secret of balancing a pistol frame.",
+     "acquisition": "de:Ausbalancierter Pistolenrahmen\nes:Armazón de pistola equilibrado\nfr:Monture de pistolet équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 74418,
+     "name": "The Art of Forging: Pistol Barrel Edition",
+     "note": "Speak to a Master Huntsman to discover the art of forging.",
+     "acquisition": "Trade the following items to a Master Huntsman after acquiring Basic Mithril Pistol Requisition:\n5 Bronze Pistol Barrels\n5 Iron Pistol Barrels\n5 Steel Pistol Barrels\n5 Darksteel Pistol Barrels\n5 Mithril Pistol Barrels\n5 Orichalcum Pistol Barrels\n1 Deldrimor Steel Pistol Barrel\nde:Die Kunst des Schmiedens: Pistolenlauf-Ausgabe\nes:El arte de la forja: Edición cañón para pistola\nfr:L'art de la forge : édition du canon de pistolet",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 71778,
+     "name": "Weighted Pistol Barrel",
+     "note": "Speak to a Master Huntsman to learn the secret of weighting a barrel.",
+     "acquisition": "de:Gewichteter Pistolenlauf\nes:Cañón de pistola con peso\nfr:Canon de pistolet lesté",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 74803,
+     "name": "Desert Magics: Pistol Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Pistolen-Ausgabe\nes:Magia del desierto: Edición para pistola\nfr:La magie du désert : édition du pistolet",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74271,
+     "name": "Jungle Magics: Pistol Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "de:Dschungelmagie: Pistolen-Ausgabe\nes:Magia de la selva: Edición para pistola\nfr:La magie de la jungle : édition du pistolet",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 70623,
+     "name": "Old World Magics: Pistol Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "de:Altweltmagie: Pistolen-Ausgabe\nes:Magia del viejo mundo: Edición para pistola\nfr:La magie du vieux monde : édition du pistolet",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 70725,
+     "name": "Ancient Water Magics: Pistol Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics.(Requires 100 Karka Shells)",
+     "acquisition": "de:Uralte Wassermagie: Pistolen-Ausgabe\nes:Magia de agua antigua: Edición para pistola\nfr:La magie de l'eau ancienne : édition du pistolet",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 71378,
+     "name": "Herbal Magics: Pistol Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "de:Kräutermagie: Pistolen-Ausgabe\nes:Magia de hierbas: Edición para pistola\nfr:La magie des herbes : édition du pistolet",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 76176,
+     "name": "Stabilizing Magics: Pistol Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "de:Stabilisierende Magie: Pistolen-Ausgabe\nes:Magia estabilizadora: Edición para pistola\nfr:La magie stabilisatrice : édition du pistolet",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 75302,
+     "name": "Quip Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Chaos Gun Experiment and training the Magister of Legends mastery.\nde:Knaller, Band 2\nes:Gracia, volumen 2\nfr:Répartie vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75846,
+     "name": "Chaos Gun Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2524,
+   "part": 3,
+   "name": "Quip III: Chaos Gun",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 76238,
+     "name": "Trickster's Cream Pie",
+     "note": "Purchase the recipe for this from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 74828,
+     "name": "Prank Tequatl",
+     "note": "Throw a trickster's pie at Tequatl the Sunless in Sparkfly Fen.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at Tequatl the Sunless.\nde:Tequatl einen Streich spielen\nes:Gástale una broma a Tequatl\nfr:Jouer un tour à Tequatl",
+     "zones": [
+      "Sparkfly Fen"
+     ],
+     "events": [],
+     "npcs": [
+      "Tequatl the Sunless"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Tequatl the Sunless",
+       "zone": "Sparkfly Fen",
+       "coords": [
+        48440,
+        38558
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 73135,
+     "name": "Prank the Claw of Jormag",
+     "note": "Throw a trickster's pie at the Claw of Jormag in Frostgorge Sound.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at the Claw of Jormag.\nde:Der Klaue von Jormag einen Streich spielen\nes:Gástale una broma a la garra de Jormag\nfr:Jouer un tour à la Griffe de Jormag",
+     "zones": [
+      "Frostgorge Sound"
+     ],
+     "events": [],
+     "npcs": [
+      "Claw of Jormag"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 76571,
+     "name": "Prank the Crimson Great Jungle Wurm",
+     "note": "Throw a trickster's pie at the Crimson Great Jungle Wurm in Bloodtide Coast.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at the Crimson Great Jungle Wurm.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Crimson Great Jungle Wurm"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Crimson Great Jungle Wurm",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        49502,
+        34609
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 75371,
+     "name": "Prank the Amber Great Jungle Wurm",
+     "note": "Throw a trickster's pie at the Amber Great Jungle Wurm in Bloodtide Coast.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at the Amber Great Jungle Wurm.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Amber Great Jungle Wurm"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Amber Great Jungle Wurm",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        50206,
+        34907
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 73857,
+     "name": "Prank the Cobalt Great Jungle Wurm",
+     "note": "Throw a trickster's pie at the Cobalt Great Jungle Wurm in Bloodtide Coast.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at the Cobalt Great Jungle Wurm.",
+     "zones": [
+      "Bloodtide Coast"
+     ],
+     "events": [],
+     "npcs": [
+      "Cobalt Great Jungle Wurm"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Cobalt Great Jungle Wurm",
+       "zone": "Bloodtide Coast",
+       "coords": [
+        48673,
+        35345
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 75767,
+     "name": "Prank the Karka Queen",
+     "note": "Throw a trickster's pie at the Karka Queen in Southsun Cove.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at the Legendary Karka Queen.\nde:Der Karka-Königin einen Streich spielen\nes:Gástale una broma a la reina karka\nfr:Jouer un tour à la reine karka.",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 7,
+     "itemId": 75750,
+     "name": "Prank Otyugh",
+     "note": "Throw a trickster's pie at Otyugh in Fields of Ruin.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at Chief Otyugh.",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Chief Otyugh"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Chief Otyugh",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63985,
+        35216
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 70565,
+     "name": "Prank Drakin Cinderspire",
+     "note": "Throw a trickster's pie at Drakin Cinderspire in Iron Marches.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at the Champion Drakin Cinderspire.",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [
+      "Champion Drakin Cinderspire"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Champion Drakin Cinderspire",
+       "zone": "Iron Marches",
+       "coords": [
+        60177,
+        26022
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 71369,
+     "name": "Prank the Sand Giant",
+     "note": "Throw a trickster's pie at the Sand Giant in Dry Top.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at the Legendary Sand Giant.\nde:Dem Sand-Riesen einen Streich spielen\nes:Gástale una broma al gigante del desierto\nfr:Jouer un tour au géant des sables",
+     "zones": [
+      "Dry Top"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Sand Giant"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Legendary Sand Giant",
+       "zone": "Dry Top",
+       "coords": [
+        37283,
+        32911
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 75713,
+     "name": "Prank a Risen Giant",
+     "note": "Throw a trickster's pie at a Risen Giant in Orr.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at any Veteran Risen Giant.\nde:Einem Auferstandenen Riesen einen Streich spielen\nes:Gástale una broma al gigante resurgido\nfr:Jouer un tour au géant trépassé",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Risen Giant"
+     ],
+     "places": [
+      "Ruins of Orr"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 75014,
+     "name": "Prank Old Tom",
+     "note": "Throw a trickster's pie at Old Tom in the Uncategorized Fractal.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at Old Tom in the Uncategorized Fractal.\nde:Dem Alten Tom einen Streich spielen\nes:Gástale una broma al Viejo Tom\nfr:Jouer un tour au Gros Tom",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Old Tom"
+     ],
+     "places": [
+      "Uncategorized Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 71439,
+     "name": "Prank the Jade Maw",
+     "note": "Throw a trickster's pie at Jade Maw in the Solid Ocean Fractal.",
+     "acquisition": "Equpping a Trickster's Cream Pie and throwing it at the Jade Maw in the Solid Ocean Fractal.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Jade Maw"
+     ],
+     "places": [
+      "Solid Ocean Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 70737,
+     "name": "Confetti Pouch",
+     "note": "Purchase the recipe for this from Grandmaster Craftsman Hobbs.",
+     "acquisition": "",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 71191,
+     "name": "Prank Queen Jennah",
+     "note": "Prank Queen Jennah in Divinity's Reach by throwing a Confetti Pouch at her.",
+     "acquisition": "Throwing a Confetti Pouch at Queen Jennah, found in the Queen's Throne Room.\nde:Königin Jennah einen Streich spielen\nes:Gástale una broma a la reina Jennah\nfr:Jouer un tour à la reine Jennah",
+     "zones": [
+      "Divinity's Reach"
+     ],
+     "events": [],
+     "npcs": [
+      "Queen Jennah"
+     ],
+     "places": [
+      "Queen's Throne Room"
+     ],
+     "spots": [
+      {
+       "name": "Queen's Throne Room",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44016,
+        27058
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 15,
+     "itemId": 72202,
+     "name": "Prank Smodur",
+     "note": "Prank Smodur the Unflinching in the Black Citadel by throwing a Confetti Pouch at him.",
+     "acquisition": "Throwing a Confetti Pouch at Smodur the Unflinching, found in The Command Core.\nde:Smodur einen Streich spielen\nes:Gástale una broma a Smodur\nfr:Jouer un tour à Smodur",
+     "zones": [
+      "Black Citadel"
+     ],
+     "events": [],
+     "npcs": [
+      "Smodur the Unflinching"
+     ],
+     "places": [
+      "The Command Core"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 16,
+     "itemId": 71652,
+     "name": "Prank Knut",
+     "note": "Prank Knut Whitebear in Hoelbrak by throwing a Confetti Pouch at him.",
+     "acquisition": "Throwing a Confetti Pouch at Knut Whitebear, found in Knut Whitebear's Loft.\nde:Knut einen Streich spielen\nes:Gástale una broma a Knut\nfr:Jouer un tour à Knut",
+     "zones": [
+      "Hoelbrak"
+     ],
+     "events": [],
+     "npcs": [
+      "Knut Whitebear"
+     ],
+     "places": [
+      "Knut Whitebear's Loft"
+     ],
+     "spots": [
+      {
+       "name": "Knut Whitebear's Loft",
+       "zone": "Hoelbrak",
+       "coords": [
+        53416,
+        31137
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 17,
+     "itemId": 75499,
+     "name": "Prank the Pale Tree",
+     "note": "Prank the Pale Tree by throwing a Confetti Pouch at her avatar in the Grove.",
+     "acquisition": "Throwing a Confetti Pouch at Avatar of the Tree found in the Omphalos Chamber. Do NOT throw a Confetti Pouch at her if she is knocked-out, which occurs during the completion of Living World Season 2. Doing so will result in no credit given towards the collection. If the Avatar is knocked-out this will require you to log onto a character which has not completed the story to that point.\nde:Dem Blassen Baum einen Streich spielen\nes:Gástale una broma al Árbol Pálido\nfr:Jouer un tour à l'Arbre clair",
+     "zones": [
+      "The Grove"
+     ],
+     "events": [],
+     "npcs": [
+      "Avatar of the Tree"
+     ],
+     "places": [
+      "Pale Tree",
+      "Omphalos Chamber"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 18,
+     "itemId": 75377,
+     "name": "Prank the Arcane Council",
+     "note": "Prank the Arcane Council in Rata Sum by throwing a Confetti Pouch at one of their members.",
+     "acquisition": "Throwing a Confetti Pouch at any member of the Arcane Council, found in Council Level.\nde:Dem Arkanen Rat einen Streich spielen\nes:Gástale una broma al Consejo Arcano\nfr:Jouer un tour au Conseil des arcanes",
+     "zones": [
+      "Rata Sum"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Arcane Council",
+      "Council Level"
+     ],
+     "spots": [
+      {
+       "name": "Arcane Council",
+       "zone": "Rata Sum",
+       "coords": [
+        38714,
+        37092
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 76939,
+     "name": "Prank the Skritt King",
+     "note": "Prank the Skritt King in Brisban Wildlands by throwing a Confetti Pouch at him.",
+     "acquisition": "Throwing a Confetti Pouch at the Skritt King, found in Skrittsburgh Center.\nde:Dem Skritt-König einen Streich spielen\nes:Gástale una broma al rey skritt\nfr:Jouer un tour au roi skritt",
+     "zones": [
+      "Brisban Wildlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Skritt King"
+     ],
+     "places": [
+      "Skrittsburgh Center"
+     ],
+     "spots": [
+      {
+       "name": "Skritt King",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        40997,
+        32012
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 71916,
+     "name": "Prank Kiel",
+     "note": "Prank Ellen Kiel in Lion's Arch by throwing a Confetti Pouch at her.",
+     "acquisition": "Throwing a Confetti Pouch at Captain Ellen Kiel, found in .\nde:Kiel einen Streich spielen\nes:Gástale una broma a Kiel\nfr:Jouer un tour à Kiel",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Captain Ellen Kiel"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 21,
+     "itemId": 72299,
+     "name": "Prank Evon Gnashblade",
+     "note": "Prank Evon Gnashblade in Lion's Arch by throwing a Confetti Pouch at him.",
+     "acquisition": "Throwing a Confetti Pouch at Evon Gnashblade, found primarily in The Vaults.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Evon Gnashblade"
+     ],
+     "places": [
+      "The Vaults"
+     ],
+     "spots": [
+      {
+       "name": "The Vaults",
+       "zone": "Lion's Arch",
+       "coords": [
+        49300,
+        30960
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 22,
+     "itemId": 75491,
+     "name": "Prank the Voice of Koda",
+     "note": "Prank the Voice of Koda at the Tala Point in Snowden Drifts by throwing a Confetti Pouch at him.",
+     "acquisition": "Throwing a Confetti Pouch at The Voice of Koda found east of the Exile Waypoint, inside a cave. You can prank him regardless of the area's meta status.\nde:Der Stimme Kodas einen Streich spielen\nes:Gástale una broma a la Voz de Koda\nfr:Jouer un tour à la Voix de Koda",
+     "zones": [
+      "Snowden Drifts"
+     ],
+     "events": [],
+     "npcs": [
+      "The Voice of Koda"
+     ],
+     "places": [
+      "Tala Point"
+     ],
+     "spots": [
+      {
+       "name": "The Voice of Koda",
+       "zone": "Snowden Drifts",
+       "coords": [
+        53303,
+        29358
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Tala Point",
+       "zone": "Snowden Drifts",
+       "coords": [
+        52947,
+        29328
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 23,
+     "itemId": 71363,
+     "name": "Prank Lawson Marriner",
+     "note": "Prank Lawson Marriner in Lion's Arch by throwing a Confetti Pouch at him.",
+     "acquisition": "Throwing a Confetti Pouch at Commodore Lawson Marriner, found in the Crow's Nest Tavern.\nde:Lawson Marriner einen Streich spielen\nes:Gástale una broma a Lawson Marriner\nfr:Jouer un tour à Lawson Marrin",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Commodore Lawson Marriner"
+     ],
+     "places": [
+      "Crow's Nest Tavern (Captain's Council)"
+     ],
+     "spots": [
+      {
+       "name": "Crow's Nest Tavern (Captain's Council)",
+       "zone": "Lion's Arch",
+       "coords": [
+        48677,
+        31165
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 24,
+     "itemId": 73990,
+     "name": "Trickery of the Mighty Oouo",
+     "note": "Imbue a Superior Sigil of Mischief at the Strange Energy Source in the Mighty Oouo's head in Timberline Falls.",
+     "acquisition": "Imbue a Superior Sigil of Mischief at the Strange Energy Source hero challenge in Guilty Tears.",
+     "zones": [
+      "Timberline Falls"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "The Great Oouo",
+      "Guilty Tears"
+     ],
+     "spots": [
+      {
+       "name": "Strange Energy Source",
+       "zone": "Timberline Falls",
+       "coords": [
+        53788,
+        35912
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "The Great Oouo",
+       "zone": "Timberline Falls",
+       "coords": [
+        53819,
+        35920
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 25,
+     "itemId": 72850,
+     "name": "Trickery of Lyssa",
+     "note": "Imbue a Superior Sigil of Mischief at the Altar of Lyssa in the Cathedral of Eternal Radiance in Malchor's Leap.",
+     "acquisition": "Imbue a Superior Sigil of Mischief at the Altar of Lyssa hero challenge in the Cathedral of Eternal Radiance.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Eternal Radiance"
+     ],
+     "spots": [
+      {
+       "name": "Altar of Lyssa",
+       "zone": "Malchor's Leap",
+       "coords": [
+        45910,
+        40312
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 26,
+     "itemId": 74951,
+     "name": "Trickery of Lyss",
+     "note": "Imbue a Superior Sigil of Mischief at the Statue of Lyssa in Elysium Beach in Straits of Devastation.",
+     "acquisition": "Imbue a Superior Sigil of Mischief at the Statue of Lyssa hero challenge in Elysium Beach.",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Elysium Beach"
+     ],
+     "spots": [
+      {
+       "name": "Statue of Lyssa (Elysium Beach)",
+       "zone": "Straits of Devastation",
+       "coords": [
+        47380,
+        39713
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 75637,
+     "name": "Trickery of Ilya",
+     "note": "Imbue a Superior Sigil of Mischief at the Statue of Lyssa near the Blighted Arch in Malchor's Leap.",
+     "acquisition": "Interact with the Statue of Lyssa hero challenge in the Blighted Arch when you have a Superior Sigil of Mischief in your inventory.",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Blighted Arch"
+     ],
+     "spots": [
+      {
+       "name": "Statue of Lyssa (Blighted Arch)",
+       "zone": "Malchor's Leap",
+       "coords": [
+        45429,
+        39947
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 72149,
+     "name": "Chaotic Trickery",
+     "note": "Collected from the Chaos Crystal Cavern chest in Iron Marches.",
+     "acquisition": "Complete the Chaos Crystal Cavern jumping puzzle and open the chest at the end.\nde:Chaotische Betrugskunst\nes:Argucia caótica\nfr:Duplicité chaotique",
+     "zones": [
+      "Iron Marches"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Chaos Crystal Cavern"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 72386,
+     "name": "Godly Trickery",
+     "note": "Defend Ulfred while he creates the ice sculpture to trick the grawl in Wayfarer Foothills.",
+     "acquisition": "Complete the event Defend Ulfred while he creates the ice sculpture. This event is at the end of Ulfred's event chain, which starts with Defend Ulfred until he finds a location for his statue.\nde:Göttliche Betrugskunst\nes:Argucia celestial\nfr:Duplicité divine",
+     "zones": [
+      "Wayfarer Foothills"
+     ],
+     "events": [
+      "Defend Ulfred while he creates the ice sculpture",
+      "Defend Ulfred until he finds a location for his statue"
+     ],
+     "npcs": [
+      "Ulfred"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Ulfred",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        55760.1,
+        31610.9
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend Ulfred while he creates the ice sculpture",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56229,
+        31581
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Defend Ulfred until he finds a location for his statue",
+       "zone": "Wayfarer Foothills",
+       "coords": [
+        56236,
+        31569
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 30,
+     "itemId": 72938,
+     "name": "Holy Trickery",
+     "note": "Show the grawl their true god by revealing the Fleshreaver and defeating it near the Gyre Rapids in Timberline Falls.",
+     "acquisition": "Dropped by the Champion Fleshreaver during the event Defeat the champion fleshreaver. The event can be found in a cave northwest of Concordia Waypoint and due west of Crusader Brice.\nde:Heilige Betrugskunst\nes:Argucia sagrada\nfr:Duplicité sacrée",
+     "zones": [
+      "Timberline Falls",
+      "Queensdale"
+     ],
+     "events": [
+      "Defeat the champion fleshreaver"
+     ],
+     "npcs": [
+      "Champion Fleshreaver",
+      "Crusader Brice"
+     ],
+     "places": [
+      "Gyre Rapids"
+     ],
+     "spots": [
+      {
+       "name": "Defeat the champion fleshreaver",
+       "zone": null,
+       "coords": [
+        52015,
+        36344
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Crusader Brice",
+       "zone": "Timberline Falls",
+       "coords": [
+        52213,
+        36332
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 31,
+     "itemId": 72956,
+     "name": "Skritt Trickery",
+     "note": "Dropped by the Skritt Burglar.",
+     "acquisition": "Found in the final loot bag dropped by Skritt Burglars that spawn as a part of the Stop the skritt burglar before it escapes with the treasure event. See Skritt Burglar/locations#Interactive map for a map of locations.",
+     "zones": [],
+     "events": [
+      "Stop the skritt burglar before it escapes with the treasure"
+     ],
+     "npcs": [
+      "Skritt Burglar"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 32,
+     "itemId": 74431,
+     "name": "Laugh at Shady Hammon",
+     "note": "Laugh at Shady Hammon in the Blackroot Cut of Kessex Hills after he reveals his trickery.",
+     "acquisition": "Laugh at Shady Hammon during the event Slay Gravekeeper Hammon and the fleshreavers.\nde:Über Schattick Hammon lachen\nes:Ríete de Hammon el Sospechoso\nfr:Se moquer de Hammon le torve",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [
+      "Slay Gravekeeper Hammon and the fleshreavers"
+     ],
+     "npcs": [
+      "Shady Hammon"
+     ],
+     "places": [
+      "Blackroot Cut"
+     ],
+     "spots": [
+      {
+       "name": "Shady Hammon",
+       "zone": "Kessex Hills",
+       "coords": [
+        45768,
+        30554
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Slay Gravekeeper Hammon and the fleshreavers",
+       "zone": "Kessex Hills",
+       "coords": [
+        45754,
+        30532
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 33,
+     "itemId": 74857,
+     "name": "Quip Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting the Perfected Pistol and training the Historian of the Armaments mastery.\nde:Knaller, Band 3\nes:Gracia, volumen 3\nfr:Répartie vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 34,
+     "itemId": 73023,
+     "name": "Perfected Pistol",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

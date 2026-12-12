@@ -1,0 +1,1580 @@
+{
+ "weapon": "The Dreamer",
+ "generatedAt": "2026-12-12T16:54:04.706Z",
+ "collections": [
+  {
+   "achievementId": 2481,
+   "part": 1,
+   "name": "The Dreamer I: The Experimental Short Bow",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 73480,
+     "name": "Dessa's Sadness",
+     "note": "Hint: Find the letter meant for Dessa in the Raving Asura's chest in the Uncategorized Fractal, and bring it to Dessa.",
+     "acquisition": "Find Letter to Dessa in the Raving Asura's chest at the end of the Uncategorized Fractal, and bring it to Dessa.\nde:Dessas Traurigkeit\nes:Tristeza de Dessa\nfr:Tristesse de Dessa",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Dessa",
+      "Raving Asura"
+     ],
+     "places": [
+      "Uncategorized Fractal"
+     ],
+     "spots": [],
+     "needs": [
+      {
+       "name": "Letter to Dessa",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 1,
+     "itemId": 71407,
+     "name": "Ikkhit'ch's Friend",
+     "note": "Hint: Find a rare cactus flower while harvesting cactus in the Maguuma Wastes and bring it to Ikkhit'ch's friend, the Seraph Archer in Camp Resolve.",
+     "acquisition": "Acquire a Cactus Flower from harvesting cactii in the Maguuma Wastes and bring it to the Seraph Archer sitting next to Ambassador Ikkhit'ch at the Skritt Tunnel in Camp Resolve.\nde:Ikkhit'chs Freund\nes:Amigo de Ikkhit'ch\nfr:L'ami d'Ikkhit'ch",
+     "zones": [
+      "The Silverwastes"
+     ],
+     "events": [],
+     "npcs": [
+      "Ambassador Ikkhit'ch"
+     ],
+     "places": [
+      "Maguuma Wastes",
+      "Camp Resolve"
+     ],
+     "spots": [
+      {
+       "name": "Ambassador Ikkhit'ch",
+       "zone": "The Silverwastes",
+       "coords": [
+        38530,
+        31604.2
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Cactus Flower",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 74387,
+     "name": "True Love of the Dwarves",
+     "note": "Hint: Purchase a Stein of Ancient Deldrimor Ale from Arcanist Vance in the ruins of the Granite Citadel in Dredgehaunt Cliffs after helping him study the Dwarven relics. Then bring it to Ogden Stonehealer in the Durmand Priory.",
+     "acquisition": "Purchase a Stein of Ancient Deldrimor Ale from Arcanist Vance in the ruins of the Granite Citadel in Dredgehaunt Cliffs after helping him study the Dwarven relics. Without consuming it, bring the ale to Ogden Stonehealer in the Durmand Priory Library.",
+     "zones": [
+      "Dredgehaunt Cliffs",
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Arcanist Vance",
+      "Ogden Stonehealer"
+     ],
+     "places": [
+      "Granite Citadel",
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [
+      {
+       "name": "Arcanist Vance",
+       "zone": "Dredgehaunt Cliffs",
+       "coords": [
+        54217,
+        33883
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 3,
+     "itemId": 71501,
+     "name": "Love of an Ascalonian Girl",
+     "note": "Hint: Bring a red iris flower picked from the Urban Battlegrounds Fractal to the grave of Gwen Thackeray in Ebonhawke.",
+     "acquisition": "Bring a Red Iris Flower collected from the Urban Battleground Fractal to Gwen's Grave.",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Gwen Thackeray"
+     ],
+     "places": [
+      "Urban Battleground Fractal",
+      "Stronghold of Ebonhawke"
+     ],
+     "spots": [
+      {
+       "name": "Gwen's Grave",
+       "zone": "Fields of Ruin",
+       "coords": [
+        62345,
+        35602
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Gwen Thackeray",
+       "zone": null,
+       "coords": [
+        46638,
+        50716
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Red Iris Flower",
+       "how": null
+      }
+     ],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 75138,
+     "name": "Harpy's Love",
+     "note": "Hint: Purchased from Wark after rescuing him from the infatuated harpy matriarch.",
+     "acquisition": "",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [
+      "Rescue Wark from the infatuated harpy matriarch"
+     ],
+     "npcs": [
+      "Wark"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Wark",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63039.6,
+        29289
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Rescue Wark from the infatuated harpy matriarch",
+       "zone": "Blazeridge Steppes",
+       "coords": [
+        63026,
+        29487
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 5,
+     "itemId": 71422,
+     "name": "Love of Shinies",
+     "note": "Hint: Bring the Skritt King a shiny orb harvested from the large glowing orb at the Wreck of the Golden Vanity in Cursed Shore.",
+     "acquisition": "A shining orb will be present above the Captain's Log hero challenge; interacting with it with The Dreamer I: The Experimental Short Bow unlocked will let the player take a Shiny Orb needed to be presented to the Skritt King to obtain the item.",
+     "zones": [
+      "Brisban Wildlands",
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [
+      "Skritt King"
+     ],
+     "places": [
+      "The Wreck of the Golden Vanity"
+     ],
+     "spots": [
+      {
+       "name": "Skritt King",
+       "zone": "Brisban Wildlands",
+       "coords": [
+        40997,
+        32012
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Orrian Power Orb",
+       "zone": "Cursed Shore",
+       "coords": [
+        43112,
+        43569
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "The Wreck of the Golden Vanity",
+       "zone": "Cursed Shore",
+       "coords": [
+        43109,
+        43577
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Captain's Log",
+       "zone": "Cursed Shore",
+       "coords": [
+        43126,
+        43568
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [
+      {
+       "name": "Shiny Orb",
+       "how": null
+      }
+     ],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 70551,
+     "name": "Love of Revolution",
+     "note": "Hint: Found in the chest in the Underground Facility Fractal.",
+     "acquisition": "Found in the chest at the end of the Underground Facility Fractal.\nde:Liebe zur Revolution\nes:Amor por la revolución\nfr:L'amour de la révolution",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Underground Facility Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 77035,
+     "name": "Love of Freedom",
+     "note": "Hint: Found in the chest at the end of the Cliffside Fractal.",
+     "acquisition": "Found in the chest at the end of the Cliffside Fractal.\nde:Freiheitsliebe\nes:Amor por la libertad\nfr:L'amour de la liberté",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cliffside Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 72722,
+     "name": "Love of Solitude",
+     "note": "Hint: Found in the chest at the end of the Spekk's Laboratory jumping puzzle in Caledon Forest.",
+     "acquisition": "de:Liebe zur Einsamkeit\nes:Amor por la soledad\nfr:L'amour de la solitude",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Spekks's Laboratory"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "jumping puzzle",
+      "chest"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 75688,
+     "name": "Love of Gardening",
+     "note": "Hint: Dropped by enemies guarding their gardens.",
+     "acquisition": "Dropped by enemies found near gardens:\nOgres in the garden in the southwest area of Wildlin Narrows in Fields of Ruin.\nEttins in the garden at Isgarren's View in Kessex Hills.\nJotun in the garden at Fisher's Eye Bridges in Timberline Falls\nJotun in the garden west of the waypoint in The Wide Expanse in Dredgehaunt Cliffs.\nGrawl in the Butternut Squash garden at Safewatch Vale in Frostgorge Sound.\nVeteran Jungle Troll in the Artichoke garden near the Treacherous Depths in Mount Maelstrom.\nPirate Vintner growing Grapes at Greybeard's Landing in Lornar's Pass.\nVeteran Jungle Troll growing Sugar Pumpkins at Risewild Hills in Bloodtide Coast.\nBandits in the garden of Cabbage north from Ruins of Holy Demetra near lake in Harathi Hinterlands",
+     "zones": [
+      "Fields of Ruin",
+      "Kessex Hills",
+      "Timberline Falls",
+      "Dredgehaunt Cliffs",
+      "Frostgorge Sound",
+      "Metrica Province",
+      "Mount Maelstrom",
+      "Lornar's Pass",
+      "Bloodtide Coast",
+      "Harathi Hinterlands"
+     ],
+     "events": [],
+     "npcs": [
+      "Veteran Jungle Troll",
+      "Pirate Vintner"
+     ],
+     "places": [
+      "Wildlin Narrows",
+      "Isgarren's View",
+      "Fisher's Eye Bridges",
+      "The Wide Expanse",
+      "Safewatch Vale",
+      "Treacherous Depths",
+      "Greybeard's Landing",
+      "Risewild Hills",
+      "Ruins of Holy Demetra"
+     ],
+     "spots": [
+      {
+       "name": "Isgarren's View",
+       "zone": "Kessex Hills",
+       "coords": [
+        45867,
+        32291
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Safewatch Vale",
+       "zone": "Frostgorge Sound",
+       "coords": [
+        56066,
+        27244
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Pirate Vintner",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50554.5,
+        33743.5
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Greybeard's Landing",
+       "zone": "Lornar's Pass",
+       "coords": [
+        50659,
+        33739
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 76514,
+     "name": "Love of Animals",
+     "note": "Hint: Dropped by Otyugh in Fields of Ruin.",
+     "acquisition": "de:Tierliebe\nes:Amor por los animales\nfr:L'amour des animaux",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Chief Otyugh"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Chief Otyugh",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63985,
+        35216
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 74246,
+     "name": "Quaggan Love",
+     "note": "Hint: Give a black pearl, dropped by the risen[sic] in Orr, to Peneloopee in Lion's Arch.",
+     "acquisition": "Give a Black Pearl, which is dropped by Risen in the Ruins of Orr, to Peneloopee in Lion's Arch.\nde:Quaggan-Liebe\nes:Amor de quaggan\nfr:L'amour quaggan",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Peneloopee"
+     ],
+     "places": [
+      "Ruins of Orr"
+     ],
+     "spots": [
+      {
+       "name": "Peneloopee",
+       "zone": "Lion's Arch",
+       "coords": [
+        49154,
+        31686
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 12,
+     "itemId": 76381,
+     "name": "Love among the Weeds",
+     "note": "Hint: Read about the quaggan love potion in the Durmand Priory.",
+     "acquisition": "Read the book Love Among the Weeds, found in the small, southeast alcove of the Special Collections (turn left when going down the stairs on entering the area, between the storeroom and the stairs up).\nTo enter the Special Collections,  first enter the Durmand Priory library, then open the doors to the office and talk to Ogden Stonehealer inside.",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [
+      "Ogden Stonehealer"
+     ],
+     "places": [
+      "Special Collections",
+      "The Durmand Priory (instance)"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 74676,
+     "name": "Love Driven to Madness",
+     "note": "Hint: Bow to the Sculptor's Memorial in Malchor's Leap out of respect for his great love.",
+     "acquisition": "Bow to the Sculptor's Memorial located near Sculptor's End in Malchor's Leap. Accessed from Tempest Waypoint, see Cathedral of Zephyrs Vista for how to get there.\nde:Liebe, die in den Wahnsinn treibt\nes:Amor llevado a la locura\nfr:L'amour mène à la folie",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Sculptor's End",
+      "Whisper Bay"
+     ],
+     "spots": [
+      {
+       "name": "Sculptor's Memorial",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44618,
+        40507
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Sculptor's End",
+       "zone": "Malchor's Leap",
+       "coords": [
+        44577,
+        40392
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    }
+   ]
+  },
+  {
+   "achievementId": 2610,
+   "part": 2,
+   "name": "The Dreamer II: The Perfected Short Bow",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 71390,
+     "name": "Basic Elder Short Bow Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "Trade 250 Basic Elder Short Bow to a Master Huntsman after using The Dreamer Vol. 2.\nde:Requirierung von Alten Standard-Kurzbögen\nes:Requisa de arco corto ancestral básico\nfr:Réquisition d'arc court ancestral simple",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75829,
+     "name": "The Art of Woodworking: Short Bow Stave Edition",
+     "note": "Speak to a Master Huntsman to discover the art of woodworking.",
+     "acquisition": "Trade the following item to a Master Huntsman after getting Elder Short Bow Stave Requisition:\n10 Green Short-Bow Stave\n10 Soft Short-Bow Stave\n10 Seasoned Short-Bow Stave\n10 Hard Short-Bow Stave\n10 Elder Short-Bow Stave\n10 Ancient Short-Bow Stave\n1 Spiritwood Short-Bow Stave\nde:Die Kunst des Schnitzens: Kurzbogenstab-Ausgabe\nes:El arte de la carpintería: Edición para duela de arco corto\nfr:L'art de la menuiserie : édition de la hampe d'arc court",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 74311,
+     "name": "Elder Short Bow Stave Requisition",
+     "note": "Speak to a Master Huntsman to discover the secret to balancing a stave.",
+     "acquisition": "For The Dreamer, trade 250 Elder Short-Bow Stave to a Master Huntsman after getting Basic Elder Short Bow Requisition.\nFor Chuka and Champawat, trade 175 Elder Short-Bow Stave to a Master Huntsman after getting Basic Short-Bow Requisition.\nde:Requirierung von Alten Kurzbogenstäben\nes:Requisa de duela para arco corto ancestral\nfr:Réquisition de hampe d'arc court ancestrale",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 75594,
+     "name": "Balanced Short Bow Stave",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort",
+     "acquisition": "de:Ausbalancierter Kurzbogenstab\nes:Duela de arco corto equilibrada\nfr:Hampe d'arc court équilibrée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 4,
+     "itemId": 76015,
+     "name": "The Art of Tanning: Short Bow String Edition",
+     "note": "Speak to a Master Huntsman to discover the art of tanning.",
+     "acquisition": "Trade the following items to a Master Huntsman after getting Thick Short Bow String Requisition:\n10 Rawhide String\n10 Thin String\n10 Coarse String\n10 Rugged String\n10 Thick String\n10 Hardened String\n1 Elonian String\nde:Die Kunst der Gerberei: Kurzbogensehnen-Ausgabe\nes:El arte de curtir: Edición para cuerda de arco corto\nfr:L'art du tannage : édition de la corde d'arc court",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 75561,
+     "name": "Thick Short Bow String Requisition",
+     "note": "Speak to a Master Huntsman to learn his needs for the war effort.",
+     "acquisition": "For The Dreamer, trade 250 Thick String to a Master Huntsman after getting Basic Elder Short Bow Requisition.\nFor Chuka and Champawat, trade 150 Thick String to a Master Huntsman after getting Basic Short-Bow Requisition.\nde:Requirierung von Dicken Kurzbogensehnen\nes:Requisa de cuerda de arco corto gruesa\nfr:Réquisition de grosse corde d'arc court épaisse",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 6,
+     "itemId": 75634,
+     "name": "Reinforced Short Bow String",
+     "note": "Speak to a Master Huntsman to discover the secret to reinforcing strings.",
+     "acquisition": "de:Verstärkte Kurzbogensehne\nes:Cuerda de arco corto reforzada\nfr:Corde d'arc court renforcée",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 71751,
+     "name": "Superior Short Bow Woodworking Tools",
+     "note": "Speak to a Master Huntsman to learn the secrets of superior woodworking tools.",
+     "acquisition": "de:Überlegene Kurzbogen-Schnitzwerkzeuge\nes:Herramientas de carpintería de arcos cortos superiores\nfr:Outil de travail du bois pour arc court supérieur",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    },
+    {
+     "bit": 8,
+     "itemId": 73548,
+     "name": "Desert Magics: Short Bow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Desert Magics. (Requires 1000 Bandit Crests)",
+     "acquisition": "de:Wüstenmagie: Kurzbogen-Ausgabe\nes:Magia del desierto: Edición para arco corto\nfr:La magie du désert : édition de l'arc court",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 9,
+     "itemId": 71211,
+     "name": "Jungle Magics: Short Bow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Jungle Magics. (Requires 400 Geodes)",
+     "acquisition": "Available after obtaining Desert Magics: Short Bow Edition.\nde:Dschungelmagie: Kurzbogen-Ausgabe\nes:Magia de la selva: Edición para arco corto\nfr:La magie de la jungle : édition de l'arc court",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 10,
+     "itemId": 77135,
+     "name": "Old World Magics: Short Bow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Old World Magics. (Requires 100 Obsidian Shards)",
+     "acquisition": "Available after obtaining Jungle Magics: Short Bow Edition.\nde:Altweltmagie: Kurzbogen-Ausgabe\nes:Magia del viejo mundo: Edición para arco corto\nfr:La magie du vieux monde : édition de l'arc court",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 11,
+     "itemId": 76081,
+     "name": "Ancient Water Magics: Short Bow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Ancient Water Magics. (Requires 100 Karka Shells)",
+     "acquisition": "Available after obtaining Old World Magics: Short Bow Edition.\nde:Uralte Wassermagie: Kurzbogen-Ausgabe\nes:Magia de agua antigua: Edición para arco corto\nfr:La magie de l'eau ancienne : édition de l'arc court",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 70849,
+     "name": "Herbal Magics: Short Bow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Herbal Magics. (Requires 25 Passion Flowers)",
+     "acquisition": "Available after obtaining Ancient Water Magics: Short Bow Edition.\nde:Kräutermagie: Kurzbogen-Ausgabe\nes:Magia de hierbas: Edición para arco corto\nfr:La magie des herbes : édition de l'arc court",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 13,
+     "itemId": 72417,
+     "name": "Stabilizing Magics: Short Bow Edition",
+     "note": "Speak to Scholar Mossi in the Trader's Forum in Lion's Arch to learn her needs for applied research in Stabilizing Magics. (Requires 25 Stabilizing Matrices)",
+     "acquisition": "Available after obtaining Herbal Magics: Short Bow Edition.\nde:Stabilisierende Magie: Kurzbogen-Ausgabe\nes:Magia estabilizadora: Edición para arco corto\nfr:La magie stabilisatrice : édition de l'arc court",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Scholar Mossi"
+     ],
+     "places": [
+      "Trader's Forum"
+     ],
+     "spots": [
+      {
+       "name": "Scholar Mossi",
+       "zone": "Lion's Arch",
+       "coords": [
+        48848.7,
+        30968.7
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 74710,
+     "name": "The Dreamer Vol. 2",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Magister of Legends ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "Purchasable after crafting The Lover Experiment and training the Magister of Legends mastery.\nde:Der Träumer, Band 2\nes:El Soñador, volumen 2\nfr:Le Rêveur vol. 2",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 77097,
+     "name": "The Lover Experiment",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  },
+  {
+   "achievementId": 2428,
+   "part": 3,
+   "name": "The Dreamer III: The Lover",
+   "steps": [
+    {
+     "bit": 0,
+     "itemId": 70734,
+     "name": "Evon's Dreams of Economic Dominance",
+     "note": "Talk to Evon Gnashblade in Lion's Arch.",
+     "acquisition": "Talk to Evon Gnashblade in Lion's Arch.",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Evon Gnashblade"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 1,
+     "itemId": 75386,
+     "name": "Kiel's Dreams for Lion's Arch",
+     "note": "Talk to Ellen Kiel in Lion's Arch.",
+     "acquisition": "Speak to Captain Ellen Kiel at Captain Kiel's Office, and choose the second dialogue option twice.\nde:Kiels Träume für Löwenstein\nes:Sueños de Kiel para Arco del León\nfr:Rêves de Kiel pour l'Arche du Lion",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Captain Ellen Kiel"
+     ],
+     "places": [
+      "Captain Kiel's Office"
+     ],
+     "spots": [
+      {
+       "name": "Captain Kiel's Office",
+       "zone": "Lion's Arch",
+       "coords": [
+        48660,
+        31036
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 2,
+     "itemId": 70949,
+     "name": "Ventari's Dream",
+     "note": "Imbue a Superior Sigil of Dreams at Ventari's Tablet in the Omphalos Chamber of the Grove.",
+     "acquisition": "Acquire a Superior Sigil of Dreams, get close to the tablet, and follow the prompts.",
+     "zones": [
+      "The Grove"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ventari's Tablet",
+      "Omphalos Chamber"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 3,
+     "itemId": 73722,
+     "name": "Owain's Dreams for Southsun Cove",
+     "note": "Talk to Owain in Southsun Cove.",
+     "acquisition": "",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Owain"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Owain",
+       "zone": "Southsun Cove",
+       "coords": [
+        44666.4,
+        36835.8
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 4,
+     "itemId": 74796,
+     "name": "Dream of the Future",
+     "note": "Dropped by steam creatures primarily found in Lornar's Pass.",
+     "acquisition": "Dropped by Steam creatures found around the Lake of Lamentation in Lornar's Pass.\nde:Traum von der Zukunft\nes:Sueño del futuro\nfr:Rêve du futur",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Lake of Lamentation"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 5,
+     "itemId": 77166,
+     "name": "Mossman's Dream",
+     "note": "Dropped by The Mossman in Swampland Fractal",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "The Mossman"
+     ],
+     "places": [
+      "Swampland Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal"
+     ]
+    },
+    {
+     "bit": 6,
+     "itemId": 74072,
+     "name": "Dream of Ancestral Ascalon",
+     "note": "Found in the Urban Battleground Fractal chest.",
+     "acquisition": "Found in the final chest at the end of the Urban Battleground Fractal.\nde:Traum vom Ascalon der Ahnen\nes:Sueño del ancestral Ascalon\nfr:Rêve de l'Ascalon ancestrale",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Urban Battleground Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 7,
+     "itemId": 70669,
+     "name": "Dream of the Ascalonians",
+     "note": "Dropped by Ascalonian Ghosts.",
+     "acquisition": "Dropped by Ascalonian ghosts primarily found in Ascalon.\nde:Traum von den Ascaloniern\nes:Sueño de los ascalonianos\nfr:Rêve des Ascaloniens",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Ascalon"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 8,
+     "itemId": 71948,
+     "name": "Dream of Jormag",
+     "note": "Dropped by the Sons of Svanir.",
+     "acquisition": "Dropped by Son of Svanir enemies with the The Dreamer III: The Lover collection unlocked.\nde:Traum von Jormag\nes:Sueño de Jormag\nfr:Rêve de Jormag",
+     "zones": [],
+     "events": [],
+     "npcs": [
+      "Son of Svanir"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 9,
+     "itemId": 74014,
+     "name": "Dream of Mordremoth",
+     "note": "Dropped by Nightmare Court.",
+     "acquisition": "Dropped by Nightmare Courtiers and Nightmare themed bosses.",
+     "zones": [
+      "Caledon Forest"
+     ],
+     "events": [],
+     "npcs": [
+      "Nightmare Courtier"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 10,
+     "itemId": 76190,
+     "name": "Dream of Kralkatorrik",
+     "note": "Dropped by branded creatures.",
+     "acquisition": "Dropped by branded creatures primarily found in Blazeridge Steppes.\nde:Traum von Kralkatorrik\nes:Sueño de Kralkatorrik\nfr:Rêve de Kralkatorrik",
+     "zones": [
+      "Blazeridge Steppes"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 11,
+     "itemId": 73898,
+     "name": "Dream of Primordus",
+     "note": "Dropped by Destroyers.",
+     "acquisition": "Dropped by Destroyers found in locations across Tyria, such as the cave underneath the Dominion Killing Zone.",
+     "zones": [
+      "Kessex Hills"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Tyria",
+      "Dominion Killing Zone"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 12,
+     "itemId": 75864,
+     "name": "Dream of Zhaitan",
+     "note": "Dropped by risen Orrians.",
+     "acquisition": "Dropped by Risen creatures with the The Dreamer III: The Lover collection unlocked.\nde:Traum von Zhaitan\nes:Sueño de Zhaitan\nfr:Rêve de Zhaïtan",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 13,
+     "itemId": 73965,
+     "name": "Dream of the Ancient",
+     "note": "Found in the Karka Queen's chest.",
+     "acquisition": "de:Traum vom Uralten\nes:Sueño de los Antiguos\nfr:Rêve des Anciens",
+     "zones": [
+      "Southsun Cove"
+     ],
+     "events": [],
+     "npcs": [
+      "Legendary Karka Queen"
+     ],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 14,
+     "itemId": 75733,
+     "name": "Dream of Ancient Tyria",
+     "note": "Sleep in the treasure room of the Provernic Crypt in Gendarran Fields.",
+     "acquisition": "Use the sleep emote in the last room of the Provernic Crypt in Gendarran Fields, the one with the Grand Chest.\nde:Traum vom uralten Tyria\nes:Sueño de la antigua Tyria\nfr:Rêve de l'ancienne Tyrie",
+     "zones": [
+      "Gendarran Fields"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Provernic Crypt"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 15,
+     "itemId": 73583,
+     "name": "Dream of the Flame Temple",
+     "note": "Found in the Font of Rhand chest.",
+     "acquisition": "",
+     "zones": [
+      "Diessa Plateau"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Font of Rhand"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 16,
+     "itemId": 72008,
+     "name": "Dream of Peace",
+     "note": "Purchase from Legionnaire Crunchbone after assisting the charr delegation or from Vanguard Lieutenant Viles after supporting the human delegation in Fields of Ruin.",
+     "acquisition": "de:Traum vom Frieden\nes:Sueño de paz\nfr:Rêve de paix",
+     "zones": [
+      "Fields of Ruin"
+     ],
+     "events": [],
+     "npcs": [
+      "Legionnaire Crunchbone",
+      "Vanguard Lieutenant Viles"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Legionnaire Crunchbone",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63396,
+        33625
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Vanguard Lieutenant Viles",
+       "zone": "Fields of Ruin",
+       "coords": [
+        63093,
+        33933
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "vendor"
+     ]
+    },
+    {
+     "bit": 17,
+     "itemId": 72287,
+     "name": "Dream of the Deep",
+     "note": "Found in the Aquatic Ruins Fractal chest.",
+     "acquisition": "Found in the chest after successfully completing the Aquatic Ruins Fractal.\nde:Traum von der Tiefe\nes:Sueño de La Profundidad\nfr:Rêve des profondeurs",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Aquatic Ruins Fractal"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "fractal",
+      "chest"
+     ]
+    },
+    {
+     "bit": 18,
+     "itemId": 74990,
+     "name": "Dream of Ancient Orr",
+     "note": "Imbue a Superior Sigil of Dreams at the Azabe Qabar, the Royal Tombs place of power in Cursed Shore.",
+     "acquisition": "From Meddler's Summit head east to a tunnel toward the Reliquary Vault Hero Point.\nNote: if you have already completed the hero point and have 25 Quartz Crystals in your inventory, you'll have to create a Charged Quartz Crystal before the dialogue will appear to imbue the sigil.\nde:Traum vom uralten Orr\nes:Sueño del antiguo Orr\nfr:Rêve de l'ancienne Orr",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Azabe Qabar, the Royal Tombs",
+      "Meddler's Summit",
+      "Reliquary Vault"
+     ],
+     "spots": [
+      {
+       "name": "Meddler's Summit",
+       "zone": "Cursed Shore",
+       "coords": [
+        43844,
+        43781
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Reliquary Vault",
+       "zone": "Cursed Shore",
+       "coords": [
+        44343,
+        43753
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 19,
+     "itemId": 74754,
+     "name": "Dream of the Titans",
+     "note": "Dropped by Flame Legion.",
+     "acquisition": "Dropped by Flame Legion enemies with The Dreamer III: The Lover collection unlocked.\nde:Traum von den Titanen\nes:Sueño de los titanes\nfr:Rêve des titans",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 20,
+     "itemId": 72269,
+     "name": "Suwash's Dream",
+     "note": "Talk to Suwash once he has been made a pirate captain in Lornar's Pass.",
+     "acquisition": "Talk to Suwash in Lornar's Pass after the event Protect Suwash from the pirate onslaught has been completed. You do not need to participate to the event.\nde:Suwashs Traum\nes:Sueño de Suwash\nfr:Rêve de Suwash",
+     "zones": [
+      "Lornar's Pass"
+     ],
+     "events": [
+      "Protect Suwash from the pirate onslaught"
+     ],
+     "npcs": [
+      "Suwash"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Suwash",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51008,
+        33251.7
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Protect Suwash from the pirate onslaught",
+       "zone": "Lornar's Pass",
+       "coords": [
+        51000,
+        33242
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event"
+     ]
+    },
+    {
+     "bit": 21,
+     "itemId": 71633,
+     "name": "Dream of Dwayna",
+     "note": "Found in the chest after cleansing the Cathedral of Zephyrs in Malchor's Leap.",
+     "acquisition": "Found in the Glorious Chest after cleansing the Cathedral of Zephyrs in Malchor's Leap.\nde:Traum von Dwayna\nes:Sueño de Dwayna\nfr:Rêve de Dwayna",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Cathedral of Zephyrs (meta event)"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Zephyrs"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 22,
+     "itemId": 71216,
+     "name": "Dream of Melandru",
+     "note": "Found in the chest after cleansing the Cathedral of Verdance in Cursed Shore.",
+     "acquisition": "Found in the Glorious Chest after cleansing the Cathedral of Verdance in Cursed Shore.\nde:Traum von Melandru\nes:Sueño de Melandru\nfr:Rêve de Melandru",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Verdance"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 23,
+     "itemId": 74005,
+     "name": "Dream of Lyssa",
+     "note": "Found in the chest after cleansing the Cathedral of Eternal Radiance in Malchor's Leap.",
+     "acquisition": "Found inside the Glorious Chest after defeating the Corrupted High Priestess. It can also be obtained by completing the event Kill the Risen before they reactivate the Statue of Lyssa.\nde:Traum von Lyssa\nes:Sueño de Lyssa\nfr:Rêve de Lyssa",
+     "zones": [
+      "Malchor's Leap"
+     ],
+     "events": [
+      "Kill the Corrupted High Priestess",
+      "Kill the Risen before they reactivate the Statue of Lyssa"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Eternal Radiance"
+     ],
+     "spots": [
+      {
+       "name": "Kill the Corrupted High Priestess",
+       "zone": "Malchor's Leap",
+       "coords": [
+        45899,
+        40338
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Kill the Risen before they reactivate the Statue of Lyssa",
+       "zone": "Malchor's Leap",
+       "coords": [
+        45898,
+        40339
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "event",
+      "chest"
+     ]
+    },
+    {
+     "bit": 24,
+     "itemId": 71241,
+     "name": "Dream of Grenth",
+     "note": "Found in the chest after cleansing the Cathedral of Silence in Cursed Shore.",
+     "acquisition": "Found in the chest after cleansing the Cathedral of Silence in Cursed Shore.\nde:Traum von Grenth\nes:Sueño de Grenth\nfr:Rêve de Grenth",
+     "zones": [
+      "Cursed Shore"
+     ],
+     "events": [
+      "Use portals to fight shades, slay the Risen Priest of Grenth, and protect Keeper Jonez Deadrun"
+     ],
+     "npcs": [],
+     "places": [
+      "Cathedral of Silence"
+     ],
+     "spots": [
+      {
+       "name": "Use portals to fight shades, slay the Risen Priest of Grenth, and protect Keeper Jonez Deadrun",
+       "zone": "Cursed Shore",
+       "coords": [
+        43176,
+        45053
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 25,
+     "itemId": 74666,
+     "name": "Dream of Balthazar",
+     "note": "Found in the chest after cleansing the Cathedral of Glorious Victory in Straits of Devastation.",
+     "acquisition": "de:Traum von Balthasar\nes:Sueño de Balthazar\nfr:Rêve de Balthazar",
+     "zones": [
+      "Straits of Devastation"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Cathedral of Glorious Victory"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "chest"
+     ]
+    },
+    {
+     "bit": 26,
+     "itemId": 71200,
+     "name": "Dream of Badazar",
+     "note": "Dropped by Badazar's Champion in the Martyr's Woods in Plains of Ashford.",
+     "acquisition": "de:Traum von Badasar\nes:Sueño de Badazar\nfr:Rêve de Badazar",
+     "zones": [
+      "Plains of Ashford"
+     ],
+     "events": [],
+     "npcs": [
+      "Badazar's Champion"
+     ],
+     "places": [
+      "Martyr's Woods"
+     ],
+     "spots": [],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 27,
+     "itemId": 73493,
+     "name": "Scarlet's Dream",
+     "note": "Imbue a Superior Sigil of Dreams at the wreckage of the Breachmaker in Lion's Arch.",
+     "acquisition": "Acquire a Superior Sigil of Dreams, get to the bottom of the Breachmaker's drill, and follow the prompts.\nde:Scarlets Traum\nes:Sueño de Scarlet\nfr:Rêve de Scarlet",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [],
+     "places": [
+      "Wreckage of the Breachmaker"
+     ],
+     "spots": [
+      {
+       "name": "Wreckage of the Breachmaker",
+       "zone": "Lion's Arch",
+       "coords": [
+        48715,
+        31753
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": []
+    },
+    {
+     "bit": 28,
+     "itemId": 71268,
+     "name": "The Dreamer Vol. 3",
+     "note": "Purchased from Grandmaster Craftsman Hobbs after training the Historian of the Armaments ability in the Legendary Crafting Mastery Track.",
+     "acquisition": "is required to purchase this item.\nde:Der Träumer, Band 3\nes:El Soñador, volumen 3\nfr:Le Rêveur vol. 3",
+     "zones": [
+      "Lion's Arch"
+     ],
+     "events": [],
+     "npcs": [
+      "Grandmaster Craftsman Hobbs"
+     ],
+     "places": [],
+     "spots": [
+      {
+       "name": "Grandmaster Craftsman Hobbs",
+       "zone": "Lion's Arch",
+       "coords": [
+        48845,
+        30966.5
+       ],
+       "waypoint": false
+      }
+     ],
+     "needs": [],
+     "methods": [
+      "craft",
+      "vendor"
+     ]
+    },
+    {
+     "bit": 29,
+     "itemId": 75399,
+     "name": "Perfected Short Bow",
+     "note": "Salvage this weapon to receive its spirit, needed to craft the next tier of this legendary precursor.",
+     "acquisition": "",
+     "zones": [],
+     "events": [],
+     "npcs": [],
+     "places": [],
+     "spots": [],
+     "needs": [],
+     "methods": [
+      "craft"
+     ]
+    }
+   ]
+  }
+ ]
+}

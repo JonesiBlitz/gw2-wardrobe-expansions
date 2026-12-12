@@ -1,5 +1,7 @@
 // The Legendaries view: pick weapons, load what is already done, get a route.
 import { byAction, ROMAN } from "./legendary-core.js";
+import { craftedCard, craftsLeft, vendorsByMap } from "./legendary-crafted.js";
+import { el, wikiLink } from "./legendary-dom.js";
 
 const API = "https://api.guildwars2.com/v2";
 const KEY_STORAGE = "gw2-wardrobe-api-key"; // shared with the Browse view
@@ -11,6 +13,7 @@ const TRIPS_PER_PAGE = 15;
 const view = document.getElementById("legendaryView");
 
 let data = null; // legendary-data.js, loaded the first time the view opens
+let crafted = null; // crafted-data.js: the weapons without collections
 let selected = new Set(read(WEAPONS_STORAGE, []));
 let ticks = new Set(read(TICKS_STORAGE, [])); // "achievementId:bit" ticked by hand
 let progress = read(PROGRESS_STORAGE, null); // { at, entries } from the API
@@ -35,14 +38,7 @@ function write(key, value) {
   } catch (e) {}
 }
 
-function el(tag, props = {}, ...children) {
-  const node = Object.assign(document.createElement(tag), props);
-  node.append(...children.filter((c) => c !== null && c !== undefined && c !== false));
-  return node;
-}
-
 const button = (text, onclick, className = "btn") => el("button", { type: "button", className, textContent: text, onclick });
-const wikiLink = (name) => el("a", { href: "https://wiki.guildwars2.com/wiki/" + encodeURIComponent(name.replace(/ /g, "_")), target: "_blank", rel: "noopener", textContent: name });
 const stageName = (x) => `${x.weapon} ${ROMAN[x.part]}`;
 
 // ── What is left to do ───────────────────────────────────────────────────────
@@ -75,6 +71,26 @@ function remaining() {
   return { weapons, started };
 }
 
+// ── Crafted weapons ──────────────────────────────────────────────────────────
+
+const chosenCrafted = () => crafted.weapons.filter((w) => selected.has(w.weapon));
+
+function renderCrafted() {
+  const chosen = chosenCrafted();
+  if (!chosen.length) return parts.crafted.replaceChildren();
+  const open = [...parts.crafted.querySelectorAll("details")].map((d) => d.open);
+  const card = craftedCard(crafted, chosen, ticks, (key, made) => {
+    made ? ticks.add(key) : ticks.delete(key);
+    write(TICKS_STORAGE, [...ticks]);
+    renderCrafted();
+    renderWeapons();
+    renderProgress();
+  });
+  // Keep whatever was unfolded before this redraw unfolded.
+  card.querySelectorAll("details").forEach((d, i) => open.length && (d.open = open[i] ?? d.open));
+  parts.crafted.replaceChildren(card);
+}
+
 // ── Route ────────────────────────────────────────────────────────────────────
 
 function rebuild() {
@@ -83,9 +99,12 @@ function rebuild() {
   result = null;
   shown = TRIPS_PER_PAGE;
   parts.stale.style.display = "none";
+  renderCrafted();
 
   const input = remaining();
   if (!input.weapons.length) {
+    // Only crafted weapons picked: their card is the whole answer.
+    if (chosenCrafted().length && !data.weapons.some((w) => selected.has(w.weapon))) return parts.route.replaceChildren();
     parts.route.replaceChildren(
       el("div", { className: "g-callout", textContent: selected.size ? "Nothing left to do for the weapons you picked." : "Pick one or more weapons above to get a route." }),
     );
@@ -153,6 +172,8 @@ function tripCard(trip, index) {
     list.append(...trip.make.map((l) => prepLine("Make for", l)));
     card.append(el("h4", { textContent: "Before you go" }), list);
   }
+  const sellers = chosenCrafted().some((w) => craftsLeft(w, ticks).length) && vendorsByMap(crafted).get(trip.area);
+  if (sellers) card.append(el("p", { className: "g-fine", textContent: `Tributes for your crafted weapons are also sold on this map: ${sellers.join(", ")}.` }));
   const head = el("tr", {}, ...["Done", "Waypoint", "Do", "Bring", "Ticks off"].map((t) => el("th", { textContent: t })));
   card.append(el("div", { className: "g-table-wrap" }, el("table", { className: "g-table leg-stops" }, el("thead", {}, head), el("tbody", {}, ...trip.stops.map(stopRow)))));
   return card;
@@ -192,24 +213,32 @@ function choose(names) {
   rebuild();
 }
 
+function weaponPill(name, left, title) {
+  const on = selected.has(name);
+  const pill = button("", () => choose(on ? [...selected].filter((x) => x !== name) : [...selected, name]), "tab" + (on ? " active" : ""));
+  pill.setAttribute("aria-pressed", String(on));
+  pill.title = title;
+  pill.append(name, el("span", { className: "count", textContent: left || "✓" }));
+  return pill;
+}
+
 function renderWeapons() {
   const byId = account();
   const rows = [1, 2].map((gen) => {
     const group = data.weapons.filter((w) => w.gen === gen);
     const pills = group.map((w) => {
       const left = weaponLeft(w, byId);
-      const pill = button("", () => choose(selected.has(w.weapon) ? [...selected].filter((x) => x !== w.weapon) : [...selected, w.weapon]), "tab" + (selected.has(w.weapon) ? " active" : ""));
-      pill.setAttribute("aria-pressed", String(selected.has(w.weapon)));
-      pill.title = `${left} collection steps left`;
-      pill.append(w.weapon, el("span", { className: "count", textContent: left || "✓" }));
-      return pill;
+      return weaponPill(w.weapon, left, `${left} collection steps left`);
     });
     return el("div", { className: "tabs leg-weapons" }, el("span", { className: "tabs-label", textContent: `Generation ${gen}` }), ...pills);
   });
-  parts.weapons.replaceChildren(
-    ...rows,
-    el("div", { className: "leg-actions" }, button("Select all", () => choose(data.weapons.map((w) => w.weapon))), button("Clear", () => choose([]))),
-  );
+  const craftedPills = crafted.weapons.map((w) => {
+    const left = craftsLeft(w, ticks).length;
+    return weaponPill(w.weapon, left, `${left} crafts left`);
+  });
+  rows.push(el("div", { className: "tabs leg-weapons" }, el("span", { className: "tabs-label", textContent: "Gen 2, crafted" }), ...craftedPills));
+  const everything = [...data.weapons, ...crafted.weapons].map((w) => w.weapon);
+  parts.weapons.replaceChildren(...rows, el("div", { className: "leg-actions" }, button("Select all", () => choose(everything)), button("Clear", () => choose([]))));
 }
 
 function renderProgress(message) {
@@ -281,7 +310,7 @@ async function open() {
   if (data) return;
   view.replaceChildren(el("div", { className: "g-callout", textContent: "Loading collection data…" }));
   try {
-    data = (await import("./legendary-data.js")).default;
+    [data, crafted] = (await Promise.all([import("./legendary-data.js"), import("./crafted-data.js")])).map((m) => m.default);
   } catch (e) {
     view.replaceChildren(el("div", { className: "g-callout", textContent: "Couldn't load the collection data. Reload the page to try again." }));
     return;
@@ -290,6 +319,7 @@ async function open() {
     weapons: el("div"),
     progress: el("div"),
     stale: el("div", { className: "leg-stale" }, "Steps ticked. ", button("Rebuild route", rebuild, "btn btn-primary")),
+    crafted: el("div"),
     route: el("div"),
   };
   view.replaceChildren(
@@ -299,7 +329,7 @@ async function open() {
       el("h2", { className: "g-title", textContent: "Legendary precursor route" }),
       el("p", {
         textContent:
-          "Lines up the Generation 1 and 2 precursor collections so one boss or event counts for as many weapons as possible, and each trip to a map does everything it can there.",
+          "Lines up the precursor collections so one boss or event counts for as many weapons as possible, and each trip to a map does everything it can there. The Generation 2 weapons without collections get a crafting and shopping list instead.",
       }),
       el("section", { className: "g-section" }, el("h3", { textContent: "1. Pick your weapons" }), parts.weapons),
       el("section", { className: "g-section" }, el("h3", { textContent: "2. Your progress (optional)" }), parts.progress),
@@ -308,6 +338,7 @@ async function open() {
         textContent:
           "Steps and order come from the GW2 Wiki. Boss timers and daily limits aren't considered, and a few ordering rules may be missing, so check a stop's wiki page if it looks out of order. You also need the Legendary Crafting mastery for each collection, unlocked from Grandmaster Craftsman Hobbs in Lion's Arch.",
       }),
+      parts.crafted,
       parts.route,
       parts.stale,
     ),

@@ -60,9 +60,14 @@ view (`?view=guides&guide=wintersday`) alongside the Browse params.
 ### Legendaries view
 
 The **Legendaries** switch plans the Generation 1 and 2 precursor collections (24 weapons:
-all of Generation 1, plus Astralaria, H.O.P.E., Nevermore, and Chuka and Champawat; the other
-Generation 2 precursors have no collections). Pick weapons and it lists single-map trips,
-saying what to craft, buy or salvage before each one and what to carry.
+all of Generation 1, plus Astralaria, H.O.P.E., Nevermore, and Chuka and Champawat). Pick
+weapons and it lists single-map trips, saying what to craft, buy or salvage before each one
+and what to carry.
+
+The other 12 Generation 2 weapons have no collections. Each is three crafts in a row plus a
+gift, so they get a crafting and shopping list (totals, ticks, and the Tribute vendors), and
+route trips on a vendor's map say so. `npm run fetch:crafted` writes `web/crafted-data.js`
+from the recipe API and the wiki.
 
 - Overlap is ranked: the same boss or event (held until every weapon that needs it is on
   that stage), then the same waypoint, then the same map. It assumes one kill counts for every

@@ -183,6 +183,29 @@ async function resolveZone(title, seen = new Set()) {
   return null;
 }
 
+/**
+ * A page's own map coordinates, or else those of the area it is in: many boss and
+ * NPC pages have none, but the sector or point of interest around them does.
+ */
+async function resolveCoords(title, zone, seen = new Set()) {
+  if (!title || seen.has(title) || seen.size > 8) return null;
+  seen.add(title);
+  await loadPages([title]);
+  const page = pageCache.get(title);
+  const kind = page && infoboxKind(page.text);
+  if (!kind || (kind === "location" && isZoneType(infoboxParam(page.text, "type")))) return null;
+  const at = infoboxParam(page.text, "coordinates").match(/\[\s*([\d.]+)\s*,\s*([\d.]+)\s*\]/);
+  if (at) return [Number(at[1]), Number(at[2])];
+  const value = infoboxParam(page.text, "within") || infoboxParam(page.text, "location") || infoboxParam(page.text, "map");
+  for (const parent of names(value)) {
+    // Stay inside the zone already chosen for this page.
+    if ((await resolveZone(parent)) !== zone) continue;
+    const found = await resolveCoords(parent, zone, seen);
+    if (found) return found;
+  }
+  return null;
+}
+
 /** What a linked page is, and which zone it is in. */
 async function describeLink(title) {
   await loadPages([title]);
@@ -191,8 +214,11 @@ async function describeLink(title) {
   const kind = infoboxKind(page.text);
   if (!kind) return null;
   const type = infoboxParam(page.text, "type");
-  const at = infoboxParam(page.text, "coordinates").match(/\[\s*([\d.]+)\s*,\s*([\d.]+)\s*\]/);
-  return { name: page.title, kind, type, zone: await resolveZone(title), coords: at ? [Number(at[1]), Number(at[2])] : null };
+  const zone = await resolveZone(title);
+  // Names of the areas it sits in, and any waypoint its own page points to.
+  const within = names(infoboxParam(page.text, "within") || infoboxParam(page.text, "location"));
+  const pointers = [...waypointTitles(page.text)].slice(0, 3);
+  return { name: page.title, kind, type, zone, coords: zone ? await resolveCoords(title, zone) : null, within, pointers };
 }
 
 // ── Items a step needs you to carry ─────────────────────────────────────────
@@ -285,6 +311,8 @@ async function collectionsFor(weapon, all) {
         // Where each linked thing is, for working out the nearest waypoint.
         spots: links.filter((l) => l.coords).map((l) => ({ name: l.name, zone: l.zone, coords: l.coords, waypoint: l.waypoint })),
         needs,
+        areas: [...new Set(links.flatMap((l) => l.within ?? []))],
+        pointers: [...new Set(links.flatMap((l) => l.pointers ?? []))],
         methods: METHOD_TESTS.filter(([, re]) => re.test(source)).map(([name]) => name),
       });
     }

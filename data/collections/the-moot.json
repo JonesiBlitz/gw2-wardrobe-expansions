@@ -1,6 +1,6 @@
 {
  "weapon": "The Moot",
- "generatedAt": "2026-12-12T16:54:14.981Z",
+ "generatedAt": "2026-12-12T18:28:56.033Z",
  "collections": [
   {
    "achievementId": 2177,
@@ -21,6 +21,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -39,6 +43,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Harathi Hinterlands",
+      "Dry Top",
+      "Eternal Battlegrounds"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -57,6 +67,13 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Thunderbreak Hills",
+      "Pockmark Roughs",
+      "Crystalwept Groves",
+      "Sloven Pitch"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -75,6 +92,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Haar Mire",
+      "Sawtooth Bay"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -91,6 +113,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Shiverpeak Mountains",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -109,6 +136,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Aquatic Ruins Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -129,6 +161,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Driftglass Springs",
+      "Southsun Shoals",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -147,6 +185,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Shiverpeak Mountains",
+      "Highland Thaw",
+      "Enchanted Bluffs"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -165,6 +209,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "The Hinterlabs"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -181,6 +229,14 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Bay of Elon",
+      "Transcendent Bay",
+      "Shallows of Despair",
+      "Silent Vale",
+      "The Spillway"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -201,6 +257,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Terzetto Bay",
+      "Shark's Teeth Archipelago",
+      "Crusted Shoals",
+      "Fields of Gold",
+      "Harrowed Sea",
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -219,6 +284,16 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Highden Caves",
+      "Cereboth Canyon",
+      "Breachwater Lake",
+      "Witherflank River",
+      "Mentecki Pass",
+      "Lake Carnifex",
+      "Lifeblood Ravine"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -247,6 +322,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Lake Feritas",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": []
     },
     {
@@ -265,6 +349,14 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Relliatus Canyon",
+      "Gladefall Run",
+      "Fuller Cistern",
+      "Prospect Valley",
+      "Northern Silverwastes"
+     ],
+     "pointers": [],
      "methods": []
     }
    ]
@@ -286,6 +378,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -302,6 +396,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -316,6 +412,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -332,6 +430,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -346,6 +446,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -362,6 +464,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -392,6 +496,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -423,6 +531,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -454,6 +566,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -485,6 +601,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -516,6 +636,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -547,6 +671,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -578,6 +706,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -595,6 +727,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -622,6 +756,15 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Laughing Gull Island",
+      "Kryta"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": []
     },
     {
@@ -641,6 +784,17 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Thaumanova Reactor",
+      "Scorchlands",
+      "Maguuma Jungle",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
+     ],
      "methods": []
     },
     {
@@ -680,6 +834,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wychmire Swamp",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -710,6 +869,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Modniir Gorge",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -728,6 +892,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Driftglass Springs",
+      "Southsun Shoals",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -742,6 +912,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -756,6 +928,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [
+      "Apostate Waypoint"
+     ],
      "methods": []
     },
     {
@@ -784,6 +960,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -815,6 +995,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -846,6 +1030,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -877,6 +1065,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -908,6 +1100,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -941,6 +1137,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Spearhead Bane",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -959,6 +1160,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -987,6 +1192,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Krongar Pass",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -1019,6 +1233,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Unbroken Expanse",
+      "Ascalon",
+      "Blazeridge Steppes"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -1051,6 +1275,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Village of Butcher's Block",
+      "Diessa Plateau"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1086,6 +1315,11 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Hall of Legends",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1105,6 +1339,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Durmand Priory (location)",
+      "Special Collections",
+      "Abaddon's Reliquary",
+      "Silent Vale",
+      "Hidden Arcana (zone)"
+     ],
+     "pointers": [
+      "Durmand Priory Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1134,6 +1378,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cathedral of Glorious Victory",
+      "Straits of Devastation",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1162,6 +1416,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cathedral of Zephyrs",
+      "Malchor's Leap"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1180,6 +1439,16 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Eastern Ward",
+      "Trader's Forum (Memory of Old Lion's Arch)",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1209,6 +1478,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cathedral of Silence",
+      "Cursed Shore"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1237,6 +1511,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cathedral of Eternal Radiance",
+      "Malchor's Leap"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1266,6 +1545,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cathedral of Verdance",
+      "Cursed Shore"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1286,6 +1570,15 @@
      ],
      "spots": [
       {
+       "name": "Queen Jennah",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44016,
+        27058
+       ],
+       "waypoint": false
+      },
+      {
        "name": "Queen's Throne Room",
        "zone": "Divinity's Reach",
        "coords": [
@@ -1296,6 +1589,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Queen's Throne Room",
+      "Formal Garden",
+      "Royal Palace",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1326,6 +1626,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Skrittsburgh Center",
+      "Maguuma Jungle",
+      "Brisban Wildlands"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1357,6 +1663,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Maguuma Jungle",
+      "Royal Palace",
+      "Kryta",
+      "The Grove"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1389,6 +1702,14 @@
        "name": "Fireworks",
        "how": "buy"
       }
+     ],
+     "areas": [
+      "Bouldermouth Vale",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
      ],
      "methods": []
     },
@@ -1423,6 +1744,14 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Nentor Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1455,6 +1784,14 @@
        "name": "Fireworks",
        "how": "buy"
       }
+     ],
+     "areas": [
+      "Nentor Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
      ],
      "methods": []
     },
@@ -1489,6 +1826,14 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Venison Pass",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1519,6 +1864,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dragonstorm Arena",
+      "Highpeaks",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1547,6 +1898,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1564,6 +1919,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

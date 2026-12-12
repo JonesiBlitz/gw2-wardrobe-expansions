@@ -1,6 +1,6 @@
 {
  "weapon": "The Dreamer",
- "generatedAt": "2026-12-12T16:54:04.706Z",
+ "generatedAt": "2026-12-12T18:28:48.470Z",
  "collections": [
   {
    "achievementId": 2481,
@@ -29,6 +29,12 @@
        "how": null
       }
      ],
+     "areas": [
+      "Mistlock Observatory",
+      "Uncategorized Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -68,6 +74,12 @@
        "how": null
       }
      ],
+     "areas": [
+      "Tyria",
+      "Camp Resolve",
+      "The Silverwastes"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -101,6 +113,20 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Spearhead Bane",
+      "Shiverpeak Mountains",
+      "The Durmand Priory (instance)",
+      "Commodore's Quarter",
+      "Hall of Monuments (area)",
+      "The Auditorium",
+      "The Ruined City of Arah (explorable)",
+      "Dragon Response Mission: Thunderhead Peaks",
+      "Durmand Priory (location)"
+     ],
+     "pointers": [
+      "Durmand Priory Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -129,15 +155,6 @@
         35602
        ],
        "waypoint": false
-      },
-      {
-       "name": "Gwen Thackeray",
-       "zone": null,
-       "coords": [
-        46638,
-        50716
-       ],
-       "waypoint": false
       }
      ],
      "needs": [
@@ -146,6 +163,14 @@
        "how": null
       }
      ],
+     "areas": [
+      "Fractals of the Mists",
+      "Stronghold of Ebonhawke",
+      "Winter's Vigil",
+      "Mist Warden Camp",
+      "Fields of Ruin"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -187,6 +212,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Terra Combusta",
+      "Shattered Palisades"
+     ],
+     "pointers": [
+      "Brokentooth Maw Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -252,6 +284,14 @@
        "how": null
       }
      ],
+     "areas": [
+      "Skrittsburgh Center",
+      "Harrowed Sea",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -268,6 +308,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -287,6 +331,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -308,6 +356,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Sandycove Beach",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Gleaner's Cove Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -367,6 +422,15 @@
        "waypoint": false
       },
       {
+       "name": "Veteran Jungle Troll",
+       "zone": "Metrica Province",
+       "coords": [
+        40357,
+        35007.8
+       ],
+       "waypoint": false
+      },
+      {
        "name": "Pirate Vintner",
        "zone": "Lornar's Pass",
        "coords": [
@@ -386,6 +450,48 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Fields of Ruin",
+      "Ascalon",
+      "Wizard's Fief",
+      "Kryta",
+      "Timberline Falls",
+      "Shiverpeak Mountains",
+      "Dredgehaunt Cliffs",
+      "Arundon Vale",
+      "Fisher's Beach Bend",
+      "Wychmire Swamp",
+      "Cereboth Canyon",
+      "Risewild Hills",
+      "Gauntlet Gulch",
+      "Treacherous Depths",
+      "Southwatch Creep",
+      "Tangled Descent",
+      "Mount Maelstrom",
+      "Maguuma Jungle",
+      "False Lake",
+      "Bloodtide Coast",
+      "Harathi Hinterlands"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint",
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint",
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint",
+      "Cavern Waypoint",
+      "Lornar's Waypoint",
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint",
+      "Ministry Ward Waypoint",
+      "Wide Expanse Waypoint",
+      "Lunk Kraal Waypoint"
+     ],
      "methods": []
     },
     {
@@ -414,6 +520,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -444,6 +555,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Sanctum Harbor",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -465,6 +586,20 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Special Collections",
+      "Hidden Arcana (zone)",
+      "Durmand Priory (location)",
+      "The Durmand Priory (instance)",
+      "Commodore's Quarter",
+      "Hall of Monuments (area)",
+      "The Auditorium",
+      "The Ruined City of Arah (explorable)",
+      "Dragon Response Mission: Thunderhead Peaks"
+     ],
+     "pointers": [
+      "Durmand Priory Waypoint"
+     ],
      "methods": []
     },
     {
@@ -503,6 +638,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cathedral of Zephyrs",
+      "Ruins of Orr",
+      "Whisper Bay",
+      "Malchor's Leap"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint",
+      "Tempest Waypoint"
+     ],
      "methods": []
     }
    ]
@@ -524,6 +670,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -538,6 +686,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -552,6 +702,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -566,6 +718,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -582,6 +736,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -596,6 +752,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -610,6 +768,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -626,6 +786,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -658,6 +820,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -690,6 +862,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -722,6 +904,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -754,6 +946,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -786,6 +988,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -818,6 +1030,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -848,6 +1070,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -865,6 +1091,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -892,6 +1120,16 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Eastern Ward",
+      "Trader's Forum (Memory of Old Lion's Arch)",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -912,6 +1150,15 @@
      ],
      "spots": [
       {
+       "name": "Captain Ellen Kiel",
+       "zone": "Lion's Arch",
+       "coords": [
+        48660,
+        31036
+       ],
+       "waypoint": false
+      },
+      {
        "name": "Captain Kiel's Office",
        "zone": "Lion's Arch",
        "coords": [
@@ -922,6 +1169,20 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Captain Kiel's Office",
+      "Eastern Ward (Memory of Old Lion's Arch)",
+      "Bazaar Docks",
+      "Aetherblade Fractal",
+      "Captain Mai Trin Boss Fractal",
+      "Kryta",
+      "Commodore's Quarter"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -941,6 +1202,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Omphalos Chamber",
+      "The Grove",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Upper Commons Waypoint"
+     ],
      "methods": []
     },
     {
@@ -969,6 +1238,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Owain's Refuge",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -987,6 +1261,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Shiverpeak Mountains",
+      "Lornar's Pass"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1005,6 +1287,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Swampland Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1023,6 +1310,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -1042,6 +1333,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1058,6 +1353,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1076,6 +1375,13 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Caledon Forest",
+      "Mount Maelstrom",
+      "Sparkfly Fen",
+      "Brisban Wildlands"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1092,6 +1398,14 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Ascalon"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1111,6 +1425,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria (world)",
+      "Kessex Hills"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1127,6 +1446,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1145,6 +1466,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Driftglass Springs",
+      "Southsun Shoals"
+     ],
+     "pointers": [],
      "methods": [
       "chest"
      ]
@@ -1165,6 +1491,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Gendarran Fields",
+      "Kryta"
+     ],
+     "pointers": [
+      "Provern Shore Waypoint",
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": [
       "chest"
      ]
@@ -1185,6 +1521,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Flame Temple Tombs"
+     ],
+     "pointers": [
+      "Font of Rhand Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -1225,6 +1567,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Warrior's Crown",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1243,6 +1590,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -1285,6 +1636,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cursed Shore",
+      "Ruins of Orr",
+      "Compass Plaza",
+      "Azabe Qabar",
+      "the Royal Tombs"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1299,6 +1660,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1338,6 +1701,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "False Lake",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1360,6 +1731,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -1380,6 +1760,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Cursed Shore",
+      "Ruins of Orr",
+      "Tyria"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -1422,6 +1810,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Ruins of Orr",
+      "Tyria",
+      "Cathedral of Eternal Radiance"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -1455,6 +1853,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cursed Shore",
+      "Ruins of Orr",
+      "Cathedral of Silence"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -1475,6 +1881,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Straits of Devastation",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -1497,6 +1912,17 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Martyr's Woods",
+      "Agnos Gorge",
+      "Plains of Ashford",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1525,6 +1951,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Sanctum Harbor",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1553,6 +1988,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1570,6 +2009,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

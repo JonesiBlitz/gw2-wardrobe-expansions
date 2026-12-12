@@ -1,6 +1,6 @@
 {
  "weapon": "Chuka and Champawat",
- "generatedAt": "2026-12-12T16:53:35.109Z",
+ "generatedAt": "2026-12-12T18:28:35.527Z",
  "collections": [
   {
    "achievementId": 2920,
@@ -38,6 +38,13 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Hrothgar's Pass",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Snowdrift Haven Waypoint"
+     ],
      "methods": [
       "craft"
      ]
@@ -70,6 +77,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Voloxian Passage",
+      "Metrica Province",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "renown heart"
      ]
@@ -90,6 +103,24 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Akk Wilds",
+      "Voloxian Passage",
+      "Southsun Shoals",
+      "Southsun Strait",
+      "The Breached Wall",
+      "Breachwater Lake",
+      "Devast District",
+      "Ascalon Basin",
+      "Secluded Glen",
+      "Varim's Run",
+      "Tenaebron Lake",
+      "Thunderbreak Hills",
+      "Gillfarn Plains",
+      "Halkor Meadows",
+      "Metrica Province"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -129,6 +160,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Ventry Bay",
+      "Glencarn Sperrins",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -151,6 +188,20 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Akk Wilds",
+      "Glencarn Sperrins",
+      "Orvanic Shore",
+      "The Breached Wall",
+      "Ascalon Basin",
+      "Halkor Meadows",
+      "Caledon Forest",
+      "Verarium Delves",
+      "Tribulation Caverns",
+      "Reaper's Corridor",
+      "Tanglerot Hills"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -181,6 +232,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Southsun Shoals",
+      "Kryta"
+     ],
+     "pointers": [
+      "Lion Point Waypoint"
+     ],
      "methods": []
     },
     {
@@ -228,6 +286,24 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Akk Wilds",
+      "Voloxian Passage",
+      "Southsun Shoals",
+      "Southsun Strait",
+      "The Breached Wall",
+      "Breachwater Lake",
+      "Devast District",
+      "Ascalon Basin",
+      "Secluded Glen",
+      "Varim's Run",
+      "Tenaebron Lake",
+      "Thunderbreak Hills",
+      "Gillfarn Plains",
+      "Halkor Meadows",
+      "Southsun Cove"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -258,6 +334,21 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Akk Wilds",
+      "Glencarn Sperrins",
+      "Orvanic Shore",
+      "The Breached Wall",
+      "Ascalon Basin",
+      "Halkor Meadows",
+      "Maguuma Jungle",
+      "Sparkfly Fen"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": []
     },
     {
@@ -306,6 +397,23 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Mentecki Pass",
+      "Kryta",
+      "Demon's Maw",
+      "Lornar's Pass",
+      "Shiverpeak Mountains",
+      "Floodwater Causeway",
+      "Sparkfly Fen",
+      "Bloodtide Coast"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint",
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -355,6 +463,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Demon's Maw"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -388,6 +500,29 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dredgehaunt Cliffs",
+      "Shiverpeak Mountains",
+      "Tribulation Caverns",
+      "Glencarn Sperrins",
+      "Verarium Delves",
+      "Graupel Kohn",
+      "Reaper's Corridor",
+      "Tanglerot Hills",
+      "Dissun's Mine",
+      "Steelbrachen",
+      "Troll's Teeth",
+      "Southern Watchpost",
+      "Snowlord's Gate",
+      "Breakneck Pass",
+      "Taigan Groves",
+      "Darkriven Bluffs",
+      "The Icesteppes",
+      "Frusenfell Creek"
+     ],
+     "pointers": [
+      "1343"
+     ],
      "methods": [
       "jumping puzzle",
       "event"
@@ -421,6 +556,24 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tribulation Caverns",
+      "Dissun's Mine",
+      "Steelbrachen",
+      "Troll's Teeth",
+      "Graupel Kohn",
+      "Southern Watchpost",
+      "Snowlord's Gate",
+      "Breakneck Pass",
+      "Taigan Groves",
+      "Darkriven Bluffs",
+      "The Icesteppes",
+      "Frusenfell Creek",
+      "Shiverpeak Mountains",
+      "Wayfarer Foothills",
+      "Dredgehaunt Cliffs"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -462,6 +615,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Town of Nolan",
+      "Diessa Plateau",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -487,6 +650,22 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Reaper's Corridor",
+      "Akk Wilds",
+      "Glencarn Sperrins",
+      "Orvanic Shore",
+      "The Breached Wall",
+      "Ascalon Basin",
+      "Halkor Meadows",
+      "Verarium Delves",
+      "Tribulation Caverns",
+      "Tanglerot Hills",
+      "Diessa Plateau"
+     ],
+     "pointers": [
+      "Redreave Mill Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "event",
@@ -533,6 +712,22 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Ascalon",
+      "Breachwater Lake",
+      "Diessa Plateau",
+      "Agnos Gorge",
+      "Devast District",
+      "Plains of Ashford"
+     ],
+     "pointers": [
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint",
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": []
     },
     {
@@ -553,6 +748,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Akk Wilds",
+      "Glencarn Sperrins",
+      "Orvanic Shore",
+      "The Breached Wall",
+      "Ascalon Basin",
+      "Halkor Meadows",
+      "Plains of Ashford"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -583,6 +788,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Secluded Glen",
+      "Fields of Ruin",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -634,6 +845,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Gillfarn Plains",
+      "Fields of Ruin",
+      "Halkor Meadows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -653,6 +870,19 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Akk Wilds",
+      "Glencarn Sperrins",
+      "Orvanic Shore",
+      "The Breached Wall",
+      "Ascalon Basin",
+      "Halkor Meadows",
+      "Verarium Delves",
+      "Tribulation Caverns",
+      "Reaper's Corridor",
+      "Tanglerot Hills"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -687,6 +917,12 @@
        "name": "Completed Hunter's Journal",
        "how": null
       }
+     ],
+     "areas": [
+      "Hrothgar's Pass"
+     ],
+     "pointers": [
+      "Snowdrift Haven Waypoint"
      ],
      "methods": []
     }
@@ -728,6 +964,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Hrothgar's Pass",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Snowdrift Haven Waypoint"
+     ],
      "methods": [
       "craft"
      ]
@@ -758,6 +1002,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hrothgar's Pass"
+     ],
+     "pointers": [
+      "Snowdrift Haven Waypoint"
+     ],
      "methods": []
     },
     {
@@ -786,6 +1036,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hrothgar's Pass",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Snowdrift Haven Waypoint"
+     ],
      "methods": [
       "craft"
      ]
@@ -804,6 +1062,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Heart of Maguuma",
+      "Ring of Fire",
+      "Red Desert Borderlands"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -834,6 +1098,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Queen's Forest",
+      "Queensdale",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -862,6 +1132,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Gnashar's Hills",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -912,6 +1187,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Song of Final Exile",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -935,6 +1216,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -949,6 +1232,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -963,6 +1248,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -977,6 +1264,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -993,6 +1282,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1007,6 +1298,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1021,6 +1314,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -1037,6 +1332,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -1067,6 +1364,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1097,6 +1398,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1127,6 +1432,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1157,6 +1466,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1187,6 +1500,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1217,6 +1534,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1247,6 +1568,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1264,6 +1589,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -1327,6 +1654,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Ascalon",
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1366,6 +1698,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Fisher's Beach Bend",
+      "Metrica Province",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1386,6 +1724,15 @@
      ],
      "spots": [
       {
+       "name": "Tiger Tracks Leading from Tangled Depths",
+       "zone": "Metrica Province",
+       "coords": [
+        40357,
+        35007.8
+       ],
+       "waypoint": false
+      },
+      {
        "name": "Aqualimit Leader",
        "zone": "Metrica Province",
        "coords": [
@@ -1405,6 +1752,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Fisher's Beach Bend",
+      "Metrica Province"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1447,6 +1799,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "SCAR Bivouac",
+      "SCAR Lane",
+      "Heart of Maguuma",
+      "Tangled Depths"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1468,6 +1829,24 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Akk Wilds",
+      "Voloxian Passage",
+      "Southsun Shoals",
+      "Southsun Strait",
+      "The Breached Wall",
+      "Breachwater Lake",
+      "Devast District",
+      "Ascalon Basin",
+      "Secluded Glen",
+      "Varim's Run",
+      "Tenaebron Lake",
+      "Thunderbreak Hills",
+      "Gillfarn Plains",
+      "Halkor Meadows",
+      "SCAR Lane"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1498,6 +1877,21 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Orvanic Shore",
+      "Astrozintli Forelands",
+      "Saltflood Mire",
+      "Whisperwill Bogs",
+      "Wraithwalker Woods",
+      "Mentecki Pass",
+      "Demon's Maw",
+      "Wyvern Cliffs",
+      "Heart of Maguuma",
+      "Verdant Brink"
+     ],
+     "pointers": [
+      "Wanderer's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1526,6 +1920,19 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Akk Wilds",
+      "Maguuma Jungle",
+      "Glencarn Sperrins",
+      "Orvanic Shore",
+      "The Breached Wall",
+      "Ascalon Basin",
+      "Halkor Meadows"
+     ],
+     "pointers": [
+      "Cuatl Waypoint",
+      "Akk Wilds Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1545,6 +1952,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Caledon Forest",
+      "Dreamdark Enclave",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Spiral Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -1565,6 +1980,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Southsun Shoals",
+      "Kryta"
+     ],
+     "pointers": [
+      "Lion Point Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -1597,6 +2019,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Southsun Strait",
+      "Southsun Shoals"
+     ],
+     "pointers": [
+      "Lion Point Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "event"
@@ -1628,6 +2057,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Orvanic Shore",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1656,6 +2094,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Demon's Maw",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1674,6 +2120,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Reaper's Corridor",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Redreave Mill Waypoint",
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -1695,6 +2151,17 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Plains of Ashford",
+      "Ascalon",
+      "Loreclaw Expanse"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint",
+      "Loreclaw Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -1715,6 +2182,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fields of Ruin",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1754,6 +2226,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     }
    ]
@@ -1810,6 +2286,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1845,6 +2326,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1873,6 +2358,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1901,6 +2390,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Verdant Brink",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Wanderer's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1931,6 +2427,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Teku Nuhoch",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1951,6 +2454,13 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Dragon's Stand",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Dragon's Passage Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1972,6 +2482,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Brisban Wildlands",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -2002,6 +2517,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Leopard's Tail Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -2022,6 +2542,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Timberline Falls",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -2054,6 +2583,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tromigar Valley",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -2075,6 +2610,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Theign Spiritwalk",
+      "Dredgehaunt Cliffs",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Kenning Testing Ground Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -2121,6 +2664,16 @@
        "name": "Slab of Poultry Meat",
        "how": null
       }
+     ],
+     "areas": [
+      "The Mire Sea",
+      "Mount Maelstrom",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
      ],
      "methods": []
     },
@@ -2186,6 +2739,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Fort Trinity",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2206,6 +2768,15 @@
      ],
      "spots": [
       {
+       "name": "Shadow",
+       "zone": "Divinity's Reach",
+       "coords": [
+        44016,
+        27058
+       ],
+       "waypoint": false
+      },
+      {
        "name": "Queen's Throne Room",
        "zone": "Divinity's Reach",
        "coords": [
@@ -2221,6 +2792,13 @@
        "how": null
       }
      ],
+     "areas": [
+      "Queen's Throne Room",
+      "Royal Palace",
+      "Kryta",
+      "Divinity's Reach"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2239,6 +2817,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists",
+      "Cliffside Fractal"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -2260,6 +2843,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Uncategorized Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -2281,6 +2869,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Captain Mai Trin Boss Fractal",
+      "Aetherblade Hideout",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -2302,6 +2896,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Nightmare Fractal",
+      "Urban Battlegrounds Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -2333,6 +2933,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -2350,6 +2954,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2399,6 +3005,11 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Hidden Garden",
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2435,6 +3046,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2460,6 +3076,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2498,6 +3118,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2536,6 +3161,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2574,6 +3204,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2612,6 +3247,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2654,6 +3294,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2692,6 +3337,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2730,6 +3380,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2768,6 +3423,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2806,6 +3466,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2844,6 +3509,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows",
+      "Hidden Garden"
+     ],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -2892,6 +3562,13 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Borealis Forest",
+      "Shiverpeak Mountains",
+      "Fields of Ruin",
+      "Halkor Meadows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2927,6 +3604,14 @@
        "name": "Lesser Vision Crystal",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Borealis Forest",
+      "Shiverpeak Mountains",
+      "Dredgehaunt Cliffs"
+     ],
+     "pointers": [
+      "1343"
      ],
      "methods": [
       "jumping puzzle"
@@ -2965,6 +3650,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2993,6 +3683,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Griffonrook Run",
+      "Shiverpeak Mountains",
+      "Lornar's Pass"
+     ],
+     "pointers": [
+      "False Lake Waypoint",
+      "Guutra's Homestead Waypoint",
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -3015,6 +3716,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fireheart Rise",
+      "Ascalon",
+      "Rebel's Seclusion"
+     ],
+     "pointers": [
+      "Breaktooth's Waypoint",
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "dungeon",
       "chest"
@@ -3036,6 +3747,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Cereboth Canyon",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cereboth Waypoint",
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "event",
@@ -3068,6 +3789,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Terra Carorunda",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Terra Carorunda Waypoint",
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "event",
@@ -3090,6 +3821,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Demongrub Pits",
+      "Kryta"
+     ],
+     "pointers": [
+      "Godslost Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -3111,6 +3849,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Arca Lake",
+      "Kryta"
+     ],
+     "pointers": [
+      "Arcallion Waypoint",
+      "Arca Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -3132,6 +3878,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Straits of Devastation",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3160,6 +3915,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hidden Garden",
+      "Dierdre's Steps"
+     ],
+     "pointers": [
+      "Criterion Waypoint",
+      "Avernan Waypoint",
+      "Ashen Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -3190,6 +3954,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     }
    ]
@@ -3234,6 +4002,11 @@
        "how": null
       }
      ],
+     "areas": [
+      "Ascalon",
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3262,6 +4035,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Whitland Flats",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3292,6 +4074,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Laughing Gull Island",
+      "Kryta"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3322,6 +4113,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Modniir Gorge"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3352,6 +4147,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Lowland Burns",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Lowland Burns Waypoint",
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3384,6 +4189,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Krongar Pass",
+      "Timberline Falls",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3404,6 +4219,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Vinewrath Tangle",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3444,6 +4264,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Verdant Brink",
+      "Heart of Maguuma",
+      "Noble Ledges"
+     ],
+     "pointers": [
+      "Wanderer's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3464,6 +4292,15 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Cathedral of Silence",
+      "Craven Blight",
+      "Winterknell Isle",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3496,6 +4333,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wynchona Woods",
+      "Harathi Hinterlands",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3517,6 +4360,18 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Mellaggan's Grotto",
+      "Timberline Falls",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Okarinoo Waypoint",
+      "Coil Waypoint",
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -3547,6 +4402,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Bonerattler Caverns",
+      "Ruins of Holy Demetra",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3586,6 +4447,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Almuten Estates",
+      "Gendarran Fields",
+      "Kryta"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": []
     },
     {
@@ -3616,6 +4487,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cornucopian Fields",
+      "Gendarran Fields",
+      "Kryta"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": []
     }
    ]
@@ -3642,6 +4523,8 @@
        "how": "craft"
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -3672,6 +4555,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3700,6 +4588,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -3739,6 +4631,10 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3767,6 +4663,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3804,6 +4704,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3832,6 +4736,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildlin Narrows"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3846,6 +4754,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3874,6 +4784,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"

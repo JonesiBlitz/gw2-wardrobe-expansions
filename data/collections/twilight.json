@@ -1,6 +1,6 @@
 {
  "weapon": "Twilight",
- "generatedAt": "2026-12-12T16:54:25.828Z",
+ "generatedAt": "2026-12-12T18:29:04.185Z",
  "collections": [
   {
    "achievementId": 2420,
@@ -46,6 +46,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Bonerattler Caverns",
+      "Ruins of Holy Demetra",
+      "Harathi Hinterlands"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -98,6 +104,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Tyria",
+      "Cathedral of Zephyrs",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint",
+      "Tempest Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -119,6 +136,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Shark's Teeth Archipelago"
+     ],
+     "pointers": [
+      "Lone Post Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -149,6 +172,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Agnos Gorge",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": []
     },
     {
@@ -177,6 +209,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Sanctum Harbor"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -205,6 +241,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "False River Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -221,6 +265,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -240,6 +288,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -259,6 +311,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -281,6 +337,16 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Viathan's Arm",
+      "Third Level",
+      "Kryta"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -311,6 +377,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Fort Cadence",
+      "Ocean's Gullet",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -343,6 +419,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Jinx Isle",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -378,6 +463,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Laughing Gull Island",
+      "Bloodtide Coast",
+      "Kryta"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -399,6 +494,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Overlord's Greatcamp"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -429,6 +528,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Modniir Gorge"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -453,6 +556,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -467,6 +572,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -481,6 +588,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -495,6 +604,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -511,6 +622,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -525,6 +638,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -539,6 +654,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -555,6 +672,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -585,6 +704,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -615,6 +738,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -645,6 +772,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -675,6 +806,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -705,6 +840,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -735,6 +874,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -765,6 +908,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -782,6 +929,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -821,6 +970,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -845,6 +999,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Fractals of the Mists",
+      "Aquatic Ruins Fractal"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -870,6 +1029,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Swampland Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -894,6 +1058,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Snowblind Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -920,6 +1089,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Solid Ocean Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -956,6 +1130,13 @@
        "name": "Gloominator",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Behem Gauntlet",
+      "Blazeridge Steppes"
+     ],
+     "pointers": [
+      "Behem Waypoint"
      ],
      "methods": [
       "jumping puzzle",
@@ -995,6 +1176,18 @@
        "name": "Gloominator",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Lion's Arch",
+      "Sharkmaw Caverns",
+      "Kryta",
+      "Farshore Ward"
+     ],
+     "pointers": [
+      "Farshore Waypoint",
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
      ],
      "methods": [
       "jumping puzzle"
@@ -1058,6 +1251,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Forsaken Halls",
+      "Shiverpeak Mountains",
+      "Wyrmblood Lake",
+      "Dredgehaunt Cliffs",
+      "Snowslide Ravine"
+     ],
+     "pointers": [
+      "Wyrmblood Waypoint"
+     ],
      "methods": [
       "dungeon",
       "event"
@@ -1082,6 +1285,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Zraith's Beacon"
+     ],
+     "pointers": [],
      "methods": [
       "jumping puzzle"
      ]
@@ -1108,6 +1315,13 @@
        "name": "Gloominator",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "The Verdence",
+      "Caledon Forest"
+     ],
+     "pointers": [
+      "Sleive's Waypoint"
      ],
      "methods": [
       "jumping puzzle",
@@ -1146,6 +1360,15 @@
        "name": "Gloominator",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Wychmire Swamp",
+      "Maguuma Jungle",
+      "Caledon Forest",
+      "Tyria (world)"
+     ],
+     "pointers": [
+      "Falias Thorp Waypoint"
      ],
      "methods": [
       "dungeon",
@@ -1195,6 +1418,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Graven Cay",
+      "Cathedral of Silence",
+      "Cursed Shore"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1222,6 +1451,18 @@
        "name": "Gloominator",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Fireheart Rise",
+      "Ascalon",
+      "Ruins of Orr",
+      "Crystal Desert",
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
      ],
      "methods": []
     },
@@ -1279,6 +1520,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Splintered Coast",
+      "Sparkfly Fen",
+      "Tyria"
+     ],
+     "pointers": [
+      "Brooloonu Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -1317,6 +1566,17 @@
        "name": "Gloominator",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Timberline Falls",
+      "Tyria",
+      "Castora",
+      "Fractals of the Mists (region)",
+      "The Mists",
+      "Mellaggan's Grotto"
+     ],
+     "pointers": [
+      "Coil Waypoint"
      ],
      "methods": []
     },
@@ -1365,6 +1625,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Silverwastes",
+      "Maguuma Wastes",
+      "Tangled Labyrinth"
+     ],
+     "pointers": [
+      "Hidden Depths Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1401,6 +1669,17 @@
        "name": "Gloominator",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Gendarran Fields",
+      "Provernic Crypt",
+      "Kryta"
+     ],
+     "pointers": [
+      "Provern Shore Waypoint",
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
      ],
      "methods": [
       "chest"
@@ -1454,6 +1733,18 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Flame Temple Tombs",
+      "Diessa Plateau",
+      "Ascalon",
+      "Incendio Templum"
+     ],
+     "pointers": [
+      "Font of Rhand Waypoint",
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": [
       "dungeon",
       "event",
@@ -1502,6 +1793,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Prospect Valley",
+      "Dry Top",
+      "Maguuma Wastes"
+     ],
+     "pointers": [
+      "Prosperity Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1540,6 +1839,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Silverwastes",
+      "Southeastern Silverwastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1567,6 +1871,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Tyria",
+      "Kessex Hills",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1614,6 +1924,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Godslost Swamp",
+      "Kryta",
+      "Queensdale"
+     ],
+     "pointers": [
+      "Godslost Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1651,6 +1969,13 @@
        "name": "Gloominator",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Fireheart Rise",
+      "Vexa's Lab"
+     ],
+     "pointers": [
+      "Breaktooth's Waypoint"
      ],
      "methods": [
       "event"
@@ -1692,6 +2017,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Silverwastes",
+      "Southwestern Silverwastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1732,6 +2062,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Central Silverwastes",
+      "The Silverwastes",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1772,6 +2108,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Silverwastes",
+      "Northwestern Silverwastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1810,6 +2151,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Dredgehaunt Cliffs",
+      "Shiverpeak Mountains",
+      "Tribulation Rift"
+     ],
+     "pointers": [
+      "1343",
+      "Sorrow's Embrace Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -1836,6 +2186,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Underground Facility Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1868,6 +2223,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1885,6 +2245,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

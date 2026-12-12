@@ -1,6 +1,6 @@
 {
  "weapon": "Kraitkin",
- "generatedAt": "2026-12-12T16:53:47.400Z",
+ "generatedAt": "2026-12-12T18:28:42.639Z",
  "collections": [
   {
    "achievementId": 2483,
@@ -23,6 +23,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Southsun Cove",
+      "Draconis Mons",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -42,6 +48,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -70,6 +80,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Prospect Valley",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -87,6 +102,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -103,6 +122,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -121,6 +144,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -141,6 +169,15 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Shiverpeak Mountains",
+      "Stargaze Ridge",
+      "The Mists"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     }
    ]
@@ -162,6 +199,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -178,6 +217,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -210,6 +251,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -242,6 +293,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -274,6 +335,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -306,6 +377,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -338,6 +419,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -368,6 +459,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -385,6 +480,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -410,6 +507,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -438,6 +540,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -474,6 +580,19 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Terzetto Bay",
+      "Ruins of Orr",
+      "Kryta",
+      "Maguuma Jungle",
+      "Shiverpeak Mountains",
+      "The Mists"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -506,6 +625,19 @@
        "name": "Krait Focusing Crystal",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Viathan's Arm",
+      "Kryta",
+      "Maguuma Jungle",
+      "Ruins of Orr",
+      "Shiverpeak Mountains",
+      "The Mists"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
      ],
      "methods": []
     },
@@ -540,6 +672,19 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Mire Sea",
+      "Maguuma Jungle",
+      "Kryta",
+      "Ruins of Orr",
+      "Shiverpeak Mountains",
+      "The Mists"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -572,6 +717,19 @@
        "name": "Krait Focusing Crystal",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Nonmoa Lake",
+      "Shiverpeak Mountains",
+      "Kryta",
+      "Maguuma Jungle",
+      "Ruins of Orr",
+      "The Mists"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
      ],
      "methods": []
     },
@@ -606,6 +764,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Quetzal Bay",
+      "Maguuma Jungle",
+      "Caledon Forest"
+     ],
+     "pointers": [
+      "Kraitbane Haven Waypoint"
+     ],
      "methods": []
     },
     {
@@ -639,6 +805,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Ventry Bay",
+      "Maguuma Jungle",
+      "Kryta",
+      "Ruins of Orr",
+      "Shiverpeak Mountains",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -672,6 +847,18 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Whisper Bay",
+      "Ruins of Orr",
+      "Kryta",
+      "Maguuma Jungle",
+      "Shiverpeak Mountains",
+      "The Mists"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -694,6 +881,19 @@
        "name": "Krait Focusing Crystal",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Kryta",
+      "Maguuma Jungle",
+      "Ruins of Orr",
+      "Shiverpeak Mountains",
+      "The Mists",
+      "Sparkfly Fen"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
      ],
      "methods": []
     },
@@ -728,6 +928,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Metrica Province",
+      "Maguuma Jungle",
+      "Kryta",
+      "Ruins of Orr",
+      "Shiverpeak Mountains",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -750,6 +959,15 @@
        "name": "Krait Focusing Crystal",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Bloodtide Coast",
+      "Kryta"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
      ],
      "methods": []
     },
@@ -774,6 +992,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Kryta",
+      "Maguuma Jungle",
+      "Ruins of Orr",
+      "Shiverpeak Mountains",
+      "The Mists",
+      "Fractals of the Mists",
+      "Aquatic Ruins Fractal"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -828,6 +1056,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Ventry Bay",
+      "Maguuma Jungle",
+      "Glencarn Sperrins",
+      "Caledon Forest"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -881,6 +1116,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Nonmoa Lake",
+      "Shiverpeak Mountains",
+      "Timberline Falls"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -934,6 +1179,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Viathan Lake",
+      "Kryta",
+      "Kessex Hills"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -976,6 +1231,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "The Mire Sea",
+      "Mount Maelstrom"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -992,6 +1252,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1036,6 +1298,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Splintered Coast",
+      "The Mire Sea",
+      "Maguuma Jungle",
+      "Sparkfly Fen"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1066,6 +1339,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1083,6 +1360,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

@@ -1,6 +1,6 @@
 {
  "weapon": "Nevermore",
- "generatedAt": "2026-12-12T16:53:53.956Z",
+ "generatedAt": "2026-12-12T18:28:45.169Z",
  "collections": [
   {
    "achievementId": 2528,
@@ -34,6 +34,20 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Mount Maelstrom",
+      "Maguuma Jungle",
+      "Dierdre's Steps"
+     ],
+     "pointers": [
+      "Criterion Waypoint",
+      "Avernan Waypoint",
+      "Oxbow Isle Waypoint",
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint",
+      "Ashen Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -53,6 +67,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -107,6 +125,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Nemeton Grove",
+      "The Wendon Steps",
+      "Brisban Wildlands",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor",
       "event"
@@ -138,6 +163,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Champion's Shield",
+      "Ascalon",
+      "Iron Marches"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -160,6 +195,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Thaumanova Reactor",
+      "Scorchlands",
+      "Metrica Province",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -191,6 +233,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Splintered Coast"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -233,6 +279,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "The Heartwoods",
+      "Kryta",
+      "Queensdale"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -265,6 +317,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Ogham Wilds",
+      "Caledon Forest"
+     ],
+     "pointers": [],
      "methods": [
       "vendor",
       "renown heart"
@@ -308,6 +365,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Whisperwill Bogs",
+      "Bloodtide Coast",
+      "Kryta"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -340,6 +407,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wychmire Swamp",
+      "Caledon Forest",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -384,6 +457,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "The Great Tree",
+      "Tangled Depths",
+      "Heart of Maguuma",
+      "Ogre Camp"
+     ],
+     "pointers": [
+      "Ogre Camp Waypoint",
+      "Chak Hollow Waypoint",
+      "Order of Whispers Camp Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -414,6 +498,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Bristleback Chasm",
+      "Heart of Maguuma",
+      "Auric Basin"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -455,6 +548,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Blighted Depths",
+      "Heart of Maguuma",
+      "Verdant Brink"
+     ],
+     "pointers": [
+      "Wanderer's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -475,6 +576,14 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Heart of Maguuma",
+      "Dragon's Domain",
+      "Dragon's Stand"
+     ],
+     "pointers": [
+      "Dragon's Passage Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -498,6 +607,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -512,6 +623,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -526,6 +639,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -542,6 +657,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -556,6 +673,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -572,6 +691,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -604,6 +725,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -636,6 +767,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -668,6 +809,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -700,6 +851,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -732,6 +893,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -764,6 +935,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -794,6 +975,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -811,6 +996,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -848,6 +1035,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -879,6 +1075,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -911,6 +1116,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Wayfarer Foothills",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Zelechor Hot Springs Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -941,6 +1155,13 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Wychmire Swamp",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Falias Thorp Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -970,6 +1191,16 @@
        "name": "Spirit Containment Unit",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Fireheart Rise",
+      "Ascalon",
+      "Rebel's Seclusion"
+     ],
+     "pointers": [
+      "Breaktooth's Waypoint",
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
      ],
      "methods": [
       "dungeon",
@@ -1013,6 +1244,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Plains of Ashford",
+      "Ascalon",
+      "Abbey Ruins"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1052,6 +1293,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Hellion Forest",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1081,6 +1331,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Fractals of the Mists",
+      "Nightmare Fractal",
+      "Urban Battlegrounds Fractal"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -1109,6 +1365,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event",
@@ -1140,6 +1400,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Solid Ocean Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1179,6 +1444,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Reaper's Gate",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1205,6 +1478,15 @@
        "name": "Spirit Containment Unit",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Gendarran Fields",
+      "Kryta"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
      ],
      "methods": []
     },
@@ -1242,6 +1524,15 @@
        "name": "Spirit Containment Unit",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Bard's Valley",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
      ],
      "methods": []
     },
@@ -1294,6 +1585,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Godslost Swamp",
+      "Kryta",
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1325,6 +1623,13 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Metrica Province",
+      "Maguuma Jungle",
+      "Thaumanova Reactor",
+      "Scorchlands"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1364,6 +1669,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Sanctum Way",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1390,6 +1704,15 @@
        "name": "Spirit Containment Unit",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Plains of Ashford",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
      ],
      "methods": [
       "chest"
@@ -1430,6 +1753,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Ascalon City Ruins",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1456,6 +1788,15 @@
        "name": "Spirit Containment Unit",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Plains of Ashford",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
      ],
      "methods": [
       "chest"
@@ -1496,6 +1837,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Breached Wall",
+      "Ascalon",
+      "Diessa Plateau"
+     ],
+     "pointers": [
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -1535,6 +1886,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Blasted Moors",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1571,6 +1931,17 @@
        "name": "Spirit Containment Unit",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "The Blasted Moors",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Blasted Moors Waypoint",
+      "Manbane's Waypoint",
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
      ],
      "methods": []
     },
@@ -1609,6 +1980,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Deserter Flats",
+      "Ascalon",
+      "Plaza of Melandru"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1646,6 +2027,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Owl's Abattoir",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1683,6 +2069,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "White Crane Terrace",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1712,6 +2107,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Auric Basin",
+      "Heart of Maguuma",
+      "Balthazar's Rest"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1738,6 +2142,13 @@
        "name": "Spirit Containment Unit",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Tangled Depths",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
      ],
      "methods": []
     },
@@ -1766,6 +2177,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Tarir",
+      "the Forgotten City",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Forgotten City Waypoint",
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1793,6 +2214,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Auric Basin",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1819,6 +2248,14 @@
        "name": "Spirit Containment Unit",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Verdant Brink",
+      "Heart of Maguuma",
+      "Creeping Crevasse"
+     ],
+     "pointers": [
+      "Wanderer's Waypoint"
      ],
      "methods": []
     },
@@ -1869,6 +2306,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Tangled Labyrinth",
+      "Maguuma Wastes",
+      "The Silverwastes"
+     ],
+     "pointers": [
+      "Hidden Depths Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -1909,6 +2354,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Nentor Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1937,6 +2390,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1954,6 +2411,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -1991,6 +2450,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Snowlord's Gate",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2021,6 +2485,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Snowlord's Gate",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2053,6 +2522,14 @@
        "name": "Raven Egg",
        "how": null
       }
+     ],
+     "areas": [
+      "Nentor Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
      ],
      "methods": []
     },
@@ -2087,6 +2564,11 @@
        "how": null
       }
      ],
+     "areas": [
+      "The Wide Expanse",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2128,6 +2610,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Godslost Swamp",
+      "Kryta",
+      "Queensdale"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -2153,6 +2641,15 @@
        "name": "Raven Egg",
        "how": null
       }
+     ],
+     "areas": [
+      "Cursed Shore",
+      "Ruins of Orr",
+      "Penitent Path"
+     ],
+     "pointers": [
+      "Doric's Waypoint",
+      "Verdance Waypoint"
      ],
      "methods": [
       "dungeon"
@@ -2190,6 +2687,14 @@
        "how": null
       }
      ],
+     "areas": [
+      "Deeproot Sink",
+      "Tangled Depths",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2212,6 +2717,13 @@
        "name": "Raven Egg",
        "how": null
       }
+     ],
+     "areas": [
+      "Dragon's Stand",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Dragon's Passage Waypoint"
      ],
      "methods": []
     },
@@ -2250,6 +2762,13 @@
        "how": null
       }
      ],
+     "areas": [
+      "Kryta",
+      "Driftglass Springs",
+      "Southsun Cove",
+      "Southsun Shoals"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2278,6 +2797,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -2301,6 +2829,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Darkwound Defile",
+      "Kessex Hills",
+      "Kryta"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2329,6 +2867,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -2371,6 +2918,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Maguuma Jungle",
+      "Maelstrom's Bile"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2408,6 +2964,11 @@
        "how": null
       }
      ],
+     "areas": [
+      "Shaemoor Fields",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2433,6 +2994,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2461,6 +3024,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Ascalon",
+      "Kryta",
+      "Shiverpeak Mountains",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2490,6 +3062,12 @@
        "how": null
       }
      ],
+     "areas": [
+      "Altar's Windings",
+      "Queensdale",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2513,6 +3091,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2543,6 +3123,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -2574,6 +3163,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -2610,6 +3208,16 @@
        "name": "Raven Chick",
        "how": null
       }
+     ],
+     "areas": [
+      "Lastgear Standing",
+      "Heart of Maguuma",
+      "Auric Basin"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint",
+      "Wanderer's Waypoint"
      ],
      "methods": [
       "jumping puzzle"
@@ -2659,6 +3267,20 @@
        "how": null
       }
      ],
+     "areas": [
+      "Canopy over Pale Reaver Rally",
+      "Heart of Maguuma",
+      "Verdant Brink",
+      "Thistlevine Ravine",
+      "Tyria",
+      "Castora",
+      "The Mists",
+      "Canopy over Pact Encampment"
+     ],
+     "pointers": [
+      "Shrouded Ruins Waypoint",
+      "Wanderer's Waypoint"
+     ],
      "methods": [
       "jumping puzzle"
      ]
@@ -2695,6 +3317,16 @@
        "how": null
       }
      ],
+     "areas": [
+      "The Great Tree",
+      "Heart of Maguuma",
+      "Tangled Depths",
+      "Tangled Descent"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint",
+      "Order of Whispers Camp Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2718,6 +3350,13 @@
        "name": "Raven Chick",
        "how": null
       }
+     ],
+     "areas": [
+      "Dragon's Domain",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Dragon's Passage Waypoint"
      ],
      "methods": [
       "event"
@@ -2744,6 +3383,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2781,6 +3422,12 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Shire of Beetletun",
+      "Kryta",
+      "Queensdale"
+     ],
+     "pointers": [],
      "methods": [
       "vendor",
       "renown heart"
@@ -2809,6 +3456,10 @@
        "how": null
       }
      ],
+     "areas": [
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2834,6 +3485,10 @@
        "how": null
       }
      ],
+     "areas": [
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2869,6 +3524,13 @@
        "how": null
       }
      ],
+     "areas": [
+      "Village of Astorea",
+      "Nemeton Grove",
+      "Orvar's Glen",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2904,6 +3566,12 @@
        "how": null
       }
      ],
+     "areas": [
+      "Raven Lodge",
+      "Hoelbrak",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2926,6 +3594,13 @@
        "name": "Raven Chick",
        "how": null
       }
+     ],
+     "areas": [
+      "Shiverpeak Mountains",
+      "Dredgehaunt Cliffs"
+     ],
+     "pointers": [
+      "1343"
      ],
      "methods": [
       "jumping puzzle",
@@ -2971,6 +3646,12 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Darkhoof Heights",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3010,6 +3691,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Darkhoof Heights",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3046,6 +3733,12 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Snowlord's Gate",
+      "Wayfarer Foothills",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3080,6 +3773,16 @@
        "how": null
       }
      ],
+     "areas": [
+      "Fractals of the Mists",
+      "Ascalon City Ruins",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": [
       "fractal"
      ]
@@ -3105,6 +3808,12 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Wurmhowl Spikes",
+      "Shiverpeak Mountains",
+      "Wayfarer Foothills"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3121,6 +3830,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "vendor",
@@ -3159,6 +3872,15 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Apostate Wastes",
+      "Ascalon",
+      "Fireheart Rise"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3175,6 +3897,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "vendor",
@@ -3204,6 +3930,21 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "The Durmand Priory (instance)",
+      "Commodore's Quarter",
+      "Hall of Monuments (area)",
+      "The Auditorium",
+      "The Ruined City of Arah (explorable)",
+      "Dragon Response Mission: Thunderhead Peaks",
+      "Durmand Priory (location)",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Durmand Priory Waypoint",
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3220,6 +3961,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "vendor",
@@ -3260,6 +4005,17 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Tarir",
+      "the Forgotten City",
+      "Auric Basin",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Westwatch Waypoint",
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3276,6 +4032,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "vendor",
@@ -3314,6 +4074,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Reaper's Gate",
+      "Shiverpeak Mountains",
+      "Lornar's Pass"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3342,6 +4111,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Godslost Swamp",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -3375,6 +4149,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Loch Jezt",
+      "Metrica Province",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -3417,6 +4197,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "The Verdence",
+      "Caledon Forest",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3449,6 +4235,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "The Verdence",
+      "Caledon Forest",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -3492,6 +4284,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Village of Shaemoor",
+      "Queensdale"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -3533,6 +4330,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Shaemoor Fields",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -3574,6 +4376,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Snowlord's Gate",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3617,6 +4424,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Owl's Abattoir",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3669,6 +4482,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Owl's Abattoir",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3701,6 +4520,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Outcast's Cleft",
+      "Wayfarer Foothills",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3742,6 +4567,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Borealis Forest",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3795,6 +4625,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Queen's Forest",
+      "Shire of Beetletun",
+      "Hall of Legends",
+      "Queensdale",
+      "Kryta"
+     ],
+     "pointers": [
+      "Beetletun Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3839,6 +4679,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Ascalon City Ruins",
+      "Plains of Ashford",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3874,6 +4724,18 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Fury of the Dead",
+      "The Departing",
+      "Plains of Ashford",
+      "Ascalon",
+      "Old Duke's Estate"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3906,6 +4768,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Aurora's Remains",
+      "Brisban Wildlands",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3924,6 +4792,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3953,6 +4827,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hoelbrak",
+      "Shiverpeak Mountains",
+      "Raven Lodge"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3981,6 +4861,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -3998,6 +4882,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

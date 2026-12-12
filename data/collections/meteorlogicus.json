@@ -1,6 +1,6 @@
 {
  "weapon": "Meteorlogicus",
- "generatedAt": "2026-12-12T16:53:50.975Z",
+ "generatedAt": "2026-12-12T18:28:43.939Z",
  "collections": [
   {
    "achievementId": 2441,
@@ -21,6 +21,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists",
+      "Snowblind Fractal"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -46,6 +51,16 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Crystal Desert",
+      "Maguuma Wastes",
+      "Thistlevine Ravine",
+      "Dry Top"
+     ],
+     "pointers": [
+      "Destiny's Gorge Waypoint",
+      "Bonestrand Waypoint"
+     ],
      "methods": []
     },
     {
@@ -74,18 +89,14 @@
         32301
        ],
        "waypoint": false
-      },
-      {
-       "name": "Help the Astral Ward collect the objects falling out of the portal",
-       "zone": null,
-       "coords": [
-        24240,
-        22166
-       ],
-       "waypoint": false
       }
      ],
      "needs": [],
+     "areas": [
+      "Treadrock Uplands",
+      "Outer Ring"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -117,6 +128,20 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dierdre's Steps",
+      "Mount Maelstrom",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Criterion Waypoint",
+      "Avernan Waypoint",
+      "Oxbow Isle Waypoint",
+      "Ashen Waypoint",
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -137,6 +162,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Village of Shaemoor",
+      "Shaemoor Cemetery",
+      "Stronghold of Ebonhawke"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -166,6 +197,20 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dierdre's Steps",
+      "Mount Maelstrom",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Criterion Waypoint",
+      "Avernan Waypoint",
+      "Oxbow Isle Waypoint",
+      "Ashen Waypoint",
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -184,6 +229,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Champion's Shield",
+      "Tyria (world)"
+     ],
+     "pointers": [
+      "Old Piken Ruins Waypoint",
+      "Bloodfin Lake Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -205,6 +258,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Kryta",
+      "Southsun Cove"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -233,6 +291,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Maguuma Jungle",
+      "Garden of Dawn"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -272,6 +335,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Frusenfell Creek"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -290,6 +357,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -318,6 +390,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Scorchlands"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -336,6 +412,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -352,6 +433,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -372,6 +458,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Cursed Shore",
+      "Ruins of Orr",
+      "Cathedral of Verdance"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -395,6 +489,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -409,6 +505,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -425,6 +523,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -439,6 +539,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -455,6 +557,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -471,6 +575,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -487,6 +593,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -503,6 +611,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -519,6 +629,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -549,6 +661,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -566,6 +682,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -605,6 +723,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Fireheart Rise",
+      "Ascalon",
+      "Vexa's Lab"
+     ],
+     "pointers": [
+      "Breaktooth's Waypoint",
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "dungeon",
       "event",
@@ -625,6 +753,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -653,6 +785,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Prospect Valley",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -673,6 +810,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Blazeridge Steppes",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -714,6 +860,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wizard's Fief",
+      "Kryta"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": []
     },
     {
@@ -753,6 +908,21 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Sorrowful Sound",
+      "Kryta",
+      "Depth of Despair",
+      "Jinx Isle",
+      "Sandycove Beach",
+      "Soren Draa",
+      "The Hinterlabs"
+     ],
+     "pointers": [
+      "Sorrowful Waypoint",
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": []
     },
     {
@@ -781,6 +951,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Jinx Isle",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -799,6 +977,13 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Cathedral of Verdance",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -817,6 +1002,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists",
+      "Volcanic Fractal"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -837,6 +1027,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists",
+      "Cliffside Fractal"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -858,6 +1053,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Dredgehaunt Cliffs",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -888,6 +1088,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Guilty Tears",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Ogduk Waypoint",
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -929,6 +1139,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Grawlenfjord",
+      "The Grekvelnn Burrows",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -948,6 +1164,18 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Havoc Steppes",
+      "Refuge Peak",
+      "Ascalon",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint",
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -980,6 +1208,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wodron Glens",
+      "Diessa Plateau",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": []
     },
     {
@@ -996,6 +1234,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -1027,6 +1269,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Viathan Lake",
+      "Kryta",
+      "Kessex Hills"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1045,6 +1297,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1084,6 +1344,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hellion Forest",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1112,6 +1381,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Darkweather Rise",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1142,6 +1421,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Oldgate Clearing",
+      "Diessa Plateau",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1172,6 +1461,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Havoc Steppes",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1204,6 +1501,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Ventry Bay",
+      "Caledon Forest",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1224,6 +1527,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1254,6 +1565,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cathedral of Silence",
+      "Graven Cay",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1272,6 +1591,15 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Straits of Devastation",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1302,6 +1630,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Terra Combusta",
+      "Blazeridge Steppes",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Brokentooth Maw Waypoint",
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -1333,6 +1672,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1350,6 +1693,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

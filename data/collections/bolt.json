@@ -1,6 +1,6 @@
 {
  "weapon": "Bolt",
- "generatedAt": "2026-12-12T16:53:30.887Z",
+ "generatedAt": "2026-12-12T18:28:33.735Z",
  "collections": [
   {
    "achievementId": 2355,
@@ -25,7 +25,25 @@
      ],
      "spots": [
       {
+       "name": "Eir Stegalkin",
+       "zone": "Hoelbrak",
+       "coords": [
+        54016,
+        31160
+       ],
+       "waypoint": false
+      },
+      {
        "name": "Stonewright's Steading",
+       "zone": "Hoelbrak",
+       "coords": [
+        54016,
+        31160
+       ],
+       "waypoint": false
+      },
+      {
+       "name": "Scroll Case",
        "zone": "Hoelbrak",
        "coords": [
         54016,
@@ -35,6 +53,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Stonewright's Steading",
+      "Frost Basin",
+      "Shiverpeak Mountains",
+      "Hoelbrak"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -68,6 +93,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Tyria",
+      "Cathedral of Zephyrs"
+     ],
+     "pointers": [
+      "Tempest Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -111,6 +144,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Orlaf Escarpments",
+      "Queensdale",
+      "Kryta"
+     ],
+     "pointers": [
+      "Godslost Waypoint"
+     ],
      "methods": []
     },
     {
@@ -141,6 +182,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Canton Factorium",
+      "Black Citadel",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -171,6 +218,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "College of Synergetics",
+      "Maguuma Jungle",
+      "Rata Sum"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -189,6 +242,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Upper Commons",
+      "Maguuma Jungle",
+      "The Grove"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -219,6 +278,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Astrozintli Forelands",
+      "Maguuma Jungle",
+      "Sparkfly Fen"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": []
     },
     {
@@ -259,6 +328,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dimotiki Waters",
+      "Shiverpeak Mountains",
+      "Frostgorge Sound"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -289,6 +364,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Burnt Hollow",
+      "Fireheart Rise",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": []
     },
     {
@@ -319,6 +403,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dierdre's Steps"
+     ],
+     "pointers": [
+      "Criterion Waypoint",
+      "Avernan Waypoint",
+      "Ashen Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -372,6 +464,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Azabe Qabar",
+      "the Royal Tombs",
+      "Compass Plaza",
+      "Ruins of Orr",
+      "Cursed Shore"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -392,6 +494,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Cliffside Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event",
@@ -412,6 +519,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -442,6 +553,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Graupel Kohn",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -472,6 +588,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Lornar's Gate",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -502,6 +623,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Grawlenfjord",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -532,6 +658,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Guilty Tears",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -562,6 +697,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Havoc Steppes",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -592,6 +735,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Apostate Wastes",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -644,6 +795,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Elysium Beach",
+      "Ruins of Orr",
+      "The Bloodtrough",
+      "Straits of Devastation"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -663,6 +825,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists",
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -686,6 +853,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -700,6 +869,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -714,6 +885,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -730,6 +903,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -744,6 +919,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -760,6 +937,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -790,6 +969,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -820,6 +1003,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -850,6 +1037,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -880,6 +1071,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -910,6 +1105,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -940,6 +1139,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -957,6 +1160,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -994,6 +1199,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -1018,6 +1232,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1043,6 +1261,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Rooted Sanctuary",
+      "Tangled Depths",
+      "Dragon's Stand",
+      "Jungle Anomaly",
+      "Rata Novus Promenade"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1076,6 +1302,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Lowland Burns",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1097,6 +1332,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1118,6 +1358,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1141,6 +1386,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Maguuma Wastes",
+      "Dry Top"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1175,6 +1425,15 @@
        "name": "Capacitive Bottle",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "The Hinterlabs",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Jeztar Falls Waypoint"
      ],
      "methods": [
       "event"
@@ -1224,6 +1483,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Fireheart Rise",
+      "Ascalon",
+      "Vexa's Lab"
+     ],
+     "pointers": [
+      "Breaktooth's Waypoint",
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1249,6 +1518,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Aetherblade Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1273,6 +1547,14 @@
        "name": "Capacitive Bottle",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Cuatl Morass",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Cuatl Waypoint",
+      "Desider Atum Waypoint"
      ],
      "methods": []
     },
@@ -1307,6 +1589,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Whitland Flats",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1330,6 +1621,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Aetherblade Fractal",
+      "Broadhollow Bluffs"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1353,6 +1649,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Fractals of the Mists",
+      "Uncategorized Fractal"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -1377,6 +1678,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1402,6 +1707,13 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Solid Ocean Fractal",
+      "Fractals of the Mists",
+      "Flooded Basin",
+      "The Ruined City of Arah (explorable)"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1427,6 +1739,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Captain Mai Trin Boss Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1478,6 +1795,17 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Akk Wilds",
+      "Mount Maelstrom",
+      "Thaumanova Reactor",
+      "Infinite Coil Reactor",
+      "Dredge Square"
+     ],
+     "pointers": [
+      "Cuatl Waypoint",
+      "Akk Wilds Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -1503,6 +1831,13 @@
        "name": "Capacitive Bottle",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Sandycove Beach",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Gleaner's Cove Waypoint"
      ],
      "methods": []
     },
@@ -1537,6 +1872,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Metrica Province",
+      "Maguuma Jungle",
+      "Luminates Plant"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1569,6 +1910,16 @@
        "name": "Charged Quartz Crystal",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Sanctum Harbor",
+      "Kryta",
+      "Lion's Arch"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
      ],
      "methods": []
     },
@@ -1603,6 +1954,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Duskstruck Moors",
+      "Maguuma Jungle",
+      "Brisban Wildlands"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1635,6 +1992,16 @@
        "name": "Charged Quartz Crystal",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Saltflood Mire",
+      "Maguuma Jungle",
+      "Sparkfly Fen"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
      ],
      "methods": []
     },
@@ -1669,6 +2036,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Guilty Tears",
+      "Shiverpeak Mountains",
+      "Timberline Falls"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1702,6 +2079,16 @@
        "name": "Charged Quartz Crystal",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Broadhollow Bluffs",
+      "Kryta"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)",
+      "Broadhollow Waypoint"
      ],
      "methods": [
       "jumping puzzle"
@@ -1738,6 +2125,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Ruins of Orr",
+      "Malchor's Leap"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1771,6 +2167,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Maelstrom's Bile",
+      "Maguuma Jungle",
+      "Mount Maelstrom"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1794,6 +2200,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Forsaken Halls",
+      "Dredgehaunt Cliffs",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "dungeon"
      ]
@@ -1824,6 +2236,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1841,6 +2257,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

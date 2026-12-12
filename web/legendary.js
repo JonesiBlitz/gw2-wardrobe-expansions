@@ -2,18 +2,22 @@
 import { byAction, ROMAN } from "./legendary-core.js";
 import { craftedCard, craftsLeft, vendorsByMap } from "./legendary-crafted.js";
 import { el, wikiLink } from "./legendary-dom.js";
+import { loadAccount, madeOnAccount, suppliesResult, tally } from "./legendary-supplies.js";
 
 const API = "https://api.guildwars2.com/v2";
 const KEY_STORAGE = "gw2-wardrobe-api-key"; // shared with the Browse view
 const WEAPONS_STORAGE = "gw2-legendary-weapons";
 const TICKS_STORAGE = "gw2-legendary-done";
 const PROGRESS_STORAGE = "gw2-legendary-progress";
+const SUPPLIES_STORAGE = "gw2-legendary-supplies";
 const TRIPS_PER_PAGE = 15;
 
 const view = document.getElementById("legendaryView");
 
 let data = null; // legendary-data.js, loaded the first time the view opens
 let crafted = null; // crafted-data.js: the weapons without collections
+let supplies = null; // supplies-data.js: what each craft is made of
+let stock = read(SUPPLIES_STORAGE, null); // what the account held when last checked
 let selected = new Set(read(WEAPONS_STORAGE, []));
 let ticks = new Set(read(TICKS_STORAGE, [])); // "achievementId:bit" ticked by hand
 let progress = read(PROGRESS_STORAGE, null); // { at, entries } from the API
@@ -74,21 +78,122 @@ function remaining() {
 // ── Crafted weapons ──────────────────────────────────────────────────────────
 
 const chosenCrafted = () => crafted.weapons.filter((w) => selected.has(w.weapon));
+const foundFor = (w) => madeOnAccount(supplies, w, stock);
+const craftsToDo = (w) => craftsLeft(w, ticks, foundFor(w));
 
 function renderCrafted() {
   const chosen = chosenCrafted();
   if (!chosen.length) return parts.crafted.replaceChildren();
   const open = [...parts.crafted.querySelectorAll("details")].map((d) => d.open);
-  const card = craftedCard(crafted, chosen, ticks, (key, made) => {
+  const onTick = (key, made) => {
     made ? ticks.add(key) : ticks.delete(key);
     write(TICKS_STORAGE, [...ticks]);
     renderCrafted();
     renderWeapons();
     renderProgress();
-  });
+    renderSupplies();
+  };
+  const card = craftedCard(crafted, chosen, ticks, onTick, foundFor);
   // Keep whatever was unfolded before this redraw unfolded.
   card.querySelectorAll("details").forEach((d, i) => open.length && (d.open = open[i] ?? d.open));
   parts.crafted.replaceChildren(card);
+}
+
+// ── Supplies ─────────────────────────────────────────────────────────────────
+
+/** Everything the chosen weapons still have to craft, pooled so stock is counted once. */
+function plannedNeeds() {
+  const items = new Map();
+  const money = new Map();
+  const add = (map, pairs) => pairs.forEach(([key, n]) => map.set(key, (map.get(key) ?? 0) + n));
+  let unchecked = 0;
+
+  const byId = account();
+  for (const w of data.weapons.filter((w) => selected.has(w.weapon))) {
+    for (const c of w.collections) {
+      for (const s of stepsLeft(c, byId).filter((s) => !s.target)) {
+        const cost = supplies.steps[`${c.achievementId}:${s.bit}`];
+        if (!cost) unchecked++;
+        else {
+          add(items, cost.items);
+          add(money, cost.money);
+        }
+      }
+    }
+  }
+
+  const learned = new Set(stock?.recipes);
+  for (const w of chosenCrafted()) {
+    const info = supplies.weapons[w.weapon];
+    for (const craft of craftsToDo(w)) {
+      if (craft.forge) add(items, info.gift);
+      else {
+        const tier = info.tiers.find((t) => t.item === craft.item);
+        add(items, tier.items);
+        if (!learned.has(tier.recipeId)) add(money, tier.money); // the recipe sheet is still to buy
+      }
+    }
+  }
+  return { items, money, unchecked };
+}
+
+function renderSupplies(message) {
+  const nodes = [
+    el(
+      "div",
+      { className: "leg-actions" },
+      button(stock ? "Check again" : "Check my supplies", loadSupplies, "btn btn-primary"),
+      stock
+        ? button("Forget supplies", () => {
+            stock = null;
+            write(SUPPLIES_STORAGE, null);
+            renderAll();
+          })
+        : null,
+    ),
+  ];
+  const lacking = stock?.lacking.length ? ` Your key lacks ${stock.lacking.join(", ")}, so those weren't counted.` : "";
+  const loaded = stock
+    ? `Checked ${new Date(stock.at).toLocaleString()}. The API can lag a few minutes behind the game, and guild storage isn't included.${lacking}`
+    : "Compares your wallet, material storage, bank and bags with what the chosen weapons still have to craft. Needs wallet, inventories, characters and unlocks on your API key.";
+  nodes.push(el("p", { className: "g-fine", textContent: message ?? loaded }));
+
+  if (stock) {
+    if (!selected.size) nodes.push(el("p", { textContent: "Pick one or more weapons above." }));
+    else {
+      const needs = plannedNeeds();
+      nodes.push(...suppliesResult(supplies, tally(supplies, needs, stock), needs.unchecked));
+    }
+  }
+  // Keep whatever was unfolded before this redraw unfolded.
+  const open = [...parts.supplies.querySelectorAll("details")].map((d) => d.open);
+  parts.supplies.replaceChildren(...nodes);
+  parts.supplies.querySelectorAll("details").forEach((d, i) => (d.open = open[i] ?? false));
+}
+
+function apiKey() {
+  try {
+    return localStorage.getItem(KEY_STORAGE) || "";
+  } catch (e) {
+    return "";
+  }
+}
+
+async function loadSupplies() {
+  const key = apiKey();
+  if (!key) {
+    document.getElementById("settingsBtn").click();
+    renderSupplies("Save an API key with wallet, inventories, characters and unlocks in Settings, then press this again.");
+    return;
+  }
+  renderSupplies("Reading your wallet and inventory… this takes a moment with many characters.");
+  try {
+    stock = await loadAccount(key, supplies);
+    write(SUPPLIES_STORAGE, stock);
+    renderAll();
+  } catch (err) {
+    renderSupplies(err instanceof TypeError ? "Couldn't reach the Guild Wars 2 API. Try again in a moment." : err.message);
+  }
 }
 
 // ── Route ────────────────────────────────────────────────────────────────────
@@ -100,6 +205,7 @@ function rebuild() {
   shown = TRIPS_PER_PAGE;
   parts.stale.style.display = "none";
   renderCrafted();
+  renderSupplies();
 
   const input = remaining();
   if (!input.weapons.length) {
@@ -138,6 +244,7 @@ function tickBox(keys, label, row) {
     parts.stale.style.display = "";
     renderWeapons();
     renderProgress();
+    renderSupplies();
   };
   return box;
 }
@@ -149,13 +256,42 @@ function prepLine(lead, listing) {
   return row;
 }
 
+/** Clipboard access is refused in some embedded browsers, so fall back to the old copy command. */
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (e) {
+    const box = el("textarea", { value: text, readOnly: true });
+    box.style.cssText = "position:fixed;opacity:0";
+    document.body.append(box);
+    box.select();
+    const copied = document.execCommand("copy");
+    box.remove();
+    if (!copied) throw new Error("copy refused");
+  }
+}
+
+/** A waypoint's chat code; click to copy, then paste into game chat and click the link. */
+function copyCode(code, name) {
+  const chip = button(code, () => {
+    const say = (text) => {
+      chip.textContent = text;
+      setTimeout(() => (chip.textContent = code), 1500);
+    };
+    copyText(code).then(() => say("Copied"), () => say("Select and copy"));
+  }, "leg-code");
+  chip.title = `Copy the chat code for ${name}`;
+  chip.setAttribute("aria-label", chip.title);
+  return chip;
+}
+
 function stopRow(stop) {
   const row = el("tr");
   const names = [...new Set(stop.steps.map((s) => s.name))].filter((n) => n !== stop.target);
   const bring = stop.bring.map((b) => (b.how ? `${b.name} (${b.how})` : b.name)).join(", ");
   row.append(
     el("td", {}, tickBox(stop.steps.map((s) => s.key), stop.target, row)),
-    el("td", { className: "leg-way", textContent: stop.waypoint ?? "—" }),
+    el("td", { className: "leg-way" }, stop.waypoint ?? "—", stop.code ? copyCode(stop.code, stop.waypoint) : null),
     el("td", { className: "leg-do" }, wikiLink(stop.target), stop.returnVisit ? " (return visit)" : null, names.length ? el("div", { className: "leg-sub", textContent: names.join(" · ") }) : null),
     el("td", { className: bring ? "leg-bring" : "leg-bring leg-empty", textContent: bring || "—" }),
     el("td", { className: "leg-ticks", textContent: stop.serves.map(stageName).join(", ") }),
@@ -172,7 +308,7 @@ function tripCard(trip, index) {
     list.append(...trip.make.map((l) => prepLine("Make for", l)));
     card.append(el("h4", { textContent: "Before you go" }), list);
   }
-  const sellers = chosenCrafted().some((w) => craftsLeft(w, ticks).length) && vendorsByMap(crafted).get(trip.area);
+  const sellers = chosenCrafted().some((w) => craftsToDo(w).length) && vendorsByMap(crafted).get(trip.area);
   if (sellers) card.append(el("p", { className: "g-fine", textContent: `Tributes for your crafted weapons are also sold on this map: ${sellers.join(", ")}.` }));
   const head = el("tr", {}, ...["Done", "Waypoint", "Do", "Bring", "Ticks off"].map((t) => el("th", { textContent: t })));
   card.append(el("div", { className: "g-table-wrap" }, el("table", { className: "g-table leg-stops" }, el("thead", {}, head), el("tbody", {}, ...trip.stops.map(stopRow)))));
@@ -233,7 +369,7 @@ function renderWeapons() {
     return el("div", { className: "tabs leg-weapons" }, el("span", { className: "tabs-label", textContent: `Generation ${gen}` }), ...pills);
   });
   const craftedPills = crafted.weapons.map((w) => {
-    const left = craftsLeft(w, ticks).length;
+    const left = craftsToDo(w).length;
     return weaponPill(w.weapon, left, `${left} crafts left`);
   });
   rows.push(el("div", { className: "tabs leg-weapons" }, el("span", { className: "tabs-label", textContent: "Gen 2, crafted" }), ...craftedPills));
@@ -268,10 +404,7 @@ function renderProgress(message) {
 }
 
 async function loadProgress() {
-  let key = "";
-  try {
-    key = localStorage.getItem(KEY_STORAGE) || "";
-  } catch (e) {}
+  const key = apiKey();
   if (!key) {
     document.getElementById("settingsBtn").click();
     renderProgress("Save an API key with the unlocks and progression permissions in Settings, then press Load again.");
@@ -310,7 +443,7 @@ async function open() {
   if (data) return;
   view.replaceChildren(el("div", { className: "g-callout", textContent: "Loading collection data…" }));
   try {
-    [data, crafted] = (await Promise.all([import("./legendary-data.js"), import("./crafted-data.js")])).map((m) => m.default);
+    [data, crafted, supplies] = (await Promise.all([import("./legendary-data.js"), import("./crafted-data.js"), import("./supplies-data.js")])).map((m) => m.default);
   } catch (e) {
     view.replaceChildren(el("div", { className: "g-callout", textContent: "Couldn't load the collection data. Reload the page to try again." }));
     return;
@@ -319,6 +452,7 @@ async function open() {
     weapons: el("div"),
     progress: el("div"),
     stale: el("div", { className: "leg-stale" }, "Steps ticked. ", button("Rebuild route", rebuild, "btn btn-primary")),
+    supplies: el("div"),
     crafted: el("div"),
     route: el("div"),
   };
@@ -333,6 +467,7 @@ async function open() {
       }),
       el("section", { className: "g-section" }, el("h3", { textContent: "1. Pick your weapons" }), parts.weapons),
       el("section", { className: "g-section" }, el("h3", { textContent: "2. Your progress (optional)" }), parts.progress),
+      el("section", { className: "g-section" }, el("h3", { textContent: "3. Do you have the supplies? (optional)" }), parts.supplies),
       el("p", {
         className: "g-fine",
         textContent:
@@ -350,7 +485,9 @@ async function open() {
 // Removing the key in Settings also drops the progress read with it.
 document.getElementById("apiKeyClear")?.addEventListener("click", () => {
   progress = null;
+  stock = null;
   write(PROGRESS_STORAGE, null);
+  write(SUPPLIES_STORAGE, null);
   if (data) renderAll();
 });
 

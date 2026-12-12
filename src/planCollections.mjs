@@ -68,23 +68,46 @@ function assignTargets(weapons) {
 // ── Places ──────────────────────────────────────────────────────────────────
 
 const gw2 = async (path) => {
-  const res = await fetch("https://api.guildwars2.com/v2/" + path);
-  if (!res.ok && res.status !== 404) throw new Error(`${res.status} for ${path}`);
-  return res.ok ? res.json() : null;
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch("https://api.guildwars2.com/v2/" + path);
+    if (res.ok) return res.json();
+    if (res.status === 404) return null;
+    if (attempt >= 6) throw new Error(`${res.status} for ${path}`);
+    await new Promise((r) => setTimeout(r, 3000 * attempt)); // mostly rate limiting
+  }
 };
 
-async function waypointsFor(zones) {
-  const maps = await gw2("maps?ids=all");
+/** Per zone: its waypoints, and where every named area and point of interest is. */
+async function mapData(zones) {
+  const maps = (await gw2("maps?ids=all")).filter((m) => m.type === "Public" && zones.includes(m.name));
+  // Whole floors, matched by map id: a map record's region id is wrong for some zones.
+  const floors = new Map();
+  for (const m of maps) {
+    for (const floor of new Set([m.default_floor, 1])) {
+      const key = `${m.continent_id}/floors/${floor}`;
+      if (floors.has(key)) continue;
+      const data = await gw2(`continents/${key}`);
+      floors.set(key, new Map(Object.values(data?.regions ?? {}).flatMap((r) => Object.entries(r.maps))));
+    }
+  }
+
   const byZone = new Map();
   for (const zone of zones) {
-    const map = maps.find((m) => m.name === zone && m.type === "Public");
-    if (!map) continue;
-    const found = new Map();
-    for (const floor of new Set([map.default_floor, 1])) {
-      const detail = await gw2(`continents/${map.continent_id}/floors/${floor}/regions/${map.region_id}/maps/${map.id}`);
-      for (const p of Object.values(detail?.points_of_interest ?? {})) if (p.type === "waypoint" && p.name) found.set(p.name, p.coord);
+    const waypoints = new Map();
+    const areas = new Map();
+    for (const m of maps.filter((m) => m.name === zone)) {
+      for (const floor of new Set([m.default_floor, 1])) {
+        const detail = floors.get(`${m.continent_id}/floors/${floor}`).get(String(m.id));
+        for (const sector of Object.values(detail?.sectors ?? {})) if (sector.name) areas.set(sector.name, sector.coord);
+        for (const p of Object.values(detail?.points_of_interest ?? {})) {
+          if (!p.name) continue;
+          if (p.type === "waypoint") waypoints.set(p.name, { coord: p.coord, code: p.chat_link });
+          else areas.set(p.name, p.coord);
+        }
+      }
     }
-    byZone.set(zone, [...found]);
+    if (!waypoints.size) console.warn(`No waypoints found for ${zone}`);
+    byZone.set(zone, { waypoints: [...waypoints], areas });
   }
   return byZone;
 }
@@ -118,14 +141,28 @@ async function locate(weapons) {
         commonest(list.map((s) => s.zones[0]).filter(Boolean)));
     const spot = own.find((x) => x.zone === zone) ?? spots.find((x) => x.zone === zone && !x.waypoint) ?? spots.find((x) => x.zone === zone);
     const area = zone ?? (/fractal/i.test(target) ? "Fractals of the Mists" : "Instances and other places");
-    places.set(target, { zone, area, coords: spot?.coords ?? null, waypoint: null });
+    const text = list.map((s) => `${s.note}\n${s.acquisition ?? ""}`).join("\n");
+    const names = [target, ...list.flatMap((s) => s.areas ?? [])];
+    const pointers = list.flatMap((s) => s.pointers ?? []);
+    places.set(target, { zone, area, coords: spot?.coords ?? null, waypoint: null, code: null, text, names, pointers });
   }
 
-  const waypoints = await waypointsFor([...new Set([...places.values()].map((p) => p.zone).filter(Boolean))]);
+  const zones = await mapData([...new Set([...places.values()].map((p) => p.zone).filter(Boolean))]);
   for (const p of places.values()) {
-    if (!p.coords) continue;
-    const distance = ([, c]) => Math.hypot(c[0] - p.coords[0], c[1] - p.coords[1]);
-    p.waypoint = [...(waypoints.get(p.zone) ?? [])].sort((a, b) => distance(a) - distance(b))[0]?.[0] ?? null;
+    const { waypoints = [], areas = new Map() } = zones.get(p.zone) ?? {};
+    const nearestTo = (at) => {
+      const distance = ([, w]) => Math.hypot(w.coord[0] - at[0], w.coord[1] - at[1]);
+      return at && [...waypoints].sort((a, b) => distance(a) - distance(b))[0];
+    };
+    // In order of trust: a waypoint the step's text names, the target's coordinates,
+    // the position of the area it is in, then a waypoint mentioned on its own page.
+    const found =
+      waypoints.find(([name]) => p.text.includes(name)) ??
+      nearestTo(p.coords) ??
+      nearestTo(areas.get(p.names.find((n) => areas.has(n)))) ??
+      waypoints.find(([name]) => p.pointers.includes(name));
+    p.waypoint = found?.[0] ?? null;
+    p.code = found?.[1].code ?? null;
   }
   return places;
 }
@@ -162,6 +199,7 @@ const slim = (w) => ({
 
 const stageList = (serves) => serves.map((s) => `${s.weapon} ${ROMAN[s.part]}`).join(", ");
 const cell = (s) => String(s).replace(/\|/g, "\\|");
+const point = (name, code) => (name ? `${cell(name)}${code ? ` \`${code}\`` : ""}` : "—");
 const todo = (l) => `${l.weapon} ${ROMAN[l.part]} — ${byAction(l.steps).map(([verb, names]) => `${verb}: ${names}`).join(" · ")}`;
 const distinct = (values) => [...new Set(values)];
 const weaponsOf = (x) => distinct(x.map((n) => n.weapon));
@@ -178,10 +216,10 @@ function report(result, places, stepCount) {
   // Level 2: different things reached from the same waypoint.
   const clusters = new Map();
   for (const [target, x] of needs) {
-    const { zone, waypoint } = places[target];
+    const { zone, waypoint, code } = places[target];
     if (!waypoint) continue;
     const k = `${waypoint}|${zone}`;
-    const c = clusters.get(k) ?? { waypoint, zone, targets: [], needs: [] };
+    const c = clusters.get(k) ?? { waypoint, code, zone, targets: [], needs: [] };
     c.targets.push(target);
     c.needs.push(...x);
     clusters.set(k, c);
@@ -218,13 +256,13 @@ function report(result, places, stepCount) {
     "",
     "| What | Map | Waypoint | Weapons | Visits | Line up like this |",
     "| --- | --- | --- | ---: | ---: | --- |",
-    ...shared.map((x) => `| ${cell(x.target)} | ${cell(x.area)} | ${cell(x.waypoint ?? "—")} | ${weaponsOf(x.needs).length} | ${x.visits.length} | ${x.visits.map((v, i) => (x.visits.length > 1 ? `**${i + 1}.** ` : "") + stageList(v.serves)).join(" · ")} |`),
+    ...shared.map((x) => `| ${cell(x.target)} | ${cell(x.area)} | ${point(x.waypoint, x.code)} | ${weaponsOf(x.needs).length} | ${x.visits.length} | ${x.visits.map((v, i) => (x.visits.length > 1 ? `**${i + 1}.** ` : "") + stageList(v.serves)).join(" · ")} |`),
     "",
     "## 2. Same waypoint",
     "",
     "| Waypoint | Map | Weapons | Things nearby |",
     "| --- | --- | ---: | --- |",
-    ...nearby.map((c) => `| ${cell(c.waypoint)} | ${cell(c.zone)} | ${weaponsOf(c.needs).length} | ${cell(c.targets.join("; "))} |`),
+    ...nearby.map((c) => `| ${point(c.waypoint, c.code)} | ${cell(c.zone)} | ${weaponsOf(c.needs).length} | ${cell(c.targets.join("; "))} |`),
     "",
     "## 3. Same map",
     "",
@@ -250,7 +288,7 @@ function report(result, places, stepCount) {
     }
     const bring = (items) => items.map((x) => (x.how ? `${x.name} (${x.how})` : x.name)).join(", ") || "—";
     lines.push("| Waypoint | Do | Bring | Ticks off |", "| --- | --- | --- | --- |");
-    lines.push(...stops.map((s) => `| ${cell(s.waypoint ?? "—")} | ${cell(s.target)}${s.returnVisit ? " (return visit)" : ""} | ${cell(bring(s.bring))} | ${stageList(s.serves)} |`));
+    lines.push(...stops.map((s) => `| ${point(s.waypoint, s.code)} | ${cell(s.target)}${s.returnVisit ? " (return visit)" : ""} | ${cell(bring(s.bring))} | ${stageList(s.serves)} |`));
   });
   if (atTheEnd.length) lines.push("", "### Finish up", "", ...atTheEnd.map((f) => `- ${todo(f)}`));
   return { text: lines.join("\n") + "\n", shared };
@@ -273,7 +311,7 @@ if (!weapons.length) {
 }
 
 assignTargets(weapons);
-const places = Object.fromEntries([...(await locate(weapons))].map(([target, p]) => [target, { zone: p.zone, area: p.area, waypoint: p.waypoint }]));
+const places = Object.fromEntries([...(await locate(weapons))].map(([target, p]) => [target, { zone: p.zone, area: p.area, waypoint: p.waypoint, code: p.code }]));
 const prepared = weapons.map(slim);
 
 if (!progressFile && !wanted.length) {

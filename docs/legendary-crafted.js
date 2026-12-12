@@ -4,10 +4,10 @@ import { el, wikiLink } from "./legendary-dom.js";
 
 export const craftKey = (w, item) => `craft:${w.weapon}:${item}`;
 
-/** The crafts still to make for a weapon, in order; ticking one removes it. */
-export function craftsLeft(w, ticks) {
+/** The crafts still to make for a weapon, in order: not ticked and not found on the account. */
+export function craftsLeft(w, ticks, found = new Set()) {
   const tiers = w.tiers.map((t) => ({ ...t, forge: false }));
-  return [...tiers, { item: w.gift.item, ingredients: w.gift.ingredients, forge: true }].filter((c) => !ticks.has(craftKey(w, c.item)));
+  return [...tiers, { item: w.gift.item, ingredients: w.gift.ingredients, forge: true }].filter((c) => !ticks.has(craftKey(w, c.item)) && !found.has(c.item));
 }
 
 const shardsIn = (w, craft) => craft.ingredients.find((i) => i.name === w.shard)?.count ?? 0;
@@ -24,13 +24,14 @@ export function vendorsByMap(data) {
 }
 
 /** The card listing totals, each weapon's crafts and where Tributes are sold. */
-export function craftedCard(data, chosen, ticks, onTick) {
+export function craftedCard(data, chosen, ticks, onTick, foundFor = () => new Set()) {
   const sheets = new Map();
   const materials = new Map();
   let shards = 0;
   let currency = 0;
   const blocks = chosen.map((w) => {
-    const left = craftsLeft(w, ticks);
+    const found = foundFor(w);
+    const left = craftsLeft(w, ticks, found);
     for (const craft of left) {
       const need = shardsIn(w, craft);
       shards += need;
@@ -42,8 +43,9 @@ export function craftedCard(data, chosen, ticks, onTick) {
 
     const rows = [...w.tiers, { item: w.gift.item, ingredients: w.gift.ingredients }].map((craft) => {
       const key = craftKey(w, craft.item);
-      const row = el("li", { className: ticks.has(key) ? "leg-done" : "" });
-      const box = el("input", { type: "checkbox", checked: ticks.has(key) });
+      const onAccount = found.has(craft.item);
+      const row = el("li", { className: ticks.has(key) || onAccount ? "leg-done" : "" });
+      const box = el("input", { type: "checkbox", checked: ticks.has(key) || onAccount, disabled: onAccount, title: onAccount ? "Found on your account" : "Mark as made" });
       box.setAttribute("aria-label", `Mark as made: ${craft.item}`);
       box.onchange = () => onTick(key, box.checked);
       const how = craft.sheetCost

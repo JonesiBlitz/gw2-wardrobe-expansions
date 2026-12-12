@@ -1,6 +1,6 @@
 {
  "weapon": "Frenzy",
- "generatedAt": "2026-12-12T16:53:35.747Z",
+ "generatedAt": "2026-12-12T18:28:36.197Z",
  "collections": [
   {
    "achievementId": 2637,
@@ -44,6 +44,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wyrmblood Lake",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -77,6 +82,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Eastern Divinity Dam",
+      "Drowned Brine",
+      "Rata Novus",
+      "Bastion of the Celestial",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -97,6 +113,20 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Sunken Droknah",
+      "Amnoon Southern Outskirts",
+      "Bay of Elon",
+      "Lighthouse Point",
+      "Port Cascadia",
+      "Mount Maelstrom",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -127,6 +157,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Shiverpeak Mountains",
+      "The Mists",
+      "Frostgorge Sound",
+      "Dimotiki Waters"
+     ],
+     "pointers": [
+      "Dimotiki Waypoint"
+     ],
      "methods": [
       "WvW"
      ]
@@ -151,6 +190,21 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Blackblade Lake",
+      "Guardian Lake",
+      "Eastern Divinity Reservoir",
+      "Haar Mire",
+      "Diessa Plateau",
+      "Ascalon",
+      "Harathi Hinterlands",
+      "Kryta"
+     ],
+     "pointers": [
+      "Dolyak Pass Waypoint",
+      "Charrgate Haven Waypoint",
+      "Diessa Gate Waypoint"
+     ],
      "methods": []
     },
     {
@@ -169,6 +223,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Aquatic Ruins Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -192,6 +251,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -208,6 +269,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -240,6 +303,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -272,6 +345,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -304,6 +387,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -334,6 +427,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -351,6 +448,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -402,6 +501,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Splintered Coast",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint",
+      "Brooloonu Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -432,6 +541,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Quetzal Bay",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -474,6 +588,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Sunken Droknah",
+      "Mount Maelstrom",
+      "Maguuma Jungle",
+      "Whitland Flats"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -527,6 +652,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Laughing Gull Island",
+      "Kryta",
+      "Sanguine Bay"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -569,6 +704,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Sorrowful Sound",
+      "Kryta"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint",
+      "Sorrowful Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -631,6 +776,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Sanguine Bay",
+      "Kryta"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -661,6 +815,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Viathan Lake",
+      "Kryta"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -702,6 +865,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Lake Gendarr",
+      "Kryta"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": [
       "event"
      ]
@@ -743,6 +915,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Whisper Bay",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -775,6 +955,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "False Lake",
+      "Shiverpeak Mountains",
+      "Lornar's Pass"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -805,6 +994,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Isenfall Lake",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -848,6 +1042,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Watchful Fjord",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -876,6 +1075,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dimotiki Waters",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -908,6 +1112,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Talabaroop Waves",
+      "Shiverpeak Mountains",
+      "Dimotiki Waters"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -958,6 +1168,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Mellaggan's Grotto",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -986,6 +1205,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Valslake",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1016,6 +1240,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1033,6 +1261,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

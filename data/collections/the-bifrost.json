@@ -1,6 +1,6 @@
 {
  "weapon": "The Bifrost",
- "generatedAt": "2026-12-12T16:54:04.183Z",
+ "generatedAt": "2026-12-12T18:28:47.700Z",
  "collections": [
   {
    "achievementId": 2530,
@@ -48,6 +48,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Osenfold Shear",
+      "Shiverpeak Mountains",
+      "Wayfarer Foothills"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -76,6 +82,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Kresdor Kenning",
+      "Wayfarer Foothills",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -113,6 +125,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Grogshadow Kenning",
+      "Jotun's Shoulders",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -150,6 +171,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Theign Spiritwalk",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -187,6 +213,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Troll's Teeth",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -216,6 +247,19 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Heimdahl's Last Stand",
+      "Kolkorensburg",
+      "Steelbrachen",
+      "Gentle River",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Steelbrachen Waypoint",
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -244,6 +288,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Steelbrachen",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -272,6 +321,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Kolkorensburg",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -309,6 +363,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Graupel Kohn",
+      "Shiverpeak Mountains",
+      "Dredgehaunt Cliffs"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -337,6 +397,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Theign Spiritwalk",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -365,6 +430,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "The Osenfold Shear",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -383,6 +453,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Wayfarer Foothills",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -411,6 +486,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Jotun's Shoulders",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -439,6 +522,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Troll's Teeth",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -467,6 +555,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Steelbrachen",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -490,6 +583,17 @@
        "how": null
       }
      ],
+     "areas": [
+      "Heimdahl's Last Stand",
+      "Kolkorensburg",
+      "Steelbrachen",
+      "Gentle River",
+      "Dredgehaunt Cliffs",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Steelbrachen Waypoint"
+     ],
      "methods": []
     }
    ]
@@ -511,6 +615,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -527,6 +633,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -541,6 +649,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -557,6 +667,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -571,6 +683,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -587,6 +701,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -619,6 +735,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -651,6 +777,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -683,6 +819,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -715,6 +861,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -747,6 +903,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -779,6 +945,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -809,6 +985,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -826,6 +1006,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -863,6 +1045,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -894,6 +1080,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -925,6 +1115,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -956,6 +1150,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -987,6 +1185,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1018,6 +1220,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1062,6 +1268,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Maguuma Jungle",
+      "Mount Maelstrom",
+      "Maelstrom's Bile"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1091,6 +1307,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Plains of Ashford",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1117,6 +1342,14 @@
        "name": "Jar of Yellow Paint",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
      ],
      "methods": []
     },
@@ -1145,6 +1378,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Dry Top",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1182,6 +1420,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Highpeaks",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1209,6 +1452,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Ratcatcher Knoll",
+      "Ascalon",
+      "Blazeridge Steppes"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1227,6 +1480,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Solid Ocean Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal"
      ]
@@ -1254,6 +1512,10 @@
        "how": null
       }
      ],
+     "areas": [
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1277,6 +1539,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1314,6 +1578,11 @@
        "how": null
       }
      ],
+     "areas": [
+      "The Silverwastes",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1355,6 +1624,11 @@
        "how": null
       }
      ],
+     "areas": [
+      "Unswept Uplands",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1384,6 +1658,14 @@
        "how": null
       }
      ],
+     "areas": [
+      "Rooted Sanctuary",
+      "Tangled Depths",
+      "Dragon's Stand",
+      "Jungle Anomaly",
+      "Rata Novus Promenade"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1414,6 +1696,16 @@
        "name": "Quartz Crystal",
        "how": null
       }
+     ],
+     "areas": [
+      "Fields of Ruin",
+      "Blazeridge Steppes",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
      ],
      "methods": []
     },
@@ -1453,6 +1745,14 @@
        "how": null
       }
      ],
+     "areas": [
+      "Dry Top",
+      "Maguuma Wastes",
+      "Cavern of the Shining Lights"
+     ],
+     "pointers": [
+      "Vine Bridge Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1481,6 +1781,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Lowland Burns"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1513,6 +1817,15 @@
        "name": "Crystal Lodestone",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
      ],
      "methods": []
     },
@@ -1551,6 +1864,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1587,6 +1909,15 @@
        "name": "Jade Maw's Eye Lens",
        "how": null
       }
+     ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
      ],
      "methods": []
     },
@@ -1625,6 +1956,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1662,6 +2002,11 @@
        "how": null
       }
      ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1698,6 +2043,15 @@
        "name": "Jade Maw's Eye Lens",
        "how": null
       }
+     ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
      ],
      "methods": []
     },
@@ -1736,6 +2090,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1772,6 +2135,15 @@
        "name": "Jade Maw's Eye Lens",
        "how": null
       }
+     ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
      ],
      "methods": []
     },
@@ -1810,6 +2182,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1838,6 +2219,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1855,6 +2240,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

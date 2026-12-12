@@ -1,6 +1,6 @@
 {
  "weapon": "Howler",
- "generatedAt": "2026-12-12T16:53:41.293Z",
+ "generatedAt": "2026-12-12T18:28:40.811Z",
  "collections": [
   {
    "achievementId": 2270,
@@ -33,6 +33,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -56,6 +60,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Fireheart Rise"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -88,6 +98,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Toxal Bog",
+      "Wodron Glens",
+      "Beetletun Farms",
+      "Nebo Terrace"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -110,6 +127,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Queensdale",
+      "Fort Salma",
+      "Harvest Den",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -132,6 +156,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists",
+      "Harathi Hinterlands"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -162,6 +194,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "Wildspine Hills"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -185,6 +224,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Lornar's Pass",
+      "Festering Basin",
+      "Moldering Greenwood"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -207,6 +254,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Lornar's Pass"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -239,6 +292,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists",
+      "Godslost Swamp"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -259,6 +320,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -281,6 +349,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Metrica Province"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -303,6 +377,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists",
+      "Metrica Province"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -325,6 +407,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Castora",
+      "Metrica Province"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -357,6 +445,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Triskellion Vale"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -375,6 +469,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -397,6 +496,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Gendarran Fields"
+     ],
+     "pointers": [
+      "Provern Shore Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -419,6 +526,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists",
+      "Harathi Hinterlands"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -452,6 +567,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Godslost Swamp",
+      "Lowland Shore"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -474,6 +595,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Wayfarer Foothills"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -507,6 +634,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists",
+      "Godslost Swamp",
+      "Horn of Maguuma",
+      "Janthir"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -529,6 +666,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists",
+      "Queensdale"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -551,6 +696,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "Southsun Cove"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -574,6 +726,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -588,6 +742,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -602,6 +758,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -618,6 +776,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -632,6 +792,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -648,6 +810,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -680,6 +844,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -713,6 +887,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -746,6 +930,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -779,6 +973,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -812,6 +1016,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -843,6 +1057,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -860,6 +1078,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -897,6 +1117,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Nentor Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -925,6 +1153,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Nentor Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -953,6 +1189,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hall of Legends",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -981,6 +1222,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Venison Pass",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1010,6 +1259,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Owl's Abattoir",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1049,6 +1304,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Toran Hollow",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1069,6 +1329,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Wayfarer Foothills",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Zelechor Hot Springs Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -1101,6 +1368,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hellion Forest",
+      "Iron Marches",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1142,6 +1419,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Godslost Swamp",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -1173,6 +1455,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Sharkmaw Caverns",
+      "Siren's Reef Fractal",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1224,6 +1516,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Bard's Valley",
+      "Harvest Cascades",
+      "Maguuma Jungle",
+      "Broken Arrow River"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1246,6 +1549,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "The Shattered Keep",
+      "Sparkfly Fen",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1264,6 +1577,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Plains of Ashford",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -1299,6 +1621,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Akk Wilds",
+      "Maguuma Jungle",
+      "Metrica Province"
+     ],
+     "pointers": [
+      "Cuatl Waypoint",
+      "Akk Wilds Waypoint"
+     ],
      "methods": [
       "dungeon",
       "event",
@@ -1331,6 +1662,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Village of Shaemoor",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1345,6 +1681,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1394,6 +1732,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Theign Spiritwalk",
+      "Shiverpeak Mountains",
+      "Dredgehaunt Cliffs"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1436,6 +1780,19 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Godslost Swamp",
+      "Lionshead Outcrops",
+      "Frostgate Falls",
+      "Durmand Priory (location)",
+      "Kolkorensburg",
+      "Onager Bivouac",
+      "Elon Flow",
+      "Scorched March",
+      "Droknar's Light",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1466,6 +1823,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Godslost Swamp",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1492,6 +1854,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Reaper's Gate",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1512,6 +1882,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Aurora's Remains",
+      "Brisban Wildlands",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1561,6 +1937,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Ascalon Settlement",
+      "Gendarran Fields",
+      "Kryta"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": [
       "event"
      ]
@@ -1603,6 +1989,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Shaemoor Fields",
+      "Queensdale",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1633,6 +2025,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Mount Maelstrom",
+      "Maguuma Jungle",
+      "Murkvale"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1653,6 +2055,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Ruins of Holy Demetra",
+      "Harathi Hinterlands",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1694,6 +2102,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Nemeton Grove",
+      "The Wendon Steps",
+      "Brisban Wildlands",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor",
       "event"
@@ -1727,6 +2142,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Snowblind Peaks",
+      "Gendarran Fields",
+      "Kryta"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": []
     },
     {
@@ -1757,6 +2182,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Koga Ruins",
+      "Gotala Cascade",
+      "Brisban Wildlands",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1794,6 +2226,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wildspine Hills",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -1810,6 +2247,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1828,6 +2267,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Arca Lake",
+      "Kryta"
+     ],
+     "pointers": [
+      "Arcallion Waypoint",
+      "Arca Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -1883,6 +2330,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Cathedral of Zephyrs"
+     ],
+     "pointers": [
+      "Tempest Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1913,6 +2367,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Outcast's Cleft"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1943,6 +2401,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1960,6 +2422,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

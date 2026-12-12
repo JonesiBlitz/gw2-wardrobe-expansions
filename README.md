@@ -220,6 +220,17 @@ the rest stay in "Unknown / undated". The same caveat as skins applies: a wiki
 page's creation date is a proxy, not an official release date. They also keep
 appearing on their festival tab where they belong to one.
 
+### Waypoint codes and the supplies check
+
+Route stops show the waypoint's in-game chat code; click to copy, paste into chat.
+
+**Check my supplies** compares the wallet, material storage, bank and character bags (key
+permissions `wallet`, `inventories`, `characters`, `unlocks`) with what the chosen weapons
+still have to craft, breaking short items down into what is left to gather. It reads the
+account in the browser only. `npm run build:supplies` writes `web/supplies-data.js`: recipes
+from the API, and hand-in lists, vendor prices and Mystic Forge gifts from the wiki. Run it
+after `fetch:collections`, `build:legendary` and `fetch:crafted`.
+
 ## Pipeline
 
 Re-run `npm run all` after a game update (new skins, a new festival year, ...).

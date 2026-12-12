@@ -1,6 +1,6 @@
 {
  "weapon": "HOPE",
- "generatedAt": "2026-12-12T16:53:40.793Z",
+ "generatedAt": "2026-12-12T18:28:37.617Z",
  "collections": [
   {
    "achievementId": 2450,
@@ -35,6 +35,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hunting Banks",
+      "Timberline Falls",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -74,6 +84,18 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Hunting Banks",
+      "Timberline Falls",
+      "Shiverpeak Mountains",
+      "Wychmire Swamp"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint",
+      "Falias Thorp Waypoint"
+     ],
      "methods": [
       "craft",
       "dungeon"
@@ -96,6 +118,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Wychmire Swamp",
+      "Maguuma Jungle",
+      "Caledon Forest"
+     ],
+     "pointers": [
+      "Falias Thorp Waypoint"
+     ],
      "methods": [
       "craft",
       "dungeon"
@@ -132,6 +162,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Morgan's Spiral",
+      "The Verdence",
+      "Maguuma Jungle",
+      "Caledon Forest"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -152,6 +189,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Straits of Devastation",
+      "Ruins of Orr",
+      "Lightfoot Passage"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -201,6 +248,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Quetzal Bay",
+      "Maguuma Jungle",
+      "Willowalk Groves"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -248,6 +301,22 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Hunting Banks",
+      "Timberline Falls",
+      "Shiverpeak Mountains",
+      "Eukaryan Caves",
+      "Kessex Hills",
+      "Kryta"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint",
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": [
       "craft"
      ]
@@ -280,6 +349,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Eukaryan Caves",
+      "Kessex Hills",
+      "Kryta"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor",
@@ -314,6 +393,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Michoan Marsh",
+      "Metrica Province",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -346,6 +431,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Wychmire Swamp",
+      "Caledon Forest",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor",
       "chest"
@@ -400,6 +491,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Clayent Falls",
+      "Queensdale",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -444,6 +541,19 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hunting Banks",
+      "Timberline Falls",
+      "Shiverpeak Mountains",
+      "Clayent Falls",
+      "Queensdale",
+      "Kryta"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -489,6 +599,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Prospect Valley",
+      "Dry Top",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -539,6 +655,22 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Hunting Banks",
+      "Timberline Falls",
+      "Shiverpeak Mountains",
+      "Astrozintli Forelands",
+      "Sparkfly Fen",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint",
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": [
       "craft",
       "event"
@@ -582,6 +714,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Astrozintli Forelands",
+      "Sparkfly Fen",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -615,6 +757,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Jaka Itzel",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Jaka Itzel Waypoint",
+      "Wanderer's Waypoint"
+     ],
      "methods": [
       "vendor",
       "event",
@@ -649,6 +799,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Ventry Bay",
+      "Caledon Forest",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -669,6 +825,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Verdant Brink",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Wanderer's Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -689,6 +852,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Swampland Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "vendor"
@@ -725,6 +893,10 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Hunting Banks"
+     ],
+     "pointers": [],
      "methods": []
     }
    ]
@@ -746,6 +918,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -760,6 +934,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -776,6 +952,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -790,6 +968,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -806,6 +986,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -822,6 +1004,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -850,6 +1034,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -880,6 +1068,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -910,6 +1102,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -940,6 +1136,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -970,6 +1170,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1000,6 +1204,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1030,6 +1238,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1047,6 +1259,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -1074,6 +1288,11 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Rata Sum",
+      "Snaff Memorial Lab"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1102,6 +1321,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Thaumanova Reactor"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -1133,6 +1356,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Whitland Flats"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -1152,6 +1379,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -1183,6 +1414,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Challenger Cliffs"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1199,6 +1434,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -1218,6 +1457,10 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "chest"
@@ -1249,6 +1492,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Chokevine Gorge"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1270,6 +1517,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Mount Maelstrom"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1298,6 +1549,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "The Stychs"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1339,6 +1594,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1367,6 +1624,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Lowland Burns"
+     ],
+     "pointers": [
+      "Lowland Burns Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -1404,6 +1667,14 @@
        "how": null
       }
      ],
+     "areas": [
+      "Cavern of the Shining Lights",
+      "Dry Top",
+      "Maguuma Wastes"
+     ],
+     "pointers": [
+      "Vine Bridge Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1427,6 +1698,13 @@
        "how": null
       }
      ],
+     "areas": [
+      "Ogre Lane",
+      "Tyria",
+      "Castora",
+      "The Mists"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1449,6 +1727,14 @@
        "name": "Empty Branded Crystal",
        "how": null
       }
+     ],
+     "areas": [
+      "Champion's Shield",
+      "Tyria (world)"
+     ],
+     "pointers": [
+      "Old Piken Ruins Waypoint",
+      "Bloodfin Lake Waypoint"
      ],
      "methods": [
       "jumping puzzle",
@@ -1481,6 +1767,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Darkweather Rise"
+     ],
+     "pointers": [
+      "Darkweather Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -1504,6 +1796,12 @@
        "name": "Empty Branded Crystal",
        "how": null
       }
+     ],
+     "areas": [
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
      ],
      "methods": []
     },
@@ -1533,6 +1831,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cubular Fells",
+      "Tyria (world)",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": [
       "jumping puzzle",
       "chest"
@@ -1564,6 +1873,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hunting Banks"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1581,6 +1894,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1599,6 +1914,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Westwatch Patch"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1615,6 +1934,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1643,6 +1968,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Stonetwist Paths",
+      "Verdant Brink",
+      "Heart of Maguuma"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1678,6 +2009,11 @@
        "how": null
       }
      ],
+     "areas": [
+      "Rata Sum",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -1724,6 +2060,12 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Splintered Coast"
+     ],
+     "pointers": [
+      "Brooloonu Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -1751,6 +2093,14 @@
        "name": "Synergetic Generator",
        "how": "buy"
       }
+     ],
+     "areas": [
+      "Cuatl Morass",
+      "Hexane Regrade"
+     ],
+     "pointers": [
+      "Cuatl Waypoint",
+      "Desider Atum Waypoint"
      ],
      "methods": [
       "event",
@@ -1821,6 +2171,12 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Prospect Valley"
+     ],
+     "pointers": [
+      "Prosperity Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -1858,6 +2214,10 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Maelstrom's Bile"
+     ],
+     "pointers": [],
      "methods": [
       "event",
       "chest"
@@ -1881,6 +2241,12 @@
        "name": "Synergetic Generator",
        "how": "buy"
       }
+     ],
+     "areas": [
+      "Griffonfall (Auric Basin)"
+     ],
+     "pointers": [
+      "Southwatch Waypoint"
      ],
      "methods": []
     },
@@ -1910,6 +2276,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1927,6 +2297,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -1985,6 +2357,15 @@
        "how": null
       }
      ],
+     "areas": [
+      "Pyrite Peninsula",
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2006,6 +2387,21 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "The Durmand Priory (instance)",
+      "Commodore's Quarter",
+      "Hall of Monuments (area)",
+      "The Auditorium",
+      "The Ruined City of Arah (explorable)",
+      "Dragon Response Mission: Thunderhead Peaks",
+      "Shiverpeak Mountains",
+      "Durmand Priory (location)"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint",
+      "Durmand Priory Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2027,6 +2423,23 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Godslost Swamp",
+      "Lionshead Outcrops",
+      "Frostgate Falls",
+      "Durmand Priory (location)",
+      "Kolkorensburg",
+      "Onager Bivouac",
+      "Elon Flow",
+      "Scorched March",
+      "Droknar's Light",
+      "Fireheart Rise",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -2047,6 +2460,12 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Driftglass Springs",
+      "Southsun Shoals",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -2069,6 +2488,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Forsaken Halls",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Wyrmblood Waypoint"
+     ],
      "methods": [
       "dungeon",
       "event"
@@ -2102,6 +2528,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Royal Palace",
+      "Alliance Staging Ground",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2122,6 +2554,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "The Narthex",
+      "Cursed Shore",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -2154,6 +2594,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Azabe Qabar",
+      "the Royal Tombs",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -2193,6 +2641,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Karst Plains",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -2236,6 +2692,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Theater of Delight",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -2268,6 +2732,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Plaza of Dwayna",
+      "Royal Palace",
+      "Stronghold of Ebonhawke",
+      "Warrior's Crown",
+      "Divinity's Reach",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2305,6 +2778,16 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Ascalon",
+      "Crystal Desert",
+      "Kindling Bridge"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -2332,6 +2815,14 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Frostwalk Tundra",
+      "Leopard's Tail Valley",
+      "Bitterfrost Frontier",
+      "Frostgorge Sound",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor",
       "event"
@@ -2360,6 +2851,16 @@
        "name": "Pure Crystalline Phial",
        "how": "buy"
       }
+     ],
+     "areas": [
+      "Straits of Devastation",
+      "Malchor's Leap",
+      "Cursed Shore",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
      ],
      "methods": [
       "event"
@@ -2406,6 +2907,14 @@
        "name": "Pure Crystalline Phial",
        "how": "buy"
       }
+     ],
+     "areas": [
+      "Bristleback Chasm",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
      ],
      "methods": [
       "event"
@@ -2455,6 +2964,12 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Godslost Swamp",
+      "Queensdale",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "vendor",
       "event"
@@ -2493,6 +3008,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2526,6 +3043,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -2544,6 +3063,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Sandycove Beach",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Gleaner's Cove Waypoint"
+     ],
      "methods": [
       "vendor",
       "chest"
@@ -2568,6 +3094,10 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "vendor",
@@ -2594,6 +3124,15 @@
        "name": "Crystallized Magic",
        "how": "buy"
       }
+     ],
+     "areas": [
+      "Champion's Shield",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
      ],
      "methods": []
     },
@@ -2630,6 +3169,16 @@
        "name": "Crystallized Magic",
        "how": "buy"
       }
+     ],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Cavern of the Shining Lights",
+      "Dry Top",
+      "Maguuma Wastes"
+     ],
+     "pointers": [
+      "Vine Bridge Waypoint"
      ],
      "methods": [
       "event"
@@ -2680,6 +3229,16 @@
        "how": null
       }
      ],
+     "areas": [
+      "Hunting Banks",
+      "Timberline Falls",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2715,6 +3274,8 @@
        "how": "buy"
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2747,6 +3308,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hunting Banks",
+      "Timberline Falls",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": [
       "craft",
       "vendor"
@@ -2781,6 +3352,18 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Shattered Palisades",
+      "Terra Combusta",
+      "Blazeridge Steppes",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Brokentooth Maw Waypoint",
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -2799,6 +3382,10 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2840,6 +3427,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Darkhoof Heights",
+      "Snowden Drifts",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2862,6 +3455,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Canopy over Pact Encampment",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Wanderer's Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -2899,6 +3499,8 @@
        "how": "buy"
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -2931,6 +3533,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Hunting Banks",
+      "Timberline Falls",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2949,6 +3561,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tangled Depths",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
+     ],
      "methods": []
     },
     {
@@ -2999,6 +3618,11 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Warrior's Crown",
+      "Ascalon"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3024,6 +3648,18 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "The Infestation",
+      "Iron Marches",
+      "Ascalon",
+      "Sniper's Woods",
+      "Fields of Ruin"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3047,6 +3683,18 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Ogre Lane",
+      "Nuhoch Lane",
+      "Rata Novus Lane",
+      "SCAR Lane",
+      "Heart of Maguuma",
+      "Tangled Depths",
+      "Ley-Line Confluence"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
+     ],
      "methods": [
       "vendor",
       "event",
@@ -3086,6 +3734,8 @@
        "how": "buy"
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -3129,6 +3779,12 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Shaemoor Fields",
+      "Kryta",
+      "Queensdale"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -3151,6 +3807,12 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Wynchona Woods",
+      "Harathi Hinterlands",
+      "Kryta"
+     ],
+     "pointers": [],
      "methods": [
       "vendor",
       "event"
@@ -3184,6 +3846,22 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Earthlord's Gap",
+      "Viathan's Arm",
+      "Postern Ward (The Battle For Lion's Arch)",
+      "Second Level",
+      "Unending Nightmares",
+      "Kryta",
+      "Kessex Hills"
+     ],
+     "pointers": [
+      "Gap Waypoint",
+      "Viathan Waypoint",
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3220,6 +3898,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Challdar Gorges",
+      "Sweltering Canyons",
+      "Fireheart Rise",
+      "Ascalon",
+      "The Toughstone"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3243,6 +3932,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Almuten Estates",
+      "Gendarran Fields",
+      "Kryta"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3276,6 +3975,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Griffonfall (Auric Basin)",
+      "Auric Basin",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3311,6 +4019,8 @@
        "how": "buy"
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3330,6 +4040,15 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Nuhoch Lane",
+      "Central Barbed Gate",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint",
+      "Dragon's Passage Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3363,6 +4082,18 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Crystal Desert",
+      "Heart of Maguuma",
+      "Draconis Mons",
+      "The Echovald Wilds",
+      "Primal Maguuma",
+      "Bristleback Chasm"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3386,6 +4117,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tarnished Treetop",
+      "Heart of Maguuma",
+      "Auric Basin"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3408,6 +4148,16 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Balthazar's Rest",
+      "Tangled Descent",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint",
+      "Chak Hollow Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3431,6 +4181,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Arrowhead Vale",
+      "Auric Basin",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3454,6 +4213,17 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Griffonfall (Auric Basin)",
+      "Tarir",
+      "the Forgotten City",
+      "Auric Basin",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Treacherous Path Waypoint",
+      "Surface Tunnel Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3510,6 +4280,15 @@
        "how": "buy"
       }
      ],
+     "areas": [
+      "Decayed Hive",
+      "Tangled Depths",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Rata Novus Waypoint",
+      "Chak Hollow Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3538,18 +4317,17 @@
         35111
        ],
        "waypoint": false
-      },
-      {
-       "name": "Zinn",
-       "zone": null,
-       "coords": [
-        26171.1,
-        23172.4
-       ],
-       "waypoint": false
       }
      ],
      "needs": [],
+     "areas": [
+      "Rata Novus",
+      "Heart of Maguuma",
+      "Rata Novus Promenade"
+     ],
+     "pointers": [
+      "Chak Hollow Waypoint"
+     ],
      "methods": []
     },
     {
@@ -3582,6 +4360,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dragon's Stand",
+      "Heart of Maguuma",
+      "Central Blighting Tower"
+     ],
+     "pointers": [
+      "Dragon's Passage Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3616,6 +4402,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dragon's Domain",
+      "Exhumed Delve",
+      "Southern Blighting Tower",
+      "Southern Barbed Gate",
+      "Dragon's Stand",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Dragon's Passage Waypoint"
+     ],
      "methods": [
       "vendor",
       "event"
@@ -3651,6 +4448,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Dragon's Domain",
+      "Northern Barbed Gate",
+      "Northern Blighting Tower",
+      "Dragon's Stand",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Dragon's Passage Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -3671,6 +4478,13 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Dragon's Domain",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Dragon's Passage Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -3692,6 +4506,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -3711,6 +4527,8 @@
        "how": null
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -3741,6 +4559,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -3763,6 +4585,8 @@
        "how": "craft"
       }
      ],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

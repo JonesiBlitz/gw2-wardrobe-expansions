@@ -1,6 +1,6 @@
 {
  "weapon": "Kamohoali'i Kotaki",
- "generatedAt": "2026-12-12T16:53:42.735Z",
+ "generatedAt": "2026-12-12T18:28:42.055Z",
  "collections": [
   {
    "achievementId": 2642,
@@ -23,6 +23,24 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Kryta",
+      "Maguuma Jungle",
+      "Heart of Maguuma",
+      "Shiverpeak Mountains",
+      "Cantha"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint",
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint",
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -57,6 +75,34 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists",
+      "Ascalon",
+      "Shiverpeak Mountains",
+      "Kryta",
+      "Kessex Hills",
+      "Viathan's Arm",
+      "Crystal Desert"
+     ],
+     "pointers": [
+      "Mustering Ground Waypoint",
+      "Breachwater Waypoint",
+      "The Last Whiskey Bar Waypoint",
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint",
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint",
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)",
+      "Destiny's Gorge Waypoint",
+      "Bonestrand Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -79,6 +125,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "Cantha",
+      "Castora",
+      "The Mists",
+      "Kryta",
+      "Southsun Cove"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -143,6 +198,20 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Shiverpeak Mountains",
+      "Ascalon",
+      "Dimotiki Waters",
+      "Frostgorge Sound",
+      "Fireheart Rise",
+      "Nonmoa Lake"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint",
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -165,6 +234,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Straits of Devastation",
+      "Malchor's Leap",
+      "Cursed Shore",
+      "Tyria"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -185,6 +261,22 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Orvanic Shore",
+      "Terzetto Bay",
+      "Mausollus Sea",
+      "Maguuma Jungle",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint",
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint",
+      "Doric's Waypoint"
+     ],
      "methods": []
     }
    ]
@@ -206,6 +298,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -222,6 +316,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -254,6 +350,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -286,6 +392,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -318,6 +434,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch",
+      "Kryta"
+     ],
+     "pointers": [
+      "Cornucopian Fields Waypoint",
+      "Durmand Priory Waypoint",
+      "Archen Foreland Waypoint"
+     ],
      "methods": [
       "vendor"
      ]
@@ -348,6 +474,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -365,6 +495,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -402,6 +534,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Remanda Saltmarsh",
+      "Kryta",
+      "Bloodtide Coast"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": []
     },
     {
@@ -418,6 +560,11 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Maguuma Jungle",
+      "Caledon Forest"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -436,6 +583,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Cathedral of Silence",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Murdered Dreams Waypoint",
+      "Anchorage Waypoint",
+      "Shipwreck Rock Waypoint",
+      "Doric's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -454,6 +611,13 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Cursed Shore",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -482,6 +646,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Whisper Bay",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -500,6 +672,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Straits of Devastation",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -518,6 +699,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Shark's Teeth Archipelago",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Lone Post Waypoint",
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -536,6 +727,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Shattered Ice Floe",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Ice Floe Waypoint",
+      "Slough of Despond Waypoint"
+     ],
      "methods": []
     },
     {
@@ -566,6 +765,19 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Kryta",
+      "Merchantman's Strait",
+      "Bloodtide Coast",
+      "Moriarity's Hold",
+      "Remanda Saltmarsh"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint",
+      "Remanda Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -586,6 +798,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Bloodtide Coast",
+      "Kryta"
+     ],
+     "pointers": [
+      "Bloodcoast Ward Waypoint",
+      "Archen Foreland Waypoint",
+      "Demon's Maw Waypoint"
+     ],
      "methods": []
     },
     {
@@ -623,6 +844,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Sparkfly Fen",
+      "Maguuma Jungle",
+      "Fort Cadence",
+      "Ocean's Gullet"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -664,6 +896,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Leeshore Gauntlet",
+      "Maguuma Jungle",
+      "Karinn's Passage"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": []
     },
     {
@@ -693,6 +935,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Strait of Malediction",
+      "Ruins of Orr",
+      "Straits of Devastation"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -712,6 +964,17 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Strait of Malediction",
+      "Ruins of Orr",
+      "Tyria (world)",
+      "Straits of Devastation"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": [
       "dungeon",
       "chest"
@@ -735,6 +998,18 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Straits of Devastation",
+      "Ruins of Orr",
+      "Shark's Teeth Archipelago",
+      "Terzetto Bay"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint",
+      "Vesper Bell Waypoint"
+     ],
      "methods": []
     },
     {
@@ -790,6 +1065,19 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Straits of Devastation",
+      "Ruins of Orr",
+      "Strait of Sacrilege",
+      "Terzetto Bay",
+      "Shark's Teeth Archipelago",
+      "Strait of Malediction"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -822,6 +1110,17 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Terzetto Bay",
+      "Ruins of Orr",
+      "Tyria (world)"
+     ],
+     "pointers": [
+      "Vesper Bell Waypoint",
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -852,6 +1151,14 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Midwater Hollows",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": [
       "chest"
      ]
@@ -873,6 +1180,18 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Whisper Bay",
+      "Ruins of Orr",
+      "Malchor's Leap"
+     ],
+     "pointers": [
+      "Murmur Waypoint",
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint",
+      "Tempest Waypoint",
+      "Union Waypoint"
+     ],
      "methods": []
     },
     {
@@ -891,6 +1210,14 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -911,6 +1238,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Drowned Brine",
+      "Ruins of Orr",
+      "Malchor's Leap"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -943,6 +1279,18 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Drowned Brine",
+      "Malchor's Leap",
+      "Ruins of Orr",
+      "Eastern Divinity Dam",
+      "Rata Novus",
+      "Bastion of the Celestial"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -972,6 +1320,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Malchor's Leap",
+      "Ruins of Orr",
+      "Drowned Brine"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1000,6 +1357,15 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Cursed Shore",
+      "Ruins of Orr",
+      "Mausollus Sea"
+     ],
+     "pointers": [
+      "Doric's Waypoint",
+      "Shipwreck Rock Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1018,6 +1384,17 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Sunken Droknah",
+      "Mount Maelstrom",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Old Sledge Site Waypoint",
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1037,6 +1414,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Mount Maelstrom",
+      "Maguuma Jungle",
+      "Benthic Kelp Beds"
+     ],
+     "pointers": [
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1065,6 +1452,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1082,6 +1473,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

@@ -1,6 +1,6 @@
 {
  "weapon": "Frostfang",
- "generatedAt": "2026-12-12T16:53:36.287Z",
+ "generatedAt": "2026-12-12T18:28:36.786Z",
  "collections": [
   {
    "achievementId": 2478,
@@ -33,6 +33,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -59,6 +63,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Maelstrom's Bile"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -95,6 +103,16 @@
        "how": null
       }
      ],
+     "areas": [
+      "Kessex Hills",
+      "Kryta",
+      "Cereboth Canyon"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -125,6 +143,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -151,6 +173,13 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Claw's Roost",
+      "Earthshake Basin",
+      "Frostwalk Tundra",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -186,6 +215,12 @@
        "how": null
       }
      ],
+     "areas": [
+      "Frostgorge Sound",
+      "Shiverpeak Mountains",
+      "Drakkar Spurs"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -214,6 +249,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -250,6 +289,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "The Silverwastes",
+      "Maguuma Wastes"
+     ],
+     "pointers": [],
      "methods": [
       "event"
      ]
@@ -280,6 +324,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Blighted Depths",
+      "Heart of Maguuma"
+     ],
+     "pointers": [
+      "Wanderer's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -308,6 +359,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -344,6 +399,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Lowland Burns",
+      "Ascalon"
+     ],
+     "pointers": [
+      "Rosko's Campsite Waypoint",
+      "Hellion Waypoint",
+      "Duskrend Overlook Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -374,6 +438,16 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Iron Marches",
+      "Ascalon",
+      "Lake Desolann"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
+     ],
      "methods": []
     },
     {
@@ -402,6 +476,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -449,6 +527,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Splintered Coast",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint",
+      "Brooloonu Waypoint"
+     ],
      "methods": [
       "event"
      ]
@@ -479,6 +567,13 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "The Narthex",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Doric's Waypoint"
+     ],
      "methods": []
     }
    ]
@@ -500,6 +595,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -514,6 +611,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -528,6 +627,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -544,6 +645,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": []
     },
     {
@@ -558,6 +661,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -588,6 +693,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -618,6 +727,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -648,6 +761,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -678,6 +795,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -708,6 +829,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "vendor"
      ]
@@ -738,6 +863,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -755,6 +884,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]
@@ -811,6 +942,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Trader's Forum",
+      "Lion's Arch"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -847,6 +983,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Dry Top",
+      "Maguuma Wastes",
+      "Uplands Oasis"
+     ],
+     "pointers": [
+      "Vine Bridge Waypoint"
+     ],
      "methods": []
     },
     {
@@ -870,6 +1014,20 @@
        "name": "Glacial Imbued Jar",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Dierdre's Steps",
+      "Mount Maelstrom",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Criterion Waypoint",
+      "Avernan Waypoint",
+      "Oxbow Isle Waypoint",
+      "Darkweather Waypoint",
+      "Thorn Pass Waypoint",
+      "Talus Waypoint",
+      "Ashen Waypoint"
      ],
      "methods": [
       "jumping puzzle"
@@ -896,6 +1054,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Mount Maelstrom"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -929,6 +1091,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Caledon Forest",
+      "Maguuma Jungle",
+      "Ogham Wilds"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -962,6 +1130,17 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Stonebore Vaults",
+      "Kryta",
+      "Gendarran Fields"
+     ],
+     "pointers": [
+      "Traveler's Dale Waypoint",
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": []
     },
     {
@@ -987,6 +1166,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Ascalon",
+      "Fireheart Rise"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1010,6 +1197,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Sparkfly Fen",
+      "Maguuma Jungle"
+     ],
+     "pointers": [
+      "Govoran Waypoint",
+      "Bramble Pass Waypoint",
+      "Whisperwill Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1032,6 +1228,15 @@
        "name": "Glacial Imbued Jar",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Straits of Devastation",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Murkvale Waypoint",
+      "Brackwater Waypoint",
+      "Pagga's Waypoint"
      ],
      "methods": []
     },
@@ -1066,6 +1271,14 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Valley of Lyss",
+      "Ruins of Orr"
+     ],
+     "pointers": [
+      "Sentry Waypoint",
+      "Pursuit Pass Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1087,6 +1300,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Kryta",
+      "Southsun Cove"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1109,6 +1327,15 @@
        "name": "Glacial Imbued Jar",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Kessex Hills",
+      "Kryta"
+     ],
+     "pointers": [
+      "Claypool Waypoint",
+      "Kraitbane Haven Waypoint",
+      "Wendon Waypoint"
      ],
      "methods": []
     },
@@ -1133,6 +1360,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Brisban Wildlands",
+      "Maguuma Jungle"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1166,6 +1398,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Gladefall Run",
+      "Ascalon",
+      "Iron Marches"
+     ],
+     "pointers": [
+      "Ascalon City Waypoint",
+      "Kindling Waypoint",
+      "Sati Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1198,6 +1440,14 @@
        "name": "Glacial Imbued Jar",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "False River Valley",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
      ],
      "methods": []
     },
@@ -1233,6 +1483,15 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Lornar's Pass",
+      "Shiverpeak Mountains",
+      "Frostgate Falls"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1266,6 +1525,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Snowden Drifts",
+      "Shiverpeak Mountains",
+      "Darkhoof Heights"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1324,6 +1589,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Frusenfell Creek",
+      "Dragon's Teeth Hot Springs",
+      "Snowblind Fractal",
+      "Shiverpeak Mountains",
+      "Wayfarer Foothills"
+     ],
+     "pointers": [
+      "Krennak's Homestead Waypoint"
+     ],
      "methods": [
       "event",
       "chest"
@@ -1360,6 +1635,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Highpeaks",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1394,6 +1674,12 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Groznev Delve",
+      "Frostgorge Sound",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1427,6 +1713,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Mountain's Tail",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1449,6 +1740,13 @@
        "name": "Glacial Imbued Jar",
        "how": "craft"
       }
+     ],
+     "areas": [
+      "Dredgehaunt Cliffs",
+      "Shiverpeak Mountains"
+     ],
+     "pointers": [
+      "1343"
      ],
      "methods": [
       "jumping puzzle"
@@ -1478,6 +1776,16 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Timberline Falls",
+      "Shiverpeak Mountains",
+      "Sector Zuhl"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1499,6 +1807,10 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -1523,6 +1835,11 @@
        "how": "craft"
       }
      ],
+     "areas": [
+      "Snowblind Fractal",
+      "Fractals of the Mists"
+     ],
+     "pointers": [],
      "methods": [
       "fractal",
       "event"
@@ -1548,6 +1865,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Shiverpeak Mountains",
+      "Frostgorge Sound",
+      "Snowden Drifts",
+      "Wayfarer Foothills"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1566,6 +1892,13 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Shiverpeak Mountains",
+      "Snowden Drifts"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1586,6 +1919,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Shiverpeak Mountains",
+      "Lornar's Pass"
+     ],
+     "pointers": [
+      "Cavern Waypoint",
+      "Lornar's Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1604,6 +1947,17 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Shiverpeak Mountains",
+      "Timberline Falls"
+     ],
+     "pointers": [
+      "Vanjir's Stead Waypoint",
+      "Broken Arrow Waypoint",
+      "Frostland Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1625,6 +1979,15 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Shiverpeak Mountains",
+      "Frostgorge Sound",
+      "Snowden Drifts",
+      "Wayfarer Foothills"
+     ],
+     "pointers": [],
      "methods": []
     },
     {
@@ -1645,6 +2008,16 @@
      ],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Ascalon",
+      "Fireheart Rise"
+     ],
+     "pointers": [
+      "Earthshake Waypoint",
+      "Bulwark Waypoint"
+     ],
      "methods": []
     },
     {
@@ -1663,6 +2036,17 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [
+      "Tyria",
+      "The Mists",
+      "Kryta",
+      "Gendarran Fields"
+     ],
+     "pointers": [
+      "Trader's Forum Waypoint",
+      "Commodore's Quarter Waypoint (Memory of Old Lion's Arch)",
+      "Guild Bluff Waypoint (Memory of Old Lion's Arch)"
+     ],
      "methods": []
     },
     {
@@ -1691,6 +2075,10 @@
       }
      ],
      "needs": [],
+     "areas": [
+      "Trader's Forum"
+     ],
+     "pointers": [],
      "methods": [
       "craft",
       "vendor"
@@ -1708,6 +2096,8 @@
      "places": [],
      "spots": [],
      "needs": [],
+     "areas": [],
+     "pointers": [],
      "methods": [
       "craft"
      ]

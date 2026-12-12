@@ -16,7 +16,7 @@
 //
 // Input weapons: [{ weapon, collections: [{ achievementId, part, steps: [
 //   { bit, name, target, needs: [{ name, how }], verb, extra } ] }] }], holding only
-// the steps still to do. `places` maps a target to { area, waypoint }.
+// the steps still to do. `places` maps a target to { area, waypoint, code }.
 
 export const ROMAN = ["", "I", "II", "III", "IV"];
 
@@ -378,6 +378,7 @@ export function plan(weapons, places, { runs = 600, tripTries = 8, started = new
         target: base(v.target),
         returnVisit: v.target !== base(v.target),
         waypoint: places[base(v.target)].waypoint,
+        code: places[base(v.target)].code,
         bring: carry(weapons, v),
         serves: v.serves,
         steps: coveredSteps(weapons, v),

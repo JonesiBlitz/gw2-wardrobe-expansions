@@ -586,3 +586,8 @@ footer a:hover { color: var(--accent); opacity: 1; }
 .leg-craft summary { cursor: pointer; }
 .leg-craft ul { margin-top: 8px; }
 .leg-craft input { accent-color: var(--accent); cursor: pointer; }
+.leg-supply td:not(:first-child), .leg-supply th:not(:first-child) { text-align: right; white-space: nowrap; }
+.leg-short { color: var(--danger); font-weight: 600; }
+.leg-ok { color: var(--success); font-weight: 600; }
+.leg-code { display: block; margin-top: 3px; padding: 1px 6px; font: 12px ui-monospace, Consolas, monospace; color: var(--text-muted); background: var(--bg-inset); border: 1px solid var(--border); border-radius: 5px; cursor: pointer; user-select: all; }
+.leg-code:hover { border-color: var(--accent); color: var(--text); }

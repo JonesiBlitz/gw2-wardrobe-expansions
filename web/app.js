@@ -508,7 +508,8 @@
         }),
       ]);
       state.unlocked = {};
-      for (const [kind, ids] of results) if (ids) state.unlocked[kind] = new Set(ids);
+      // finishers come back as {id, permanent, quantity} objects, the rest as plain ids
+      for (const [kind, ids] of results) if (ids) state.unlocked[kind] = new Set(ids.map((e) => (e && typeof e === "object" ? e.id : e)));
       state.visible = PAGE_SIZE;
 
       const who = account && account.name ? ` as ${account.name}` : "";

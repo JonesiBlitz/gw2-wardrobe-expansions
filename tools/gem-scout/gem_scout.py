@@ -106,6 +106,13 @@ def save_config(cfg: dict) -> None:
 
 
 # ── ownership (account API) ──────────────────────────────────────────────────
+def id_set(entries) -> set[int]:
+    """Account endpoints return plain ids, except finishers which return
+    {"id": ..., "permanent": ..., "quantity": ...} objects."""
+    return {e["id"] if isinstance(e, dict) else e for e in entries}
+
+
+
 def fetch_ownership(api_key: str) -> dict:
     """{kind: set(ids)} for every wardrobe kind the key can read."""
     owned: dict[str, list[int]] = {}
@@ -125,7 +132,7 @@ class Catalogue:
     def __init__(self, data: dict, ownership: dict | None, user: dict):
         self.products = {norm(p["item"]): p for p in data.get("products", [])}
         self.entities = {f"{e['kind']}:{e['id']}": e for e in data.get("entities", [])}
-        self.owned = {k: set(v) for k, v in (ownership or {}).items()} if ownership else None
+        self.owned = {k: id_set(v) for k, v in (ownership or {}).items()} if ownership else None
         self.user_status = {norm(i["name"]): bool(i["owned"]) for i in user.get("items", [])}
         self.ignore = {norm(x) for x in user.get("ignore", [])}
         self.names = list(self.products.keys()) + [n for n in self.user_status if n not in self.products]

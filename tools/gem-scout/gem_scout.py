@@ -323,12 +323,13 @@ def virtual_screen() -> tuple[int, int, int, int]:
 
 def hotkey_thread(out: "queue.Queue[str]", stop: threading.Event) -> None:
     """Global hotkeys (Ctrl+Alt+...) via RegisterHotKey on a private message loop."""
-    mods = MOD_CONTROL | MOD_ALT | MOD_NOREPEAT
+    mods = MOD_CONTROL | MOD_ALT | MOD_NOREPEAT  # one-shot actions: ignore key auto-repeat
     table = {1: ("toggle", mods, VK["S"]), 2: ("outline", mods, VK["O"]), 3: ("ownership", mods, VK["R"]), 4: ("snap", mods, VK["G"])}
+    hold = MOD_CONTROL | MOD_ALT  # move/resize: no NOREPEAT, so holding the key keeps going
     i = 10
     for name in ("LEFT", "UP", "RIGHT", "DOWN"):
-        table[i] = (f"move:{name.lower()}", mods, VK[name])
-        table[i + 1] = (f"size:{name.lower()}", mods | MOD_SHIFT, VK[name])
+        table[i] = (f"move:{name.lower()}", hold, VK[name])
+        table[i + 1] = (f"size:{name.lower()}", hold | MOD_SHIFT, VK[name])
         i += 2
     for hk_id, (_, m, vk) in table.items():
         user32.RegisterHotKey(None, hk_id, m, vk)
@@ -523,6 +524,8 @@ class App:
 
     def adjust_region(self, action: str):
         kind, _, direction = action.partition(":")
+        # Same distance per key press or repeat, so holding the key moves at a steady speed.
+        now = time.time()
         step = 10
         dx = {"left": -step, "right": step}.get(direction, 0)
         dy = {"up": -step, "down": step}.get(direction, 0)
@@ -533,8 +536,9 @@ class App:
         else:
             r["w"] = max(320, r["w"] + dx)
             r["h"] = max(240, r["h"] + dy)
-        save_config(self.cfg)
-        self.show_outline, self.outline_until = True, time.time() + 6
+        self.cfg["region"] = clamp_region(r)
+        self._save_due = now + 0.5  # written once the key is released, not on every repeat
+        self.show_outline, self.outline_until = True, now + 6
         self.update_status()
 
     # --- scanning thread ---------------------------------------------------
@@ -579,8 +583,11 @@ class App:
         if latest is not None:
             self.latest = latest
             self.on_results(latest)
+        if getattr(self, "_save_due", 0) and time.time() >= self._save_due:
+            self._save_due = 0
+            save_config(self.cfg)
         self.draw()
-        self.root.after(120, self.tick)
+        self.root.after(40 if self.show_outline or time.time() < self.outline_until else 120, self.tick)
 
     def on_results(self, hits: list[dict]):
         now = time.time()

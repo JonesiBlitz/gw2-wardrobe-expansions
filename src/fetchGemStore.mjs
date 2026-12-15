@@ -33,6 +33,11 @@ const SECTIONS = new Set(["Style", "Toys"]);
 const AVAIL_RANK = { available: 0, unavailable: 1, historical: 2 };
 const MOUNT_NAMES = { raptor: "Raptor", springer: "Springer", skimmer: "Skimmer", jackal: "Jackal", griffon: "Griffon", roller_beetle: "Roller Beetle", warclaw: "Warclaw", skyscale: "Skyscale", siege_turtle: "Siege Turtle", skiff: "Skiff" };
 
+// Skinless placeholder items that come in bundles but aren't worth tracking. Backpack
+// Straps lets you wear a back skin without owning a backpack, and never shows as
+// unlocked, so counting it would leave every bundle containing it "partly owned".
+const IGNORED = new Set(["skin:2327"]); // Backpack Straps
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const chunks = (a, n) => {
   const out = [];
@@ -151,7 +156,9 @@ function buildResolver({ itemsByName, ents, minis, skins }) {
     const variants = [...new Set([rawName, rawName.replace(/\s*\([^)]*\)\s*$/, "")])];
     for (const name of variants) {
       const out = new Map();
-      const put = (kind, id) => out.set(`${kind}:${id}`, { kind, id });
+      const put = (kind, id) => {
+        if (!IGNORED.has(`${kind}:${id}`)) out.set(`${kind}:${id}`, { kind, id });
+      };
       for (const it of itemsByName.get(name) ?? []) {
         for (const u of unlockItem.get(it.id) ?? []) put(u.kind, u.id);
         for (const s of it.skins ?? []) if (skinIds.has(s)) put("skin", s);

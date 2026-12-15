@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:04:28.471Z",
+  "generatedAt": "2026-12-15T22:31:03.873Z",
   "note": "Availability comes from the wiki's hand-maintained Gem Store data pages; treat 'available' as 'listed as available'.",
   "products": [
     {
@@ -444,7 +444,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:11143",
         "skin:11150",
         "skin:11158",
@@ -1355,7 +1354,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:6003"
       ],
       "listings": [
@@ -1747,7 +1745,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:11996",
         "glider:131"
       ],
@@ -2571,8 +2568,7 @@
       "bundle": true,
       "entities": [
         "mini:342",
-        "skin:6431",
-        "skin:2327"
+        "skin:6431"
       ],
       "listings": [
         {
@@ -2874,7 +2870,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:11936",
         "skin:11956",
         "skin:11977",
@@ -5020,7 +5015,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:7000"
       ],
       "listings": [
@@ -6080,7 +6074,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:14063",
         "skin:14068"
       ],
@@ -6637,7 +6630,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:111",
         "skin:10805"
       ],
@@ -7147,7 +7139,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:117",
         "skin:10912"
       ],
@@ -7402,7 +7393,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:15",
         "skin:8627"
       ],
@@ -7969,7 +7959,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:11418",
         "skin:11419",
         "skin:11431",
@@ -8368,7 +8357,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:5878"
       ],
       "listings": [
@@ -8931,8 +8919,7 @@
       "bundle": true,
       "entities": [
         "skin:11246",
-        "glider:120",
-        "skin:2327"
+        "glider:120"
       ],
       "listings": [
         {
@@ -8962,7 +8949,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:110",
         "skin:10503"
       ],
@@ -9241,8 +9227,7 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2371",
-        "skin:2327"
+        "skin:2371"
       ],
       "listings": [
         {
@@ -10137,7 +10122,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "outfit:51",
         "glider:45",
         "skin:7285"
@@ -10182,7 +10166,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:153",
         "skin:13807",
         "novelty:381"
@@ -11224,7 +11207,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:10156",
         "skin:10161",
         "skin:10159"
@@ -11793,8 +11775,7 @@
       "entities": [
         "skin:12644",
         "skin:12639",
-        "skin:12630",
-        "skin:2327"
+        "skin:12630"
       ],
       "listings": [
         {
@@ -12396,7 +12377,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:13790",
         "glider:152"
       ],
@@ -12689,7 +12669,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "outfit:40",
         "glider:25",
         "mailcarrier:2"
@@ -12824,7 +12803,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:8647",
         "glider:69"
       ],
@@ -14668,7 +14646,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:5654"
       ],
       "listings": [
@@ -14961,7 +14938,6 @@
       "bundle": true,
       "entities": [
         "skin:6965",
-        "skin:2327",
         "glider:30",
         "outfit:42",
         "novelty:27"
@@ -15034,7 +15010,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:114",
         "skin:10888"
       ],
@@ -15379,8 +15354,7 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2363",
-        "skin:2327"
+        "skin:2363"
       ],
       "listings": [
         {
@@ -15430,8 +15404,7 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:1048",
-        "skin:2327"
+        "skin:1048"
       ],
       "listings": [
         {
@@ -16052,8 +16025,7 @@
       "bundle": true,
       "entities": [
         "outfit:47",
-        "skin:3737",
-        "skin:2327"
+        "skin:3737"
       ],
       "listings": [
         {
@@ -16081,7 +16053,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:2369"
       ],
       "listings": [
@@ -16496,7 +16467,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:133",
         "skin:12103"
       ],
@@ -16612,8 +16582,7 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:10816",
-        "skin:2327"
+        "skin:10816"
       ],
       "listings": [
         {
@@ -16872,7 +16841,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:147",
         "skin:13197"
       ],
@@ -17048,7 +17016,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:9474",
         "glider:90"
       ],
@@ -17625,8 +17592,7 @@
       "entities": [
         "outfit:41",
         "mini:294",
-        "skin:7047",
-        "skin:2327"
+        "skin:7047"
       ],
       "listings": [
         {
@@ -17640,7 +17606,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "glider:89",
         "skin:9450"
       ],
@@ -17941,7 +17906,6 @@
       "subsection": "Style combos",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:13208",
         "skin:13213",
         "skin:13226",
@@ -18182,7 +18146,6 @@
       "subsection": "Armor skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:13109",
         "skin:13126",
         "skin:13132",
@@ -18291,8 +18254,7 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2372",
-        "skin:2327"
+        "skin:2372"
       ],
       "listings": [
         {
@@ -18414,7 +18376,6 @@
       "subsection": "Back item skins",
       "bundle": true,
       "entities": [
-        "skin:2327",
         "skin:6035"
       ],
       "listings": [
@@ -19983,62 +19944,6 @@
       "type": "Armor",
       "rarity": "Basic",
       "weight_class": "Medium"
-    },
-    {
-      "kind": "skin",
-      "id": 2327,
-      "availability": "available",
-      "cost": 240,
-      "bundleOnly": true,
-      "sources": [
-        {
-          "product": "Battlelord's Cape Hood Combo",
-          "availability": "available",
-          "cost": 600,
-          "bundle": true,
-          "subsection": "Back item skins"
-        },
-        {
-          "product": "Daydreamer's Wings Backpack Set",
-          "availability": "available",
-          "cost": 500,
-          "bundle": true,
-          "subsection": "Back item skins"
-        },
-        {
-          "product": "Elegant Noble's Glider Combo",
-          "availability": "available",
-          "cost": 700,
-          "bundle": true,
-          "subsection": "Style combos"
-        },
-        {
-          "product": "Ghoul Backpack and Mini Set",
-          "availability": "available",
-          "cost": 480,
-          "bundle": true,
-          "subsection": "Toy combos"
-        },
-        {
-          "product": "Ghoul Backpack and Mini Set",
-          "availability": "unavailable",
-          "cost": 360,
-          "bundle": true,
-          "subsection": "Toy combos"
-        },
-        {
-          "product": "Heretical Scholar's Cape and Hood Combo",
-          "availability": "available",
-          "cost": 500,
-          "bundle": true,
-          "subsection": "Style combos"
-        }
-      ],
-      "name": "Backpack Straps",
-      "icon": "https://render.guildwars2.com/file/BECDA349B3A9D13BA312452C33E4EF21492CB2EB/543792.png",
-      "type": "Back",
-      "rarity": "Basic",
-      "weight_class": null
     },
     {
       "kind": "skin",

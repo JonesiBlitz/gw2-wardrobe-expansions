@@ -306,6 +306,9 @@ could still buy, instead of searching several tools. It is **not** a live view o
 4. Keeps the best availability per item (available > off sale/seasonal > discontinued) and the
    cheapest gem price.
 
+Backpack Straps (the skinless placeholder that lets you wear a back skin without a backpack) is
+deliberately ignored, so bundles containing it aren't stuck on "partly owned".
+
 Caveats: availability is **hand-maintained by wiki editors**, so "listed available" means the
 wiki says so - confirm in-game. Emotes are included (the API only lists the older ones; the newer tomes are tagged
 **Ownership not in API** because they can't be checked against your account). Homestead packs,

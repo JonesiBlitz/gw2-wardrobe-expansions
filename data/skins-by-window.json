@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:05:04.577Z",
+  "generatedAt": "2026-12-15T22:31:09.581Z",
   "totalSkins": 10808,
   "totalMinis": 962,
   "totalNovelties": 281,
@@ -199259,7 +199259,7 @@
       "event": true,
       "group": "festival",
       "note": "Every wardrobe item the wiki lists as sold in the Gem Store (skins, outfits, mount skins, gliders, finishers, minis, novelties). Use the Gem Store filter with Locked only to see what you could still buy. Availability comes from hand-maintained wiki data: \"listed available\" means the wiki says it's on sale, not that it was just checked - confirm in-game.",
-      "count": 2205,
+      "count": 2204,
       "skins": [
         {
           "id": 1180,
@@ -202008,24 +202008,6 @@
           ],
           "gems": 2000,
           "gemTip": "The wiki's Gem Store data says this is discontinued (hand-maintained, not live). Sold as: Skyscale Ascension Mounts Pack (2,000 gems, bundle)"
-        },
-        {
-          "id": 2327,
-          "name": "Backpack Straps",
-          "icon": "https://render.guildwars2.com/file/BECDA349B3A9D13BA312452C33E4EF21492CB2EB/543792.png",
-          "kind": "skin",
-          "type": "Back",
-          "rarity": "Basic",
-          "weight_class": null,
-          "source": "gemstore",
-          "sourceLabel": "Gem Store: listed as available",
-          "wikiFirstSeen": null,
-          "acq": [
-            "gem-available",
-            "gem-bundle"
-          ],
-          "gems": 240,
-          "gemTip": "The wiki's Gem Store data says this is listed as available (hand-maintained, not live). Sold as: Battlelord's Cape Hood Combo (600 gems, bundle); Daydreamer's Wings Backpack Set (500 gems, bundle); Elegant Noble's Glider Combo (700 gems, bundle)"
         },
         {
           "id": 50,

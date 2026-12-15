@@ -60,6 +60,8 @@ you own.
 The window needs to be visible: use **Windowed Fullscreen** or **Windowed** in the game
 (exclusive fullscreen usually can't be overlaid or captured).
 
+The overlay is a window exactly the size of the scan region, so it follows the game window on any monitor. By default the region is the whole game window; to scan faster you can shrink it around just the Gem Store window with `Ctrl+Alt+Shift+Arrows` and move it with `Ctrl+Alt+Arrows`. The overlay is hidden from screen capture so it never reads its own boxes; set `GEM_SCOUT_VISIBLE=1` to disable that when debugging with a screenshot tool.
+
 ## Tuning against a screenshot
 
 ```powershell

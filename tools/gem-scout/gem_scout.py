@@ -286,7 +286,7 @@ def make_click_through(root, exclude_from_capture: bool = True) -> bool:
     user32.SetWindowLongW(hwnd, GWL_EXSTYLE, style | WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_TOOLWINDOW)
     ok = False
     if exclude_from_capture:
-        ok = bool(user32.SetWindowDisplayAffinity(hwnd, WDA_EXCLUDEFROMCAPTURE))
+        ok = bool(user32.SetWindowDisplayAffinity(hwnd, WDA_EXCLUDEFROMCAPTURE)) if not os.environ.get("GEM_SCOUT_VISIBLE") else False
     return ok
 
 
@@ -372,17 +372,20 @@ class App:
         self.results: "queue.Queue[list[dict]]" = queue.Queue()
         self.stop = threading.Event()
 
-        vx, vy, vw, vh = virtual_screen()
-        self.vx, self.vy = vx, vy
+        # The overlay is a window exactly the size of the scan region (not one giant
+        # window over every monitor, which Windows doesn't reliably honour). Canvas
+        # coordinates are therefore region-relative.
         self.root = tk.Tk()
         self.root.title("Gem Scout overlay")
         self.root.overrideredirect(True)
         self.root.attributes("-topmost", True)
-        self.root.geometry(f"{vw}x{vh}{vx:+d}{vy:+d}")
         self.root.configure(bg="#010101")
         self.root.attributes("-transparentcolor", "#010101")
-        self.canvas = tk.Canvas(self.root, width=vw, height=vh, bg="#010101", highlightthickness=0)
-        self.canvas.pack()
+        self.canvas = tk.Canvas(self.root, width=10, height=10, bg="#010101", highlightthickness=0)
+        self.canvas.pack(fill="both", expand=True)
+        self.overlay_geometry = None
+        self.cfg["region"] = clamp_region(self.cfg["region"])
+        self.apply_overlay()
         self.capture_hidden = make_click_through(self.root)
 
         self.build_panel()
@@ -496,6 +499,15 @@ class App:
         save_json(USER_FILE, self.user)
         self.cat = Catalogue(self.data, self.ownership, self.user)
 
+    def apply_overlay(self):
+        """Move/resize the overlay window onto the scan region if it changed."""
+        r = self.cfg["region"]
+        geo = f"{r['w']}x{r['h']}{r['x']:+d}{r['y']:+d}"
+        if geo != self.overlay_geometry:
+            self.root.geometry(geo)
+            self.canvas.config(width=r["w"], height=r["h"])
+            self.overlay_geometry = geo
+
     def snap_to_game(self, quiet: bool = False) -> bool:
         region = find_game_region()
         if not region:
@@ -595,19 +607,18 @@ class App:
 
     def draw(self):
         c = self.canvas
+        self.apply_overlay()
         c.delete("all")
-        ox, oy = -self.vx, -self.vy
         r = self.cfg["region"]
         if self.show_outline or time.time() < self.outline_until and not self.scanning:
-            x0, y0 = r["x"] + ox, r["y"] + oy
-            c.create_rectangle(x0, y0, x0 + r["w"], y0 + r["h"], outline="#ff2020", width=4)
-            c.create_text(x0 + 10, y0 - 14, anchor="sw", fill="#ff5050", font=("Segoe UI", 11, "bold"),
-                          text="Gem Scout: place the Gem Store window inside this box - Ctrl+Alt+arrows move, +Shift resize, Ctrl+Alt+S scan")
+            c.create_rectangle(3, 3, r["w"] - 3, r["h"] - 3, outline="#ff2020", width=6)
+            c.create_text(20, 20, anchor="nw", fill="#ff5050", font=("Segoe UI", 16, "bold"),
+                          text="Gem Scout: Gem Store window goes inside this box\nCtrl+Alt+G snap to game   Ctrl+Alt+arrows move   +Shift resize   Ctrl+Alt+S scan")
         for h in self.latest:
             if h["status"] == "owned":
                 continue
             colour = STATUS_COLOURS[h["status"]]
-            x, y = h["sx"] + ox, h["sy"] + oy
+            x, y = h["x"], h["y"]
             pad = 5
             c.create_rectangle(x - pad, y - pad, x + h["w"] + pad, y + h["h"] + pad, outline=colour, width=3)
             c.create_text(x - pad, y - pad - 2, anchor="sw", fill=colour, font=("Segoe UI", 9, "bold"), text=STATUS_LABEL[h["status"]])

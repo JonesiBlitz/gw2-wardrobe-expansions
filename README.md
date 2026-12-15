@@ -307,8 +307,9 @@ could still buy, instead of searching several tools. It is **not** a live view o
    cheapest gem price.
 
 Caveats: availability is **hand-maintained by wiki editors**, so "listed available" means the
-wiki says so - confirm in-game. Emote tomes, homestead packs, skiff skins and jade bot skins
-aren't wardrobe items in the API and are left out (see `unresolved` in `gemstore.json`). The first
+wiki says so - confirm in-game. Emotes are included (the API only lists the older ones; the newer tomes are tagged
+**Ownership not in API** because they can't be checked against your account). Homestead packs,
+skiff skins and jade bot skins aren't wardrobe items in the API and are left out (see `unresolved` in `gemstore.json`). The first
 run downloads the whole API item list (~75k items, cached in the git-ignored `data/.cache/`).
 The account sync now also reads outfits, gliders, mount skins, finishers and mail carriers.
 

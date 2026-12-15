@@ -154,9 +154,10 @@ async function main() {
         source: "gemstore",
         sourceLabel: `Gem Store: ${AVAIL_TEXT[e.availability]}`,
         wikiFirstSeen: null,
-        acq: [`gem-${e.availability}`, ...(e.bundleOnly ? ["gem-bundle"] : [])],
+        acq: [`gem-${e.availability}`, ...(e.bundleOnly ? ["gem-bundle"] : []), ...(e.unverified ? ["gem-unverified"] : [])],
         gems: e.cost,
-        gemTip: `The wiki's Gem Store data lists this as ${AVAIL_TEXT[e.availability]} (hand-maintained, not live). Sold as: ${sold}`,
+        unverified: e.unverified || undefined,
+        gemTip: `The wiki's Gem Store data says this is ${AVAIL_TEXT[e.availability]} (hand-maintained, not live). Sold as: ${sold}`,
       };
     });
     items.sort((a, b) => a.name.localeCompare(b.name));

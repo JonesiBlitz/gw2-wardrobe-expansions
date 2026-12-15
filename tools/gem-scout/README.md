@@ -21,6 +21,7 @@ and do I own it?" hunt when the store refreshes.
 | green **NEED** | in the store catalogue and you don't have it |
 | orange **PARTLY OWNED** | some of what it unlocks you have (e.g. one weight of a skin set, part of a bundle) |
 | blue *in store* | known product, but no ownership data loaded (no API key) |
+| purple **CHECK** | an emote tome the GW2 API doesn't know about, so ownership can't be checked: mark it with **I have it** once, or it turns *owned* automatically if your account's emote list includes it |
 | yellow *unrecognised* | looks like an item name with a price next to it, but isn't in the catalogue |
 | grey / no box | you own it |
 
@@ -78,7 +79,11 @@ controls how forgiving the fuzzy matching is; `interval_ms` is the scan interval
   shows as *unrecognised* until the next `npm run fetch:gemstore` (or you add it manually).
 - Some products unlock several things (a skin in light/medium/heavy, bundles). Those show as
   *partly owned* until you have every piece.
-- Skiff skins, jade bot skins, emotes and homestead packs aren't in the wardrobe API, so they
-  can only be recognised from the catalogue's product names, not checked for ownership.
+- Emotes: the API only lists the older ones (e.g. the "How to Dance" book), and those are checked
+  against your account normally. The newer tomes (/BloodstoneBoogie, /Breakdance, ... and the pose
+  packs) aren't in the API, so they show as **CHECK** until you mark them yourself (or until your
+  account's emote list includes them). Press `Ctrl+Alt+R` once so emote ownership is loaded.
+- Skiff skins, jade bot skins and homestead packs aren't in the wardrobe API, so they can only be
+  recognised from the catalogue's product names, not checked for ownership.
 - OCR is good on clean UI text but not perfect; tiny or low-contrast text can be misread.
   This was tested against rendered images, not yet against the live game window.

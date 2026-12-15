@@ -65,6 +65,7 @@ ACCOUNT_ENDPOINTS = {
     "mountskin": "mounts/skins",
     "finisher": "finishers",
     "mailcarrier": "mailcarriers",
+    "emote": "emotes",
 }
 
 PRICE_RE = re.compile(r"^\d{1,3}(?:[,.]\d{3})*$|^\d{2,5}$")
@@ -106,10 +107,12 @@ def save_config(cfg: dict) -> None:
 
 
 # ── ownership (account API) ──────────────────────────────────────────────────
-def id_set(entries) -> set[int]:
+def id_set(entries) -> set:
     """Account endpoints return plain ids, except finishers which return
-    {"id": ..., "permanent": ..., "quantity": ...} objects."""
-    return {e["id"] if isinstance(e, dict) else e for e in entries}
+    {"id": ..., "permanent": ..., "quantity": ...} objects. Emote ids are strings
+    whose case may differ between endpoints, so those are lower-cased."""
+    ids = (e["id"] if isinstance(e, dict) else e for e in entries)
+    return {i.lower() if isinstance(i, str) else i for i in ids}
 
 
 
@@ -144,13 +147,21 @@ class Catalogue:
         product = self.products.get(key)
         if not product or not product["entities"] or self.owned is None:
             return "listed"
-        have = 0
+        have = unknown = 0
         for ek in product["entities"]:
             kind, _, ident = ek.partition(":")
-            if self.owned.get(kind) is not None and int(ident) in self.owned[kind]:
+            owned_set = self.owned.get(kind)
+            if owned_set is None:
+                return "listed"  # that unlock list couldn't be read, so we can't tell
+            if (ident.lower() if kind == "emote" else int(ident)) in owned_set:
                 have += 1
-        if have == len(product["entities"]):
+            elif self.entities.get(ek, {}).get("unverified"):
+                unknown += 1
+        total = len(product["entities"])
+        if have == total:
             return "owned"
+        if have == 0 and unknown == total:
+            return "check"  # not in the API at all: ownership can't be proven, mark it yourself
         return "partial" if have else "need"
 
     def display_name(self, key: str) -> str:
@@ -346,8 +357,8 @@ def hotkey_thread(out: "queue.Queue[str]", stop: threading.Event) -> None:
 
 
 # ── the app ──────────────────────────────────────────────────────────────────
-STATUS_COLOURS = {"need": "#2ee86a", "partial": "#ffa31a", "owned": "#6f6f6f", "listed": "#4fc3ff", "unrecognised": "#ffe14a"}
-STATUS_LABEL = {"need": "NEED", "partial": "PARTLY OWNED", "owned": "owned", "listed": "in store", "unrecognised": "unrecognised"}
+STATUS_COLOURS = {"need": "#2ee86a", "partial": "#ffa31a", "owned": "#6f6f6f", "listed": "#4fc3ff", "unrecognised": "#ffe14a", "check": "#c77dff"}
+STATUS_LABEL = {"need": "NEED", "partial": "PARTLY OWNED", "owned": "owned", "listed": "in store", "unrecognised": "unrecognised", "check": "CHECK - ownership unknown"}
 
 
 class App:
@@ -600,12 +611,12 @@ class App:
                 self.seen_need[h["key"]] = now
         if new_need and self.cfg.get("beep", True):
             threading.Thread(target=lambda: __import__("winsound").Beep(1100, 140), daemon=True).start()
-        order = {"need": 0, "partial": 1, "unrecognised": 2, "listed": 3, "owned": 4}
+        order = {"need": 0, "partial": 1, "check": 2, "unrecognised": 3, "listed": 4, "owned": 5}
         self.shown = sorted(hits, key=lambda h: (order.get(h["status"], 9), h["name"]))
         self.listbox.delete(0, "end")
         for h in self.shown:
             self.listbox.insert("end", f"[{STATUS_LABEL[h['status']]}] {h['name']}")
-        seen = sorted({(h["name"]) for h in hits if h["status"] in ("need", "partial")} | set(self.seen_names()))
+        seen = sorted({(h["name"]) for h in hits if h["status"] in ("need", "partial", "check")} | set(self.seen_names()))
         self.seen_box.delete(0, "end")
         for n in seen:
             self.seen_box.insert("end", n)

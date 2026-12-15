@@ -126,14 +126,15 @@ async function loadItemIndex() {
 
 // ── 3. Resolver: product name -> unlockable entities ─────────────────────────
 function buildResolver({ itemsByName, ents, minis, skins }) {
-  const unlockItem = new Map();
-  for (const kind of ["outfit", "glider", "finisher", "mailcarrier", "novelty"]) {
-    for (const e of ents[kind]) for (const i of e.unlock_items ?? e.unlock_item ?? []) unlockItem.set(i, { kind, id: e.id });
+  const unlockItem = new Map(); // item id -> [{kind, id}] (one item can unlock several, e.g. a dance book)
+  const addUnlock = (item, v) => unlockItem.set(item, [...(unlockItem.get(item) ?? []), v]);
+  for (const kind of ["outfit", "glider", "finisher", "mailcarrier", "novelty", "emote"]) {
+    for (const e of ents[kind]) for (const i of e.unlock_items ?? e.unlock_item ?? []) addUnlock(i, { kind, id: e.id });
   }
-  for (const m of minis) if (m.item_id) unlockItem.set(m.item_id, { kind: "mini", id: m.id });
+  for (const m of minis) if (m.item_id) addUnlock(m.item_id, { kind: "mini", id: m.id });
 
   const entityByName = {};
-  for (const kind of ["outfit", "glider", "finisher", "mailcarrier", "novelty", "mountskin"]) {
+  for (const kind of ["outfit", "glider", "finisher", "mailcarrier", "novelty", "mountskin", "emote"]) {
     entityByName[kind] = new Map(ents[kind].map((e) => [e.name, e]));
   }
   entityByName.mini = new Map(minis.map((m) => [m.name, m]));
@@ -152,8 +153,7 @@ function buildResolver({ itemsByName, ents, minis, skins }) {
       const out = new Map();
       const put = (kind, id) => out.set(`${kind}:${id}`, { kind, id });
       for (const it of itemsByName.get(name) ?? []) {
-        const u = unlockItem.get(it.id);
-        if (u) put(u.kind, u.id);
+        for (const u of unlockItem.get(it.id) ?? []) put(u.kind, u.id);
         for (const s of it.skins ?? []) if (skinIds.has(s)) put("skin", s);
         if (["Back", "Weapon", "Armor"].includes(it.type) && skinIds.has(it.ds)) put("skin", it.ds);
       }
@@ -215,6 +215,11 @@ async function main() {
   for (const [kind, ep] of [["outfit", "outfits"], ["glider", "gliders"], ["finisher", "finishers"], ["mailcarrier", "mailcarriers"], ["novelty", "novelties"], ["mountskin", "mounts/skins"]]) {
     ents[kind] = await fetchAll(ep, await fetchJson(`${API}/${ep}`));
   }
+  // Emotes: only the older ones are in the API (id is a string like "geargrind").
+  ents.emote = (await fetchAll("emotes", await fetchJson(`${API}/emotes`))).map((e) => ({
+    ...e,
+    name: `/${String(e.commands?.[0] ?? e.id).replace(/^\//, "")}`,
+  }));
   const minis = await fetchAll("minis", await fetchJson(`${API}/minis`));
   const skins = JSON.parse(await readFile(path.join(DATA, "skins.json"), "utf8"));
   const resolve = buildResolver({ itemsByName, ents, minis, skins });
@@ -224,6 +229,7 @@ async function main() {
   const direct = new Map(names.map((n) => [n, resolve(n)]));
   const bundleNames = names.filter((n) => !direct.get(n).length);
   const bundles = await loadBundleContents(bundleNames);
+  const subsectionOf = new Map(entries.map((e) => [e.item, e.subsection]));
   const resolved = new Map(); // name -> { ents, bundle }
   const unresolved = [];
   for (const n of names) {
@@ -234,7 +240,13 @@ async function main() {
     const pieces = new Map();
     for (const part of bundles[n] ?? []) for (const e of resolve(part)) pieces.set(`${e.kind}:${e.id}`, e);
     if (pieces.size) resolved.set(n, { ents: [...pieces.values()], bundle: true });
-    else unresolved.push(n);
+    else if (/^emotes?$/i.test(subsectionOf.get(n) ?? "")) {
+      // An emote tome the API doesn't list. Keep it as an emote we can't verify
+      // ownership of automatically (the account emote list may still include it).
+      const slug = n.replace(/\bEmote Tome\b/i, "").replace(/[^a-z0-9]/gi, "").toLowerCase();
+      ents.emote.push({ id: slug, name: n.replace(/\s*Emote Tome\s*$/i, "").replace(/"/g, ""), unverified: true });
+      resolved.set(n, { ents: [{ kind: "emote", id: slug }], bundle: false });
+    } else unresolved.push(n);
   }
   console.log(`Resolved ${resolved.size} of ${names.length} product names (${[...resolved.values()].filter((r) => r.bundle).length} via bundle contents); ${unresolved.length} unresolved.`);
 
@@ -264,7 +276,7 @@ async function main() {
   // Attach display fields so the page build doesn't need the API.
   const byId = (list) => new Map(list.map((x) => [x.id, x]));
   const lookup = { skin: byId(skins), mini: byId(minis), ...Object.fromEntries(Object.entries(ents).map(([k, v]) => [k, byId(v)])) };
-  const KIND_TYPE = { mini: "Mini", novelty: "Novelty", outfit: "Outfit", glider: "Glider", mountskin: "Mount skin", finisher: "Finisher", mailcarrier: "Mail carrier" };
+  const KIND_TYPE = { mini: "Mini", novelty: "Novelty", outfit: "Outfit", glider: "Glider", mountskin: "Mount skin", finisher: "Finisher", mailcarrier: "Mail carrier", emote: "Emote" };
   for (const [key, p] of [...pool]) {
     const src = lookup[p.kind]?.get(p.id);
     if (!src) {
@@ -274,6 +286,7 @@ async function main() {
     p.name = src.name;
     p.icon = src.icon ?? null;
     p.type = p.kind === "skin" ? src.type : KIND_TYPE[p.kind];
+    if (src.unverified) p.unverified = true; // not in the API: ownership can't be checked automatically
     if (p.kind === "skin") {
       p.rarity = src.rarity ?? null;
       p.weight_class = src.details?.weight_class ?? null;

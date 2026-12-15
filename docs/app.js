@@ -43,6 +43,7 @@
     "gem-unavailable": "Gem Store: off sale, may return",
     "gem-historical": "Gem Store: discontinued",
     "gem-bundle": "Bundle only",
+    "gem-unverified": "Ownership not in API",
   };
 
   function vendorTitle(v) {
@@ -80,12 +81,17 @@
     mountskin: ["mounts/skins", "mount skins"],
     finisher: ["finishers", "finishers"],
     mailcarrier: ["mailcarriers", "mail carriers"],
+    emote: ["emotes", "emotes"],
   };
 
   // true/false once the relevant unlock list is known, null if it isn't.
   function isUnlocked(item) {
     const set = state.unlocked[item.kind ?? "skin"];
-    return set ? set.has(item.id) : null;
+    if (!set) return null;
+    // Emote ids are strings and may differ in case between endpoints.
+    const has = set.has(typeof item.id === "string" ? item.id.toLowerCase() : item.id);
+    // An emote the API doesn't list can't be proven missing, only proven owned.
+    return has ? true : item.unverified ? null : false;
   }
 
   const els = {
@@ -237,7 +243,7 @@
     const rarityDot = document.createElement("span");
     rarityDot.className = "rarity-dot";
     rarityDot.style.background = `var(${RARITY_VAR[skin.rarity] || "--rarity-basic"})`;
-    rarityDot.title = skin.rarity;
+    rarityDot.title = skin.rarity || "";
     meta.appendChild(rarityDot);
 
     const typePill = document.createElement("span");
@@ -267,7 +273,8 @@
       if (key === "vendor" && skin.vendor) pill.title = vendorTitle(skin.vendor);
       if ((key === "achievement-reward" || key === "collection") && skin.ach) pill.title = `Achievement: ${skin.ach.join(", ")}`;
       if (key === "black-lion" && skin.blackLion) pill.title = `Black Lion weapon set (${skin.set}) released for ${skin.blackLion}; sold by the Black Lion Weapons Specialist or found in Black Lion Chests`;
-      if (key.startsWith("gem-") && skin.gemTip) pill.title = skin.gemTip;
+      if (key === "gem-unverified") pill.title = "The API has no record of this emote, so whether you own it can't be checked automatically (it shows as owned if your account's emote list includes it).";
+      else if (key.startsWith("gem-") && skin.gemTip) pill.title = skin.gemTip;
       meta.appendChild(pill);
     }
     if (skin.gems) {
@@ -509,7 +516,7 @@
       ]);
       state.unlocked = {};
       // finishers come back as {id, permanent, quantity} objects, the rest as plain ids
-      for (const [kind, ids] of results) if (ids) state.unlocked[kind] = new Set(ids.map((e) => (e && typeof e === "object" ? e.id : e)));
+      for (const [kind, ids] of results) if (ids) state.unlocked[kind] = new Set(ids.map((e) => (e && typeof e === "object" ? e.id : e)).map((id) => (typeof id === "string" ? id.toLowerCase() : id)));
       state.visible = PAGE_SIZE;
 
       const who = account && account.name ? ` as ${account.name}` : "";

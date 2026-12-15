@@ -1,12 +1,14 @@
 {
-  "generatedAt": "2026-12-15T21:48:26.160Z",
+  "generatedAt": "2026-12-15T22:04:28.471Z",
   "note": "Availability comes from the wiki's hand-maintained Gem Store data pages; treat 'available' as 'listed as available'.",
   "products": [
     {
       "item": "\"/BloodstoneBoogie\" Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:bloodstoneboogie"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -18,7 +20,9 @@
       "item": "\"/Breakdance\" Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:breakdance"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -30,7 +34,9 @@
       "item": "\"/Channel\" Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:channel"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -42,7 +48,9 @@
       "item": "\"/Hiss\" Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:hiss"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -54,7 +62,9 @@
       "item": "\"/PetalThrow\" Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:petalthrow"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -66,7 +76,9 @@
       "item": "\"/Popcorn\" Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:popcorn"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -78,7 +90,9 @@
       "item": "\"/Readbook\" Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:readbook"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -90,7 +104,9 @@
       "item": "\"/Serve\" Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:serve"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -1296,7 +1312,9 @@
       "item": "Cute Poses Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:cuteposes"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -2157,7 +2175,9 @@
       "item": "Fashion Poses Emote Tome",
       "subsection": "Emotes",
       "bundle": false,
-      "entities": [],
+      "entities": [
+        "emote:fashionposes"
+      ],
       "listings": [
         {
           "availability": "available",
@@ -2920,7 +2940,10 @@
       "subsection": "Emotes",
       "bundle": false,
       "entities": [
-        "novelty:44"
+        "novelty:44",
+        "emote:geargrind",
+        "emote:shuffle",
+        "emote:step"
       ],
       "listings": [
         {
@@ -18973,6 +18996,166 @@
   ],
   "entities": [
     {
+      "kind": "emote",
+      "id": "bloodstoneboogie",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "\"/BloodstoneBoogie\" Emote Tome",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/BloodstoneBoogie",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
+      "kind": "emote",
+      "id": "breakdance",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "\"/Breakdance\" Emote Tome",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/Breakdance",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
+      "kind": "emote",
+      "id": "channel",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "\"/Channel\" Emote Tome",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/Channel",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
+      "kind": "emote",
+      "id": "hiss",
+      "availability": "available",
+      "cost": 300,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "\"/Hiss\" Emote Tome",
+          "availability": "available",
+          "cost": 300,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/Hiss",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
+      "kind": "emote",
+      "id": "petalthrow",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "\"/PetalThrow\" Emote Tome",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/PetalThrow",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
+      "kind": "emote",
+      "id": "popcorn",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "\"/Popcorn\" Emote Tome",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/Popcorn",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
+      "kind": "emote",
+      "id": "readbook",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "\"/Readbook\" Emote Tome",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/Readbook",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
+      "kind": "emote",
+      "id": "serve",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "\"/Serve\" Emote Tome",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/Serve",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
       "kind": "skin",
       "id": 7309,
       "availability": "available",
@@ -23933,6 +24116,26 @@
       "type": "Mount skin"
     },
     {
+      "kind": "emote",
+      "id": "cuteposes",
+      "availability": "available",
+      "cost": 600,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "Cute Poses Emote Tome",
+          "availability": "available",
+          "cost": 600,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "Cute Poses",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
       "kind": "skin",
       "id": 12834,
       "availability": "available",
@@ -27743,6 +27946,26 @@
       "weight_class": "Light"
     },
     {
+      "kind": "emote",
+      "id": "fashionposes",
+      "availability": "available",
+      "cost": 600,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "Fashion Poses Emote Tome",
+          "availability": "available",
+          "cost": 600,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "Fashion Poses",
+      "icon": null,
+      "type": "Emote",
+      "unverified": true
+    },
+    {
       "kind": "novelty",
       "id": 268,
       "availability": "available",
@@ -29881,6 +30104,63 @@
       "icon": "https://render.guildwars2.com/file/0378716BA836504AF1C5AF550019689F4F99ED18/575158.png",
       "type": "Novelty",
       "weight_class": "Miscellaneous"
+    },
+    {
+      "kind": "emote",
+      "id": "geargrind",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "How to Dance, Volume 1",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/geargrind",
+      "icon": null,
+      "type": "Emote"
+    },
+    {
+      "kind": "emote",
+      "id": "shuffle",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "How to Dance, Volume 1",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/shuffle",
+      "icon": null,
+      "type": "Emote"
+    },
+    {
+      "kind": "emote",
+      "id": "step",
+      "availability": "available",
+      "cost": 400,
+      "bundleOnly": false,
+      "sources": [
+        {
+          "product": "How to Dance, Volume 1",
+          "availability": "available",
+          "cost": 400,
+          "bundle": false,
+          "subsection": "Emotes"
+        }
+      ],
+      "name": "/step",
+      "icon": null,
+      "type": "Emote"
     },
     {
       "kind": "skin",
@@ -78795,46 +79075,6 @@
   ],
   "unresolved": [
     {
-      "item": "\"/BloodstoneBoogie\" Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
-      "item": "\"/Breakdance\" Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
-      "item": "\"/Channel\" Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
-      "item": "\"/Hiss\" Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
-      "item": "\"/PetalThrow\" Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
-      "item": "\"/Popcorn\" Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
-      "item": "\"/Readbook\" Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
-      "item": "\"/Serve\" Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
       "item": "Alchemic Power Skiff Skin",
       "subsection": "Skiff skins",
       "availability": "available"
@@ -78900,11 +79140,6 @@
       "availability": "available"
     },
     {
-      "item": "Cute Poses Emote Tome",
-      "subsection": "Emotes",
-      "availability": "available"
-    },
-    {
       "item": "Dreadnought Skiff Skin",
       "subsection": "Skiff skins",
       "availability": "available"
@@ -78912,11 +79147,6 @@
     {
       "item": "Dynamics Racing Skiff Skin",
       "subsection": "Skiff skins",
-      "availability": "available"
-    },
-    {
-      "item": "Fashion Poses Emote Tome",
-      "subsection": "Emotes",
       "availability": "available"
     },
     {

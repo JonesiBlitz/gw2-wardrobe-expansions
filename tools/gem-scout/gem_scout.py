@@ -26,6 +26,18 @@ from pathlib import Path
 from PIL import Image
 from rapidfuzz import fuzz, process
 
+# Report real pixel coordinates. Without this, Windows display scaling (125%,
+# 150%...) makes the overlay and the screen capture disagree about where things
+# are. Must happen before any window is created.
+if sys.platform == "win32":
+    try:
+        ctypes.windll.shcore.SetProcessDpiAwareness(2)  # per-monitor aware
+    except Exception:
+        try:
+            ctypes.windll.user32.SetProcessDPIAware()
+        except Exception:
+            pass
+
 HERE = Path(__file__).resolve().parent
 DATA_FILE = HERE.parent.parent / "data" / "gemstore.json"
 CONFIG_FILE = HERE / "config.json"
@@ -255,7 +267,7 @@ GWL_EXSTYLE = -20
 WS_EX_LAYERED, WS_EX_TRANSPARENT, WS_EX_TOOLWINDOW = 0x80000, 0x20, 0x80
 WDA_EXCLUDEFROMCAPTURE = 0x11
 MOD_ALT, MOD_CONTROL, MOD_SHIFT, MOD_NOREPEAT = 0x1, 0x2, 0x4, 0x4000
-VK = {"S": 0x53, "O": 0x4F, "R": 0x52, "LEFT": 0x25, "UP": 0x26, "RIGHT": 0x27, "DOWN": 0x28}
+VK = {"S": 0x53, "O": 0x4F, "R": 0x52, "G": 0x47, "LEFT": 0x25, "UP": 0x26, "RIGHT": 0x27, "DOWN": 0x28}
 
 
 def make_click_through(root, exclude_from_capture: bool = True) -> bool:
@@ -271,6 +283,33 @@ def make_click_through(root, exclude_from_capture: bool = True) -> bool:
     return ok
 
 
+def find_game_region() -> dict | None:
+    """Screen rectangle of the Guild Wars 2 window's client area (just the
+    window's position - nothing is sent to it), or None if it isn't running."""
+    hwnd = user32.FindWindowW(None, "Guild Wars 2")
+    if not hwnd or user32.IsIconic(hwnd):
+        return None
+    rect = wintypes.RECT()
+    user32.GetClientRect(hwnd, ctypes.byref(rect))
+    origin = wintypes.POINT(0, 0)
+    user32.ClientToScreen(hwnd, ctypes.byref(origin))
+    w, h = rect.right - rect.left, rect.bottom - rect.top
+    if w < 200 or h < 150:
+        return None
+    return {"x": origin.x, "y": origin.y, "w": w, "h": h}
+
+
+def clamp_region(region: dict) -> dict:
+    """Pull a region back onto the screen (e.g. a saved position from another monitor layout)."""
+    vx, vy, vw, vh = virtual_screen()
+    r = dict(region)
+    r["w"] = min(r["w"], vw)
+    r["h"] = min(r["h"], vh)
+    r["x"] = max(vx, min(r["x"], vx + vw - r["w"]))
+    r["y"] = max(vy, min(r["y"], vy + vh - r["h"]))
+    return r
+
+
 def virtual_screen() -> tuple[int, int, int, int]:
     return (user32.GetSystemMetrics(76), user32.GetSystemMetrics(77), user32.GetSystemMetrics(78), user32.GetSystemMetrics(79))
 
@@ -278,7 +317,7 @@ def virtual_screen() -> tuple[int, int, int, int]:
 def hotkey_thread(out: "queue.Queue[str]", stop: threading.Event) -> None:
     """Global hotkeys (Ctrl+Alt+...) via RegisterHotKey on a private message loop."""
     mods = MOD_CONTROL | MOD_ALT | MOD_NOREPEAT
-    table = {1: ("toggle", mods, VK["S"]), 2: ("outline", mods, VK["O"]), 3: ("ownership", mods, VK["R"])}
+    table = {1: ("toggle", mods, VK["S"]), 2: ("outline", mods, VK["O"]), 3: ("ownership", mods, VK["R"]), 4: ("snap", mods, VK["G"])}
     i = 10
     for name in ("LEFT", "UP", "RIGHT", "DOWN"):
         table[i] = (f"move:{name.lower()}", mods, VK[name])
@@ -344,6 +383,10 @@ class App:
         threading.Thread(target=self.scan_loop, daemon=True).start()
         if cfg.get("api_key") and not self.ownership:
             self.refresh_ownership()
+        # Put the outline on the game window if it's running, else make sure
+        # the saved position is at least on a screen.
+        if not self.snap_to_game(quiet=True):
+            self.cfg["region"] = clamp_region(self.cfg["region"])
         self.root.after(100, self.tick)
 
     # --- panel -------------------------------------------------------------
@@ -363,7 +406,8 @@ class App:
         self.scan_btn = ttk.Button(row, text="Start scanning", command=self.toggle_scan)
         self.scan_btn.pack(side="left")
         ttk.Button(row, text="Outline", command=self.toggle_outline).pack(side="left", padx=4)
-        ttk.Button(row, text="Refresh ownership", command=self.refresh_ownership).pack(side="left")
+        ttk.Button(row, text="Snap to game", command=self.snap_to_game).pack(side="left")
+        ttk.Button(row, text="Refresh ownership", command=self.refresh_ownership).pack(side="left", padx=4)
         ttk.Label(top, text="On screen now (select one to mark it):").pack(anchor="w", pady=(6, 0))
         self.listbox = tk.Listbox(top, height=11, exportselection=False)
         self.listbox.pack(fill="both", expand=True)
@@ -377,7 +421,7 @@ class App:
         self.seen_box.pack(fill="both", expand=True)
         ttk.Label(
             top,
-            text="Ctrl+Alt+S scan   Ctrl+Alt+O outline   Ctrl+Alt+R ownership\nCtrl+Alt+arrows move region   +Shift resize",
+            text="Ctrl+Alt+G snap outline to the game window\nCtrl+Alt+S scan   Ctrl+Alt+O outline   Ctrl+Alt+R ownership\nCtrl+Alt+arrows move region   +Shift resize",
             foreground="#666",
         ).pack(anchor="w", pady=(6, 0))
         self.update_status()
@@ -445,6 +489,19 @@ class App:
         save_json(USER_FILE, self.user)
         self.cat = Catalogue(self.data, self.ownership, self.user)
 
+    def snap_to_game(self, quiet: bool = False) -> bool:
+        region = find_game_region()
+        if not region:
+            if not quiet:
+                self.status_var.set("Couldn't find a visible 'Guild Wars 2' window - start the game in Windowed or Windowed Fullscreen, then try again.")
+            return False
+        self.cfg["region"] = clamp_region(region)
+        save_config(self.cfg)
+        self.show_outline, self.outline_until = True, time.time() + 6
+        if hasattr(self, "status_var"):
+            self.update_status()
+        return True
+
     def adjust_region(self, action: str):
         kind, _, direction = action.partition(":")
         step = 10
@@ -491,6 +548,8 @@ class App:
                 self.toggle_scan()
             elif ev == "outline":
                 self.toggle_outline()
+            elif ev == "snap":
+                self.snap_to_game()
             elif ev == "ownership":
                 self.refresh_ownership()
             else:

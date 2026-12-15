@@ -45,9 +45,11 @@ you own.
 .\.venv\Scripts\python.exe gem_scout.py
 ```
 
-1. On startup a **red outline** shows where the Gem Store window should sit. Move the game
-   window inside it, or move/resize the outline to fit the window:
-   `Ctrl+Alt+Arrows` moves it, `Ctrl+Alt+Shift+Arrows` resizes it (saved in `config.json`).
+1. On startup a **red outline** appears. If Guild Wars 2 is running it snaps onto the game
+   window automatically (works across multiple monitors and display scaling); press
+   `Ctrl+Alt+G` or the **Snap to game** button to re-snap after moving the window. You can also
+   nudge it by hand: `Ctrl+Alt+Arrows` moves it, `Ctrl+Alt+Shift+Arrows` resizes it (saved in
+   `config.json`).
 2. `Ctrl+Alt+S` (or the panel button) starts/pauses scanning. Open the Gem Store and page
    through the tabs yourself. A beep plays when a needed item first appears.
 3. Anything yellow is an item the catalogue doesn't know. Select it in the panel and press

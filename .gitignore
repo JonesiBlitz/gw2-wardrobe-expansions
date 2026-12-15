@@ -2,3 +2,12 @@ node_modules/
 # personal route built from an account's progress
 data/collections/my-plan.*
 data/collections/plan.json
+# local caches (full API item index, wiki bundle contents) - rebuilt on demand
+data/.cache/
+# gem-scout: virtualenv and personal/local files (config can hold an API key)
+tools/gem-scout/.venv/
+tools/gem-scout/config.json
+tools/gem-scout/user-items.json
+tools/gem-scout/ownership-cache.json
+tools/gem-scout/debug/
+tools/gem-scout/__pycache__/

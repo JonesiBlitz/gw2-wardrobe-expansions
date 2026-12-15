@@ -6,9 +6,28 @@ async function apiGet(params) {
   const url = new URL(API);
   for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
   url.searchParams.set("format", "json");
-  const res = await fetch(url, { headers: { "User-Agent": UA } });
-  if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
-  return res.json();
+  // The wiki occasionally answers with an HTML error/challenge page under load;
+  // back off and retry instead of crashing a long crawl.
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { "User-Agent": UA } });
+    if (!res.ok && attempt >= 3) throw new Error(`${res.status} ${res.statusText} for ${url}`);
+    if (res.ok) {
+      const text = await res.text();
+      try {
+        return JSON.parse(text);
+      } catch (err) {
+        if (attempt >= 3) throw new Error(`non-JSON response from the wiki for ${url}`);
+      }
+    }
+    await new Promise((r) => setTimeout(r, 1500 * (attempt + 1)));
+  }
+}
+
+/** Raw wikitext of a page, or null if it doesn't exist. */
+export async function getWikitext(title) {
+  const json = await apiGet({ action: "query", titles: title, prop: "revisions", rvprop: "content", rvslots: "main" });
+  const page = Object.values(json?.query?.pages ?? {})[0];
+  return !page || page.missing !== undefined ? null : (page.revisions?.[0]?.slots?.main?.["*"] ?? null);
 }
 
 /**

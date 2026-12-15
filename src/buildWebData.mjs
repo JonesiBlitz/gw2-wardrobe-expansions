@@ -132,6 +132,47 @@ async function main() {
     });
   }
 
+  // Gem Store pool: every wardrobe item the wiki lists as sold (now, seasonally
+  // or in the past), at the level of what you unlock. See fetchGemStore.mjs -
+  // availability is hand-maintained on the wiki, so it's a hint, not a live feed.
+  const gem = JSON.parse(await readFile(path.join(DATA, "gemstore.json"), "utf8").catch(() => "null"));
+  if (gem?.entities?.length) {
+    const AVAIL_TEXT = { available: "listed as available", unavailable: "off sale for now (seasonal / may return)", historical: "discontinued" };
+    const items = gem.entities.map((e) => {
+      const sold = e.sources
+        .slice(0, 3)
+        .map((s) => `${s.product}${s.cost ? ` (${s.cost.toLocaleString()} gems${s.bundle ? ", bundle" : ""})` : ""}`)
+        .join("; ");
+      return {
+        id: e.id,
+        name: e.name,
+        icon: e.icon,
+        kind: e.kind,
+        type: e.type,
+        rarity: e.rarity ?? null,
+        weight_class: e.weight_class ?? null,
+        source: "gemstore",
+        sourceLabel: `Gem Store: ${AVAIL_TEXT[e.availability]}`,
+        wikiFirstSeen: null,
+        acq: [`gem-${e.availability}`, ...(e.bundleOnly ? ["gem-bundle"] : [])],
+        gems: e.cost,
+        gemTip: `The wiki's Gem Store data lists this as ${AVAIL_TEXT[e.availability]} (hand-maintained, not live). Sold as: ${sold}`,
+      };
+    });
+    items.sort((a, b) => a.name.localeCompare(b.name));
+    windows.push({
+      key: "gemstore",
+      label: "💎 Gem Store",
+      from: null,
+      to: null,
+      event: true,
+      group: "festival",
+      note: "Every wardrobe item the wiki lists as sold in the Gem Store (skins, outfits, mount skins, gliders, finishers, minis, novelties). Use the Gem Store filter with Locked only to see what you could still buy. Availability comes from hand-maintained wiki data: \"listed available\" means the wiki says it's on sale, not that it was just checked - confirm in-game.",
+      count: items.length,
+      skins: items,
+    });
+  }
+
   const payload = {
     generatedAt: new Date().toISOString(),
     totalSkins,

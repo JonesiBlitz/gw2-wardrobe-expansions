@@ -1,0 +1,79 @@
+# Gem Scout
+
+A small Windows overlay that **reads the Guild Wars 2 Gem Store off your screen** and
+highlights the items you still need. It exists to cut down the "what changed in the store,
+and do I own it?" hunt when the store refreshes.
+
+## What it does and doesn't do
+
+- It **only looks**: it takes screenshots of one rectangle of your screen, reads the item
+  names with Windows' built-in OCR, and matches them against the gem store catalogue in
+  `data/gemstore.json` (built by `npm run fetch:gemstore`).
+- It **never sends keyboard or mouse input to the game.** You page through the Gem Store
+  tabs yourself; items are flagged as they come into view. (Automating clicks/scrolling in
+  the game client is the sort of thing ArenaNet's third-party policy can treat as
+  automation, so this tool deliberately doesn't.)
+- Highlights are drawn on a transparent click-through overlay, which is excluded from
+  screen capture so the scanner never reads its own boxes.
+
+| Colour | Meaning |
+| --- | --- |
+| green **NEED** | in the store catalogue and you don't have it |
+| orange **PARTLY OWNED** | some of what it unlocks you have (e.g. one weight of a skin set, part of a bundle) |
+| blue *in store* | known product, but no ownership data loaded (no API key) |
+| yellow *unrecognised* | looks like an item name with a price next to it, but isn't in the catalogue |
+| grey / no box | you own it |
+
+## Setup
+
+```powershell
+cd tools\gem-scout
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+cd ..\..
+npm run fetch:gemstore        # builds data/gemstore.json (the catalogue)
+```
+
+Ownership comes from your GW2 API key (needs the **unlocks** permission). Either set the
+`GW2_API_KEY` environment variable or put `"api_key": "..."` in `tools/gem-scout/config.json`.
+That file is git-ignored. Without a key everything still matches, it just can't tell what
+you own.
+
+## Run
+
+```powershell
+.\.venv\Scripts\python.exe gem_scout.py
+```
+
+1. On startup a **red outline** shows where the Gem Store window should sit. Move the game
+   window inside it, or move/resize the outline to fit the window:
+   `Ctrl+Alt+Arrows` moves it, `Ctrl+Alt+Shift+Arrows` resizes it (saved in `config.json`).
+2. `Ctrl+Alt+S` (or the panel button) starts/pauses scanning. Open the Gem Store and page
+   through the tabs yourself. A beep plays when a needed item first appears.
+3. Anything yellow is an item the catalogue doesn't know. Select it in the panel and press
+   **I have it** / **I need it** to remember it in `user-items.json`, or **Ignore** if it
+   isn't an item at all.
+4. `Ctrl+Alt+R` re-reads your unlocks from the API (do this after buying things).
+
+The window needs to be visible: use **Windowed Fullscreen** or **Windowed** in the game
+(exclusive fullscreen usually can't be overlaid or captured).
+
+## Tuning against a screenshot
+
+```powershell
+.\.venv\Scripts\python.exe gem_scout.py --image shot.png
+```
+
+prints what it recognises in an image. `match_threshold` (default 88) in `config.json`
+controls how forgiving the fuzzy matching is; `interval_ms` is the scan interval.
+
+## Known limits
+
+- The catalogue is built from the wiki's hand-maintained Gem Store data, so a brand new item
+  shows as *unrecognised* until the next `npm run fetch:gemstore` (or you add it manually).
+- Some products unlock several things (a skin in light/medium/heavy, bundles). Those show as
+  *partly owned* until you have every piece.
+- Skiff skins, jade bot skins, emotes and homestead packs aren't in the wardrobe API, so they
+  can only be recognised from the catalogue's product names, not checked for ownership.
+- OCR is good on clean UI text but not perfect; tiny or low-contrast text can be misread.
+  This was tested against rendered images, not yet against the live game window.

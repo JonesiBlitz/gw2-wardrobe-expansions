@@ -22,6 +22,7 @@
     "date-inferred": "source-date-inferred",
     unknown: "source-unknown",
     event: "source-event",
+    gemstore: "source-gemstore",
   };
 
   const ACQ_LABEL = {
@@ -37,6 +38,11 @@
     "mystic-forge": "Mystic Forge",
     collection: "Collection achievement",
     drop: "Halloween drop",
+    // Gem Store pool. Availability is the wiki's hand-maintained listing, not a live feed.
+    "gem-available": "Gem Store: listed available",
+    "gem-unavailable": "Gem Store: off sale, may return",
+    "gem-historical": "Gem Store: discontinued",
+    "gem-bundle": "Bundle only",
   };
 
   function vendorTitle(v) {
@@ -57,15 +63,28 @@
     unlock: "all",
     acq: "",
     visible: PAGE_SIZE,
-    unlockedIds: null, // null = no wardrobe synced; else Set<number> of skin ids
-    unlockedMinis: null, // Set<number> of mini ids, or null if unavailable
-    unlockedNovelties: null, // Set<number> of novelty ids, or null if unavailable
+    // Per-kind sets of unlocked ids from the account sync, e.g. unlocked.skin /
+    // .mini / .outfit. A kind is missing when it wasn't synced (no key, or the
+    // key's endpoint failed); no skin set means no wardrobe synced at all.
+    unlocked: {},
+  };
+
+  // Account endpoint (under /v2/account/) per item kind. Skins are required;
+  // the rest are best-effort.
+  const UNLOCK_ENDPOINTS = {
+    skin: ["skins", "skins"],
+    mini: ["minis", "minis"],
+    novelty: ["novelties", "novelties"],
+    outfit: ["outfits", "outfits"],
+    glider: ["gliders", "gliders"],
+    mountskin: ["mounts/skins", "mount skins"],
+    finisher: ["finishers", "finishers"],
+    mailcarrier: ["mailcarriers", "mail carriers"],
   };
 
   // true/false once the relevant unlock list is known, null if it isn't.
   function isUnlocked(item) {
-    const set =
-      item.kind === "mini" ? state.unlockedMinis : item.kind === "novelty" ? state.unlockedNovelties : state.unlockedIds;
+    const set = state.unlocked[item.kind ?? "skin"];
     return set ? set.has(item.id) : null;
   }
 
@@ -126,7 +145,7 @@
     if (hasFestivals) {
       const label = document.createElement("span");
       label.className = "tabs-label";
-      label.textContent = "Festivals & events";
+      label.textContent = "Festivals, events & shops";
       els.festivalTabs.appendChild(label);
     }
     for (const w of DATA.windows) {
@@ -235,7 +254,9 @@
         ? "expansion content"
         : skin.source === "event"
           ? "festival"
-          : "undated";
+          : skin.source === "gemstore"
+            ? "gem store"
+            : "undated";
     sourceBadge.title = skin.sourceLabel;
     meta.appendChild(sourceBadge);
 
@@ -246,7 +267,15 @@
       if (key === "vendor" && skin.vendor) pill.title = vendorTitle(skin.vendor);
       if ((key === "achievement-reward" || key === "collection") && skin.ach) pill.title = `Achievement: ${skin.ach.join(", ")}`;
       if (key === "black-lion" && skin.blackLion) pill.title = `Black Lion weapon set (${skin.set}) released for ${skin.blackLion}; sold by the Black Lion Weapons Specialist or found in Black Lion Chests`;
+      if (key.startsWith("gem-") && skin.gemTip) pill.title = skin.gemTip;
       meta.appendChild(pill);
+    }
+    if (skin.gems) {
+      const price = document.createElement("span");
+      price.className = "pill pill-gems";
+      price.textContent = `💎 ${skin.gems.toLocaleString()}`;
+      price.title = skin.gemTip || "Gem Store price";
+      meta.appendChild(price);
     }
 
     const unlocked = isUnlocked(skin);
@@ -305,7 +334,7 @@
     renderAcqOptions(win);
     els.windowMeta.textContent = fmtRange(win);
 
-    const hasWardrobe = !!state.unlockedIds;
+    const hasWardrobe = !!state.unlocked.skin;
     els.unlockFilter.style.display = hasWardrobe ? "" : "none";
     els.unlockHintBtn.style.display = hasWardrobe ? "none" : "";
     els.sourceFilter.style.display = win.event ? "none" : "";
@@ -471,22 +500,22 @@
     if (!silent) setStatus("Fetching your unlocked wardrobe…", "pending");
     try {
       const tokenQs = `access_token=${encodeURIComponent(key)}`;
-      const [skinIds, account, miniIds, noveltyIds] = await Promise.all([
-        fetchJson(`${GW2_API}/account/skins?${tokenQs}`),
+      const [account, ...results] = await Promise.all([
         fetchJson(`${GW2_API}/account?${tokenQs}`).catch(() => null),
-        fetchJson(`${GW2_API}/account/minis?${tokenQs}`).catch(() => null),
-        fetchJson(`${GW2_API}/account/novelties?${tokenQs}`).catch(() => null),
+        ...Object.entries(UNLOCK_ENDPOINTS).map(async ([kind, [endpoint]]) => {
+          const request = fetchJson(`${GW2_API}/account/${endpoint}?${tokenQs}`);
+          return [kind, kind === "skin" ? await request : await request.catch(() => null)];
+        }),
       ]);
-      state.unlockedIds = new Set(skinIds);
-      state.unlockedMinis = miniIds ? new Set(miniIds) : null;
-      state.unlockedNovelties = noveltyIds ? new Set(noveltyIds) : null;
+      state.unlocked = {};
+      for (const [kind, ids] of results) if (ids) state.unlocked[kind] = new Set(ids);
       state.visible = PAGE_SIZE;
 
       const who = account && account.name ? ` as ${account.name}` : "";
-      const counts =
-        `${skinIds.length.toLocaleString()} skins` +
-        (miniIds ? `, ${miniIds.length.toLocaleString()} minis` : "") +
-        (noveltyIds ? `, ${noveltyIds.length.toLocaleString()} novelties` : "");
+      const counts = results
+        .filter(([, ids]) => ids)
+        .map(([kind, ids]) => `${ids.length.toLocaleString()} ${UNLOCK_ENDPOINTS[kind][1]}`)
+        .join(", ");
       setStatus(`✓ Synced${who} — ${counts} unlocked.`, "success");
       syncSummary = `${who}: ${counts} unlocked`;
       lastSyncAt = new Date();
@@ -495,9 +524,7 @@
       render();
       return true;
     } catch (err) {
-      state.unlockedIds = null;
-      state.unlockedMinis = null;
-      state.unlockedNovelties = null;
+      state.unlocked = {};
       setStatus(`Couldn't sync: ${err.message || err}`, "error");
       lastSyncAt = null;
       renderSyncLine();
@@ -546,9 +573,7 @@
   els.apiKeyClear.addEventListener("click", () => {
     setStoredKey("");
     els.apiKeyInput.value = "";
-    state.unlockedIds = null;
-    state.unlockedMinis = null;
-    state.unlockedNovelties = null;
+    state.unlocked = {};
     state.unlock = "all";
     els.unlockFilter.value = "all";
     updateKeyButtons(false);

@@ -318,7 +318,9 @@ header.hero p {
 .source-date-inferred { background: var(--badge-date-inferred); color: #2a2200; }
 .source-unknown { background: var(--badge-unknown); color: #1c1b18; }
 .source-event { background: #e8890c; color: #2a1400; }
+.source-gemstore { background: #3a8fd9; color: #fff; }
 .pill-vendor { border-color: #e8890c; color: #e8890c; font-weight: 600; }
+.pill-gems { border-color: #3a8fd9; color: #3a8fd9; font-weight: 600; }
 
 .card.is-locked { opacity: 0.5; }
 .unlock-badge {

@@ -246,6 +246,7 @@ npm run fetch:dates:weightclass  # -> data/weight-class-release-dates.json   (re
 npm run report:eras              # -> out/unmatched-by-era.csv, out/unmatched-by-era.md
 npm run fetch:festivals          # -> data/festivals.json                    (festival tabs, see below)
 npm run fetch:minis              # -> data/minis-novelties.json              (release window for every mini/novelty)
+npm run fetch:gemstore           # -> data/gemstore.json                     (Gem Store pool tab, see below)
 npm run build:guides             # -> web/guides-data.js                     (Guides view, see below)
 # or just:
 npm run all
@@ -283,6 +284,36 @@ npm run all
    with its real launch date) to say "this skin's wiki page appeared during
    the X era" for skins the wiki never directly tagged with a release
    category.
+
+## Gem Store pool
+
+The **💎 Gem Store** tab is the pool of every wardrobe item the wiki lists as ever sold in the
+Gem Store: skins (armor, weapons, back items, gathering tools), outfits, mount skins, gliders,
+finishers, minis, novelties and mail carriers. With an API key synced, set the unlock filter to
+**Locked only** and the acquisition filter to **Gem Store: listed available** to see what you
+could still buy, instead of searching several tools. It is **not** a live view of the store.
+
+`npm run fetch:gemstore` builds it (`src/fetchGemStore.mjs` -> `data/gemstore.json`):
+
+1. Parses the wiki's `Gem Store/data` and `Gem Store/data (historical)` pages (one
+   `{{Gem store entry}}` per product; Style and Toys sections only) - ~1,400 products.
+2. Maps each product to what it unlocks using the official API: transmutation items list the
+   skin ids they unlock, outfits/gliders/finishers/novelties/mail carriers list their unlock
+   items, minis have an item id, mount skins are matched by name.
+3. Expands bundles (combos, packs, containers, licenses) by reading the Contents list on their
+   wiki page and resolving each piece, so e.g. a skin only sold inside a combo still appears
+   (tagged **Bundle only**).
+4. Keeps the best availability per item (available > off sale/seasonal > discontinued) and the
+   cheapest gem price.
+
+Caveats: availability is **hand-maintained by wiki editors**, so "listed available" means the
+wiki says so - confirm in-game. Emote tomes, homestead packs, skiff skins and jade bot skins
+aren't wardrobe items in the API and are left out (see `unresolved` in `gemstore.json`). The first
+run downloads the whole API item list (~75k items, cached in the git-ignored `data/.cache/`).
+The account sync now also reads outfits, gliders, mount skins, finishers and mail carriers.
+
+The same catalogue powers [`tools/gem-scout`](tools/gem-scout/README.md), an overlay that reads
+the in-game Gem Store off your screen and highlights what you still need.
 
 ## Accuracy & caveats
 

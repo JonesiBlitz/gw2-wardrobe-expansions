@@ -376,6 +376,7 @@ class App:
         # The overlay is a window exactly the size of the scan region (not one giant
         # window over every monitor, which Windows doesn't reliably honour). Canvas
         # coordinates are therefore region-relative.
+        first_run = "region" not in load_json(CONFIG_FILE, {})
         self.root = tk.Tk()
         self.root.title("Gem Scout overlay")
         self.root.overrideredirect(True)
@@ -394,9 +395,9 @@ class App:
         threading.Thread(target=self.scan_loop, daemon=True).start()
         if cfg.get("api_key") and not self.ownership:
             self.refresh_ownership()
-        # Put the outline on the game window if it's running, else make sure
-        # the saved position is at least on a screen.
-        if not self.snap_to_game(quiet=True):
+        # A position you've set (or snapped) is kept between sessions. Only on the very
+        # first run, before any region has been saved, do we pick the game window.
+        if not first_run or not self.snap_to_game(quiet=True):
             self.cfg["region"] = clamp_region(self.cfg["region"])
         self.root.after(100, self.tick)
 
@@ -631,6 +632,7 @@ class App:
             c.create_text(x - pad, y - pad - 2, anchor="sw", fill=colour, font=("Segoe UI", 9, "bold"), text=STATUS_LABEL[h["status"]])
 
     def quit(self):
+        save_config(self.cfg)  # flush a position change that hasn't been written yet
         self.stop.set()
         self.root.destroy()
 

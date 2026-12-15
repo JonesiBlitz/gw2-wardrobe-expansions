@@ -11,3 +11,4 @@ tools/gem-scout/user-items.json
 tools/gem-scout/ownership-cache.json
 tools/gem-scout/debug/
 tools/gem-scout/__pycache__/
+tools/gem-scout/gem_scout.log

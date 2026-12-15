@@ -664,6 +664,13 @@ def scan_image(path: str, cfg: dict) -> None:
 
 
 def main() -> None:
+    # Started from the desktop shortcut (pythonw) there's no console, so keep a log
+    # of errors in gem_scout.log instead of losing them.
+    if sys.stdout is None or sys.stderr is None:
+        log = open(HERE / "gem_scout.log", "a", encoding="utf-8", buffering=1)
+        sys.stdout = sys.stdout or log
+        sys.stderr = sys.stderr or log
+        print(f"\n--- started {time.strftime('%Y-%m-%d %H:%M:%S')} ---")
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--image", help="read one screenshot and print what it finds (for tuning)")
     parser.add_argument("--dump", help="with --image: also save the OCR lines as JSON next to the image", action="store_true")

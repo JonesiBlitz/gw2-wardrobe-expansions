@@ -40,6 +40,10 @@ Ownership comes from your GW2 API key (needs the **unlocks** permission). Either
 That file is git-ignored. Without a key everything still matches, it just can't tell what
 you own.
 
+## Desktop shortcut
+
+Run `powershell -ExecutionPolicy Bypass -File create_shortcut.ps1` once in this folder to put a **Gem Scout** icon on your Desktop. It launches the scanner with no console window (errors go to `gem_scout.log`). Re-run the script if you move the project folder.
+
 ## Run
 
 ```powershell

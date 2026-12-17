@@ -7,6 +7,7 @@
 // Set NOTES_CACHE to a file path to reuse fetched pages between runs.
 
 import { readdir, readFile, writeFile } from "node:fs/promises";
+import { EXTRA_STOPS, EXTRA_TIPS, stopId } from "./extraStops.mjs";
 
 const UA = "gw2-wardrobe-expansions-notes/0.1 (non-commercial fan project)";
 const DATA = new URL("../data/collections/", import.meta.url);
@@ -21,11 +22,18 @@ const GROTTO = "The way into the hidden garden is a pool of water just east of W
 const TIPS = {
   "2441:8": GROTTO, // Meteorlogicus I, Soothing Mist
   "2630:19": GROTTO, // Sunrise, Misty Glow
+  "2270:0": "It takes an Alpha Wolf Spirit and a Jar of Wolf Pheromones. The route sends you for both first.", // Wolf Totem
 };
 
 // Wiki upkeep remarks, stray headings and advice on throwing the item away, none of
 // which helps anyone find it.
 const NOISE = /safely (be )?(sold|destroyed|salvaged|deleted|discarded)|can be (safely )?(sold|destroyed|deleted|discarded|salvaged)|destroyed or sold|\[(verification|citation) (requested|needed)\]|^Anomaly:|^(Waypoint|Sold by|Recipe)$/i;
+
+// The same, for every step whose note says it needs something first.
+const NOTE_TIPS = [
+  [/transformed by the Wolf Totem/i, "Craft the Wolf Totem first. Grandmaster Craftsman Hobbs in Lion's Arch sells the recipe, and it takes an Alpha Wolf Spirit and a Jar of Wolf Pheromones."],
+  [/while carrying a tiger cub/i, "Pick up a tiger cub first: travel to your Tiger Den from the Tiger Den Map, Baby Book or Tiger Training Guide."],
+];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const cache = new Map(); // page title -> rendered HTML | null
@@ -93,6 +101,7 @@ function chatCode(id) {
 const inline = (html) =>
   decode(
     html
+      .replace(/<\/?(br|p|li|div|dd|dl|ul|small)\b[^>]*>/g, " ") // keep sentences apart
       .replace(/<img[^>]*?alt="([^"]*)"[^>]*>/g, "\u0001$1\u0001")
       .replace(/<[^>]+>/g, ""),
   )
@@ -187,14 +196,14 @@ async function collectionRows(pageTitle, achievementId) {
   return rows;
 }
 
-const same = (a, b) => a.toLowerCase().replace(/[^a-z0-9]/g, "") === b.toLowerCase().replace(/[^a-z0-9]/g, "");
+const letters = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 
 /** Keeps the lines that add something to the note, up to a readable length. */
 function trimmed(lines, note) {
   const out = [];
   let size = 0;
   for (const line of lines) {
-    if (NOISE.test(line) || same(line, note) || same(line, note.replace(/^Hint:\s*/, ""))) continue;
+    if (NOISE.test(line) || letters(note).includes(letters(line))) continue; // already said
     if ((size += line.length) > HOW_CHARS) return [...out, "More on the wiki page."];
     out.push(line);
   }
@@ -216,8 +225,10 @@ async function main() {
         const html = row.page ? await render(row.page) : null;
         const how = html ? trimmed([...sectionLines(html, "Acquisition"), ...sectionLines(html, "Notes")], row.note) : [];
         const key = `${c.achievementId}:${s.bit}`;
-        notes[key] = { note: row.note, ...(TIPS[key] ? { tip: TIPS[key] } : {}), ...(how.length ? { how } : {}), ...(row.page ? { page: row.page } : {}) };
+        const tip = TIPS[key] ?? EXTRA_TIPS[s.name] ?? NOTE_TIPS.find(([when]) => when.test(row.note))?.[1];
+        notes[key] = { note: row.note, ...(tip ? { tip } : {}), ...(how.length ? { how } : {}), ...(row.page ? { page: row.page } : {}) };
       }
+      for (const stop of EXTRA_STOPS.filter((x) => x.collection === c.name)) notes[`${c.achievementId}:${stopId(stop)}`] = { note: stop.note };
       await saveCache();
     }
     console.log(`${weapon}: done (${++done}/${files.length})`);

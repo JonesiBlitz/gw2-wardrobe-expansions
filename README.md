@@ -80,6 +80,8 @@ from the recipe API and the wiki.
   `WIKI_CACHE=<file>` to reuse wiki pages between fetches.
 - Order comes from the wiki naming the item a step needs. Order the wiki only describes in
   prose is listed by hand in `PROSE_ORDER` in `web/legendary-core.js`.
+- Drops and vendor items a craft needs that no collection lists (the Alpha Wolf Spirit for the
+  Wolf Totem, say) are listed by hand in `src/extraStops.mjs` and become stops of their own.
 
 ### Filtering by your own unlocked skins
 

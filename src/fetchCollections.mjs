@@ -223,7 +223,7 @@ async function describeLink(title) {
 
 // ── Items a step needs you to carry ─────────────────────────────────────────
 
-const CARRY_CUE = /\b(use[sd]?|using|with|bring|take|equip(ped)?|inventory|holding|deposit|feed|combine|mix|place)\b/i;
+const CARRY_CUE = /\b(use[sd]?|using|with|bring|take|equip(ped)?|transformed by|inventory|holding|deposit|feed|combine|mix|place)\b/i;
 
 /** Linked items the text says to have with you, and whether to craft or buy them. */
 async function carriedItems(titles, text, ownName) {

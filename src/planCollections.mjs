@@ -15,6 +15,7 @@
 
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { byAction, plan, ROMAN } from "../web/legendary-core.js";
+import { EXTRA_STOPS, stopId } from "./extraStops.mjs";
 
 const DIR = new URL("../data/collections/", import.meta.url);
 const SITE_DATA = new URL("../web/legendary-data.js", import.meta.url);
@@ -62,6 +63,31 @@ function assignTargets(weapons) {
     // Only a map is named ("ponder the statue in the Black Citadel"): still a stop there.
     const onlyAMap = !s.events.length && !s.npcs.length && !s.places.length;
     if (!s.target && onlyAMap && s.zones.length && !s.methods.includes("craft")) s.target = s.name;
+  }
+}
+
+/** The stops in extraStops.mjs, as steps of their collections that the crafts wait for. */
+function addExtraStops(weapons) {
+  for (const stop of EXTRA_STOPS) {
+    const collection = weapons.flatMap((w) => w.collections).find((c) => c.name === stop.collection);
+    if (!collection) continue; // that weapon wasn't asked for
+    const users = [stop.for, ...(stop.alsoFor ?? [])].map((name) => {
+      const step = collection.steps.find((s) => s.name === name);
+      if (!step) throw new Error(`${stop.collection} has no step "${name}" for ${stop.item}`);
+      step.needs = [...(step.needs ?? []), { name: stop.item, how: null }];
+      return step;
+    });
+    collection.steps.push({
+      bit: stopId(stop),
+      for: users.map((s) => s.bit),
+      name: stop.item,
+      target: stop.target,
+      note: stop.note,
+      acquisition: "",
+      zones: stop.zone ? [stop.zone] : [],
+      areas: stop.area ? [stop.area] : [],
+      events: [], npcs: [], places: [], spots: [], pointers: [], needs: [], methods: [],
+    });
   }
 }
 
@@ -172,11 +198,32 @@ async function locate(weapons) {
 const verbOf = (s) => {
   // The tier weapon from the previous collection: you have to make it before you can salvage it.
   if (/salvage/i.test(s.note)) return "Craft, then salvage";
-  if (/purchase this recipe/i.test(s.note)) return "Buy the recipe and craft";
+  if (/purchase this recipe|^recipe purchased/i.test(s.note)) return "Buy the recipe and craft";
   if (/^purchased? /i.test(s.note)) return "Buy";
   if (/speak to a master|craft|create/i.test(s.note)) return "Craft";
   return "Get";
 };
+
+// Requirements the fetched item links miss, found from play and from reading the notes.
+const CARRIED = [
+  { when: /transformed by the Wolf Totem/i, item: { name: "Wolf Totem", how: "craft" } },
+  { when: /while carrying a tiger cub/i, item: { name: "Tiger cub", how: "pick one up in your Tiger Den" } },
+];
+const ALSO_NEEDS = {
+  "Hexfoundry Crystal Charge": ["Empty Branded Crystal"],
+  "Cryo Dust": ["Corrupted Ice Shard"],
+  "Chase the Spirit through the Ages": ["Subtle Spyglass", "Spirit Containment Unit"],
+  "Test Crystal Lodestone Facets": ["Jade Maw's Eye Lens"],
+};
+
+function needsOf(s) {
+  const found = [
+    ...(s.needs ?? []),
+    ...CARRIED.filter((c) => c.when.test(s.note)).map((c) => c.item),
+    ...(ALSO_NEEDS[s.name] ?? []).map((name) => ({ name, how: null })),
+  ];
+  return [...new Map(found.map((n) => [n.name, n])).values()];
+}
 
 const slim = (w) => ({
   weapon: w.weapon,
@@ -189,7 +236,8 @@ const slim = (w) => ({
       bit: s.bit,
       name: s.name,
       target: s.target,
-      needs: s.needs ?? [],
+      needs: needsOf(s),
+      ...(s.for ? { for: s.for } : {}),
       ...(s.target ? {} : { verb: verbOf(s), extra: s.note.match(/\((?:Requires|Craft) [^)]*\)/)?.[0] }),
     })),
   })),
@@ -311,6 +359,7 @@ if (!weapons.length) {
 }
 
 assignTargets(weapons);
+addExtraStops(weapons);
 const places = Object.fromEntries([...(await locate(weapons))].map(([target, p]) => [target, { zone: p.zone, area: p.area, waypoint: p.waypoint, code: p.code }]));
 const prepared = weapons.map(slim);
 

@@ -54,10 +54,12 @@ function stepsLeft(collection, byId) {
   const mine = byId.get(collection.achievementId);
   if (mine?.done) return [];
   const done = new Set(mine?.bits ?? []);
-  return collection.steps.filter((s) => !done.has(s.bit) && !ticks.has(`${collection.achievementId}:${s.bit}`));
+  const had = (bit) => done.has(bit) || ticks.has(`${collection.achievementId}:${bit}`);
+  // An extra stop (`for`) fetches something for other steps: no need once they are all done.
+  return collection.steps.filter((s) => !had(s.bit) && !s.for?.every(had));
 }
 
-const weaponLeft = (w, byId) => w.collections.reduce((n, c) => n + stepsLeft(c, byId).length, 0);
+const weaponLeft = (w, byId) => w.collections.reduce((n, c) => n + stepsLeft(c, byId).filter((s) => !s.for).length, 0);
 
 /** The planner's input: chosen weapons with finished steps removed. */
 function remaining() {

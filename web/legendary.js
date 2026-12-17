@@ -17,6 +17,7 @@ const view = document.getElementById("legendaryView");
 let data = null; // legendary-data.js, loaded the first time the view opens
 let crafted = null; // crafted-data.js: the weapons without collections
 let supplies = null; // supplies-data.js: what each craft is made of
+let notes = null; // notes-data.js: the wiki's note and directions for each step
 let stock = read(SUPPLIES_STORAGE, null); // what the account held when last checked
 let selected = new Set(read(WEAPONS_STORAGE, []));
 let ticks = new Set(read(TICKS_STORAGE, [])); // "achievementId:bit" ticked by hand
@@ -249,10 +250,35 @@ function tickBox(keys, label, row) {
   return box;
 }
 
+/** Text with each chat code in it turned into a click-to-copy chip. */
+const withCodes = (text) => text.split(/(\[&[A-Za-z0-9+/]+=*\])/).map((part, i) => (i % 2 ? copyCode(part, "this place") : part));
+
+/** The full wiki note and directions for some steps; identical ones are listed once. */
+function stepNotes(steps) {
+  const groups = new Map();
+  for (const s of steps) {
+    const found = notes[s.key];
+    const id = found ? JSON.stringify([found.note, found.tip, found.how]) : s.key;
+    if (!groups.has(id)) groups.set(id, { found, names: new Map() });
+    groups.get(id).names.set(s.name, found?.page);
+  }
+  return [...groups.values()].map(({ found, names }) =>
+    el(
+      "div",
+      { className: "leg-note" },
+      el("div", { className: "leg-note-name" }, ...[...names].flatMap(([name, page], i) => [i ? " · " : null, page ? wikiLink(page, name) : name])),
+      found?.note ? el("p", {}, ...withCodes(found.note)) : null,
+      found?.tip ? el("p", { className: "leg-tip" }, el("strong", { textContent: "Tip: " }), ...withCodes(found.tip)) : null,
+      ...(found?.how ?? []).map((line) => el("p", { className: "leg-how" }, ...withCodes(line))),
+    ),
+  );
+}
+
 function prepLine(lead, listing) {
   const row = el("li");
   const actions = byAction(listing.steps).map(([verb, names]) => `${verb}: ${names}`).join(" · ");
   row.append(tickBox(listing.steps.map((s) => s.key), `${lead} ${stageName(listing)}`, row), " ", el("strong", { textContent: `${lead} ${stageName(listing)}` }), ` — ${actions}`);
+  row.append(el("details", { className: "leg-more" }, el("summary", { textContent: "Full notes" }), ...stepNotes(listing.steps)));
   return row;
 }
 
@@ -287,12 +313,11 @@ function copyCode(code, name) {
 
 function stopRow(stop) {
   const row = el("tr");
-  const names = [...new Set(stop.steps.map((s) => s.name))].filter((n) => n !== stop.target);
   const bring = stop.bring.map((b) => (b.how ? `${b.name} (${b.how})` : b.name)).join(", ");
   row.append(
     el("td", {}, tickBox(stop.steps.map((s) => s.key), stop.target, row)),
     el("td", { className: "leg-way" }, stop.waypoint ?? "—", stop.code ? copyCode(stop.code, stop.waypoint) : null),
-    el("td", { className: "leg-do" }, wikiLink(stop.target), stop.returnVisit ? " (return visit)" : null, names.length ? el("div", { className: "leg-sub", textContent: names.join(" · ") }) : null),
+    el("td", { className: "leg-do" }, wikiLink(stop.target), stop.returnVisit ? " (return visit)" : null, ...stepNotes(stop.steps)),
     el("td", { className: bring ? "leg-bring" : "leg-bring leg-empty", textContent: bring || "—" }),
     el("td", { className: "leg-ticks", textContent: stop.serves.map(stageName).join(", ") }),
   );
@@ -443,7 +468,8 @@ async function open() {
   if (data) return;
   view.replaceChildren(el("div", { className: "g-callout", textContent: "Loading collection data…" }));
   try {
-    [data, crafted, supplies] = (await Promise.all([import("./legendary-data.js"), import("./crafted-data.js"), import("./supplies-data.js")])).map((m) => m.default);
+    const files = [import("./legendary-data.js"), import("./crafted-data.js"), import("./supplies-data.js"), import("./notes-data.js")];
+    [data, crafted, supplies, notes] = (await Promise.all(files)).map((m) => m.default);
   } catch (e) {
     view.replaceChildren(el("div", { className: "g-callout", textContent: "Couldn't load the collection data. Reload the page to try again." }));
     return;
@@ -471,7 +497,7 @@ async function open() {
       el("p", {
         className: "g-fine",
         textContent:
-          "Steps and order come from the GW2 Wiki. Boss timers and daily limits aren't considered, and a few ordering rules may be missing, so check a stop's wiki page if it looks out of order. You also need the Legendary Crafting mastery for each collection, unlocked from Grandmaster Craftsman Hobbs in Lion's Arch.",
+          "Steps, notes and order come from the GW2 Wiki (GFDL). Boss timers and daily limits aren't considered, and a few ordering rules may be missing, so check a stop's wiki page if it looks out of order. You also need the Legendary Crafting mastery for each collection, unlocked from Grandmaster Craftsman Hobbs in Lion's Arch.",
       }),
       parts.crafted,
       parts.route,

@@ -4,5 +4,5 @@ export function el(tag, props = {}, ...children) {
   return node;
 }
 
-export const wikiLink = (name) =>
-  el("a", { href: "https://wiki.guildwars2.com/wiki/" + encodeURIComponent(name.replace(/ /g, "_")), target: "_blank", rel: "noopener", textContent: name });
+export const wikiLink = (name, text = name) =>
+  el("a", { href: "https://wiki.guildwars2.com/wiki/" + encodeURIComponent(name.replace(/ /g, "_")), target: "_blank", rel: "noopener", textContent: text });

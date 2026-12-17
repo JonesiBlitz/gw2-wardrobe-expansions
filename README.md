@@ -231,6 +231,11 @@ account in the browser only. `npm run build:supplies` writes `web/supplies-data.
 from the API, and hand-in lists, vendor prices and Mystic Forge gifts from the wiki. Run it
 after `fetch:collections`, `build:legendary` and `fetch:crafted`.
 
+Each stop shows the wiki's full note for its steps, with the "Acquisition" and "Notes"
+sections of each step's page. `npm run build:notes` writes them to `web/notes-data.js` from
+the rendered wiki pages; run it after `fetch:collections`, and set `NOTES_CACHE=<file>` to
+reuse pages between runs.
+
 ## Pipeline
 
 Re-run `npm run all` after a game update (new skins, a new festival year, ...).

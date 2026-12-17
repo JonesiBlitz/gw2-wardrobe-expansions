@@ -567,7 +567,15 @@ footer a:hover { color: var(--accent); opacity: 1; }
 .leg-before li { margin-bottom: 6px; }
 .leg-before input, .leg-stops input { accent-color: var(--accent); cursor: pointer; }
 .leg-stops td { vertical-align: top; }
-.leg-sub { color: var(--text-muted); font-size: 12px; }
+.leg-stops .leg-do { width: 55%; }
+.leg-note { margin-top: 6px; font-size: 12.5px; overflow-wrap: anywhere; }
+.leg-note p { margin: 2px 0 0; }
+.leg-note-name { font-weight: 600; }
+.leg-note .leg-how { color: var(--text-muted); }
+.leg-note .leg-tip { padding-left: 6px; border-left: 2px solid var(--accent); }
+.leg-note .leg-code { display: inline-block; margin: 0 2px; }
+.leg-more { margin: 2px 0 0 24px; }
+.leg-more summary { cursor: pointer; font-size: 12px; color: var(--text-muted); }
 .leg-done { text-decoration: line-through; opacity: 0.5; }
 .leg-stale { position: sticky; bottom: 0; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 10px; background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
 
@@ -578,7 +586,7 @@ footer a:hover { color: var(--accent); opacity: 1; }
   .leg-stops tr { display: grid; grid-template-columns: 28px 1fr; padding: 8px 0; border-top: 1px solid var(--border); }
   .leg-stops td { grid-column: 2; border: 0; padding: 1px 0; }
   .leg-stops td:first-child { grid-column: 1; grid-row: 1 / span 4; }
-  .leg-stops .leg-do { grid-row: 1; }
+  .leg-stops .leg-do { grid-row: 1; width: auto; }
   .leg-stops .leg-way, .leg-stops .leg-bring, .leg-stops .leg-ticks { font-size: 12.5px; color: var(--text-muted); }
   .leg-stops .leg-bring::before { content: "Bring: "; }
   .leg-stops .leg-ticks::before { content: "Ticks off: "; }
